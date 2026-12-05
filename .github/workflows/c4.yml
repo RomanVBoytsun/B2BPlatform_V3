@@ -38,9 +38,12 @@ jobs:
       - name: Render SVG and PNG
         run: |
           sudo apt-get update
-          sudo apt-get install -y plantuml graphviz fonts-dejavu
-          find c4-output -name '*.puml' -print0 | xargs -0 -r plantuml -charset UTF-8 -tsvg
-          find c4-output -name '*.puml' -print0 | xargs -0 -r plantuml -charset UTF-8 -tpng
+          sudo apt-get install -y graphviz fonts-dejavu
+          curl -fsSL https://github.com/plantuml/plantuml/releases/download/v1.2026.10/plantuml-1.2026.10.jar -o /tmp/plantuml.jar
+          echo "e9bc9e6b2eb715e8c0c929f3dcb5fc1923be13f37599b09c293c66d354e88686  /tmp/plantuml.jar" | sha256sum -c -
+          java -jar /tmp/plantuml.jar -version
+          find c4-output -name '*.puml' -print0 | xargs -0 -r -n1 java -jar /tmp/plantuml.jar -charset UTF-8 -tsvg
+          find c4-output -name '*.puml' -print0 | xargs -0 -r -n1 java -jar /tmp/plantuml.jar -charset UTF-8 -tpng
           test "$(find c4-output -name '*.svg' | wc -l)" -ge 2
           test "$(find c4-output -name '*.png' | wc -l)" -ge 2
           printf '%s\n' "$GITHUB_SHA" > c4-output/source-commit.txt
