@@ -8,4 +8,11 @@
 
 [Матрица PoC-1–8](poc-audit.md) — критерии, сценарии и их текущий статус проверки.
 
+## Сценарии испытаний
+
+- [PoC-1 и PoC-2](poc-scenarios-01-02.md).
+- [PoC-3](poc-scenarios-03.md).
+- [PoC-4 и PoC-5](poc-scenarios-04-05.md).
+- [PoC-6–8](poc-scenarios-06-08.md).
+
 Открытые архитектурные и технические вопросы CT-001 ведутся в [реестре открытых вопросов](../../project-management/05-open-questions/README.md) и профильных спецификациях.
