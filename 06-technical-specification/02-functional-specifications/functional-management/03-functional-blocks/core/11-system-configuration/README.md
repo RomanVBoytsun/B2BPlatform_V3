@@ -231,13 +231,13 @@ CORE-11 должен обеспечить:
 ## 10. Связанные документы
 
 - [Единый шаблон функционального блока](../../00-functional-block-template.md).
-- [Модульная функциональная архитектура](../../../../../../01-requirements/functional-model/52-modular-functional-architecture.md).
-- [Матрица приоритетов P1–P4](../../../../../../01-requirements/functional-model/53-functional-priorities.md).
-- [Функциональный состав прототипа P1](../../../../../../01-requirements/functional-model/54-prototype-functional-scope.md).
-- [Модель безопасности](../../../../../../02-architecture/07-security-model/README.md).
-- [Управление секретами](../../../../../../02-architecture/07-security-model/08-secrets-management.md).
-- [Управление критическими операциями CRIT-01–CRIT-19](../../../../../../02-architecture/07-security-model/06-critical-operations.md).
-- [Управление интеграциями](../../../../../../02-architecture/02-domain-model/50-integration-management.md).
+- [Модульная функциональная архитектура](../../../../../../02-functional-requirements/functional-model/52-modular-functional-architecture.md).
+- [Матрица приоритетов P1–P4](../../../../../../02-functional-requirements/functional-model/53-functional-priorities.md).
+- [Функциональный состав прототипа P1](../../../../../../02-functional-requirements/functional-model/54-prototype-functional-scope.md).
+- [Модель безопасности](../../../../../../03-architecture/07-security-model/README.md).
+- [Управление секретами](../../../../../../03-architecture/07-security-model/08-secrets-management.md).
+- [Управление критическими операциями CRIT-01–CRIT-19](../../../../../../03-architecture/07-security-model/06-critical-operations.md).
+- [Управление интеграциями](../../../../../../03-architecture/02-domain-model/50-integration-management.md).
 - [Паспорт CORE-04 — пользователи, роли и права](../04-users-roles-permissions/README.md).
 - [Паспорт CORE-09 — подключаемая функциональность](../09-feature-management/README.md).
 - [Паспорт CORE-10 — учёт пользователей и использования](../10-platform-user-usage/README.md).
