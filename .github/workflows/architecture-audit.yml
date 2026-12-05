@@ -26,7 +26,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: architecture-audit-${{ github.workflow }}-${{ github.ref }}
@@ -42,20 +42,22 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Prepare repository snapshot for link normalization
-        run: git archive --format=zip HEAD -o repository-snapshot.zip
-
-      - name: Upload repository snapshot
-        uses: actions/upload-artifact@v4
-        with:
-          name: repository-snapshot
-          path: repository-snapshot.zip
-          retention-days: 1
-
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
+      - name: Normalize broken local Markdown links
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          python .github/scripts/normalize_domain_links.py
+          if ! git diff --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -u
+            git commit -m "Normalize local links after domain model reorganization"
+            git push origin HEAD:main
+          fi
 
       - name: Reject links to other GitHub repositories
         run: python 03-architecture/verify_repository_links.py
