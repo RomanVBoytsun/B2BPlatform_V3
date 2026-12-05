@@ -2,7 +2,7 @@
 
 Режим MD/JSON: детализированное представление; машинный реестр — в связанном JSON.
 
-Статус Open (Открыто). Детализация Ready for Review (Готово к рассмотрению); физические решения и доказательства открыты. [Реестр TD](technical-decisions.md) · [Канонический CT-001](../05-joining-contract.md) · [DDD-паспорт Joining Contracts](../contexts/joining-contracts/README.md) · [Регламент DDD](../00-ddd-design-standard.md) · [JSON](td-12-ddd-boundaries.json).
+Статус Open (Открыто). Детализация Ready for Review (Готово к рассмотрению); физические решения и доказательства открыты. [Реестр TD](technical-decisions.md) · [Канонический CT-001](../02-contract-model/05-joining-contract.md) · [DDD-паспорт Joining Contracts](../contexts/joining-contracts/README.md) · [Регламент DDD](../01-ddd-foundations/00-ddd-design-standard.md) · [JSON](td-12-ddd-boundaries.json).
 
 ## Структура детализации
 
@@ -181,7 +181,7 @@ Joining Contracts отвечает за юридическое основани�
 | DD-M09 | Согласованность Context Map и DDD-паспортов |
 | DD-M10 | Актуализация карты при изменении архитектурных границ |
 
-Сохраняются восемь логических взаимодействий CC-01–08 из [DDD-паспорта](../contexts/joining-contracts/context-contracts.md) и доменной моделью CT-001. Стрелки обозначают направления предоставления сведений, не порядок вызовов API, протокол, синхронность или формальные отношения Upstream/Downstream. Общая [Context Map](../01-context-map-draft.md) сохраняет Draft (Черновик). Identity & Employment и Authority & Access — существующие отдельные Bounded Context, не обязательно отдельные микросервисы. Contract Document Access, Critical Operations Management и Independent Audit не утверждаются как отдельные Bounded Context или сервисы. Оценка критичности и циклических зависимостей, формальные отношения, версии контрактов и физическая топология открыты. JC-434/442/459/495–497/502–510; TD-08/11.
+Сохраняются восемь логических взаимодействий CC-01–08 из [DDD-паспорта](../contexts/joining-contracts/context-contracts.md) и доменной моделью CT-001. Стрелки обозначают направления предоставления сведений, не порядок вызовов API, протокол, синхронность или формальные отношения Upstream/Downstream. Общая [Context Map](../01-ddd-foundations/01-context-map-draft.md) сохраняет Draft (Черновик). Identity & Employment и Authority & Access — существующие отдельные Bounded Context, не обязательно отдельные микросервисы. Contract Document Access, Critical Operations Management и Independent Audit не утверждаются как отдельные Bounded Context или сервисы. Оценка критичности и циклических зависимостей, формальные отношения, версии контрактов и физическая топология открыты. JC-434/442/459/495–497/502–510; TD-08/11.
 
 ## DD-T07 — ACL и Published Language
 

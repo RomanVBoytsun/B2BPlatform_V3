@@ -1,6 +1,6 @@
 # Договоры управления вагонным парком — CT-006 / CT-007 / CT-013 / CT-009
 
-**Статус:** Accepted (Согласовано), LS/RI/RO/SA-01–15. [Стандарт](../contract-development-standard.md) · [Реестр типов](../02-contract-types.md) · [Перевозочная группа](../10-transport-contract-group.md) · [Ремонт и обслуживание](../11-wagon-maintenance-contract-group.md)
+**Статус:** Accepted (Согласовано), LS/RI/RO/SA-01–15. [Стандарт](../01-ddd-foundations/contract-development-standard.md) · [Реестр типов](02-contract-types.md) · [Перевозочная группа](10-transport-contract-group.md) · [Ремонт и обслуживание](11-wagon-maintenance-contract-group.md)
 
 ![Договоры управления вагонным парком](../../diagrams/domains-and-contracts/wagon-fleet-contract-group.svg)
 

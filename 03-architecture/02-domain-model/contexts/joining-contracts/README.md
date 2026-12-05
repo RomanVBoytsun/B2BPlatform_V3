@@ -22,5 +22,5 @@
 
 ## Канонические источники и трассируемость
 
-[CT-001](../../05-joining-contract.md) — единственный источник правил; [Context Map](../../01-context-map-draft.md); [регламент DDD](../../00-ddd-design-standard.md); [шаблон](../../context-template.md); [исходные требования](../../../../02-functional-requirements/README.md). Паспорт не дублирует нормативные правила CT-001; он описывает доменные кандидаты и взаимодействия.
+[CT-001](../../02-contract-model/05-joining-contract.md) — единственный источник правил; [Context Map](../../01-ddd-foundations/01-context-map-draft.md); [регламент DDD](../../01-ddd-foundations/00-ddd-design-standard.md); [шаблон](../../01-ddd-foundations/context-template.md); [исходные требования](../../../../02-functional-requirements/README.md). Паспорт не дублирует нормативные правила CT-001; он описывает доменные кандидаты и взаимодействия.
 

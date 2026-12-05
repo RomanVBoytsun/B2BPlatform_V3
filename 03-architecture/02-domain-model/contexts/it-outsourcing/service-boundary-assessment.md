@@ -1,7 +1,7 @@
 # CT-014 — оценка сервисных границ
 
 
-[DDD-паспорт](README.md) · [CT-014](../../07-it-outsourcing-contract.md) · [ARCH-02](../../../service-granularity.md)
+[DDD-паспорт](README.md) · [CT-014](../../02-contract-model/07-it-outsourcing-contract.md) · [ARCH-02](../../../service-granularity.md)
 
 ![Варианты сервисных границ](../../../diagrams/ct-014/ct-014-ddd-service-options.svg)
 

@@ -29,6 +29,6 @@ C4 L1 показывает систему как единое целое, вне
 - Клиентское подключение не создаёт отдельный тенант.
 - Роль оператора не предоставляет автоматического доступа к хозяйственным данным Пользователей.
 
-Основания: [организационная модель OM-01–OM-09](../../02-domain-model/03-organizational-model.md), [реестр договоров](../../02-domain-model/02-contract-types.md), [вариант подключения Клиента](../../03-business-processes/02-client-onboarding.md).
+Основания: [организационная модель OM-01–OM-09](../../02-domain-model/02-contract-model/03-organizational-model.md), [реестр договоров](../../02-domain-model/02-contract-model/02-contract-types.md), [вариант подключения Клиента](../../03-business-processes/02-client-onboarding.md).
 
 [Каноническая модель DSL](../workspace.dsl) · [Стандарт C4](../README.md) · [К архитектуре](../../README.md)

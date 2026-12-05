@@ -76,7 +76,7 @@
 | Масштабирование | Испытания | Да |
 | Высокая доступность и промышленная отказоустойчивость | Нет | Да |
 
-Источники: [границы прототипа](40-prototype-scope.md), [технический проект](../../03-architecture/41-prototype-technical-design.md), [реестр договоров](../../03-architecture/02-domain-model/02-contract-types.md), [маршруты согласования](../../03-architecture/07-security-model/20-internal-approval-signing.md). Детализация и оценка разработки выполняются отдельно.
+Источники: [границы прототипа](40-prototype-scope.md), [технический проект](../../03-architecture/41-prototype-technical-design.md), [реестр договоров](../../03-architecture/02-domain-model/02-contract-model/02-contract-types.md), [маршруты согласования](../../03-architecture/07-security-model/20-internal-approval-signing.md). Детализация и оценка разработки выполняются отдельно.
 
 [Детальная договорная функциональность](43-contract-management-coverage.md).
 | Каталог связанных документов по типу договора; признаки обязательности согласования, утверждения, юридического подписания и публикации для каждого документа | Да, для CT-001/014/002 | Да, все типы |

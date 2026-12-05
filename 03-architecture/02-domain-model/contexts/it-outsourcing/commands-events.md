@@ -1,7 +1,7 @@
 # CT-014 — команды и доменные события
 
 
-[DDD-паспорт](README.md) · [CT-014](../../07-it-outsourcing-contract.md)
+[DDD-паспорт](README.md) · [CT-014](../../02-contract-model/07-it-outsourcing-contract.md)
 
 ![Команда, проверка и доменное событие](../../../diagrams/ct-014/ct-014-ddd-command-event.svg)
 

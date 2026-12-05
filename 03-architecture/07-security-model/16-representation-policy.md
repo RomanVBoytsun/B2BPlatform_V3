@@ -78,6 +78,6 @@ Representation Policy ID, Organization ID, Policy Version, Representation Mode, 
 
 Смена руководителя и последствия для МЧД/IAD и незавершённых операций; источники, актуальность и противоречия сведений; юридическая верификация Combined; иностранные юрисдикции; состав MVP, физическая модель, API, механизмы интеграции и форматы доказательств. [Management Change — MC-01–MC-20](17-management-change.md) согласован; следующий вопрос — жизненный цикл МЧД.
 
-[Root Authority](03-root-authority.md) · [МЧД и IAD](02-authority-delegation.md) · [Подписание договоров](../02-domain-model/06-contract-signing.md) · [Модель безопасности](README.md)
+[Root Authority](03-root-authority.md) · [МЧД и IAD](02-authority-delegation.md) · [Подписание договоров](../02-domain-model/02-contract-model/06-contract-signing.md) · [Модель безопасности](README.md)
 
 [POA-01–POA-25](18-power-of-attorney-lifecycle.md): выдача МЧД учитывает подтверждённый состав представителей; конкретные форматы совместных МЧД и специальные юридические требования открыты.

@@ -1,7 +1,7 @@
 # CT-014 — DDD-паспорт
 
 
-[К CT-014](../../07-it-outsourcing-contract.md) · [Регламент DDD](../../00-ddd-design-standard.md) · [Context Map](../../01-context-map-draft.md)
+[К CT-014](../../02-contract-model/07-it-outsourcing-contract.md) · [Регламент DDD](../../01-ddd-foundations/00-ddd-design-standard.md) · [Context Map](../../01-ddd-foundations/01-context-map-draft.md)
 
 ## 1. Кандидаты агрегатов и владение
 

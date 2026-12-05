@@ -1,6 +1,6 @@
 # Доменная модель
 
-Канонические правила: [CT-001](../../05-joining-contract.md). [Паспорт](README.md).
+Канонические правила: [CT-001](../../02-contract-model/05-joining-contract.md). [Паспорт](README.md).
 
 ![Организационный инвариант](../../../diagrams/joining-ddd-invariant.svg)
 

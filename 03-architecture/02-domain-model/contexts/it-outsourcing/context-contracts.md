@@ -1,7 +1,7 @@
 # CT-014 — межконтекстные контракты
 
 
-[DDD-паспорт](README.md) · [Команды и события](commands-events.md) · [CT-014](../../07-it-outsourcing-contract.md)
+[DDD-паспорт](README.md) · [Команды и события](commands-events.md) · [CT-014](../../02-contract-model/07-it-outsourcing-contract.md)
 
 ![Карта контрактов CT-014](../../../diagrams/ct-014/ct-014-ddd-contracts.svg)
 

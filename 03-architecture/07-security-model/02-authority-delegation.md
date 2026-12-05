@@ -53,7 +53,7 @@
 5. [Internal Approval & Signing](20-internal-approval-signing.md) согласован; матрица внутренних документов требует детализации.
 6. Владение данными, агрегаты, контракты, технические форматы, транзакционные гарантии отзыва и границы Authority & Access; состав MVP.
 
-[Авторизация](01-authorization-draft.md) · [Подписание](../02-domain-model/06-contract-signing.md) · [Организационная модель](../02-domain-model/03-organizational-model.md) · [К модели безопасности](README.md)
+[Авторизация](01-authorization-draft.md) · [Подписание](../02-domain-model/02-contract-model/06-contract-signing.md) · [Организационная модель](../02-domain-model/02-contract-model/03-organizational-model.md) · [К модели безопасности](README.md)
 
 Юридический порядок выдачи МЧД и внутренние основания IAD различаются согласно [REP-01–REP-15](16-representation-policy.md).
 

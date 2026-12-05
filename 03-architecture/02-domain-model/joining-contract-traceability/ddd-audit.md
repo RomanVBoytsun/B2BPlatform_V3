@@ -2,7 +2,7 @@
 
 Режим MD/JSON: сводное представление; машинные записи и связи — в связанном JSON.
 
-[CT-001](../05-joining-contract.md) · [DDD-паспорт](../contexts/joining-contracts/README.md) · [Регламент DDD](../00-ddd-design-standard.md) · [JSON](ddd-audit.json).
+[CT-001](../02-contract-model/05-joining-contract.md) · [DDD-паспорт](../contexts/joining-contracts/README.md) · [Регламент DDD](../01-ddd-foundations/00-ddd-design-standard.md) · [JSON](ddd-audit.json).
 
 | ID | Направление | CT-V |
 |---|---|---|
@@ -256,7 +256,7 @@ S1 — модуль Control Plane; S2 — отдельный сервис. Об�
 
 Концептуальная модель определяет направления и предмет взаимодействий. Они не определяют протокол, синхронность, формальные отношения Upstream/Downstream или физические границы. Contract Document Access, Critical Operations Management и Independent Audit не утверждаются здесь как отдельные Bounded Context или сервисы. Конкретные ACL, Published Language, схемы и версии контрактов остаются открытыми.
 
-[Паспорт контрактов](../contexts/joining-contracts/context-contracts.md) · [Context Map](../01-context-map-draft.md).
+[Паспорт контрактов](../contexts/joining-contracts/context-contracts.md) · [Context Map](../01-ddd-foundations/01-context-map-draft.md).
 
 ## DDD-03 — сравнительная оценка сервисной границы
 

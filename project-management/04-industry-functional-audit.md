@@ -10,8 +10,8 @@
 - [Функциональный состав прототипа P1](../02-functional-requirements/functional-model/54-prototype-functional-scope.md).
 - [Трассировка 51 функционального блока к доменным областям](../02-functional-requirements/functional-model/56-functional-domain-traceability.md).
 - [Каталог Industry](../06-technical-specification/02-functional-specifications/functional-management/01-functional-architecture/03-industry/README.md).
-- [Паспорта доменных областей DP-01–DP-27](../03-architecture/02-domain-model/19-ddd-domain-passports.md).
-- [Оценка границ DDD](../03-architecture/02-domain-model/21-ddd-boundary-assessment.md).
+- [Паспорта доменных областей DP-01–DP-27](../03-architecture/02-domain-model/01-ddd-foundations/19-ddd-domain-passports.md).
+- [Оценка границ DDD](../03-architecture/02-domain-model/01-ddd-foundations/21-ddd-boundary-assessment.md).
 - [Владение данными и источники истины](../03-architecture/06-data-model/01-data-ownership-draft.md).
 
 ## 2. Инвентаризация Industry

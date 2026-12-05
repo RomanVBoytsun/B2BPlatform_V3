@@ -1,7 +1,7 @@
 # CT-014 — полномочия и безопасность
 
 
-[DDD-паспорт](README.md) · [CT-014, IT-21–36](../../07-it-outsourcing-contract.md) · [Транзакции](transactions.md)
+[DDD-паспорт](README.md) · [CT-014, IT-21–36](../../02-contract-model/07-it-outsourcing-contract.md) · [Транзакции](transactions.md)
 
 ![Границы доступа CT-014](../../../diagrams/ct-014/ct-014-ddd-security.svg)
 

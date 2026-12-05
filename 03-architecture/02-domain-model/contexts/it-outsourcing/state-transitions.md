@@ -2,7 +2,7 @@
 
 **Статус:** Accepted (Согласовано), A03-01–08. Концептуальные переходы; точные Permission, команды/события и тестовые спецификации открыты.
 
-[CT-014](../../07-it-outsourcing-contract.md) · [Команды и события](commands-events.md)
+[CT-014](../../02-contract-model/07-it-outsourcing-contract.md) · [Команды и события](commands-events.md)
 
 ![Допустимые базовые переходы](../../../diagrams/ct-014/ct-014-ddd-state-transitions.svg)
 

@@ -211,7 +211,7 @@ CORE-04 должен подтвердить:
 
 - [Единый шаблон функционального блока](../../00-functional-block-template.md).
 - [Требования: полномочия и жизненный цикл тенанта](../../../../../../02-functional-requirements/02-authority-and-tenant-lifecycle.md).
-- [Организационная модель](../../../../../../03-architecture/02-domain-model/03-organizational-model.md).
+- [Организационная модель](../../../../../../03-architecture/02-domain-model/02-contract-model/03-organizational-model.md).
 - [Модель безопасности](../../../../../../03-architecture/07-security-model/README.md).
 - [Корневые полномочия ROOT-01–ROOT-21](../../../../../../03-architecture/07-security-model/03-root-authority.md).
 - [Authority Bootstrap BOOT-01–BOOT-12](../../../../../../03-architecture/07-security-model/04-authority-bootstrap.md).

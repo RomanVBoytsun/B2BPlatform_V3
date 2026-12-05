@@ -2,7 +2,7 @@
 
 Режим MD/JSON: детализированное представление; машинный реестр — в связанном JSON.
 
-Статус Open (Открыто). Детализация Ready for Review (Готово к рассмотрению). [Реестр TD](technical-decisions.md) · [Канонический CT-001](../05-joining-contract.md) · [TD-03](td-03-transactions.md) · [Аудит транзакций](transaction-audit.md) · [JSON](td-08-domain-events.json).
+Статус Open (Открыто). Детализация Ready for Review (Готово к рассмотрению). [Реестр TD](technical-decisions.md) · [Канонический CT-001](../02-contract-model/05-joining-contract.md) · [TD-03](td-03-transactions.md) · [Аудит транзакций](transaction-audit.md) · [JSON](td-08-domain-events.json).
 
 ## Структура детализации
 
@@ -47,7 +47,7 @@
 
 ![Логические авторитетные источники](../../diagrams/joining-event-ownership.svg)
 
-Единый [канонический реестр CT-001](../05-joining-contract.md) сохраняется без дублирования и изменения исходных событий. Логические области Joining Contracts, Organization Registry, Tenant Lifecycle, Authority & Access, Contract Document Access, Retention & Export Policy не определяют автоматически границы сервисов. Фактический результат публикует авторитетный владелец состояния; подтверждение C3 исходит из авторитетного процесса подтверждения. Названия Requested/Required означают факт регистрации запроса или необходимости, а не разрешение на выполнение. TenantActivated и TenantReactivated не создают повторный эффект одного перехода.
+Единый [канонический реестр CT-001](../02-contract-model/05-joining-contract.md) сохраняется без дублирования и изменения исходных событий. Логические области Joining Contracts, Organization Registry, Tenant Lifecycle, Authority & Access, Contract Document Access, Retention & Export Policy не определяют автоматически границы сервисов. Фактический результат публикует авторитетный владелец состояния; подтверждение C3 исходит из авторитетного процесса подтверждения. Названия Requested/Required означают факт регистрации запроса или необходимости, а не разрешение на выполнение. TenantActivated и TenantReactivated не создают повторный эффект одного перехода.
 
 | ID | Требование |
 | --- | --- |

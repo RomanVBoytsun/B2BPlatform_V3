@@ -4,7 +4,7 @@
 
 Документ фиксирует логические области владения данными и авторитетные источники бизнес-фактов. Это не физическая ER-модель, не схема таблиц и не утверждение конкретного количества сервисов.
 
-Нормативная основа — [матрица владельцев данных и источников истины CT-001–015](../02-domain-model/17-data-ownership-source-of-truth.md), [DDD Context Map](../02-domain-model/01-context-map-draft.md), [организационная модель](../02-domain-model/03-organizational-model.md) и [ADR Owner Business](../08-adr/02-owner-business-storage.md).
+Нормативная основа — [матрица владельцев данных и источников истины CT-001–015](../02-domain-model/01-ddd-foundations/17-data-ownership-source-of-truth.md), [DDD Context Map](../02-domain-model/01-ddd-foundations/01-context-map-draft.md), [организационная модель](../02-domain-model/02-contract-model/03-organizational-model.md) и [ADR Owner Business](../08-adr/02-owner-business-storage.md).
 
 ## Логические области хранения
 
@@ -54,4 +54,4 @@
 - Физическая ER-модель, ключи, ограничения уникальности, версии, временные атрибуты и миграции.
 - Политики резервного копирования, независимого восстановления тенанта и сроки хранения.
 
-[Матрица источников истины CT-001–015](../02-domain-model/17-data-ownership-source-of-truth.md) · [DDD Context Map](../02-domain-model/01-context-map-draft.md) · [ADR Owner Business](../08-adr/02-owner-business-storage.md) · [К модели данных](README.md)
+[Матрица источников истины CT-001–015](../02-domain-model/01-ddd-foundations/17-data-ownership-source-of-truth.md) · [DDD Context Map](../02-domain-model/01-ddd-foundations/01-context-map-draft.md) · [ADR Owner Business](../08-adr/02-owner-business-storage.md) · [К модели данных](README.md)

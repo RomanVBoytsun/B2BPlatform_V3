@@ -386,6 +386,6 @@ OrganizationRegistrationCase — самостоятельный агрегат �
 - [Пилотная топология организаций](pilot-topology.md).
 - [Единый шаблон функционального блока](../../00-functional-block-template.md).
 - [Бизнес-модель и идентичность организаций](../../../../../../02-functional-requirements/01-business-model-and-organization-identity.md).
-- [Организационная модель](../../../../../../03-architecture/02-domain-model/03-organizational-model.md).
+- [Организационная модель](../../../../../../03-architecture/02-domain-model/02-contract-model/03-organizational-model.md).
 - [Модульная функциональная архитектура](../../../../../../02-functional-requirements/functional-model/52-modular-functional-architecture.md).
 - [Функциональный состав прототипа P1](../../../../../../02-functional-requirements/functional-model/54-prototype-functional-scope.md).

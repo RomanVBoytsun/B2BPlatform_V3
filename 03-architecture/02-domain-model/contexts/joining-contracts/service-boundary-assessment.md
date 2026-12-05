@@ -1,6 +1,6 @@
 # Оценка сервисной границы CT-001
 
-Канонические бизнес-правила: [CT-001](../../05-joining-contract.md). Доменная модель: [паспорт Joining Contracts](README.md). Архитектурные критерии: [ARCH-02](../../../service-granularity.md).
+Канонические бизнес-правила: [CT-001](../../02-contract-model/05-joining-contract.md). Доменная модель: [паспорт Joining Contracts](README.md). Архитектурные критерии: [ARCH-02](../../../service-granularity.md).
 
 ![Кандидаты сервисной границы](../../../diagrams/joining-ddd-service-options.svg)
 

@@ -2,7 +2,7 @@
 
 Режим MD/JSON: детализированное представление; машинный реестр — в связанном JSON.
 
-Статус: Open (Открыто). Детализация Ready for Review (Готово к рассмотрению). [Реестр TD](technical-decisions.md) · [Канонический CT-001](../05-joining-contract.md) · [Аудит транзакций](transaction-audit.md) · [JSON](td-03-transactions.json).
+Статус: Open (Открыто). Детализация Ready for Review (Готово к рассмотрению). [Реестр TD](technical-decisions.md) · [Канонический CT-001](../02-contract-model/05-joining-contract.md) · [Аудит транзакций](transaction-audit.md) · [JSON](td-03-transactions.json).
 
 ## Структура детализации
 

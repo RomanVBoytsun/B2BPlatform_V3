@@ -2,7 +2,7 @@
 
 Режим MD/JSON: детализированное представление; машинный реестр — в связанном JSON.
 
-Статус Open (Открыто). Детализация Ready for Review (Готово к рассмотрению). [Реестр TD](technical-decisions.md) · [Канонический CT-001](../05-joining-contract.md) · [TD-01](td-01-legal-facts.md) · [TD-03](td-03-transactions.md) · [JSON](td-07-history-correction.json).
+Статус Open (Открыто). Детализация Ready for Review (Готово к рассмотрению). [Реестр TD](technical-decisions.md) · [Канонический CT-001](../02-contract-model/05-joining-contract.md) · [TD-01](td-01-legal-facts.md) · [TD-03](td-03-transactions.md) · [JSON](td-07-history-correction.json).
 
 ## Структура детализации
 
@@ -81,7 +81,7 @@
 
 ## HF-T04 — классификация ошибок и корректировок
 
-Сохраняется каноническая классификация CC-L01–05 [CT-001](../05-joining-contract.md).
+Сохраняется каноническая классификация CC-L01–05 [CT-001](../02-contract-model/05-joining-contract.md).
 
 | ID | Категория | Пример | Контроль |
 | --- | --- | --- | --- |

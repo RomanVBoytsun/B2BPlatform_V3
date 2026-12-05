@@ -275,6 +275,6 @@ CORE-08 должен поддержать:
 - [Приложение B — подключение и первичное назначение](../../../../../../02-functional-requirements/appendices/b-onboarding-and-initial-assignment.md).
 - [Приложение C — смена и восстановление администраторов](../../../../../../02-functional-requirements/appendices/c-administrator-recovery.md).
 - [Приложение D — клиентская авторизация и матрица полномочий](../../../../../../02-functional-requirements/appendices/d-client-authorization.md).
-- [Организационная модель OM-01–OM-09](../../../../../../03-architecture/02-domain-model/03-organizational-model.md).
+- [Организационная модель OM-01–OM-09](../../../../../../03-architecture/02-domain-model/02-contract-model/03-organizational-model.md).
 - [Модульная функциональная архитектура](../../../../../../02-functional-requirements/functional-model/52-modular-functional-architecture.md).
 - [Функциональный состав прототипа P1](../../../../../../02-functional-requirements/functional-model/54-prototype-functional-scope.md).

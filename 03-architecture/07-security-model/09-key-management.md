@@ -113,6 +113,6 @@ Root Key защищает KEK, KEK защищает DEK, DEK шифрует да
 
 Продукты, алгоритмы, классификация шифруемых данных, физическая топология, сроки ротации и отзыва, SLO, аппаратные требования, детальные классы операций, криптографические политики и критерии PoC. [Service Identity — SI-01–SI-20](10-service-identity.md) согласован; следующий вопрос — Trusted Deployment.
 
-[Secrets Management](08-secrets-management.md) · [Technical Root of Trust](07-technical-root-of-trust.md) · [Критические операции](06-critical-operations.md) · [Подписание договоров](../02-domain-model/06-contract-signing.md) · [Модель безопасности](README.md)
+[Secrets Management](08-secrets-management.md) · [Technical Root of Trust](07-technical-root-of-trust.md) · [Критические операции](06-critical-operations.md) · [Подписание договоров](../02-domain-model/02-contract-model/06-contract-signing.md) · [Модель безопасности](README.md)
 
 [TD-01–TD-20](11-trusted-deployment.md): ключи подписи артефактов отделены по назначению; изменение корневых ключей доверия — C3.

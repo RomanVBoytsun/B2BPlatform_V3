@@ -2,7 +2,7 @@
 
 Режим MD/JSON: детализированное представление; машинный реестр — в связанном JSON.
 
-Приоритет P1. Статус Open (Открыто). Детализация Ready for Review (Готово к рассмотрению). [Реестр TD](technical-decisions.md) · [Канонический CT-001](../05-joining-contract.md) · [Аудит транзакций](transaction-audit.md) · [JSON](td-06-deletion.json).
+Приоритет P1. Статус Open (Открыто). Детализация Ready for Review (Готово к рассмотрению). [Реестр TD](technical-decisions.md) · [Канонический CT-001](../02-contract-model/05-joining-contract.md) · [Аудит транзакций](transaction-audit.md) · [JSON](td-06-deletion.json).
 
 ## Структура детализации
 
@@ -38,7 +38,7 @@
 
 ![Подготовка к удалению и независимое подтверждение](td-06-retention-approval.svg)
 
-Используются действующие нормативы NR-01–08 из [CT-001](../05-joining-contract.md), без изменения значений.
+Используются действующие нормативы NR-01–08 из [CT-001](../02-contract-model/05-joining-contract.md), без изменения значений.
 
 | ID | Норматив | Значение |
 |---|---|---|
