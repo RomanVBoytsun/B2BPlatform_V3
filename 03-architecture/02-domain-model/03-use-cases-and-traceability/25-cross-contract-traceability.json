@@ -59,7 +59,7 @@
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
         "UC-01",
-        "02"
+        "UC-02"
       ],
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
@@ -124,7 +124,7 @@
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
         "UC-01",
-        "02",
+        "UC-02",
         "UC-03"
       ],
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
@@ -206,7 +206,7 @@
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
         "UC-01",
-        "02"
+        "UC-02"
       ],
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
@@ -291,7 +291,7 @@
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
         "UC-01",
-        "02",
+        "UC-02",
         "UC-17",
         "UC-18"
       ],
@@ -399,11 +399,11 @@
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
         "UC-01",
-        "02",
+        "UC-02",
         "UC-17",
         "UC-18",
         "UC-07",
-        "08",
+        "UC-08",
         "UC-10"
       ],
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
@@ -470,7 +470,7 @@
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
         "UC-01",
-        "02",
+        "UC-02",
         "UC-18"
       ],
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
@@ -554,7 +554,7 @@
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
         "UC-01",
-        "02",
+        "UC-02",
         "UC-18"
       ],
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
@@ -704,7 +704,7 @@
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
         "UC-01",
-        "02",
+        "UC-02",
         "UC-13"
       ],
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
@@ -778,7 +778,7 @@
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
         "UC-01",
-        "02",
+        "UC-02",
         "UC-18",
         "UC-19",
         "UC-20"
@@ -865,7 +865,7 @@
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
         "UC-01",
-        "02",
+        "UC-02",
         "UC-13",
         "UC-18"
       ],
@@ -964,7 +964,7 @@
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
         "UC-01",
-        "02",
+        "UC-02",
         "UC-18"
       ],
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
