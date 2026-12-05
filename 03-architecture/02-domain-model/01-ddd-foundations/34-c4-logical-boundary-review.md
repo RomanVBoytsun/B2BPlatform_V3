@@ -67,7 +67,7 @@
 - физическая независимость БД, RPO/RTO, нагрузка и отказовые домены;
 - реальные внешние источники и юридическая применимость обмена.
 
-CI Architecture audit run #371 завершился успешно: прошли структурная проверка архитектурных артефактов/локальных ссылок, CT-001 traceability и EV passport consistency. Это не является Structurizr CLI validation или прохождением VT-33–38.
+CI Architecture audit run #374 завершился успешно: прошли структурная проверка архитектурных артефактов/локальных ссылок, CT-001 traceability и EV passport consistency. Это не является Structurizr CLI validation или прохождением VT-33–38.
 
 ## 5. Решение
 
