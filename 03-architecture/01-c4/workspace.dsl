@@ -115,11 +115,11 @@ workspace "B2BPlatform_V2" "Logical architecture model for Prototype and Product
             autolayout tb 450 500
         }
         container platform "L2-Owner-Business" "Хозяйственный контур Владельца" {
-            include owner client edge spa gateway bff iam management ownerBusiness ownerBusinessDb ownerDb iamDb documents broker workers audit notifications observability channels
+            include owner client edge spa gateway bff iam management ownerBusiness ownerBusinessDb ownerDb iamDb documents
             autolayout tb 450 500
         }
         container platform "L2-Tenant-Business" "Хозяйственные контуры Пользователей" {
-            include user client guest edge spa gateway bff iam business tenantA tenantN documents broker workers audit notifications observability channels management iamDb ownerDb
+            include user client guest edge spa gateway bff iam business tenantA tenantN documents management iamDb ownerDb
             autolayout tb 450 500
         }
         styles {
