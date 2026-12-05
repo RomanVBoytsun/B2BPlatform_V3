@@ -58,7 +58,7 @@ sequenceDiagram
 
 ## Асинхронная архитектура
 
-![Outbox](../diagrams/outbox.svg)
+![Outbox](../diagrams/general/outbox.svg)
 
 Saga, Outbox, Inbox, идемпотентность, retry, DLQ, применимые компенсации. RabbitMQ — кандидат. Схемы событий, очереди, протоколы и подписчики не утверждены.
 
