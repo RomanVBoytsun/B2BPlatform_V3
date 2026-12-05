@@ -2,179 +2,190 @@
 
 Дополнительные концептуальные схемы, не автоматический экспорт Structurizr. Стрелки показывают упрощённые логические зависимости; точные интерфейсы определяются моделью. 
 
-- [architecture-planes](architecture-planes.svg)
-- [business-model](business-model.svg)
-- [Обзор контекста (прежний эскиз L1)](c4-l1.svg) — не C4-представление.
-- [Обзор слоёв (прежний эскиз L2)](c4-l2.svg) — не C4-представление.
-- [Предварительная схема сервисов B2BPlatform_V3](service-target-concept.svg) — логические домены и контуры.
-- [Предварительная декомпозиция сервисов](service-decomposition.svg) — концептуальная схема ARCH-02.
-- [Эволюция сервисной архитектуры](service-evolution.svg) — Prototype → MVP → Production, сценарий развития.
-- [modular-evolution](modular-evolution.svg)
-- [context-map](context-map.svg)
-- [db-per-tenant](db-per-tenant.svg)
-- [authorization](authorization.svg)
-- [outbox](outbox.svg)
-- [prototype](prototype.svg)
-- [production](production.svg)
-- [ram-budget](ram-budget.svg)
+- [architecture-planes](platform-and-deployment/architecture-planes.svg)
+- [business-model](organization-and-services/business-model.svg)
+- [Обзор контекста (прежний эскиз L1)](platform-and-deployment/c4-l1.svg) — не C4-представление.
+- [Обзор слоёв (прежний эскиз L2)](platform-and-deployment/c4-l2.svg) — не C4-представление.
+- [Предварительная схема сервисов B2BPlatform_V3](organization-and-services/service-target-concept.svg) — логические домены и контуры.
+- [Предварительная декомпозиция сервисов](organization-and-services/service-decomposition.svg) — концептуальная схема ARCH-02.
+- [Эволюция сервисной архитектуры](organization-and-services/service-evolution.svg) — Prototype → MVP → Production, сценарий развития.
+- [modular-evolution](domains-and-contracts/modular-evolution.svg)
+- [context-map](domains-and-contracts/context-map.svg)
+- [db-per-tenant](platform-and-deployment/db-per-tenant.svg)
+- [authorization](security-and-authority/authorization.svg)
+- [outbox](general/outbox.svg)
+- [prototype](platform-and-deployment/prototype.svg)
+- [production](platform-and-deployment/production.svg)
+- [ram-budget](platform-and-deployment/ram-budget.svg)
 
 [К архитектурному обзору](../01-architecture-overview.md)
 
 Нормативный источник C4 — [Structurizr DSL](../01-c4/workspace.dsl). [Автоматическая генерация представлений](../01-c4/README.md).
 
-- [Договорные области и логические БД — вариант Б](owner-business-boundaries.svg) — концептуальная схема разделения; прежние схемы контуров, сервисов, DB и deployment требуют синхронизации при детализации.
+- [Договорные области и логические БД — вариант Б](organization-and-services/owner-business-boundaries.svg) — концептуальная схема разделения; прежние схемы контуров, сервисов, DB и deployment требуют синхронизации при детализации.
 
-- [Организационная модель OM-01–OM-09](organization-roles.svg) — концептуальная схема, не C4.
+- [Организационная модель OM-01–OM-09](organization-and-services/organization-roles.svg) — концептуальная схема, не C4.
 
-- [Подключение Клиента — распределение ответственности](client-onboarding-responsibility.svg) — концептуальная схема варианта Б, не C4.
+- [Подключение Клиента — распределение ответственности](organization-and-services/client-onboarding-responsibility.svg) — концептуальная схема варианта Б, не C4.
 
-- [Authority Bootstrap](authority-bootstrap.svg) — концептуальная схема первичного доверенного запуска, не C4.
+- [Authority Bootstrap](security-and-authority/authority-bootstrap.svg) — концептуальная схема первичного доверенного запуска, не C4.
 
 ## Правила публикации
 
 [Единый стандарт оформления и публикации концептуальных схем](../00-architecture-description-standard.md#оформление-и-публикация-концептуальных-схем) — нормативный источник правил оформления.
 
-Для CT-001 SVG — редактируемый графический исходник, PNG в `png/` — производный файл. Реестр [SVG и контрольных сумм](../02-domain-model/joining-contract-image-audit.json) связывает каждый исходник с его нормативным источником и производным PNG. SVG является редактируемым исходником; PNG генерируется из него.
+CT-001 SVG — редактируемые исходники и пока остаются в корне каталога для совместимости с реестром контроля изображений. PNG в `png/` — производные файлы. Остальные SVG распределены по тематическим каталогам. Реестр [SVG и контрольных сумм](../02-domain-model/joining-contract-image-audit.json) связывает каждый исходник с его нормативным источником и производным PNG. SVG является редактируемым исходником; PNG генерируется из него.
+
+## Тематические каталоги
+
+- [Платформа, C4 и развёртывание](platform-and-deployment/README.md)
+- [Аудит, трассируемость и приёмка](governance-and-audit/README.md)
+- [Безопасность, доверие и полномочия](security-and-authority/README.md)
+- [Организации, тенанты и сервисные области](organization-and-services/README.md)
+- [DDD, домены и договорные модели](domains-and-contracts/README.md)
+- [Документы, согласования и операционные процессы](documents-and-operations/README.md)
+- [CT-014 — ИТ-аутсорсинг](ct-014/README.md)
+- [Общие архитектурные схемы](general/README.md)
 
 ## Концептуальные модели и иллюстрации
 
-- [trust-levels.svg](trust-levels.svg) — концептуальная иллюстрация; не C4.
-- [trust-functional-areas.svg](trust-functional-areas.svg) — концептуальная иллюстрация; не C4.
-- [trust-boundaries.svg](trust-boundaries.svg) — концептуальная иллюстрация; не C4.
-- [contract-signing-methods.svg](contract-signing-methods.svg) — концептуальная иллюстрация; не C4.
-- [contract-signing-workflow-draft.svg](contract-signing-workflow-draft.svg) — концептуальный вариант процесса.
-- [signing-policy.svg](signing-policy.svg) — концептуальная иллюстрация; не C4.
-- [signature-evidence-draft.svg](signature-evidence-draft.svg) — концептуальная схема доказательств подписи.
-- [root-authority.svg](root-authority.svg) — концептуальная иллюстрация; не C4.
-- [iad-delegation-example.svg](iad-delegation-example.svg) — концептуальная иллюстрация; не C4.
-- [owner-minimum-staff.svg](owner-minimum-staff.svg) — концептуальная иллюстрация; не C4.
-- [critical-operation-classes.svg](critical-operation-classes.svg) — концептуальная иллюстрация; не C4.
-- [critical-operation-approval.svg](critical-operation-approval.svg) — концептуальная иллюстрация; не C4.
-- [critical-operation-lifecycle.svg](critical-operation-lifecycle.svg) — концептуальная иллюстрация; не C4.
-- [sod-role-matrix.svg](sod-role-matrix.svg) — концептуальная иллюстрация; не C4.
+- [trust-levels.svg](security-and-authority/trust-levels.svg) — концептуальная иллюстрация; не C4.
+- [trust-functional-areas.svg](security-and-authority/trust-functional-areas.svg) — концептуальная иллюстрация; не C4.
+- [trust-boundaries.svg](security-and-authority/trust-boundaries.svg) — концептуальная иллюстрация; не C4.
+- [contract-signing-methods.svg](documents-and-operations/contract-signing-methods.svg) — концептуальная иллюстрация; не C4.
+- [contract-signing-workflow-draft.svg](documents-and-operations/contract-signing-workflow-draft.svg) — концептуальный вариант процесса.
+- [signing-policy.svg](documents-and-operations/signing-policy.svg) — концептуальная иллюстрация; не C4.
+- [signature-evidence-draft.svg](documents-and-operations/signature-evidence-draft.svg) — концептуальная схема доказательств подписи.
+- [root-authority.svg](security-and-authority/root-authority.svg) — концептуальная иллюстрация; не C4.
+- [iad-delegation-example.svg](security-and-authority/iad-delegation-example.svg) — концептуальная иллюстрация; не C4.
+- [owner-minimum-staff.svg](organization-and-services/owner-minimum-staff.svg) — концептуальная иллюстрация; не C4.
+- [critical-operation-classes.svg](documents-and-operations/critical-operation-classes.svg) — концептуальная иллюстрация; не C4.
+- [critical-operation-approval.svg](documents-and-operations/critical-operation-approval.svg) — концептуальная иллюстрация; не C4.
+- [critical-operation-lifecycle.svg](documents-and-operations/critical-operation-lifecycle.svg) — концептуальная иллюстрация; не C4.
+- [sod-role-matrix.svg](security-and-authority/sod-role-matrix.svg) — концептуальная иллюстрация; не C4.
 
 ## Управление секретами
 
-- [secrets-management.svg](secrets-management.svg) — концептуальная схема SEC, не C4.
-- [secrets-isolation.svg](secrets-isolation.svg) — концептуальная схема SEC, не C4.
-- [secrets-issuance.svg](secrets-issuance.svg) — концептуальная схема SEC, не C4.
-- [secrets-lifecycle.svg](secrets-lifecycle.svg) — концептуальная схема SEC, не C4.
+- [secrets-management.svg](security-and-authority/secrets-management.svg) — концептуальная схема SEC, не C4.
+- [secrets-isolation.svg](security-and-authority/secrets-isolation.svg) — концептуальная схема SEC, не C4.
+- [secrets-issuance.svg](security-and-authority/secrets-issuance.svg) — концептуальная схема SEC, не C4.
+- [secrets-lifecycle.svg](security-and-authority/secrets-lifecycle.svg) — концептуальная схема SEC, не C4.
 
 ## Управление криптографическими ключами
 
-- [key-envelope-encryption.svg](key-envelope-encryption.svg) — концептуальная схема KEY, не C4.
-- [key-tenant-isolation.svg](key-tenant-isolation.svg) — концептуальная схема KEY, не C4.
-- [key-platform-vs-user-signing.svg](key-platform-vs-user-signing.svg) — концептуальная схема KEY, не C4.
-- [key-lifecycle.svg](key-lifecycle.svg) — концептуальная схема KEY, не C4.
-- [key-recovery.svg](key-recovery.svg) — концептуальная схема KEY, не C4.
+- [key-envelope-encryption.svg](security-and-authority/key-envelope-encryption.svg) — концептуальная схема KEY, не C4.
+- [key-tenant-isolation.svg](security-and-authority/key-tenant-isolation.svg) — концептуальная схема KEY, не C4.
+- [key-platform-vs-user-signing.svg](security-and-authority/key-platform-vs-user-signing.svg) — концептуальная схема KEY, не C4.
+- [key-lifecycle.svg](security-and-authority/key-lifecycle.svg) — концептуальная схема KEY, не C4.
+- [key-recovery.svg](security-and-authority/key-recovery.svg) — концептуальная схема KEY, не C4.
 
 ## Служебные идентичности
 
-- [service-human-identity.svg](service-human-identity.svg) — концептуальная схема SI, не C4.
-- [service-identity-management.svg](service-identity-management.svg) — концептуальная схема SI, не C4.
-- [service-workload-identity.svg](service-workload-identity.svg) — концептуальная схема SI, не C4.
-- [service-business-context.svg](service-business-context.svg) — концептуальная схема SI, не C4.
-- [service-interaction-scenarios.svg](service-interaction-scenarios.svg) — концептуальная схема SI, не C4.
-- [service-tenant-scope.svg](service-tenant-scope.svg) — концептуальная схема SI, не C4.
-- [service-environment-isolation.svg](service-environment-isolation.svg) — концептуальная схема SI, не C4.
-- [service-identity-lifecycle.svg](service-identity-lifecycle.svg) — концептуальная схема SI, не C4.
+- [service-human-identity.svg](organization-and-services/service-human-identity.svg) — концептуальная схема SI, не C4.
+- [service-identity-management.svg](organization-and-services/service-identity-management.svg) — концептуальная схема SI, не C4.
+- [service-workload-identity.svg](organization-and-services/service-workload-identity.svg) — концептуальная схема SI, не C4.
+- [service-business-context.svg](organization-and-services/service-business-context.svg) — концептуальная схема SI, не C4.
+- [service-interaction-scenarios.svg](organization-and-services/service-interaction-scenarios.svg) — концептуальная схема SI, не C4.
+- [service-tenant-scope.svg](organization-and-services/service-tenant-scope.svg) — концептуальная схема SI, не C4.
+- [service-environment-isolation.svg](organization-and-services/service-environment-isolation.svg) — концептуальная схема SI, не C4.
+- [service-identity-lifecycle.svg](organization-and-services/service-identity-lifecycle.svg) — концептуальная схема SI, не C4.
 
 ## Доверенное развёртывание
 
-- [trusted-deployment-pipeline.svg](trusted-deployment-pipeline.svg) — концептуальная схема TD, не C4.
-- [trusted-artifact-promotion.svg](trusted-artifact-promotion.svg) — концептуальная схема TD, не C4.
-- [deployment-gate.svg](deployment-gate.svg) — концептуальная схема TD, не C4.
-- [deployment-identities.svg](deployment-identities.svg) — концептуальная схема TD, не C4.
-- [deployment-lifecycle.svg](deployment-lifecycle.svg) — концептуальная схема TD, не C4.
-- [deployment-drift.svg](deployment-drift.svg) — концептуальная схема TD, не C4.
+- [trusted-deployment-pipeline.svg](platform-and-deployment/trusted-deployment-pipeline.svg) — концептуальная схема TD, не C4.
+- [trusted-artifact-promotion.svg](platform-and-deployment/trusted-artifact-promotion.svg) — концептуальная схема TD, не C4.
+- [deployment-gate.svg](platform-and-deployment/deployment-gate.svg) — концептуальная схема TD, не C4.
+- [deployment-identities.svg](platform-and-deployment/deployment-identities.svg) — концептуальная схема TD, не C4.
+- [deployment-lifecycle.svg](platform-and-deployment/deployment-lifecycle.svg) — концептуальная схема TD, не C4.
+- [deployment-drift.svg](platform-and-deployment/deployment-drift.svg) — концептуальная схема TD, не C4.
 
 ## Независимый аудит
 
-- [independent-audit.svg](independent-audit.svg) — концептуальная схема AUD, не C4.
-- [audit-storage-index.svg](audit-storage-index.svg) — концептуальная схема AUD, не C4.
-- [audit-outbox-delivery.svg](audit-outbox-delivery.svg) — концептуальная схема AUD, не C4.
-- [audit-integrity.svg](audit-integrity.svg) — концептуальная схема AUD, не C4.
-- [audit-organization-scope.svg](audit-organization-scope.svg) — концептуальная схема AUD, не C4.
+- [independent-audit.svg](governance-and-audit/independent-audit.svg) — концептуальная схема AUD, не C4.
+- [audit-storage-index.svg](governance-and-audit/audit-storage-index.svg) — концептуальная схема AUD, не C4.
+- [audit-outbox-delivery.svg](governance-and-audit/audit-outbox-delivery.svg) — концептуальная схема AUD, не C4.
+- [audit-integrity.svg](governance-and-audit/audit-integrity.svg) — концептуальная схема AUD, не C4.
+- [audit-organization-scope.svg](governance-and-audit/audit-organization-scope.svg) — концептуальная схема AUD, не C4.
 
 ## Аварийный привилегированный доступ
 
-- [break-glass-architecture.svg](break-glass-architecture.svg) — концептуальная схема BG, не C4.
-- [break-glass-scopes.svg](break-glass-scopes.svg) — концептуальная схема BG, не C4.
-- [break-glass-activation.svg](break-glass-activation.svg) — концептуальная схема BG, не C4.
-- [break-glass-vs-ce.svg](break-glass-vs-ce.svg) — концептуальная схема BG, не C4.
-- [break-glass-lifecycle.svg](break-glass-lifecycle.svg) — концептуальная схема BG, не C4.
-- [break-glass-audit.svg](break-glass-audit.svg) — концептуальная схема BG, не C4.
+- [break-glass-architecture.svg](security-and-authority/break-glass-architecture.svg) — концептуальная схема BG, не C4.
+- [break-glass-scopes.svg](security-and-authority/break-glass-scopes.svg) — концептуальная схема BG, не C4.
+- [break-glass-activation.svg](security-and-authority/break-glass-activation.svg) — концептуальная схема BG, не C4.
+- [break-glass-vs-ce.svg](security-and-authority/break-glass-vs-ce.svg) — концептуальная схема BG, не C4.
+- [break-glass-lifecycle.svg](security-and-authority/break-glass-lifecycle.svg) — концептуальная схема BG, не C4.
+- [break-glass-audit.svg](security-and-authority/break-glass-audit.svg) — концептуальная схема BG, не C4.
 
 ## Восстановление после компрометации
 
-- [compromise-scope.svg](compromise-scope.svg) — концептуальная схема REC, не C4.
-- [compromise-recovery-process.svg](compromise-recovery-process.svg) — концептуальная схема REC, не C4.
-- [compromise-dependencies.svg](compromise-dependencies.svg) — концептуальная схема REC, не C4.
-- [recovery-trust-state.svg](recovery-trust-state.svg) — концептуальная схема REC, не C4.
-- [recovery-key-compromise.svg](recovery-key-compromise.svg) — концептуальная схема REC, не C4.
-- [root-of-trust-recovery.svg](root-of-trust-recovery.svg) — концептуальная схема REC, не C4.
-- [recovery-gate.svg](recovery-gate.svg) — концептуальная схема REC, не C4.
-- [trusted-recovery-point.svg](trusted-recovery-point.svg) — концептуальная схема REC, не C4.
+- [compromise-scope.svg](general/compromise-scope.svg) — концептуальная схема REC, не C4.
+- [compromise-recovery-process.svg](general/compromise-recovery-process.svg) — концептуальная схема REC, не C4.
+- [compromise-dependencies.svg](general/compromise-dependencies.svg) — концептуальная схема REC, не C4.
+- [recovery-trust-state.svg](security-and-authority/recovery-trust-state.svg) — концептуальная схема REC, не C4.
+- [recovery-key-compromise.svg](security-and-authority/recovery-key-compromise.svg) — концептуальная схема REC, не C4.
+- [root-of-trust-recovery.svg](security-and-authority/root-of-trust-recovery.svg) — концептуальная схема REC, не C4.
+- [recovery-gate.svg](security-and-authority/recovery-gate.svg) — концептуальная схема REC, не C4.
+- [trusted-recovery-point.svg](platform-and-deployment/trusted-recovery-point.svg) — концептуальная схема REC, не C4.
 
 ## Модель угроз технического корня доверия
 
-- [threat-stride.svg](threat-stride.svg) — концептуальная схема TM, не C4.
-- [threat-trust-boundaries.svg](threat-trust-boundaries.svg) — концептуальная схема TM, не C4.
-- [threat-risk-lifecycle.svg](threat-risk-lifecycle.svg) — концептуальная схема TM, не C4.
-- [threat-prototype-limits.svg](threat-prototype-limits.svg) — концептуальная схема TM, не C4.
-- [threat-risk-matrix.svg](threat-risk-matrix.svg) — концептуальная схема TM, не C4.
+- [threat-stride.svg](security-and-authority/threat-stride.svg) — концептуальная схема TM, не C4.
+- [threat-trust-boundaries.svg](security-and-authority/threat-trust-boundaries.svg) — концептуальная схема TM, не C4.
+- [threat-risk-lifecycle.svg](security-and-authority/threat-risk-lifecycle.svg) — концептуальная схема TM, не C4.
+- [threat-prototype-limits.svg](security-and-authority/threat-prototype-limits.svg) — концептуальная схема TM, не C4.
+- [threat-risk-matrix.svg](security-and-authority/threat-risk-matrix.svg) — концептуальная схема TM, не C4.
 
 ## Юридическое представительство
 
-- [representation-modes.svg](representation-modes.svg) — концептуальная схема REP, не C4.
-- [representation-authority-checks.svg](representation-authority-checks.svg) — концептуальная схема REP, не C4.
-- [representation-contract-signatures.svg](representation-contract-signatures.svg) — концептуальная схема REP, не C4.
-- [representation-signature-cardinality.svg](representation-signature-cardinality.svg) — концептуальная схема REP, не C4.
+- [representation-modes.svg](security-and-authority/representation-modes.svg) — концептуальная схема REP, не C4.
+- [representation-authority-checks.svg](security-and-authority/representation-authority-checks.svg) — концептуальная схема REP, не C4.
+- [representation-contract-signatures.svg](security-and-authority/representation-contract-signatures.svg) — концептуальная схема REP, не C4.
+- [representation-signature-cardinality.svg](security-and-authority/representation-signature-cardinality.svg) — концептуальная схема REP, не C4.
 
 ## Смена руководителя
 
-- [management-change-impact.svg](management-change-impact.svg) — концептуальная схема MC, не C4.
-- [management-change-process.svg](management-change-process.svg) — концептуальная схема MC, не C4.
-- [management-change-dates.svg](management-change-dates.svg) — концептуальная схема MC, не C4.
-- [management-change-delegations.svg](management-change-delegations.svg) — концептуальная схема MC, не C4.
-- [management-change-administrator.svg](management-change-administrator.svg) — концептуальная схема MC, не C4.
-- [management-change-joint.svg](management-change-joint.svg) — концептуальная схема MC, не C4.
+- [management-change-impact.svg](documents-and-operations/management-change-impact.svg) — концептуальная схема MC, не C4.
+- [management-change-process.svg](documents-and-operations/management-change-process.svg) — концептуальная схема MC, не C4.
+- [management-change-dates.svg](documents-and-operations/management-change-dates.svg) — концептуальная схема MC, не C4.
+- [management-change-delegations.svg](documents-and-operations/management-change-delegations.svg) — концептуальная схема MC, не C4.
+- [management-change-administrator.svg](documents-and-operations/management-change-administrator.svg) — концептуальная схема MC, не C4.
+- [management-change-joint.svg](documents-and-operations/management-change-joint.svg) — концептуальная схема MC, не C4.
 
 ## Жизненный цикл МЧД
 
-- [poa-management.svg](poa-management.svg) — концептуальная схема POA, не C4.
-- [poa-authoritative-data.svg](poa-authoritative-data.svg) — концептуальная схема POA, не C4.
-- [poa-issuance.svg](poa-issuance.svg) — концептуальная схема POA, не C4.
-- [poa-statuses.svg](poa-statuses.svg) — концептуальная схема POA, не C4.
-- [poa-verification.svg](poa-verification.svg) — концептуальная схема POA, не C4.
-- [poa-authority-mapping.svg](poa-authority-mapping.svg) — концептуальная схема POA, не C4.
-- [poa-subdelegation.svg](poa-subdelegation.svg) — концептуальная схема POA, не C4.
-- [poa-revocation.svg](poa-revocation.svg) — концептуальная схема POA, не C4.
+- [poa-management.svg](security-and-authority/poa-management.svg) — концептуальная схема POA, не C4.
+- [poa-authoritative-data.svg](security-and-authority/poa-authoritative-data.svg) — концептуальная схема POA, не C4.
+- [poa-issuance.svg](security-and-authority/poa-issuance.svg) — концептуальная схема POA, не C4.
+- [poa-statuses.svg](security-and-authority/poa-statuses.svg) — концептуальная схема POA, не C4.
+- [poa-verification.svg](security-and-authority/poa-verification.svg) — концептуальная схема POA, не C4.
+- [poa-authority-mapping.svg](security-and-authority/poa-authority-mapping.svg) — концептуальная схема POA, не C4.
+- [poa-subdelegation.svg](security-and-authority/poa-subdelegation.svg) — концептуальная схема POA, не C4.
+- [poa-revocation.svg](security-and-authority/poa-revocation.svg) — концептуальная схема POA, не C4.
 
 ## Внутреннее делегирование полномочий
 
-- [iad-authority-model.svg](iad-authority-model.svg) — концептуальная схема IAD, не C4.
-- [iad-basis-types.svg](iad-basis-types.svg) — концептуальная схема IAD, не C4.
-- [iad-delegation-hierarchy.svg](iad-delegation-hierarchy.svg) — концептуальная схема IAD, не C4.
-- [iad-financial-limits.svg](iad-financial-limits.svg) — концептуальная схема IAD, не C4.
-- [iad-issuance.svg](iad-issuance.svg) — концептуальная схема IAD, не C4.
-- [iad-lifecycle.svg](iad-lifecycle.svg) — концептуальная схема IAD, не C4.
-- [iad-versioning.svg](iad-versioning.svg) — концептуальная схема IAD, не C4.
-- [iad-cascade-revocation.svg](iad-cascade-revocation.svg) — концептуальная схема IAD, не C4.
-- [iad-authorization-gate.svg](iad-authorization-gate.svg) — концептуальная схема IAD, не C4.
+- [iad-authority-model.svg](security-and-authority/iad-authority-model.svg) — концептуальная схема IAD, не C4.
+- [iad-basis-types.svg](security-and-authority/iad-basis-types.svg) — концептуальная схема IAD, не C4.
+- [iad-delegation-hierarchy.svg](security-and-authority/iad-delegation-hierarchy.svg) — концептуальная схема IAD, не C4.
+- [iad-financial-limits.svg](security-and-authority/iad-financial-limits.svg) — концептуальная схема IAD, не C4.
+- [iad-issuance.svg](security-and-authority/iad-issuance.svg) — концептуальная схема IAD, не C4.
+- [iad-lifecycle.svg](security-and-authority/iad-lifecycle.svg) — концептуальная схема IAD, не C4.
+- [iad-versioning.svg](security-and-authority/iad-versioning.svg) — концептуальная схема IAD, не C4.
+- [iad-cascade-revocation.svg](security-and-authority/iad-cascade-revocation.svg) — концептуальная схема IAD, не C4.
+- [iad-authorization-gate.svg](security-and-authority/iad-authorization-gate.svg) — концептуальная схема IAD, не C4.
 
 ## Внутренние согласования и подписание
 
-- [wf-functional-model.svg](wf-functional-model.svg) — концептуальная схема WF, не C4.
-- [wf-document-actions.svg](wf-document-actions.svg) — концептуальная схема WF, не C4.
-- [wf-route-types.svg](wf-route-types.svg) — концептуальная схема WF, не C4.
-- [wf-completion-rules.svg](wf-completion-rules.svg) — концептуальная схема WF, не C4.
-- [wf-participant-resolution.svg](wf-participant-resolution.svg) — концептуальная схема WF, не C4.
-- [wf-decision-methods.svg](wf-decision-methods.svg) — концептуальная схема WF, не C4.
-- [wf-contract-parties.svg](wf-contract-parties.svg) — концептуальная схема WF, не C4.
-- [wf-decision-versioning.svg](wf-decision-versioning.svg) — концептуальная схема WF, не C4.
-- [wf-lifecycle.svg](wf-lifecycle.svg) — концептуальная схема WF, не C4.
-- [wf-business-critical-approval.svg](wf-business-critical-approval.svg) — концептуальная схема WF, не C4.
+- [wf-functional-model.svg](documents-and-operations/wf-functional-model.svg) — концептуальная схема WF, не C4.
+- [wf-document-actions.svg](documents-and-operations/wf-document-actions.svg) — концептуальная схема WF, не C4.
+- [wf-route-types.svg](documents-and-operations/wf-route-types.svg) — концептуальная схема WF, не C4.
+- [wf-completion-rules.svg](documents-and-operations/wf-completion-rules.svg) — концептуальная схема WF, не C4.
+- [wf-participant-resolution.svg](documents-and-operations/wf-participant-resolution.svg) — концептуальная схема WF, не C4.
+- [wf-decision-methods.svg](documents-and-operations/wf-decision-methods.svg) — концептуальная схема WF, не C4.
+- [wf-contract-parties.svg](documents-and-operations/wf-contract-parties.svg) — концептуальная схема WF, не C4.
+- [wf-decision-versioning.svg](documents-and-operations/wf-decision-versioning.svg) — концептуальная схема WF, не C4.
+- [wf-lifecycle.svg](documents-and-operations/wf-lifecycle.svg) — концептуальная схема WF, не C4.
+- [wf-business-critical-approval.svg](documents-and-operations/wf-business-critical-approval.svg) — концептуальная схема WF, не C4.
 
 ## Регистрация и подтверждение договора присоединения
 
@@ -345,96 +356,96 @@
 
 ## Оформление статусов
 
-- [Двуязычные контекстные наименования](status-formatting-standard.svg).
+- [Двуязычные контекстные наименования](general/status-formatting-standard.svg).
 
 
 ## CT-014 — исполнение ИТ-услуг
 
-- [ct-014-planned-execution.svg](ct-014-planned-execution.svg) — плановое и заявочное возникновение работ, общий процесс исполнения, результат, приёмка и отдельная финансовая передача (IT-73–84). Концептуальная схема, не C4 и не физическая декомпозиция сервисов.
+- [ct-014-planned-execution.svg](ct-014/ct-014-planned-execution.svg) — плановое и заявочное возникновение работ, общий процесс исполнения, результат, приёмка и отдельная финансовая передача (IT-73–84). Концептуальная схема, не C4 и не физическая декомпозиция сервисов.
 
 
-- [ct-014-execution-states.svg](ct-014-execution-states.svg) — независимые жизненные циклы Work Item, Task, Work Result и Acceptance.
-- [ct-014-workitem-task-result.svg](ct-014-workitem-task-result.svg) — связь работы, задач и фактического результата.
-- [ct-014-acceptance-settlement.svg](ct-014-acceptance-settlement.svg) — процесс приёмки и идемпотентная передача принятого объёма в финансовый контур.
+- [ct-014-execution-states.svg](ct-014/ct-014-execution-states.svg) — независимые жизненные циклы Work Item, Task, Work Result и Acceptance.
+- [ct-014-workitem-task-result.svg](ct-014/ct-014-workitem-task-result.svg) — связь работы, задач и фактического результата.
+- [ct-014-acceptance-settlement.svg](ct-014/ct-014-acceptance-settlement.svg) — процесс приёмки и идемпотентная передача принятого объёма в финансовый контур.
 
 
 ## CT-014 — договорные услуги, SLA и расчёты
 
-- [ct-014-service-position-versioning.svg](ct-014-service-position-versioning.svg) — договорная позиция как источник обязательств, вспомогательная библиотека шаблонов и версии условий.
-- [ct-014-sla-event-model.svg](ct-014-sla-event-model.svg) — журнал событий SLA, паузы и воспроизводимость расчёта.
-- [ct-014-financial-document-flow.svg](ct-014-financial-document-flow.svg) — принятый объём, расчёт, акт/счёт, оплата и корректировки.
+- [ct-014-service-position-versioning.svg](ct-014/ct-014-service-position-versioning.svg) — договорная позиция как источник обязательств, вспомогательная библиотека шаблонов и версии условий.
+- [ct-014-sla-event-model.svg](ct-014/ct-014-sla-event-model.svg) — журнал событий SLA, паузы и воспроизводимость расчёта.
+- [ct-014-financial-document-flow.svg](ct-014/ct-014-financial-document-flow.svg) — принятый объём, расчёт, акт/счёт, оплата и корректировки.
 
-- [ct-014-ddd-responsibilities.svg](ct-014-ddd-responsibilities.svg) — логические области CT-014, не C4.
+- [ct-014-ddd-responsibilities.svg](ct-014/ct-014-ddd-responsibilities.svg) — логические области CT-014, не C4.
 
-- [ct-014-ddd-aggregates.svg](ct-014-ddd-aggregates.svg) — 10 кандидатов агрегатов и их владельцы, не схема микросервисов.
+- [ct-014-ddd-aggregates.svg](ct-014/ct-014-ddd-aggregates.svg) — 10 кандидатов агрегатов и их владельцы, не схема микросервисов.
 
-- [ct-014-ddd-command-event.svg](ct-014-ddd-command-event.svg) — команда, проверка и доменное событие CT-014.
+- [ct-014-ddd-command-event.svg](ct-014/ct-014-ddd-command-event.svg) — команда, проверка и доменное событие CT-014.
 
-- [ct-014-ddd-contracts.svg](ct-014-ddd-contracts.svg) — реестр логических контрактов IC-01–10.
+- [ct-014-ddd-contracts.svg](ct-014/ct-014-ddd-contracts.svg) — реестр логических контрактов IC-01–10.
 
-- [ct-014-ddd-transactions.svg](ct-014-ddd-transactions.svg) — локальные транзакции, Outbox / Inbox.
-- [ct-014-ddd-partial-acceptance.svg](ct-014-ddd-partial-acceptance.svg) — пример конкурентной частичной приёмки TX-06.
+- [ct-014-ddd-transactions.svg](ct-014/ct-014-ddd-transactions.svg) — локальные транзакции, Outbox / Inbox.
+- [ct-014-ddd-partial-acceptance.svg](ct-014/ct-014-ddd-partial-acceptance.svg) — пример конкурентной частичной приёмки TX-06.
 
-- [ct-014-ddd-security.svg](ct-014-ddd-security.svg) — логические границы доступа CT-014, IT-DDD-41–50.
+- [ct-014-ddd-security.svg](ct-014/ct-014-ddd-security.svg) — логические границы доступа CT-014, IT-DDD-41–50.
 
-- [ct-014-ddd-service-options.svg](ct-014-ddd-service-options.svg) — варианты сервисных границ и эволюция CT-014.
+- [ct-014-ddd-service-options.svg](ct-014/ct-014-ddd-service-options.svg) — варианты сервисных границ и эволюция CT-014.
 
-- [ct-014-planned-obligation-identity.svg](ct-014-planned-obligation-identity.svg) — A02-05 / TX-02, уникальность планового обязательства при смене версии.
+- [ct-014-planned-obligation-identity.svg](ct-014/ct-014-planned-obligation-identity.svg) — A02-05 / TX-02, уникальность планового обязательства при смене версии.
 
-- [ct-014-ddd-state-transitions.svg](ct-014-ddd-state-transitions.svg) — базовые переходы A03-02–05, отдельно от перечня состояний.
+- [ct-014-ddd-state-transitions.svg](ct-014/ct-014-ddd-state-transitions.svg) — базовые переходы A03-02–05, отдельно от перечня состояний.
 
-- [ct-014-ddd-acceptance-boundary.svg](ct-014-ddd-acceptance-boundary.svg) — A04-06, авторитетный контроль совокупной приёмки по связанным версиям.
+- [ct-014-ddd-acceptance-boundary.svg](ct-014/ct-014-ddd-acceptance-boundary.svg) — A04-06, авторитетный контроль совокупной приёмки по связанным версиям.
 
-- [ct-014-traceability.svg](ct-014-traceability.svg) — цепочка требований, UC, критериев и доказательств.
+- [ct-014-traceability.svg](ct-014/ct-014-traceability.svg) — цепочка требований, UC, критериев и доказательств.
 
-- [owner-business-ct014-ct015.svg](owner-business-ct014-ct015.svg) — кандидаты общих логических областей Owner Business; не C4 L2.
+- [owner-business-ct014-ct015.svg](organization-and-services/owner-business-ct014-ct015.svg) — кандидаты общих логических областей Owner Business; не C4 L2.
 
-- [transport-contract-group.svg](transport-contract-group.svg) — самостоятельные обязательства CT-002/003/012.
+- [transport-contract-group.svg](domains-and-contracts/transport-contract-group.svg) — самостоятельные обязательства CT-002/003/012.
 
-- [wagon-maintenance-contract-group.svg](wagon-maintenance-contract-group.svg) — CT-004/008, самостоятельные услуги и общие инварианты.
+- [wagon-maintenance-contract-group.svg](domains-and-contracts/wagon-maintenance-contract-group.svg) — CT-004/008, самостоятельные услуги и общие инварианты.
 
-- [wagon-fleet-contract-group.svg](wagon-fleet-contract-group.svg) — CT-006/007/013/009, самостоятельные договорные основания и общие кандидаты Tenant Business.
+- [wagon-fleet-contract-group.svg](domains-and-contracts/wagon-fleet-contract-group.svg) — CT-006/007/013/009, самостоятельные договорные основания и общие кандидаты Tenant Business.
 
-- [wagon-fleet-contract-group.svg](wagon-fleet-contract-group.svg)
-- [wagon-storage-disposal-contract-group.svg](wagon-storage-disposal-contract-group.svg) — CT-005/010/011.
+- [wagon-fleet-contract-group.svg](domains-and-contracts/wagon-fleet-contract-group.svg)
+- [wagon-storage-disposal-contract-group.svg](domains-and-contracts/wagon-storage-disposal-contract-group.svg) — CT-005/010/011.
 
-- [wagon-storage-disposal-contract-group.svg](wagon-storage-disposal-contract-group.svg)
-- [unified-contract-model.svg](unified-contract-model.svg) — общая модель CT-001–015.
+- [wagon-storage-disposal-contract-group.svg](domains-and-contracts/wagon-storage-disposal-contract-group.svg)
+- [unified-contract-model.svg](domains-and-contracts/unified-contract-model.svg) — общая модель CT-001–015.
 
-- [unified-model-applicability.svg](unified-model-applicability.svg) — предварительная применимость пяти общих возможностей к CT-001–015.
+- [unified-model-applicability.svg](domains-and-contracts/unified-model-applicability.svg) — предварительная применимость пяти общих возможностей к CT-001–015.
 
-- [unified-model-applicability.svg](unified-model-applicability.svg) — предварительная применимость пяти общих возможностей к CT-001–015.
+- [unified-model-applicability.svg](domains-and-contracts/unified-model-applicability.svg) — предварительная применимость пяти общих возможностей к CT-001–015.
 
-- [unified-model-applicability.svg](unified-model-applicability.svg) — предварительная применимость пяти общих возможностей к CT-001–015.
-- [unified-contract-model.svg](unified-contract-model.svg) — общая концептуальная модель CT-001–015.
+- [unified-model-applicability.svg](domains-and-contracts/unified-model-applicability.svg) — предварительная применимость пяти общих возможностей к CT-001–015.
+- [unified-contract-model.svg](domains-and-contracts/unified-contract-model.svg) — общая концептуальная модель CT-001–015.
 
-- [unified-model-applicability.svg](unified-model-applicability.svg) — стартовая матрица общих возможностей CT-001–015.
-- [cross-contract-domain-matrix.svg](cross-contract-domain-matrix.svg) — матрица 15 типов × 15 разделов, предварительная применимость.
+- [unified-model-applicability.svg](domains-and-contracts/unified-model-applicability.svg) — стартовая матрица общих возможностей CT-001–015.
+- [cross-contract-domain-matrix.svg](domains-and-contracts/cross-contract-domain-matrix.svg) — матрица 15 типов × 15 разделов, предварительная применимость.
 
-- [data-ownership-source-of-truth.svg](data-ownership-source-of-truth.svg) — логические контуры владения бизнес-фактами.
+- [data-ownership-source-of-truth.svg](domains-and-contracts/data-ownership-source-of-truth.svg) — логические контуры владения бизнес-фактами.
 
-- [ddd-contract-domain-candidates.svg](ddd-contract-domain-candidates.svg) — логические области; границы требуют проверки.
+- [ddd-contract-domain-candidates.svg](domains-and-contracts/ddd-contract-domain-candidates.svg) — логические области; границы требуют проверки.
 
-- [ddd-passport-scope.svg](ddd-passport-scope.svg) — 27 концептуальных паспортов; границы требуют проверки.
+- [ddd-passport-scope.svg](domains-and-contracts/ddd-passport-scope.svg) — 27 концептуальных паспортов; границы требуют проверки.
 
-- [ddd-directed-contracts.svg](ddd-directed-contracts.svg) — направления бизнес-фактов; формальные границы открыты.
+- [ddd-directed-contracts.svg](domains-and-contracts/ddd-directed-contracts.svg) — направления бизнес-фактов; формальные границы открыты.
 
-- [ddd-boundary-assessment.svg](ddd-boundary-assessment.svg) — 25 групп оценки границ; блокеры открыты.
+- [ddd-boundary-assessment.svg](domains-and-contracts/ddd-boundary-assessment.svg) — 25 групп оценки границ; блокеры открыты.
 
-- [ddd-blocker-resolution.svg](ddd-blocker-resolution.svg) — девять блокеров и критерии перехода; BT открыты.
+- [ddd-blocker-resolution.svg](domains-and-contracts/ddd-blocker-resolution.svg) — девять блокеров и критерии перехода; BT открыты.
 
-- [ddd-blocker-verification.svg](ddd-blocker-verification.svg) — документальная сверка BT; BT открыты.
+- [ddd-blocker-verification.svg](domains-and-contracts/ddd-blocker-verification.svg) — документальная сверка BT; BT открыты.
 
-- [c4-owner-business-delta.svg](c4-owner-business-delta.svg) — обзор C4 delta; не экспорт DSL.
+- [c4-owner-business-delta.svg](platform-and-deployment/c4-owner-business-delta.svg) — обзор C4 delta; не экспорт DSL.
 
-- [uc-registry-scope.svg](uc-registry-scope.svg) — структура исходных и профильных UC.
+- [uc-registry-scope.svg](governance-and-audit/uc-registry-scope.svg) — структура исходных и профильных UC.
 
-- [uc-appendix-audit.svg](uc-appendix-audit.svg) — матрица сверки приложений A–H.
+- [uc-appendix-audit.svg](governance-and-audit/uc-appendix-audit.svg) — матрица сверки приложений A–H.
 
-- [rv-acceptance-chain.svg](rv-acceptance-chain.svg) — цепочка доказательств RV.
+- [rv-acceptance-chain.svg](governance-and-audit/rv-acceptance-chain.svg) — цепочка доказательств RV.
 
-- [ev-evidence-workflow.svg](ev-evidence-workflow.svg) — процесс формирования доказательств.
+- [ev-evidence-workflow.svg](governance-and-audit/ev-evidence-workflow.svg) — процесс формирования доказательств.
 
-- [fnd-resolution-workflow.svg](fnd-resolution-workflow.svg) — порядок устранения несоответствий.
-- [contract-tariff-price-list.svg](contract-tariff-price-list.svg) — условия тарификации и прайс-листы договора.
-- [document-approval-signatory.svg](document-approval-signatory.svg) — согласование, утверждение, юридическое подписание и публикация документов.
+- [fnd-resolution-workflow.svg](governance-and-audit/fnd-resolution-workflow.svg) — порядок устранения несоответствий.
+- [contract-tariff-price-list.svg](domains-and-contracts/contract-tariff-price-list.svg) — условия тарификации и прайс-листы договора.
+- [document-approval-signatory.svg](documents-and-operations/document-approval-signatory.svg) — согласование, утверждение, юридическое подписание и публикация документов.
