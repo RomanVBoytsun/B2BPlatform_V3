@@ -8,6 +8,7 @@
 - Сводное распределение данных между Control Plane, Owner Business и Tenant Business приведено в [модели владения данными](01-data-ownership-draft.md).
 - Согласованная логическая архитектура изоляции БД, доступа служебных идентичностей и Tenant DB Resolver закреплена в [модели изоляции БД и маршрутизации к БД тенанта](02-database-isolation-and-tenant-resolution.md).
 - Классы DB roles, матрица полномочий компонентов, ограничения grants и tenant-bound выдача credentials закреплены в [матрице служебных идентичностей и ролей PostgreSQL](03-service-identities-and-postgresql-roles.md).
+- Полный жизненный цикл tenant-bound credentials — выдача, ротация, отзыв, завершение соединений, placement change и аудит — определён в [модели жизненного цикла tenant-bound credentials](04-tenant-bound-credential-lifecycle.md).
 - Физическая ER-модель и спецификация таблиц ещё не подготовлены.
 - Отдельные решения по владению Entitlement, Grant, Appointment, документами и двусторонними хозяйственными фактами остаются открытыми.
 
@@ -16,6 +17,7 @@
 1. [Владение данными и источники истины](01-data-ownership-draft.md).
 2. [Изоляция БД и маршрутизация к БД тенанта](02-database-isolation-and-tenant-resolution.md).
 3. [Матрица служебных идентичностей и ролей PostgreSQL](03-service-identities-and-postgresql-roles.md).
+4. [Жизненный цикл tenant-bound credentials](04-tenant-bound-credential-lifecycle.md).
 2. [Матрица владельцев данных CT-001–015](../02-domain-model/01-ddd-foundations/17-data-ownership-source-of-truth.md).
 3. [DDD Context Map](../02-domain-model/01-ddd-foundations/01-context-map-draft.md).
 4. [ADR Owner Business](../08-adr/02-owner-business-storage.md).
