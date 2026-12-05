@@ -42,6 +42,7 @@
 - [32-vt-execution-readiness-gate.md](32-vt-execution-readiness-gate.md) — условия допуска к фактическому исполнению VT-01–61.
 - [33-domain-boundary-contract-audit.md](33-domain-boundary-contract-audit.md) — сверка 27 DP, 25 групп BC и 35 направленных контрактов RC.
 - [34-c4-logical-boundary-review.md](34-c4-logical-boundary-review.md) — сопоставление DP/BC с контейнерами C4 L2 и проверка логических потоков.
+- [35-vt-33-c4-dsl-validation-result.md](35-vt-33-c4-dsl-validation-result.md) — протокол Passed для VT-33.
 - [strategic-ddd.md](strategic-ddd.md)
 - [context-template.md](context-template.md)
 - [contract-development-standard.md](contract-development-standard.md)
