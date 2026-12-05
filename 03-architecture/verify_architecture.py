@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Read-only architecture validation; Python 3.10+, standard library."""
 import argparse
+from collections import Counter
 import hashlib
 import json
 import re
@@ -197,6 +198,9 @@ def main():
         print("Local links:",report["links"]["local_links"],"errors:",len(report["links"]["errors"]),"warnings:",len(report["links"]["warnings"]))
         for item in report["links"]["errors"][:50]:
             print("Broken local link:", json.dumps(item, ensure_ascii=False))
+        target_counts = Counter(item["target"] for item in report["links"]["errors"])
+        for target, count in target_counts.most_common(100):
+            print("Broken target count:", count, target)
         for item in report["links"]["warnings"][:20]:
             print("Link warning:", json.dumps(item, ensure_ascii=False))
     if "md_json" in report:
