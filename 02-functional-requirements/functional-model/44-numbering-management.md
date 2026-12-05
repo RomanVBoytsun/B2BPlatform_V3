@@ -44,4 +44,4 @@ NumberingScheme — правило нумерации; NumberingSequence — п�
 - Outgoing Number — исходящий номер отправителя.
 Они могут совпадать, но не считаются одним полем. Нумератор платформы не присваивает задним числом юридический номер уже подписанному документу.
 
-Связи: [договорная модель](43-contract-management-coverage.md), [технический проект](../../02-architecture/41-prototype-technical-design.md), [функциональная карта](42-functional-coverage.md). Точные интерфейсы, UI и тесты формируются при декомпозиции разработки.
+Связи: [договорная модель](43-contract-management-coverage.md), [технический проект](../../03-architecture/41-prototype-technical-design.md), [функциональная карта](42-functional-coverage.md). Точные интерфейсы, UI и тесты формируются при декомпозиции разработки.
