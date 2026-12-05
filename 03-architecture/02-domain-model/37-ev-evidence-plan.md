@@ -2,7 +2,7 @@
 
 План EV определяет требуемые доказательства для проверки критериев RV. [60 критериев RV](36-rv-acceptance-criteria.md).
 
-![Процесс EV](../diagrams/ev-evidence-workflow.svg)
+![Процесс EV](../diagrams/governance-and-audit/ev-evidence-workflow.svg)
 
 | ID | Раздел | Результат | RV |
 |---|---|---|---|
