@@ -1,6 +1,6 @@
 # PoC-4 и PoC-5 — сценарии миграции и восстановления
 
-Статус: Draft (Черновик). Все сценарии Not Run (Не выполнено). Источники: [§19–23](../../01-requirements/04-design-validation-and-acceptance.md), [§12–17](../../01-requirements/03-technical-requirements.md), [CT-001](../../02-architecture/02-domain-model/05-joining-contract.md), [Owner Business](../../02-architecture/08-adr/02-owner-business-storage.md). Исходные критерии сохранены; дополнительные сценарии и методика замеров подлежат согласованию. Только непромышленный стенд и синтетические данные.
+Статус: Draft (Черновик). Все сценарии Not Run (Не выполнено). Источники: [§19–23](../../02-functional-requirements/04-design-validation-and-acceptance.md), [§12–17](../../02-functional-requirements/03-technical-requirements.md), [CT-001](../../03-architecture/02-domain-model/05-joining-contract.md), [Owner Business](../../03-architecture/08-adr/02-owner-business-storage.md). Исходные критерии сохранены; дополнительные сценарии и методика замеров подлежат согласованию. Только непромышленный стенд и синтетические данные.
 
 ## PoC-4
 
