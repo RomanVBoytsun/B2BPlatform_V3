@@ -41,6 +41,7 @@
 - [31-vt-test-data-design.md](31-vt-test-data-design.md) — проект семи синтетических наборов тестовых данных D-01–D-07 для VT-01–61.
 - [32-vt-execution-readiness-gate.md](32-vt-execution-readiness-gate.md) — условия допуска к фактическому исполнению VT-01–61.
 - [33-domain-boundary-contract-audit.md](33-domain-boundary-contract-audit.md) — сверка 27 DP, 25 групп BC и 35 направленных контрактов RC.
+- [34-c4-logical-boundary-review.md](34-c4-logical-boundary-review.md) — сопоставление DP/BC с контейнерами C4 L2 и проверка логических потоков.
 - [strategic-ddd.md](strategic-ddd.md)
 - [context-template.md](context-template.md)
 - [contract-development-standard.md](contract-development-standard.md)
