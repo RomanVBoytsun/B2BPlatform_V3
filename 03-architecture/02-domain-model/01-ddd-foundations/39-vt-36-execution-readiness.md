@@ -25,9 +25,9 @@
 
 Согласованы и зафиксированы:
 - [изоляция БД и Tenant DB Resolver](../../06-data-model/02-database-isolation-and-tenant-resolution.md);
-- [матрица service identities и PostgreSQL roles](../../06-data-model/03-service-identities-and-postgresql-roles.md): классы DB roles, границы runtime/migration/backup/restore/monitoring/DBA, минимальные grants и tenant-bound выдача credentials.
+- [матрица service identities и PostgreSQL roles](../../06-data-model/03-service-identities-and-postgresql-roles.md): классы DB roles, соответствие текущим контейнерам C4 L2, границы runtime/migration/backup/restore/monitoring/DBA, минимальные grants и tenant-bound выдача credentials.
 
-Эта детализация закрывает часть архитектурных вопросов, но не подтверждает реализацию DB roles, credential broker, Tenant DB Resolver, connection pools или сетевых ACL.
+Эта детализация закрывает часть архитектурных вопросов на логическом уровне текущего C4 L2. Окончательное соответствие identities реальным deployable workloads уточняется после фиксации структуры исполняемых приложений. Документ не подтверждает реализацию DB roles, credential broker, Tenant DB Resolver, connection pools или сетевых ACL.
 
 ## 3. Значение для VT-36
 
