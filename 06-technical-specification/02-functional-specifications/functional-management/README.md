@@ -12,10 +12,10 @@
 
 ## Нормативные документы проекта
 
-- [Модульная функциональная архитектура — 51 блок](../../../01-requirements/functional-model/52-modular-functional-architecture.md).
-- [Матрица приоритетов P1–P4](../../../01-requirements/functional-model/53-functional-priorities.md).
-- [Функциональный состав прототипа P1](../../../01-requirements/functional-model/54-prototype-functional-scope.md).
-- [Дорожная карта проектирования и разработки](../../../01-requirements/functional-model/55-prototype-development-roadmap.md).
+- [Модульная функциональная архитектура — 51 блок](../../../02-functional-requirements/functional-model/52-modular-functional-architecture.md).
+- [Матрица приоритетов P1–P4](../../../02-functional-requirements/functional-model/53-functional-priorities.md).
+- [Функциональный состав прототипа P1](../../../02-functional-requirements/functional-model/54-prototype-functional-scope.md).
+- [Дорожная карта проектирования и разработки](../../../02-functional-requirements/functional-model/55-prototype-development-roadmap.md).
 
 Эти документы остаются источниками согласованной архитектурной классификации и состава прототипа. Настоящий каталог организует дальнейшую функциональную детализацию и не создаёт дублирующий источник бизнес-решений.
 
