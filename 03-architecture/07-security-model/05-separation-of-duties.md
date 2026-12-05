@@ -20,7 +20,7 @@
 
 ## Матрица
 
-![Матрица SSD/DSD](../diagrams/sod-role-matrix.svg)
+![Матрица SSD/DSD](../diagrams/security-and-authority/sod-role-matrix.svg)
 
 | Роль | R01 | R02 | R03 | R04 | R05 | R06 | R07 | R08 | R09 |
 |---|---|---|---|---|---|---|---|---|---| 
@@ -38,7 +38,7 @@
 
 ## Минимальная организационная конфигурация
 
-![Минимальная конфигурация](../diagrams/owner-minimum-staff.svg)
+![Минимальная конфигурация](../diagrams/organization-and-services/owner-minimum-staff.svg)
 
 | Лицо | Основные роли |
 |---|---|
