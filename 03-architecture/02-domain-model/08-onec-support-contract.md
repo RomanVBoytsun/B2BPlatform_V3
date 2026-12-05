@@ -4,7 +4,7 @@
 
 [Реестр типов](02-contract-types.md) · [CT-014](07-it-outsourcing-contract.md) · [Owner Business](../08-adr/02-owner-business-storage.md) · [Комплексный стандарт](contract-development-standard.md)
 
-![Общая логическая модель Owner Business](../diagrams/owner-business-ct014-ct015.svg)
+![Общая логическая модель Owner Business](../diagrams/organization-and-services/owner-business-ct014-ct015.svg)
 
 ## Базовая модель
 
