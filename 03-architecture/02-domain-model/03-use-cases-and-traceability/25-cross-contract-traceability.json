@@ -76,7 +76,9 @@
           "responsibility": "Предоставляет идентичность организации",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-001-02",
@@ -159,7 +161,9 @@
           "responsibility": "Проверяет полномочия представителя",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-001-03",
@@ -252,7 +256,9 @@
           "responsibility": "Независимое хранение аудиторских доказательств",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-001-04",
@@ -351,7 +357,9 @@
           "responsibility": "Жизненный цикл тенанта после юридического основания",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-001-05",
@@ -484,7 +492,9 @@
           "responsibility": "Межтенантный доступ при применимости",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-001-06",
@@ -563,7 +573,9 @@
           "responsibility": "Владелец операций provision, не юридического основания",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-001-07",
@@ -659,7 +671,9 @@
           "responsibility": "Предоставляет подтверждённый договорный факт",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-001-08",
@@ -688,7 +702,9 @@
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Not applicable (Не применяется)",
       "owner_review_status": "Not applicable (Не применяется)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "not_applicable",
+      "uc_mapping_class": "not_applicable"
     },
     {
       "id": "TRM-001-09",
@@ -722,7 +738,9 @@
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Not applicable (Не применяется)",
       "owner_review_status": "Not applicable (Не применяется)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "not_applicable",
+      "uc_mapping_class": "not_applicable"
     },
     {
       "id": "TRM-001-10",
@@ -743,7 +761,9 @@
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Not applicable (Не применяется)",
       "owner_review_status": "Not applicable (Не применяется)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "not_applicable",
+      "uc_mapping_class": "not_applicable"
     },
     {
       "id": "TRM-001-11",
@@ -821,7 +841,9 @@
           "responsibility": "Отдельные агрегаты операций жизненного цикла тенанта",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-001-12",
@@ -914,7 +936,9 @@
           "responsibility": "Независимый аудит значимых фактов",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-001-13",
@@ -1017,7 +1041,9 @@
           "responsibility": "Актуальность полномочий в критической точке",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-001-14",
@@ -1044,7 +1070,7 @@
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
       "owner_candidates": [
@@ -1058,7 +1084,9 @@
           "responsibility": "Смежная ответственность Tenant Lifecycle; не тот же домен",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-001-15",
@@ -1139,7 +1167,9 @@
           "responsibility": "Источник юридических событий и оснований для аудита",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-014-01",
@@ -1200,7 +1230,9 @@
           "responsibility": "Договорная бизнес-модель и позиции CT-014",
           "role": "primary"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-014-02",
@@ -1271,7 +1303,9 @@
           "responsibility": "Индивидуальные Grant на доступ",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-014-03",
@@ -1356,7 +1390,9 @@
           "responsibility": "Юридические факты, условия и версии договора",
           "role": "primary"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-014-04",
@@ -1434,7 +1470,9 @@
           "responsibility": "Жизненный цикл исполнения и остаточных работ",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-014-05",
@@ -1535,7 +1573,9 @@
           "responsibility": "Независимый аудит",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-014-06",
@@ -1606,7 +1646,9 @@
           "responsibility": "Обязательства исполнения и WorkItem",
           "role": "primary"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-014-07",
@@ -1686,7 +1728,9 @@
           "responsibility": "Заявки, работы, задачи и WorkResult",
           "role": "primary"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-014-08",
@@ -1768,7 +1812,9 @@
           "responsibility": "Поставляет факты исполнения",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-014-09",
@@ -1839,7 +1885,9 @@
           "responsibility": "Предоставляет результат и доказательства",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-014-10",
@@ -1927,7 +1975,9 @@
           "responsibility": "Поставляет применимые договорные условия",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-014-11",
@@ -2021,7 +2071,9 @@
           "responsibility": "Агрегаты расчёта и документов",
           "role": "primary"
         }
-      ]
+      ],
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-014-12",
@@ -2118,7 +2170,9 @@
           "responsibility": "Команды и события расчётов",
           "role": "primary"
         }
-      ]
+      ],
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-014-13",
@@ -2210,7 +2264,9 @@
           "responsibility": "Идемпотентность начислений и документов",
           "role": "primary"
         }
-      ]
+      ],
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-014-14",
@@ -2302,7 +2358,9 @@
           "responsibility": "Логическая область Financial Settlement",
           "role": "candidate"
         }
-      ]
+      ],
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-014-15",
@@ -2384,7 +2442,9 @@
           "responsibility": "Источник финансовых фактов",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-015-01",
@@ -2420,9 +2480,11 @@
       "rule_verified_at": "1f83867dff81fb1260da1ab29a87560881b1980e",
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-CT015-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
       "owner_candidates": [
@@ -2436,7 +2498,9 @@
           "responsibility": "Специализированная модель сопровождения 1С",
           "role": "primary"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-015-02",
@@ -2472,9 +2536,14 @@
       "rule_verified_at": "1f83867dff81fb1260da1ab29a87560881b1980e",
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-CT015-01",
+        "UC-CT015-02",
+        "UC-CT015-03",
+        "UC-CT015-04"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
       "owner_candidates": [
@@ -2498,7 +2567,9 @@
           "responsibility": "Специализированные роли сопровождения 1С — если определены CT-015",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-015-03",
@@ -2552,7 +2623,9 @@
           "responsibility": "Факты лицензий/подписок и объектов сопровождения в пределах подтверждённой модели",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-015-04",
@@ -2590,7 +2663,7 @@
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
       "owner_candidates": [
@@ -2604,7 +2677,9 @@
           "responsibility": "Независимые жизненные циклы лицензий, подписок, ИБ и обновлений",
           "role": "primary"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-015-05",
@@ -2673,7 +2748,9 @@
           "responsibility": "Независимый аудит",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-015-06",
@@ -2733,7 +2810,9 @@
           "responsibility": "Специализированный Support Scope и обязательства по объектам 1С",
           "role": "primary"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-015-07",
@@ -2788,7 +2867,9 @@
           "responsibility": "Специализированные операции сопровождения и обновлений 1С",
           "role": "primary"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-015-08",
@@ -2847,7 +2928,9 @@
           "responsibility": "Специализированные окна/условия сопровождения — если предусмотрены CT-015",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-015-09",
@@ -2906,7 +2989,9 @@
           "responsibility": "Поставляет доказательства обновлений и проверок 1С",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-015-10",
@@ -2965,7 +3050,9 @@
           "responsibility": "Поставляет специализированные основания лицензий/подписок/работ",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-015-11",
@@ -3039,7 +3126,9 @@
           "responsibility": "Специализированные агрегаты сопровождения 1С — кандидаты",
           "role": "primary"
         }
-      ]
+      ],
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-015-12",
@@ -3098,7 +3187,9 @@
           "responsibility": "Команды/события 1С-специализации",
           "role": "primary"
         }
-      ]
+      ],
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-015-13",
@@ -3167,7 +3258,9 @@
           "responsibility": "Специализированные транзакции обновлений и лицензий — требуют проверки",
           "role": "candidate"
         }
-      ]
+      ],
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-015-14",
@@ -3205,7 +3298,7 @@
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
       "owner_candidates": [
@@ -3239,7 +3332,9 @@
           "responsibility": "1C Support Specialization — логическая область",
           "role": "candidate"
         }
-      ]
+      ],
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-015-15",
@@ -3277,7 +3372,7 @@
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
       "owner_candidates": [
@@ -3296,7 +3391,9 @@
           "responsibility": "Источник договорных фактов",
           "role": "supporting"
         }
-      ]
+      ],
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-002-01",
@@ -3325,9 +3422,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-002-02",
@@ -3356,9 +3455,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-002-03",
@@ -3387,9 +3488,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-002-04",
@@ -3418,9 +3521,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-002-05",
@@ -3449,9 +3554,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-002-06",
@@ -3484,7 +3591,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-002-07",
@@ -3518,7 +3627,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-002-08",
@@ -3547,9 +3658,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-002-09",
@@ -3582,7 +3695,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-002-10",
@@ -3615,7 +3730,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-002-11",
@@ -3644,9 +3761,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Supporting artifact required (Требуется профильный артефакт)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "supporting_artifact_gap"
     },
     {
       "id": "TRM-002-12",
@@ -3679,7 +3798,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-002-13",
@@ -3712,7 +3833,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-002-14",
@@ -3741,9 +3864,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-002-15",
@@ -3772,9 +3897,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-003-01",
@@ -3803,9 +3930,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-003-02",
@@ -3834,9 +3963,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-003-03",
@@ -3865,9 +3996,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-003-04",
@@ -3896,9 +4029,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-003-05",
@@ -3927,9 +4062,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-003-06",
@@ -3962,7 +4099,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-003-07",
@@ -3996,7 +4135,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-003-08",
@@ -4029,7 +4170,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-003-09",
@@ -4062,7 +4205,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-003-10",
@@ -4095,7 +4240,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-003-11",
@@ -4124,9 +4271,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Supporting artifact required (Требуется профильный артефакт)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "supporting_artifact_gap"
     },
     {
       "id": "TRM-003-12",
@@ -4159,7 +4308,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-003-13",
@@ -4192,7 +4343,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-003-14",
@@ -4221,9 +4374,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-003-15",
@@ -4252,9 +4407,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-012-01",
@@ -4283,9 +4440,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-012-02",
@@ -4314,9 +4473,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-012-03",
@@ -4345,9 +4506,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-012-04",
@@ -4376,9 +4539,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-012-05",
@@ -4407,9 +4572,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-012-06",
@@ -4442,7 +4609,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-012-07",
@@ -4476,7 +4645,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-012-08",
@@ -4509,7 +4680,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-012-09",
@@ -4542,7 +4715,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-012-10",
@@ -4575,7 +4750,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-012-11",
@@ -4604,9 +4781,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Supporting artifact required (Требуется профильный артефакт)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "supporting_artifact_gap"
     },
     {
       "id": "TRM-012-12",
@@ -4639,7 +4818,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-012-13",
@@ -4672,7 +4853,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-012-14",
@@ -4701,9 +4884,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-012-15",
@@ -4732,9 +4917,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-004-01",
@@ -4763,9 +4950,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-004-02",
@@ -4794,9 +4983,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-004-03",
@@ -4825,9 +5016,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-004-04",
@@ -4856,9 +5049,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-004-05",
@@ -4887,9 +5082,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-004-06",
@@ -4923,7 +5120,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-004-07",
@@ -4958,7 +5157,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-004-08",
@@ -4991,7 +5192,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-004-09",
@@ -5025,7 +5228,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-004-10",
@@ -5058,7 +5263,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-004-11",
@@ -5087,9 +5294,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Supporting artifact required (Требуется профильный артефакт)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "supporting_artifact_gap"
     },
     {
       "id": "TRM-004-12",
@@ -5122,7 +5331,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-004-13",
@@ -5155,7 +5366,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-004-14",
@@ -5184,9 +5397,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-004-15",
@@ -5215,9 +5430,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-008-01",
@@ -5246,9 +5463,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-008-02",
@@ -5277,9 +5496,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-008-03",
@@ -5308,9 +5529,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-008-04",
@@ -5339,9 +5562,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-008-05",
@@ -5370,9 +5595,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-008-06",
@@ -5405,7 +5632,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-008-07",
@@ -5439,7 +5668,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-008-08",
@@ -5472,7 +5703,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-008-09",
@@ -5505,7 +5738,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-008-10",
@@ -5538,7 +5773,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-008-11",
@@ -5567,9 +5804,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Supporting artifact required (Требуется профильный артефакт)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "supporting_artifact_gap"
     },
     {
       "id": "TRM-008-12",
@@ -5602,7 +5841,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-008-13",
@@ -5635,7 +5876,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-008-14",
@@ -5664,9 +5907,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-008-15",
@@ -5695,9 +5940,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-006-01",
@@ -5726,9 +5973,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-006-02",
@@ -5757,9 +6006,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-006-03",
@@ -5792,7 +6043,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-006-04",
@@ -5825,7 +6078,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-006-05",
@@ -5854,9 +6109,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-006-06",
@@ -5889,7 +6146,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-006-07",
@@ -5923,7 +6182,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-006-08",
@@ -5952,9 +6213,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-006-09",
@@ -5987,7 +6250,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-006-10",
@@ -6020,7 +6285,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-006-11",
@@ -6049,9 +6316,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Supporting artifact required (Требуется профильный артефакт)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "supporting_artifact_gap"
     },
     {
       "id": "TRM-006-12",
@@ -6080,9 +6349,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Supporting artifact required (Требуется профильный артефакт)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "supporting_artifact_gap"
     },
     {
       "id": "TRM-006-13",
@@ -6115,7 +6386,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-006-14",
@@ -6144,9 +6417,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-006-15",
@@ -6175,9 +6450,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-007-01",
@@ -6206,9 +6483,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-007-02",
@@ -6237,9 +6516,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-007-03",
@@ -6268,9 +6549,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-007-04",
@@ -6303,7 +6586,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-007-05",
@@ -6332,9 +6617,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-007-06",
@@ -6367,7 +6654,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-007-07",
@@ -6401,7 +6690,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-007-08",
@@ -6430,9 +6721,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-007-09",
@@ -6465,7 +6758,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-007-10",
@@ -6498,7 +6793,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-007-11",
@@ -6527,9 +6824,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Supporting artifact required (Требуется профильный артефакт)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "supporting_artifact_gap"
     },
     {
       "id": "TRM-007-12",
@@ -6558,9 +6857,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Supporting artifact required (Требуется профильный артефакт)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "supporting_artifact_gap"
     },
     {
       "id": "TRM-007-13",
@@ -6593,7 +6894,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-007-14",
@@ -6622,9 +6925,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-007-15",
@@ -6653,9 +6958,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-013-01",
@@ -6684,9 +6991,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-013-02",
@@ -6715,9 +7024,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-013-03",
@@ -6746,9 +7057,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-013-04",
@@ -6781,7 +7094,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-013-05",
@@ -6814,7 +7129,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-013-06",
@@ -6847,7 +7164,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-013-07",
@@ -6881,7 +7200,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-013-08",
@@ -6910,9 +7231,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-013-09",
@@ -6945,7 +7268,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-013-10",
@@ -6978,7 +7303,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-013-11",
@@ -7007,9 +7334,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Supporting artifact required (Требуется профильный артефакт)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "supporting_artifact_gap"
     },
     {
       "id": "TRM-013-12",
@@ -7038,9 +7367,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Supporting artifact required (Требуется профильный артефакт)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "supporting_artifact_gap"
     },
     {
       "id": "TRM-013-13",
@@ -7073,7 +7404,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-013-14",
@@ -7102,9 +7435,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-013-15",
@@ -7133,9 +7468,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-009-01",
@@ -7164,9 +7501,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-009-02",
@@ -7195,9 +7534,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-009-03",
@@ -7230,7 +7571,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-009-04",
@@ -7263,7 +7606,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-009-05",
@@ -7296,7 +7641,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-009-06",
@@ -7329,7 +7676,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-009-07",
@@ -7362,7 +7711,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-009-08",
@@ -7391,9 +7742,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-009-09",
@@ -7426,7 +7779,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-009-10",
@@ -7459,7 +7814,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-009-11",
@@ -7488,9 +7845,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Supporting artifact required (Требуется профильный артефакт)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "supporting_artifact_gap"
     },
     {
       "id": "TRM-009-12",
@@ -7523,7 +7882,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-009-13",
@@ -7556,7 +7917,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-009-14",
@@ -7585,9 +7948,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-009-15",
@@ -7616,9 +7981,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-005-01",
@@ -7647,9 +8014,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-005-02",
@@ -7678,9 +8047,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-005-03",
@@ -7709,9 +8080,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-005-04",
@@ -7740,9 +8113,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-005-05",
@@ -7771,9 +8146,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-005-06",
@@ -7806,7 +8183,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-005-07",
@@ -7840,7 +8219,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-005-08",
@@ -7873,7 +8254,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-005-09",
@@ -7906,7 +8289,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-005-10",
@@ -7939,7 +8324,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-005-11",
@@ -7968,9 +8355,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Supporting artifact required (Требуется профильный артефакт)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "supporting_artifact_gap"
     },
     {
       "id": "TRM-005-12",
@@ -8003,7 +8392,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-005-13",
@@ -8036,7 +8427,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-005-14",
@@ -8065,9 +8458,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-005-15",
@@ -8096,9 +8491,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-010-01",
@@ -8127,9 +8524,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-010-02",
@@ -8158,9 +8557,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-010-03",
@@ -8193,7 +8594,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-010-04",
@@ -8222,9 +8625,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-010-05",
@@ -8257,7 +8662,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-010-06",
@@ -8290,7 +8697,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-010-07",
@@ -8324,7 +8733,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-010-08",
@@ -8353,9 +8764,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-010-09",
@@ -8388,7 +8801,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-010-10",
@@ -8421,7 +8836,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-010-11",
@@ -8450,9 +8867,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Supporting artifact required (Требуется профильный артефакт)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "supporting_artifact_gap"
     },
     {
       "id": "TRM-010-12",
@@ -8485,7 +8904,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-010-13",
@@ -8518,7 +8939,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-010-14",
@@ -8547,9 +8970,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-010-15",
@@ -8578,9 +9003,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-011-01",
@@ -8609,9 +9036,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-011-02",
@@ -8640,9 +9069,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-011-03",
@@ -8671,9 +9102,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-011-04",
@@ -8702,9 +9135,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "gap_uc_expected"
     },
     {
       "id": "TRM-011-05",
@@ -8737,7 +9172,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-011-06",
@@ -8770,7 +9207,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-011-07",
@@ -8803,7 +9242,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-011-08",
@@ -8836,7 +9277,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-011-09",
@@ -8869,7 +9312,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-011-10",
@@ -8902,7 +9347,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "required",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-011-11",
@@ -8931,9 +9378,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "Supporting artifact required (Требуется профильный артефакт)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "supporting_artifact_gap"
     },
     {
       "id": "TRM-011-12",
@@ -8966,7 +9415,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-011-13",
@@ -8999,7 +9450,9 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "supporting",
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-011-14",
@@ -9028,9 +9481,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     },
     {
       "id": "TRM-011-15",
@@ -9059,9 +9514,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap (Нет связи с UC)",
+      "uc_mapping_status": "No business UC required (Бизнес-UC не требуется)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
+      "uc_expectation": "not_required",
+      "uc_mapping_class": "architecture_or_evidence_artifact"
     }
   ]
 }
