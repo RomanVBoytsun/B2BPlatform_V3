@@ -14,7 +14,7 @@
 | UC-18 | Пустой обратный индекс A–H; проверить I–IV; FND-001 кандидат |
 | RV/EV evidence | 60/60 и 15/15 пусты до регистрации доказательств |
 
-Проверки структурные, не подтверждают смысловое покрытие или техническую реализацию. Источники: [AH](34-uc-appendix-audit.json), [UC](33-uc-passport-index.json), [RV](36-rv-acceptance-criteria.json), [EV](37-ev-evidence-plan.json). [FND](38-fnd-register.json).
+Проверки структурные, не подтверждают смысловое покрытие или техническую реализацию. Источники: [AH](../03-use-cases-and-traceability/34-uc-appendix-audit.json), [UC](../03-use-cases-and-traceability/33-uc-passport-index.json), [RV](36-rv-acceptance-criteria.json), [EV](37-ev-evidence-plan.json). [FND](38-fnd-register.json).
 
 ## Контроль и продолжение — 03.12.2026
 
