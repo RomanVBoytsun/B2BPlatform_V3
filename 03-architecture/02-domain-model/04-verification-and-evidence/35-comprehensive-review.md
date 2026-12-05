@@ -26,9 +26,9 @@
 
 ## Связанные материалы
 
-- [Сверка приложений A–H](34-uc-appendix-audit.md).
-- [Реестр UC](29-uc-registry-review.md).
-- [Технические проверки](24-ddd-verification-register.md).
+- [Сверка приложений A–H](../03-use-cases-and-traceability/34-uc-appendix-audit.md).
+- [Реестр UC](../03-use-cases-and-traceability/29-uc-registry-review.md).
+- [Технические проверки](../01-ddd-foundations/24-ddd-verification-register.md).
 - [Критерии и правила приёмки](36-rv-acceptance-criteria.md).
 
 Технические испытания и подтверждение реализации ведутся отдельно. План проверки не закрывает технические блокеры и не изменяет исходные требования.
