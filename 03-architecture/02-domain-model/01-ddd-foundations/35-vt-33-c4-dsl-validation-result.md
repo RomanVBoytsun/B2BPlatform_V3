@@ -9,7 +9,7 @@
 | VT | VT-33 |
 | BT | BT-09 — сервисные границы |
 | Проверяемый критерий | DSL проходит Structurizr validation; в модели присутствуют Owner Business API и Owner Business DB |
-| Дата/время | 2026-12-05 22:16 UTC |
+| Дата/время | 2026-12-05 22:27 UTC |
 | Git commit | 0c0b88accf58b1dc9c2f44d3160a3ceb4f3ede00 |
 | Исходный workspace DSL | 03-architecture/01-c4/workspace.dsl |
 | Среда | GitHub Actions, Ubuntu 26.04 |
