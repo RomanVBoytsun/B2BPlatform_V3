@@ -67,17 +67,17 @@ ES-02 и ES-03 уточнены; SM-01–SM-03 и остальные ES сохр
 
 ## Концептуальные иллюстрации
 
-![Согласованные способы подписания](../diagrams/contract-signing-methods.svg)
+![Согласованные способы подписания](../diagrams/documents-and-operations/contract-signing-methods.svg)
 
-![Signing Policy](../diagrams/signing-policy.svg)
+![Signing Policy](../diagrams/documents-and-operations/signing-policy.svg)
 
 ### Рабочие схемы — Draft
 
 Следующие схемы иллюстрируют ещё не согласованные детали SM-04–SM-16; не изменяют ES-11–ES-15 и не устанавливают порядок подписания, доказательства или хранение.
 
-![Процесс подписания — Draft](../diagrams/contract-signing-workflow-draft.svg)
+![Процесс подписания — Draft](../diagrams/documents-and-operations/contract-signing-workflow-draft.svg)
 
-![Доказательства подписания — Draft](../diagrams/signature-evidence-draft.svg)
+![Доказательства подписания — Draft](../diagrams/documents-and-operations/signature-evidence-draft.svg)
 
 [KEY-09 и модель Key Management](../07-security-model/09-key-management.md): закрытые ключи УКЭП физических лиц отделены от прикладных ключей; администратор не подписывает от имени пользователя. Механизм локальной/облачной УКЭП открыт.
 
