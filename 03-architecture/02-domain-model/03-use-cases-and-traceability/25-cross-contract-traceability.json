@@ -3658,11 +3658,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Conditional — UC if SLA/profile is activated (Условно — UC при включении SLA/профиля)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
-      "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected"
+      "uc_expectation": "conditional",
+      "uc_mapping_class": "conditional_uc_if_profiled"
     },
     {
       "id": "TRM-002-09",
@@ -6213,11 +6213,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Conditional — UC if SLA/profile is activated (Условно — UC при включении SLA/профиля)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
-      "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected"
+      "uc_expectation": "conditional",
+      "uc_mapping_class": "conditional_uc_if_profiled"
     },
     {
       "id": "TRM-006-09",
@@ -6721,11 +6721,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Conditional — UC if SLA/profile is activated (Условно — UC при включении SLA/профиля)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
-      "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected"
+      "uc_expectation": "conditional",
+      "uc_mapping_class": "conditional_uc_if_profiled"
     },
     {
       "id": "TRM-007-09",
@@ -7231,11 +7231,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Conditional — UC if SLA/profile is activated (Условно — UC при включении SLA/профиля)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
-      "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected"
+      "uc_expectation": "conditional",
+      "uc_mapping_class": "conditional_uc_if_profiled"
     },
     {
       "id": "TRM-013-09",
@@ -7742,11 +7742,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Conditional — UC if SLA/profile is activated (Условно — UC при включении SLA/профиля)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
-      "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected"
+      "uc_expectation": "conditional",
+      "uc_mapping_class": "conditional_uc_if_profiled"
     },
     {
       "id": "TRM-009-09",
@@ -8764,11 +8764,11 @@
       ],
       "uc_candidates": [],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Conditional — UC if SLA/profile is activated (Условно — UC при включении SLA/профиля)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение.",
-      "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected"
+      "uc_expectation": "conditional",
+      "uc_mapping_class": "conditional_uc_if_profiled"
     },
     {
       "id": "TRM-010-09",
