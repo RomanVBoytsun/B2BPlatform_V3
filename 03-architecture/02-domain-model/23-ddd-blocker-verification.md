@@ -4,7 +4,7 @@
 
 [Часть I](../../02-functional-requirements/01-business-model-and-organization-identity.md) · [Часть II](../../02-functional-requirements/02-authority-and-tenant-lifecycle.md) · [D](../../02-functional-requirements/appendices/d-client-authorization.md) · [E](../../02-functional-requirements/appendices/e-contracts-and-documents.md) · [G](../../02-functional-requirements/appendices/g-authority-confirmation-and-write-revocation.md) · [SM/ES](06-contract-signing.md) · [CC](contexts/joining-contracts/context-contracts.md) · [TX](contexts/it-outsourcing/transactions.md) · [ARCH-02](../service-granularity.md) · [C4 L2](../01-c4/02-containers/README.md) · [DSL](../01-c4/workspace.dsl)
 
-![Сверка блокеров](../diagrams/ddd-blocker-verification.svg)
+![Сверка блокеров](../diagrams/domains-and-contracts/ddd-blocker-verification.svg)
 
 | Блокер | Раздел | Основание | Результат сверки | Предложение | Критерий проверки |
 |---|---|---|---|---|---|
