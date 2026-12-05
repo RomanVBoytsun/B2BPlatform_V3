@@ -65,4 +65,4 @@ CORE-04 управляет только платформенной иденти�
 - [CORE-04 — Пользователи, роли и права](../04-users-roles-permissions/README.md).
 - [CORE-06 — Присоединение к платформе](../06-platform-membership/README.md).
 - [CORE-12 — Независимый аудит](../12-independent-audit/README.md).
-- [Функциональный состав прототипа P1](../../../../../../01-requirements/functional-model/54-prototype-functional-scope.md).
+- [Функциональный состав прототипа P1](../../../../../../02-functional-requirements/functional-model/54-prototype-functional-scope.md).
