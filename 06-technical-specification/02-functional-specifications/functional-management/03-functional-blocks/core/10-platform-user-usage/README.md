@@ -192,9 +192,9 @@ CORE-10 должен корректно учитывать:
 ## 9. Связанные документы
 
 - [Единый шаблон функционального блока](../../00-functional-block-template.md).
-- [Модульная функциональная архитектура](../../../../../../01-requirements/functional-model/52-modular-functional-architecture.md).
-- [Матрица приоритетов P1–P4](../../../../../../01-requirements/functional-model/53-functional-priorities.md).
-- [Функциональный состав прототипа P1](../../../../../../01-requirements/functional-model/54-prototype-functional-scope.md).
+- [Модульная функциональная архитектура](../../../../../../02-functional-requirements/functional-model/52-modular-functional-architecture.md).
+- [Матрица приоритетов P1–P4](../../../../../../02-functional-requirements/functional-model/53-functional-priorities.md).
+- [Функциональный состав прототипа P1](../../../../../../02-functional-requirements/functional-model/54-prototype-functional-scope.md).
 - [Паспорт CORE-03 — сотрудники и должности](../03-employees-and-positions/README.md).
 - [Паспорт CORE-04 — пользователи, роли и права доступа](../04-users-roles-permissions/README.md).
 - [Паспорт CORE-08 — клиентский и гостевой доступ](../08-client-guest-access/README.md).
