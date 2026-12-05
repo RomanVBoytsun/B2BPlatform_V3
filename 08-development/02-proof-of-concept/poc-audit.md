@@ -1,6 +1,6 @@
 # Матрица PoC-1–8 — сценарии и критерии
 
-Документ фиксирует исходные критерии проверок концепции, сценарии и необходимые доказательства. Критерии PoC-1–8 берутся из [требований §19–23](../../01-requirements/04-design-validation-and-acceptance.md) и не изменяются этой матрицей.
+Документ фиксирует исходные критерии проверок концепции, сценарии и необходимые доказательства. Критерии PoC-1–8 берутся из [требований §19–23](../../02-functional-requirements/04-design-validation-and-acceptance.md) и не изменяются этой матрицей.
 
 Режим MD/JSON: структурированный источник сценариев и связей — [poc-audit.json](poc-audit.json).
 
@@ -54,5 +54,5 @@
 
 - [Матрица допуска компонентов](poc-admission-matrix.md).
 - [Сопоставление сценариев с JC/TD/ADR](poc-semantic-review.md).
-- [Остаточные гарантии CT-001](../../02-architecture/02-domain-model/joining-contract-traceability/residual-guarantees.md).
-- [Открытые технические решения TD-01–TD-12](../../02-architecture/02-domain-model/joining-contract-traceability/technical-decisions.md).
+- [Остаточные гарантии CT-001](../../03-architecture/02-domain-model/joining-contract-traceability/residual-guarantees.md).
+- [Открытые технические решения TD-01–TD-12](../../03-architecture/02-domain-model/joining-contract-traceability/technical-decisions.md).
