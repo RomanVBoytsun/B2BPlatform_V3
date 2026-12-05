@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "source": "traceability.json",
+  "source": "../traceability.json",
   "records": [
     {
       "id": "TD-01",

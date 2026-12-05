@@ -2,7 +2,7 @@
 
 Режим MD/JSON: сводное представление; машинные записи транзакционных проверок — в transaction-audit.json.
 
-Источники: [CT-001](../02-contract-model/05-joining-contract.md), [приложение G](../../../02-functional-requirements/appendices/g-authority-confirmation-and-write-revocation.md), [CT-V](residual-guarantees.md), [TD](technical-decisions.md), [матрица PoC-1–8](../../../08-development/02-proof-of-concept/poc-audit.md).
+Источники: [CT-001](../../../02-contract-model/05-joining-contract.md), [приложение G](../../../../../02-functional-requirements/appendices/g-authority-confirmation-and-write-revocation.md), [CT-V](../../residual-guarantees.md), [TD](../../technical-decisions/technical-decisions.md), [матрица PoC-1–8](../../../../../08-development/02-proof-of-concept/poc-audit.md).
 
 ## Матрица конфликтов
 

@@ -2,7 +2,7 @@
 
 Режим MD/JSON: детализированное представление; машинный реестр — в связанном JSON.
 
-Приоритет P1. Статус Open (Открыто). Детализация Ready for Review (Готово к рассмотрению). [Реестр TD](technical-decisions.md) · [Канонический CT-001](../02-contract-model/05-joining-contract.md) · [Аудит транзакций](transaction-audit.md) · [JSON](td-06-deletion.json).
+Приоритет P1. Статус Open (Открыто). Детализация Ready for Review (Готово к рассмотрению). [Реестр TD](technical-decisions.md) · [Канонический CT-001](../../02-contract-model/05-joining-contract.md) · [Аудит транзакций](../audits/transactions/transaction-audit.md) · [JSON](td-06-deletion.json).
 
 ## Структура детализации
 
@@ -38,7 +38,7 @@
 
 ![Подготовка к удалению и независимое подтверждение](td-06-retention-approval.svg)
 
-Используются действующие нормативы NR-01–08 из [CT-001](../02-contract-model/05-joining-contract.md), без изменения значений.
+Используются действующие нормативы NR-01–08 из [CT-001](../../02-contract-model/05-joining-contract.md), без изменения значений.
 
 | ID | Норматив | Значение |
 |---|---|---|
@@ -70,7 +70,7 @@ C3 требует трёх независимых person_id и соблюден�
 
 ## DL-T04 — Deletion Commit Barrier
 
-![Защищённая граница исполнения удаления](../../diagrams/joining-deletion-execution-boundary.svg)
+![Защищённая граница исполнения удаления](../../../diagrams/joining-deletion-execution-boundary.svg)
 
 | ID | Требование |
 |---|---|
@@ -163,7 +163,7 @@ Completed (Завершён) и Decommissioned (Выведен из эксплу
 | Конкурентная защита | TX-09, TX-10, TX-11, TX-12 | 4 |
 | Итого ссылок | | 83 |
 
-Это 83 ссылки на критерии и сценарии, не 83 независимых испытания. Существующие PoC-2, PoC-4, PoC-7, канонические DC-V/DC-P/NR и [транзакционные сценарии](transaction-audit.md) не заменяются. Проверки Not Run (Не выполнено).
+Это 83 ссылки на критерии и сценарии, не 83 независимых испытания. Существующие PoC-2, PoC-4, PoC-7, канонические DC-V/DC-P/NR и [транзакционные сценарии](../audits/transactions/transaction-audit.md) не заменяются. Проверки Not Run (Не выполнено).
 
 ### Условия закрытия TD-06
 

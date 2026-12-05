@@ -68,7 +68,7 @@ for r in records:
     if r["coverage_status"].startswith("Partially") and not r["decision_references"]:
         errors.append(f"Missing decision reference: {r['rule_id']}")
 # Validate source locators and reference types against the actual catalogs.
-catalog = (root / "../../../01-requirements/04-design-validation-and-acceptance.md").read_text(encoding="utf-8")
+catalog = (root / "../../../02-functional-requirements/04-design-validation-and-acceptance.md").read_text(encoding="utf-8")
 external = set(re.findall(r"^\|\s*((?:UC|PoC|ADR)-[\d/]+)(?: \(новый\))?\s*\|", catalog, re.M))
 source_text = {}
 for r in records:

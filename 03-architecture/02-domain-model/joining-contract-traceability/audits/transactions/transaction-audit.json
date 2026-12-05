@@ -2,10 +2,10 @@
   "schema_version": 1,
   "scope": "Кандидатная матрица конфликтов, не утверждённые физические транзакционные границы",
   "source_refs": [
-    "05-joining-contract.md",
-    "appendices/g-authority-confirmation-and-write-revocation.md",
-    "residual-guarantees.json",
-    "technical-decisions.json"
+    "../../../02-contract-model/05-joining-contract.md",
+    "../../../../../02-functional-requirements/appendices/g-authority-confirmation-and-write-revocation.md",
+    "../../residual-guarantees.json",
+    "../../technical-decisions.json"
   ],
   "handoff_ctv_ids": [
     "CT-V02",
@@ -1075,7 +1075,7 @@
       "Физическая реализация IAM, координатора, локальной блокировки и устойчивой доставки; согласование ADR-015/016/017.",
       "Распространение G на иные защищённые операции только после отдельной оценки применимости."
     ],
-    "diagram": "../../diagrams/joining-write-revocation-transaction.svg"
+    "diagram": "../../../../diagrams/joining-write-revocation-transaction.svg"
   },
   "lifecycle_transactions": {
     "status": "Accepted (Согласовано)",
@@ -1133,7 +1133,7 @@
       "Срок временной защиты обоснованной заявки и параметры сверки/эскалации.",
       "Согласованность авторитетных оснований и межконтекстной фиксации; окончательные классы CRIT и физическая схема."
     ],
-    "diagram": "../../diagrams/joining-deletion-execution-boundary.svg",
+    "diagram": "../../../../diagrams/joining-deletion-execution-boundary.svg",
     "accepted_fencing_option": "A"
   },
   "event_transactions": {
@@ -1177,6 +1177,6 @@
       "Устойчивость внешних эффектов, механизм сверки и фактические транзакционные границы.",
       "Числовые SLO доставки и восстановления, нагрузка, стенд и доказательства; не изменять исходные PoC."
     ],
-    "diagram": "../../diagrams/joining-event-transaction-boundaries.svg"
+    "diagram": "../../../../diagrams/joining-event-transaction-boundaries.svg"
   }
 }

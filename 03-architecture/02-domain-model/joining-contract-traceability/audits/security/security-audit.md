@@ -2,7 +2,7 @@
 
 Режим MD/JSON: сводное представление; машинные записи проверок — в security-audit.json.
 
-[CT-001](../02-contract-model/05-joining-contract.md) · [CT-V](residual-guarantees.md) · [TD](technical-decisions.md).
+[CT-001](../../../02-contract-model/05-joining-contract.md) · [CT-V](../../residual-guarantees.md) · [TD](../../technical-decisions/technical-decisions.md).
 
 | ID | Область | CT-V | TD | Предмет проверки |
 |---|---|---|---|---|
@@ -267,7 +267,7 @@ ST-R03–05 остаются открытыми. ROOT и BOOT разгранич
 
 ## ST-R03/04 — дополнение H.1–H.3
 
-[H.1–H.3](../../../02-functional-requirements/appendices/h-audit-export-and-archive.md) задаёт обязательные нормативы; открытые общие параметры [Independent Audit](../../07-security-model/12-independent-audit.md) не ослабляют их. Юридическая применимость и специальные сроки остаются предметом проверки.
+[H.1–H.3](../../../../../02-functional-requirements/appendices/h-audit-export-and-archive.md) задаёт обязательные нормативы; открытые общие параметры [Independent Audit](../../../../07-security-model/12-independent-audit.md) не ослабляют их. Юридическая применимость и специальные сроки остаются предметом проверки.
 
 | ID | Сценарий | Ожидаемый результат | Правила |
 |---|---|---|---|

@@ -2,7 +2,7 @@
 
 Режим MD/JSON: детализированное представление; машинный реестр — в связанном JSON.
 
-Статус: Open (Открыто). Детализация Ready for Review (Готово к рассмотрению). [Реестр TD](technical-decisions.md) · [Канонический CT-001](../02-contract-model/05-joining-contract.md) · [Авторизация](../../07-security-model/01-authorization-draft.md) · [JSON](td-04-access-revocation.json).
+Статус: Open (Открыто). Детализация Ready for Review (Готово к рассмотрению). [Реестр TD](technical-decisions.md) · [Канонический CT-001](../../02-contract-model/05-joining-contract.md) · [Авторизация](../../../07-security-model/01-authorization-draft.md) · [JSON](td-04-access-revocation.json).
 
 ## Структура детализации
 
@@ -116,7 +116,7 @@ JWT не является самостоятельным основанием х
 
 ## AC-T07 — многобазовый отзыв
 
-![Транзакция записи и многобазовый отзыв](../../diagrams/joining-write-revocation-transaction.svg)
+![Транзакция записи и многобазовый отзыв](../../../diagrams/joining-write-revocation-transaction.svg)
 
 | ID | Требование |
 | --- | --- |

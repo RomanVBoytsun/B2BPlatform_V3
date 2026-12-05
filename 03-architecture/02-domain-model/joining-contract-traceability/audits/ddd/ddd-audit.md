@@ -2,7 +2,7 @@
 
 Режим MD/JSON: сводное представление; машинные записи и связи — в связанном JSON.
 
-[CT-001](../02-contract-model/05-joining-contract.md) · [DDD-паспорт](../contexts/joining-contracts/README.md) · [Регламент DDD](../01-ddd-foundations/00-ddd-design-standard.md) · [JSON](ddd-audit.json).
+[CT-001](../../../02-contract-model/05-joining-contract.md) · [DDD-паспорт](../../../contexts/joining-contracts/README.md) · [Регламент DDD](../../../01-ddd-foundations/00-ddd-design-standard.md) · [JSON](ddd-audit.json).
 
 | ID | Направление | CT-V |
 |---|---|---|
@@ -129,7 +129,7 @@
 
 ### Кандидаты сервисной границы
 
-![Кандидаты S1/S2](../../diagrams/joining-ddd-service-options.svg)
+![Кандидаты S1/S2](../../../../diagrams/joining-ddd-service-options.svg)
 
 S1 — модуль Control Plane; S2 — отдельный сервис. Оба остаются кандидатами до оценки агрегатов, транзакций, нагрузки и эксплуатационных затрат. Используется существующая каноническая иллюстрация паспорта, без дублирования. C4 L2, окончательные агрегаты и физические границы не утверждены.
 
@@ -212,7 +212,7 @@ S1 — модуль Control Plane; S2 — отдельный сервис. Об�
 | AG-03 | Contract Correction | Процесс корректировки |
 | AG-04 | Contract Reverification | Процесс повторной проверки |
 
-![Организационный инвариант](../../diagrams/joining-ddd-invariant.svg)
+![Организационный инвариант](../../../../diagrams/joining-ddd-invariant.svg)
 
 | Данные | Логический владелец | Статус |
 |---|---|---|
@@ -229,7 +229,7 @@ S1 — модуль Control Plane; S2 — отдельный сервис. Об�
 - Владение юридическим фактом не означает владения тенантом, полномочиями или защищённым аудитом.
 - Логическое владение не определяет автоматически физическое размещение данных.
 
-Нормативные границы приведены в [доменной модели](../contexts/joining-contracts/domain-model.md) и [модели владения данными](../contexts/joining-contracts/data-ownership.md).
+Нормативные границы приведены в [доменной модели](../../../contexts/joining-contracts/domain-model.md) и [модели владения данными](../../../contexts/joining-contracts/data-ownership.md).
 
 ## DDD-02 — межконтекстные контракты
 
@@ -256,7 +256,7 @@ S1 — модуль Control Plane; S2 — отдельный сервис. Об�
 
 Концептуальная модель определяет направления и предмет взаимодействий. Они не определяют протокол, синхронность, формальные отношения Upstream/Downstream или физические границы. Contract Document Access, Critical Operations Management и Independent Audit не утверждаются здесь как отдельные Bounded Context или сервисы. Конкретные ACL, Published Language, схемы и версии контрактов остаются открытыми.
 
-[Паспорт контрактов](../contexts/joining-contracts/context-contracts.md) · [Context Map](../01-ddd-foundations/01-context-map-draft.md).
+[Паспорт контрактов](../../../contexts/joining-contracts/context-contracts.md) · [Context Map](../../../01-ddd-foundations/01-context-map-draft.md).
 
 ## DDD-03 — сравнительная оценка сервисной границы
 
@@ -275,7 +275,7 @@ S1 — модуль Control Plane; S2 — отдельный сервис. Об�
 
 S1 — предпочтительная рабочая гипотеза для Prototype и MVP; S2 остаётся кандидатом для эволюционного выделения. Для Production требуется повторная оценка по ARCH-02. Окончательная сервисная граница, физическое размещение, ADR и C4 L2 не утверждены. Оценки качественные, не результаты замеров; нагрузка, эксплуатационные затраты, транзакции, изоляция и PoC требуют подтверждения.
 
-[Оценка сервисной границы](../contexts/joining-contracts/service-boundary-assessment.md).
+[Оценка сервисной границы](../../../contexts/joining-contracts/service-boundary-assessment.md).
 
 ## DDD-04 — готовность C4 L2 и итоговая оценка
 

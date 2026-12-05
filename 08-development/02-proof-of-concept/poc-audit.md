@@ -55,4 +55,4 @@
 - [Матрица допуска компонентов](poc-admission-matrix.md).
 - [Сопоставление сценариев с JC/TD/ADR](poc-semantic-review.md).
 - [Остаточные гарантии CT-001](../../03-architecture/02-domain-model/joining-contract-traceability/residual-guarantees.md).
-- [Открытые технические решения TD-01–TD-12](../../03-architecture/02-domain-model/joining-contract-traceability/technical-decisions.md).
+- [Открытые технические решения TD-01–TD-12](../../03-architecture/02-domain-model/joining-contract-traceability/technical-decisions/technical-decisions.md).

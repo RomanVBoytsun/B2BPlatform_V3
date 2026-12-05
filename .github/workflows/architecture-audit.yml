@@ -53,6 +53,10 @@ jobs:
       - name: Validate architecture artifacts and repository links
         run: python 03-architecture/verify_architecture.py --report architecture-audit.json
 
+      - name: Validate CT-001 traceability
+        if: always()
+        run: python 03-architecture/02-domain-model/joining-contract-traceability/verify_traceability.py
+
       - name: Validate EV structure
         if: always()
         run: python 03-architecture/02-domain-model/04-verification-and-evidence/verify_ev_structure.py --report ev-structure.json

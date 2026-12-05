@@ -13,7 +13,7 @@ def audit_traceability_images(domain):
     results, errors, seen = [], [], set()
     expected_shared = set()
     import re
-    for doc in directory.glob("*.md"):
+    for doc in directory.rglob("*.md"):
         for ref in re.findall(r"!\[[^\]]*\]\(([^)]+\.svg)\)", doc.read_text(encoding="utf-8")):
             target = (doc.parent / ref).resolve()
             if target.parent == shared and target not in original_paths:
@@ -21,7 +21,7 @@ def audit_traceability_images(domain):
     for record in registry["records"]:
         name = record["image"]
         path = (domain / name).resolve()
-        if path.parent not in (directory, shared) or path.suffix != ".svg" or path in seen or path in original_paths:
+        if not (path.is_relative_to(directory) or path.parent == shared) or path.suffix != ".svg" or path in seen or path in original_paths:
             errors.append("Invalid or duplicate registry path: " + name)
             continue
         seen.add(path)
@@ -31,7 +31,7 @@ def audit_traceability_images(domain):
         except (OSError, ValueError, ET.ParseError) as exc:
             result = {"image": name, "errors": [str(exc)], "warnings": []}
         results.append(result)
-    actual = set(directory.glob("*.svg")) | expected_shared
+    actual = set(directory.rglob("*.svg")) | expected_shared
     if actual != seen:
         errors.append("Registry and directory differ: " + str(sorted(str(p) for p in actual ^ seen)))
     return {"total": len(results), "passed": sum(not r["errors"] for r in results),
