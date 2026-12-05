@@ -4,7 +4,7 @@
 
 [Регламент DDD](00-ddd-design-standard.md) · [DM](18-ddd-context-decomposition.md) · [Шаблон](context-template.md) · [DS](17-data-ownership-source-of-truth.md)
 
-![Карта паспортов](../diagrams/ddd-passport-scope.svg)
+![Карта паспортов](../diagrams/domains-and-contracts/ddd-passport-scope.svg)
 
 ## Реестр
 
