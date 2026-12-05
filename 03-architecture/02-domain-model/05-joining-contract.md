@@ -1758,7 +1758,7 @@ Joining Contracts — договорное основание; Organization Regi
 
 ### Нормативы
 
-[Исходные требования §11](../../01-requirements/02-authority-and-tenant-lifecycle.md), [H.2–H.3](../../01-requirements/appendices/h-audit-export-and-archive.md): первая внутренняя задача по умолчанию через 365 дней, повтор каждые 30 календарных дней; окно запроса выгрузки 30 календарных дней от подтверждённой доставки; проверка контактов через 5 рабочих дней при отсутствии подтверждения, при явном отказе доставки немедленно; эскалация через 10 рабочих дней от первой отправки; пересмотр каждые 30 календарных дней. Полный зашифрованный архив до 90 календарных дней от Decommissioned (Выведен из эксплуатации); более ранний обязательный срок уничтожения ПДн имеет приоритет. Сроки не разрешают автоматическое удаление. Отмена удаления не сбрасывает исходную дату прекращения.
+[Исходные требования §11](../../02-functional-requirements/02-authority-and-tenant-lifecycle.md), [H.2–H.3](../../02-functional-requirements/appendices/h-audit-export-and-archive.md): первая внутренняя задача по умолчанию через 365 дней, повтор каждые 30 календарных дней; окно запроса выгрузки 30 календарных дней от подтверждённой доставки; проверка контактов через 5 рабочих дней при отсутствии подтверждения, при явном отказе доставки немедленно; эскалация через 10 рабочих дней от первой отправки; пересмотр каждые 30 календарных дней. Полный зашифрованный архив до 90 календарных дней от Decommissioned (Выведен из эксплуатации); более ранний обязательный срок уничтожения ПДн имеет приоритет. Сроки не разрешают автоматическое удаление. Отмена удаления не сбрасывает исходную дату прекращения.
 
 ![Стадии удаления и границы](../diagrams/joining-decommissioning-barriers.svg)
 
@@ -1937,7 +1937,7 @@ Decommissioning ID, Tenant ID, Organization ID, Terminated At, Operation Version
 ## Первичное назначение администратора
 ![Выбор основания назначения администратора](../diagrams/joining-initial-administrator.svg)
 
-Основания: [§6 исходных требований](../../01-requirements/02-authority-and-tenant-lifecycle.md), [B.1–B.4](../../01-requirements/appendices/b-onboarding-and-initial-assignment.md), [C.1–C.5](../../01-requirements/appendices/c-administrator-recovery.md), [ROOT](../07-security-model/03-root-authority.md), [BOOT](../07-security-model/04-authority-bootstrap.md), [SOD](../07-security-model/05-separation-of-duties.md), [CRIT](../07-security-model/06-critical-operations.md).
+Основания: [§6 исходных требований](../../02-functional-requirements/02-authority-and-tenant-lifecycle.md), [B.1–B.4](../../02-functional-requirements/appendices/b-onboarding-and-initial-assignment.md), [C.1–C.5](../../02-functional-requirements/appendices/c-administrator-recovery.md), [ROOT](../07-security-model/03-root-authority.md), [BOOT](../07-security-model/04-authority-bootstrap.md), [SOD](../07-security-model/05-separation-of-duties.md), [CRIT](../07-security-model/06-critical-operations.md).
 
 ### Выбор процедуры
 
@@ -1999,7 +1999,7 @@ Decommissioning ID, Tenant ID, Organization ID, Terminated At, Operation Version
 
 ## Доступ бывшего Пользователя к документам
 
-раздельные контролируемые каналы. Источники: [§11](../../01-requirements/02-authority-and-tenant-lifecycle.md), [D.1](../../01-requirements/appendices/d-client-authorization.md), [H.1–H.3](../../01-requirements/appendices/h-audit-export-and-archive.md). Contract Document Access — функциональная область, не утверждённый сервис или bounded context.
+раздельные контролируемые каналы. Источники: [§11](../../02-functional-requirements/02-authority-and-tenant-lifecycle.md), [D.1](../../02-functional-requirements/appendices/d-client-authorization.md), [H.1–H.3](../../02-functional-requirements/appendices/h-audit-export-and-archive.md). Contract Document Access — функциональная область, не утверждённый сервис или bounded context.
 
 ![Каналы получения документов](../diagrams/joining-document-access-channels.svg)
 
@@ -2079,7 +2079,7 @@ Decommissioning ID, Tenant ID, Organization ID, Terminated At, Operation Version
 
 ### Назначение и источники политики
 
-Источники: [§11 исходных требований](../../01-requirements/02-authority-and-tenant-lifecycle.md), [H.1–H.3](../../01-requirements/appendices/h-audit-export-and-archive.md). Retention & Export Policy — единый логический версионируемый реестр нормативов, не решение о самостоятельном сервисе. Исходные нормативы не изменены.
+Источники: [§11 исходных требований](../../02-functional-requirements/02-authority-and-tenant-lifecycle.md), [H.1–H.3](../../02-functional-requirements/appendices/h-audit-export-and-archive.md). Retention & Export Policy — единый логический версионируемый реестр нормативов, не решение о самостоятельном сервисе. Исходные нормативы не изменены.
 
 ![Нормативная политика](../diagrams/joining-normative-policy.svg)
 
@@ -2425,7 +2425,7 @@ NR-01/02 настраиваемые; остальные обязательные
 
 ## Трассируемость требований и PoC
 
-[Реестр трассируемости CT-001](joining-contract-traceability/README.md) — отдельный структурированный источник связей; канонические тексты JC остаются в настоящем документе. [Исходные критерии §18–23](../../01-requirements/04-design-validation-and-acceptance.md) не изменяются.
+[Реестр трассируемости CT-001](joining-contract-traceability/README.md) — отдельный структурированный источник связей; канонические тексты JC остаются в настоящем документе. [Исходные критерии §18–23](../../02-functional-requirements/04-design-validation-and-acceptance.md) не изменяются.
 
 ![Двунаправленная трассируемость](../diagrams/joining-traceability-chain.svg)
 
@@ -2548,4 +2548,4 @@ NR-01/02 настраиваемые; остальные обязательные
 - [Организационная модель](03-organizational-model.md).
 - [Способы подписания](06-contract-signing.md).
 - [Жизненный цикл тенанта](../04-state-models/01-tenant-lifecycle-draft.md).
-- [Открытые вопросы проекта](../../07-project-management/05-open-questions/README.md) — OQ-CT-02.
+- [Открытые вопросы проекта](../../project-management/05-open-questions/README.md) — OQ-CT-02.
