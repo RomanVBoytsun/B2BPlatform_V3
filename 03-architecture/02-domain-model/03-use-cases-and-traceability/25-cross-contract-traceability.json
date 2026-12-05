@@ -78,7 +78,25 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-01",
+          "source_rule_ids": [
+            "JC-02",
+            "JC-29"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-02",
+          "source_rule_ids": [
+            "JC-02",
+            "JC-29"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        }
+      ]
     },
     {
       "id": "TRM-001-02",
@@ -163,7 +181,32 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-01",
+          "source_rule_ids": [
+            "JC-23",
+            "JC-24"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-02",
+          "source_rule_ids": [
+            "JC-23",
+            "JC-24"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-03",
+          "source_rule_ids": [
+            "JC-24"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        }
+      ]
     },
     {
       "id": "TRM-001-03",
@@ -258,7 +301,27 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-01",
+          "source_rule_ids": [
+            "JC-21",
+            "JC-25",
+            "JC-35"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-02",
+          "source_rule_ids": [
+            "JC-21",
+            "JC-25",
+            "JC-35"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        }
+      ]
     },
     {
       "id": "TRM-001-04",
@@ -359,7 +422,43 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-01",
+          "source_rule_ids": [
+            "JC-08",
+            "JC-09",
+            "JC-10"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-02",
+          "source_rule_ids": [
+            "JC-08",
+            "JC-09",
+            "JC-10"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-17",
+          "source_rule_ids": [
+            "JC-08",
+            "JC-09"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-18",
+          "source_rule_ids": [
+            "JC-08",
+            "JC-09"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        }
+      ]
     },
     {
       "id": "TRM-001-05",
@@ -494,7 +593,61 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-01",
+          "source_rule_ids": [
+            "JC-14"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-02",
+          "source_rule_ids": [
+            "JC-14"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-17",
+          "source_rule_ids": [
+            "JC-14"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-18",
+          "source_rule_ids": [
+            "JC-14",
+            "JC-74",
+            "JC-75",
+            "JC-80"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-07",
+          "source_rule_ids": [
+            "JC-74"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-08",
+          "source_rule_ids": [
+            "JC-74"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-10",
+          "source_rule_ids": [
+            "JC-74"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        }
+      ]
     },
     {
       "id": "TRM-001-06",
@@ -575,7 +728,32 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-01",
+          "source_rule_ids": [
+            "JC-29",
+            "JC-30"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-02",
+          "source_rule_ids": [
+            "JC-29",
+            "JC-30"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-18",
+          "source_rule_ids": [
+            "JC-30"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        }
+      ]
     },
     {
       "id": "TRM-001-07",
@@ -673,7 +851,35 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-01",
+          "source_rule_ids": [
+            "JC-15",
+            "JC-16",
+            "JC-18"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-02",
+          "source_rule_ids": [
+            "JC-15",
+            "JC-16",
+            "JC-18"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-18",
+          "source_rule_ids": [
+            "JC-16",
+            "JC-18"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        }
+      ]
     },
     {
       "id": "TRM-001-08",
@@ -843,7 +1049,32 @@
         }
       ],
       "uc_expectation": "supporting",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-01",
+          "source_rule_ids": [
+            "JC-02",
+            "JC-07"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-02",
+          "source_rule_ids": [
+            "JC-02",
+            "JC-07"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-13",
+          "source_rule_ids": [
+            "JC-07"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        }
+      ]
     },
     {
       "id": "TRM-001-12",
@@ -938,7 +1169,49 @@
         }
       ],
       "uc_expectation": "supporting",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-01",
+          "source_rule_ids": [
+            "JC-431",
+            "JC-432"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-02",
+          "source_rule_ids": [
+            "JC-431",
+            "JC-432"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-18",
+          "source_rule_ids": [
+            "JC-431",
+            "JC-432"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-19",
+          "source_rule_ids": [
+            "JC-431",
+            "JC-432"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-20",
+          "source_rule_ids": [
+            "JC-431",
+            "JC-432"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        }
+      ]
     },
     {
       "id": "TRM-001-13",
@@ -1043,7 +1316,39 @@
         }
       ],
       "uc_expectation": "supporting",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-01",
+          "source_rule_ids": [
+            "JC-07",
+            "JC-43"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-02",
+          "source_rule_ids": [
+            "JC-07",
+            "JC-43"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-13",
+          "source_rule_ids": [
+            "JC-07"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-18",
+          "source_rule_ids": [
+            "JC-80"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        }
+      ]
     },
     {
       "id": "TRM-001-14",
@@ -1218,7 +1523,8 @@
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
         "UC-CT014-01",
-        "UC-CT014-02"
+        "UC-CT014-02",
+        "UC-CT014-07"
       ],
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
@@ -1232,7 +1538,31 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT014-01",
+          "source_rule_ids": [
+            "IT-01",
+            "IT-02"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-CT014-02",
+          "source_rule_ids": [
+            "IT-01"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-CT014-07",
+          "source_rule_ids": [
+            "IT-02"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        }
+      ]
     },
     {
       "id": "TRM-014-02",
@@ -1280,7 +1610,7 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
-        "UC-CT014-03",
+        "UC-CT014-01",
         "UC-CT014-04"
       ],
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
@@ -1305,7 +1635,23 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT014-01",
+          "source_rule_ids": [
+            "IT-08"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-CT014-04",
+          "source_rule_ids": [
+            "IT-21"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        }
+      ]
     },
     {
       "id": "TRM-014-03",
@@ -1378,7 +1724,9 @@
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
         "UC-CT014-01",
-        "UC-CT014-02"
+        "UC-CT014-02",
+        "UC-CT014-11",
+        "UC-CT014-03"
       ],
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
@@ -1392,7 +1740,40 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT014-01",
+          "source_rule_ids": [
+            "IT-07",
+            "IT-11",
+            "IT-12"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-CT014-02",
+          "source_rule_ids": [
+            "IT-11",
+            "IT-13"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-CT014-11",
+          "source_rule_ids": [
+            "IT-11"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-CT014-03",
+          "source_rule_ids": [
+            "IT-12"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        }
+      ]
     },
     {
       "id": "TRM-014-04",
@@ -1452,7 +1833,7 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
-        "UC-CT014-02",
+        "UC-CT014-01",
         "UC-CT014-11"
       ],
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
@@ -1472,7 +1853,25 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT014-01",
+          "source_rule_ids": [
+            "IT-15"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-CT014-11",
+          "source_rule_ids": [
+            "IT-15",
+            "IT-19",
+            "IT-20"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        }
+      ]
     },
     {
       "id": "TRM-014-05",
@@ -1544,7 +1943,6 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
-        "UC-CT014-03",
         "UC-CT014-04",
         "UC-CT014-11"
       ],
@@ -1575,7 +1973,26 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT014-04",
+          "source_rule_ids": [
+            "IT-25",
+            "IT-27",
+            "IT-34",
+            "IT-35"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-CT014-11",
+          "source_rule_ids": [
+            "IT-34"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        }
+      ]
     },
     {
       "id": "TRM-014-06",
@@ -1628,8 +2045,8 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
-        "UC-CT014-05",
-        "UC-CT014-06"
+        "UC-CT014-02",
+        "UC-CT014-05"
       ],
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
@@ -1648,7 +2065,25 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT014-02",
+          "source_rule_ids": [
+            "IT-37",
+            "IT-38"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-CT014-05",
+          "source_rule_ids": [
+            "IT-37",
+            "IT-38"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        }
+      ]
     },
     {
       "id": "TRM-014-07",
@@ -1713,10 +2148,9 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
-        "UC-CT014-05",
         "UC-CT014-06",
         "UC-CT014-07",
-        "UC-CT014-12"
+        "UC-CT014-09"
       ],
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
@@ -1730,7 +2164,32 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT014-06",
+          "source_rule_ids": [
+            "IT-39",
+            "IT-40",
+            "IT-41"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-CT014-07",
+          "source_rule_ids": [
+            "IT-39"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-CT014-09",
+          "source_rule_ids": [
+            "IT-39"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        }
+      ]
     },
     {
       "id": "TRM-014-08",
@@ -1814,7 +2273,18 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT014-08",
+          "source_rule_ids": [
+            "IT-62",
+            "IT-63",
+            "IT-64"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        }
+      ]
     },
     {
       "id": "TRM-014-09",
@@ -1867,7 +2337,6 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
-        "UC-CT014-07",
         "UC-CT014-09"
       ],
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
@@ -1887,7 +2356,17 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT014-09",
+          "source_rule_ids": [
+            "IT-66",
+            "IT-67"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        }
+      ]
     },
     {
       "id": "TRM-014-10",
@@ -1952,8 +2431,8 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
-        "UC-CT014-09",
-        "UC-CT014-10"
+        "UC-CT014-10",
+        "UC-CT014-12"
       ],
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
@@ -1977,7 +2456,25 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT014-10",
+          "source_rule_ids": [
+            "IT-68",
+            "IT-69",
+            "IT-71"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-CT014-12",
+          "source_rule_ids": [
+            "IT-71"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        }
+      ]
     },
     {
       "id": "TRM-014-11",
@@ -2037,9 +2534,10 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
-        "UC-CT014-05",
+        "UC-CT014-01",
+        "UC-CT014-02",
         "UC-CT014-07",
-        "UC-CT014-11"
+        "UC-CT014-09"
       ],
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate supporting link (Кандидатная вспомогательная связь)",
@@ -2073,7 +2571,38 @@
         }
       ],
       "uc_expectation": "supporting",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT014-01",
+          "source_rule_ids": [
+            "IT-DDD-01"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-CT014-02",
+          "source_rule_ids": [
+            "IT-DDD-01"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-CT014-07",
+          "source_rule_ids": [
+            "IT-DDD-01",
+            "IT-DDD-04"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-CT014-09",
+          "source_rule_ids": [
+            "IT-DDD-06"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        }
+      ]
     },
     {
       "id": "TRM-014-12",
@@ -2133,11 +2662,6 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
-        "UC-CT014-05",
-        "UC-CT014-06",
-        "UC-CT014-07",
-        "UC-CT014-08",
-        "UC-CT014-10",
         "UC-CT014-12"
       ],
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
@@ -2172,7 +2696,18 @@
         }
       ],
       "uc_expectation": "supporting",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT014-12",
+          "source_rule_ids": [
+            "IT-DDD-11",
+            "IT-DDD-13",
+            "IT-DDD-16"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        }
+      ]
     },
     {
       "id": "TRM-014-13",
@@ -2232,12 +2767,8 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
-        "UC-CT014-05",
-        "UC-CT014-06",
-        "UC-CT014-07",
-        "UC-CT014-09",
-        "UC-CT014-10",
-        "UC-CT014-12"
+        "UC-CT014-12",
+        "UC-CT014-04"
       ],
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate supporting link (Кандидатная вспомогательная связь)",
@@ -2266,7 +2797,25 @@
         }
       ],
       "uc_expectation": "supporting",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT014-12",
+          "source_rule_ids": [
+            "IT-DDD-31",
+            "IT-DDD-34",
+            "IT-DDD-39"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        },
+        {
+          "uc_id": "UC-CT014-04",
+          "source_rule_ids": [
+            "IT-DDD-39"
+          ],
+          "mapping_kind": "inherited_source_trace"
+        }
+      ]
     },
     {
       "id": "TRM-014-14",
@@ -2498,7 +3047,18 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT015-01",
+          "source_rule_ids": [
+            "1C-D01-01",
+            "1C-D01-02",
+            "1C-D01-03"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
+      ]
     },
     {
       "id": "TRM-015-02",
@@ -2567,7 +3127,45 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT015-01",
+          "source_rule_ids": [
+            "1C-D02-01",
+            "1C-D02-02",
+            "1C-D02-03"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-CT015-02",
+          "source_rule_ids": [
+            "1C-D02-01",
+            "1C-D02-02",
+            "1C-D02-03"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-CT015-03",
+          "source_rule_ids": [
+            "1C-D02-01",
+            "1C-D02-02",
+            "1C-D02-03"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-CT015-04",
+          "source_rule_ids": [
+            "1C-D02-01",
+            "1C-D02-02",
+            "1C-D02-03"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
+      ]
     },
     {
       "id": "TRM-015-03",
@@ -2623,7 +3221,18 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT015-03",
+          "source_rule_ids": [
+            "1C-D03-01",
+            "1C-D03-02",
+            "1C-D03-03"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
+      ]
     },
     {
       "id": "TRM-015-04",
@@ -2679,7 +3288,18 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT015-05",
+          "source_rule_ids": [
+            "1C-D04-01",
+            "1C-D04-02",
+            "1C-D04-03"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
+      ]
     },
     {
       "id": "TRM-015-05",
@@ -2750,7 +3370,18 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT015-01",
+          "source_rule_ids": [
+            "1C-D05-01",
+            "1C-D05-02",
+            "1C-D05-03"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
+      ]
     },
     {
       "id": "TRM-015-06",
@@ -2812,7 +3443,27 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT015-01",
+          "source_rule_ids": [
+            "1C-D06-01",
+            "1C-D06-02",
+            "1C-D06-03"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-CT015-03",
+          "source_rule_ids": [
+            "1C-D06-01",
+            "1C-D06-02",
+            "1C-D06-03"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
+      ]
     },
     {
       "id": "TRM-015-07",
@@ -2869,7 +3520,27 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT015-02",
+          "source_rule_ids": [
+            "1C-D07-01",
+            "1C-D07-02",
+            "1C-D07-03"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-CT015-03",
+          "source_rule_ids": [
+            "1C-D07-01",
+            "1C-D07-02",
+            "1C-D07-03"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
+      ]
     },
     {
       "id": "TRM-015-08",
@@ -2930,7 +3601,18 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT015-04",
+          "source_rule_ids": [
+            "1C-D08-01",
+            "1C-D08-02",
+            "1C-D08-03"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
+      ]
     },
     {
       "id": "TRM-015-09",
@@ -2991,7 +3673,18 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT015-04",
+          "source_rule_ids": [
+            "1C-D09-01",
+            "1C-D09-02",
+            "1C-D09-03"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
+      ]
     },
     {
       "id": "TRM-015-10",
@@ -3052,7 +3745,18 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT015-04",
+          "source_rule_ids": [
+            "1C-D10-01",
+            "1C-D10-02",
+            "1C-D10-03"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
+      ]
     },
     {
       "id": "TRM-015-11",
@@ -3128,7 +3832,18 @@
         }
       ],
       "uc_expectation": "supporting",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT015-01",
+          "source_rule_ids": [
+            "1C-D11-01",
+            "1C-D11-02",
+            "1C-D11-03"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
+      ]
     },
     {
       "id": "TRM-015-12",
@@ -3189,7 +3904,18 @@
         }
       ],
       "uc_expectation": "supporting",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT015-02",
+          "source_rule_ids": [
+            "1C-D12-01",
+            "1C-D12-02",
+            "1C-D12-03"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
+      ]
     },
     {
       "id": "TRM-015-13",
@@ -3260,7 +3986,18 @@
         }
       ],
       "uc_expectation": "supporting",
-      "uc_mapping_class": "candidate_mapping"
+      "uc_mapping_class": "candidate_mapping",
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT015-02",
+          "source_rule_ids": [
+            "1C-D13-01",
+            "1C-D13-02",
+            "1C-D13-03"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
+      ]
     },
     {
       "id": "TRM-015-14",
@@ -3440,6 +4177,20 @@
           "responsibility": "Специализированная предметная модель: Transport Operations",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "TR-01"
+          ],
+          "common_rule_ids": [
+            "UM-01-01",
+            "UM-01-02",
+            "UM-01-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -3492,6 +4243,20 @@
           "responsibility": "Индивидуальные Grant и доступ к ресурсам",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "TR-02"
+          ],
+          "common_rule_ids": [
+            "UM-02-01",
+            "UM-02-02",
+            "UM-02-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -3533,6 +4298,20 @@
           "domain": "DP-09",
           "responsibility": "Владелец договорных юридических фактов и версий",
           "role": "primary"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "TR-03"
+          ],
+          "common_rule_ids": [
+            "UM-03-01",
+            "UM-03-02",
+            "UM-03-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
         }
       ]
     },
@@ -3580,6 +4359,20 @@
           "domain": "DP-17",
           "responsibility": "Операционный жизненный цикл предметной области Transport Operations — отдельный от юридического договора",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "TR-04"
+          ],
+          "common_rule_ids": [
+            "UM-04-01",
+            "UM-04-02",
+            "UM-04-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
         }
       ]
     },
@@ -3633,6 +4426,20 @@
           "responsibility": "Договорное основание и Entitlement",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "TR-05"
+          ],
+          "common_rule_ids": [
+            "UM-05-01",
+            "UM-05-02",
+            "UM-05-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -3679,6 +4486,15 @@
           "domain": "DP-17",
           "responsibility": "Специализированные предметные обязательства Transport Operations",
           "role": "primary"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT002-01",
+          "source_rule_ids": [
+            "TR-06"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -3727,6 +4543,22 @@
           "domain": "DP-10",
           "responsibility": "Общие механизмы исполнения/WorkItem только при совпадении семантики",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT002-01",
+          "source_rule_ids": [
+            "TR-07"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-CT002-02",
+          "source_rule_ids": [
+            "TR-07"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -3825,6 +4657,15 @@
           "responsibility": "Поставляет специализированный результат и доказательства Transport Operations",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT002-03",
+          "source_rule_ids": [
+            "TR-09"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -3876,6 +4717,15 @@
           "domain": "DP-09",
           "responsibility": "Поставляет договорные тарифы и основания расчёта",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT002-03",
+          "source_rule_ids": [
+            "TR-10"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -3989,6 +4839,15 @@
           "responsibility": "Предметные команды/события Transport Operations",
           "role": "primary"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT002-02",
+          "source_rule_ids": [
+            "TR-12"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -4045,6 +4904,15 @@
           "domain": "DP-13",
           "responsibility": "Идемпотентность финансового эффекта, если применима",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT002-02",
+          "source_rule_ids": [
+            "TR-13"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -4208,6 +5076,20 @@
           "responsibility": "Специализированная предметная модель: Transport Operations",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "FF-01"
+          ],
+          "common_rule_ids": [
+            "UM-01-01",
+            "UM-01-02",
+            "UM-01-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -4260,6 +5142,20 @@
           "responsibility": "Индивидуальные Grant и доступ к ресурсам",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "FF-02"
+          ],
+          "common_rule_ids": [
+            "UM-02-01",
+            "UM-02-02",
+            "UM-02-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -4301,6 +5197,20 @@
           "domain": "DP-09",
           "responsibility": "Владелец договорных юридических фактов и версий",
           "role": "primary"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "FF-03"
+          ],
+          "common_rule_ids": [
+            "UM-03-01",
+            "UM-03-02",
+            "UM-03-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
         }
       ]
     },
@@ -4348,6 +5258,20 @@
           "domain": "DP-17",
           "responsibility": "Операционный жизненный цикл предметной области Transport Operations — отдельный от юридического договора",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "FF-04"
+          ],
+          "common_rule_ids": [
+            "UM-04-01",
+            "UM-04-02",
+            "UM-04-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
         }
       ]
     },
@@ -4401,6 +5325,20 @@
           "responsibility": "Договорное основание и Entitlement",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "FF-05"
+          ],
+          "common_rule_ids": [
+            "UM-05-01",
+            "UM-05-02",
+            "UM-05-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -4447,6 +5385,15 @@
           "domain": "DP-17",
           "responsibility": "Специализированные предметные обязательства Transport Operations",
           "role": "primary"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT003-01",
+          "source_rule_ids": [
+            "FF-06"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -4495,6 +5442,22 @@
           "domain": "DP-10",
           "responsibility": "Общие механизмы исполнения/WorkItem только при совпадении семантики",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT003-01",
+          "source_rule_ids": [
+            "FF-07"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-CT003-02",
+          "source_rule_ids": [
+            "FF-07"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -4548,6 +5511,15 @@
           "responsibility": "Поставляет профильные события Transport Operations для измерения",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT003-02",
+          "source_rule_ids": [
+            "FF-08"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -4594,6 +5566,15 @@
           "domain": "DP-17",
           "responsibility": "Поставляет специализированный результат и доказательства Transport Operations",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT003-03",
+          "source_rule_ids": [
+            "FF-09"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -4646,6 +5627,15 @@
           "domain": "DP-09",
           "responsibility": "Поставляет договорные тарифы и основания расчёта",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT003-03",
+          "source_rule_ids": [
+            "FF-10"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -4759,6 +5749,15 @@
           "responsibility": "Предметные команды/события Transport Operations",
           "role": "primary"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT003-02",
+          "source_rule_ids": [
+            "FF-12"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -4815,6 +5814,15 @@
           "domain": "DP-13",
           "responsibility": "Идемпотентность финансового эффекта, если применима",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT003-02",
+          "source_rule_ids": [
+            "FF-13"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -4978,6 +5986,20 @@
           "responsibility": "Специализированная предметная модель: Fleet Transactions",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "WP-01"
+          ],
+          "common_rule_ids": [
+            "UM-01-01",
+            "UM-01-02",
+            "UM-01-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -5030,6 +6052,20 @@
           "responsibility": "Индивидуальные Grant и доступ к ресурсам",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "WP-02"
+          ],
+          "common_rule_ids": [
+            "UM-02-01",
+            "UM-02-02",
+            "UM-02-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -5077,6 +6113,20 @@
           "responsibility": "Подтверждение титула, права распоряжения и обременений; не подменяет договор",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "WP-03"
+          ],
+          "common_rule_ids": [
+            "UM-03-01",
+            "UM-03-02",
+            "UM-03-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -5123,6 +6173,20 @@
           "domain": "DP-19",
           "responsibility": "Операционный жизненный цикл предметной области Fleet Transactions — отдельный от юридического договора",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "WP-04"
+          ],
+          "common_rule_ids": [
+            "UM-04-01",
+            "UM-04-02",
+            "UM-04-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
         }
       ]
     },
@@ -5181,6 +6245,20 @@
           "responsibility": "Подтверждение права распоряжения для критических операций",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "WP-05"
+          ],
+          "common_rule_ids": [
+            "UM-05-01",
+            "UM-05-02",
+            "UM-05-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -5227,6 +6305,15 @@
           "domain": "DP-19",
           "responsibility": "Специализированные предметные обязательства Fleet Transactions",
           "role": "primary"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT012-01",
+          "source_rule_ids": [
+            "WP-06"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -5281,6 +6368,22 @@
           "responsibility": "Совместимость интервалов и резервирование в подтверждённом scope",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT012-01",
+          "source_rule_ids": [
+            "WP-07"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-CT012-02",
+          "source_rule_ids": [
+            "WP-07"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -5333,6 +6436,15 @@
           "responsibility": "Поставляет профильные события Fleet Transactions для измерения",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT012-02",
+          "source_rule_ids": [
+            "WP-08"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -5379,6 +6491,15 @@
           "domain": "DP-19",
           "responsibility": "Поставляет специализированный результат и доказательства Fleet Transactions",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT012-03",
+          "source_rule_ids": [
+            "WP-09"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -5431,6 +6552,15 @@
           "domain": "DP-09",
           "responsibility": "Поставляет договорные тарифы и основания расчёта",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT012-03",
+          "source_rule_ids": [
+            "WP-10"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -5564,6 +6694,15 @@
           "responsibility": "Решения и события резервирования",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT012-02",
+          "source_rule_ids": [
+            "WP-12"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -5630,6 +6769,15 @@
           "domain": "DP-16",
           "responsibility": "Атомарность резерва только в подтверждённом authority scope",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT012-01",
+          "source_rule_ids": [
+            "WP-13"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -5793,6 +6941,20 @@
           "responsibility": "Специализированная предметная модель: Wagon Maintenance",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "WR-01"
+          ],
+          "common_rule_ids": [
+            "UM-01-01",
+            "UM-01-02",
+            "UM-01-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -5845,6 +7007,20 @@
           "responsibility": "Индивидуальные Grant и доступ к ресурсам",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "WR-02"
+          ],
+          "common_rule_ids": [
+            "UM-02-01",
+            "UM-02-02",
+            "UM-02-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -5886,6 +7062,20 @@
           "domain": "DP-09",
           "responsibility": "Владелец договорных юридических фактов и версий",
           "role": "primary"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "WR-03"
+          ],
+          "common_rule_ids": [
+            "UM-03-01",
+            "UM-03-02",
+            "UM-03-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
         }
       ]
     },
@@ -5933,6 +7123,20 @@
           "domain": "DP-18",
           "responsibility": "Операционный жизненный цикл предметной области Wagon Maintenance — отдельный от юридического договора",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "WR-04"
+          ],
+          "common_rule_ids": [
+            "UM-04-01",
+            "UM-04-02",
+            "UM-04-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
         }
       ]
     },
@@ -5986,6 +7190,20 @@
           "responsibility": "Договорное основание и Entitlement",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "WR-05"
+          ],
+          "common_rule_ids": [
+            "UM-05-01",
+            "UM-05-02",
+            "UM-05-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -6033,6 +7251,22 @@
           "domain": "DP-18",
           "responsibility": "Специализированные предметные обязательства Wagon Maintenance",
           "role": "primary"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT004-01",
+          "source_rule_ids": [
+            "WR-06"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-CT004-02",
+          "source_rule_ids": [
+            "WR-06"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -6088,6 +7322,29 @@
           "responsibility": "Совместимость интервалов и резервирование в подтверждённом scope",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT004-01",
+          "source_rule_ids": [
+            "WR-07"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-CT004-02",
+          "source_rule_ids": [
+            "WR-07"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-CT004-03",
+          "source_rule_ids": [
+            "WR-07"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -6140,6 +7397,15 @@
           "responsibility": "Поставляет профильные события Wagon Maintenance для измерения",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT004-03",
+          "source_rule_ids": [
+            "WR-08"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -6187,6 +7453,22 @@
           "domain": "DP-18",
           "responsibility": "Поставляет специализированный результат и доказательства Wagon Maintenance",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT004-03",
+          "source_rule_ids": [
+            "WR-09"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-CT004-04",
+          "source_rule_ids": [
+            "WR-09"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -6239,6 +7521,15 @@
           "domain": "DP-09",
           "responsibility": "Поставляет договорные тарифы и основания расчёта",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT004-04",
+          "source_rule_ids": [
+            "WR-10"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -6362,6 +7653,15 @@
           "responsibility": "Решения и события резервирования",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT004-02",
+          "source_rule_ids": [
+            "WR-12"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -6423,6 +7723,15 @@
           "domain": "DP-16",
           "responsibility": "Атомарность резерва только в подтверждённом authority scope",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT004-04",
+          "source_rule_ids": [
+            "WR-13"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -6586,6 +7895,20 @@
           "responsibility": "Специализированная предметная модель: Wagon Maintenance",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "WC-01"
+          ],
+          "common_rule_ids": [
+            "UM-01-01",
+            "UM-01-02",
+            "UM-01-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -6638,6 +7961,20 @@
           "responsibility": "Индивидуальные Grant и доступ к ресурсам",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "WC-02"
+          ],
+          "common_rule_ids": [
+            "UM-02-01",
+            "UM-02-02",
+            "UM-02-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -6679,6 +8016,20 @@
           "domain": "DP-09",
           "responsibility": "Владелец договорных юридических фактов и версий",
           "role": "primary"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "WC-03"
+          ],
+          "common_rule_ids": [
+            "UM-03-01",
+            "UM-03-02",
+            "UM-03-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
         }
       ]
     },
@@ -6726,6 +8077,20 @@
           "domain": "DP-18",
           "responsibility": "Операционный жизненный цикл предметной области Wagon Maintenance — отдельный от юридического договора",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "WC-04"
+          ],
+          "common_rule_ids": [
+            "UM-04-01",
+            "UM-04-02",
+            "UM-04-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
         }
       ]
     },
@@ -6779,6 +8144,20 @@
           "responsibility": "Договорное основание и Entitlement",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "WC-05"
+          ],
+          "common_rule_ids": [
+            "UM-05-01",
+            "UM-05-02",
+            "UM-05-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -6825,6 +8204,15 @@
           "domain": "DP-18",
           "responsibility": "Специализированные предметные обязательства Wagon Maintenance",
           "role": "primary"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT008-01",
+          "source_rule_ids": [
+            "WC-06"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -6879,6 +8267,22 @@
           "responsibility": "Совместимость интервалов и резервирование в подтверждённом scope",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT008-01",
+          "source_rule_ids": [
+            "WC-07"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-CT008-02",
+          "source_rule_ids": [
+            "WC-07"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -6931,6 +8335,15 @@
           "responsibility": "Поставляет профильные события Wagon Maintenance для измерения",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT008-02",
+          "source_rule_ids": [
+            "WC-08"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -6977,6 +8390,15 @@
           "domain": "DP-18",
           "responsibility": "Поставляет специализированный результат и доказательства Wagon Maintenance",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT008-03",
+          "source_rule_ids": [
+            "WC-09"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -7029,6 +8451,15 @@
           "domain": "DP-09",
           "responsibility": "Поставляет договорные тарифы и основания расчёта",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT008-03",
+          "source_rule_ids": [
+            "WC-10"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -7152,6 +8583,15 @@
           "responsibility": "Решения и события резервирования",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT008-02",
+          "source_rule_ids": [
+            "WC-12"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -7213,6 +8653,15 @@
           "domain": "DP-16",
           "responsibility": "Атомарность резерва только в подтверждённом authority scope",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT008-03",
+          "source_rule_ids": [
+            "WC-13"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -7376,6 +8825,20 @@
           "responsibility": "Специализированная предметная модель: Fleet Transactions",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "LS-01"
+          ],
+          "common_rule_ids": [
+            "UM-01-01",
+            "UM-01-02",
+            "UM-01-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -7428,6 +8891,20 @@
           "responsibility": "Индивидуальные Grant и доступ к ресурсам",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "LS-02"
+          ],
+          "common_rule_ids": [
+            "UM-02-01",
+            "UM-02-02",
+            "UM-02-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -7476,6 +8953,27 @@
           "responsibility": "Подтверждение титула, права распоряжения и обременений; не подменяет договор",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT006-02",
+          "source_rule_ids": [
+            "LS-03"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "LS-03"
+          ],
+          "common_rule_ids": [
+            "UM-03-01",
+            "UM-03-02",
+            "UM-03-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -7523,6 +9021,27 @@
           "domain": "DP-19",
           "responsibility": "Операционный жизненный цикл предметной области Fleet Transactions — отдельный от юридического договора",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT006-02",
+          "source_rule_ids": [
+            "LS-04"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "LS-04"
+          ],
+          "common_rule_ids": [
+            "UM-04-01",
+            "UM-04-02",
+            "UM-04-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
         }
       ]
     },
@@ -7581,6 +9100,20 @@
           "responsibility": "Подтверждение права распоряжения для критических операций",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "LS-05"
+          ],
+          "common_rule_ids": [
+            "UM-05-01",
+            "UM-05-02",
+            "UM-05-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -7627,6 +9160,15 @@
           "domain": "DP-19",
           "responsibility": "Специализированные предметные обязательства Fleet Transactions",
           "role": "primary"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT006-01",
+          "source_rule_ids": [
+            "LS-06"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -7680,6 +9222,22 @@
           "domain": "DP-16",
           "responsibility": "Совместимость интервалов и резервирование в подтверждённом scope",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT006-01",
+          "source_rule_ids": [
+            "LS-07"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-CT006-03",
+          "source_rule_ids": [
+            "LS-07"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -7778,6 +9336,15 @@
           "responsibility": "Поставляет специализированный результат и доказательства Fleet Transactions",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT006-03",
+          "source_rule_ids": [
+            "LS-09"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -7829,6 +9396,15 @@
           "domain": "DP-09",
           "responsibility": "Поставляет договорные тарифы и основания расчёта",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT006-02",
+          "source_rule_ids": [
+            "LS-10"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -8027,6 +9603,15 @@
           "responsibility": "Атомарность резерва только в подтверждённом authority scope",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT006-03",
+          "source_rule_ids": [
+            "LS-13"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -8189,6 +9774,20 @@
           "responsibility": "Специализированная предметная модель: Fleet Transactions",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "RI-01"
+          ],
+          "common_rule_ids": [
+            "UM-01-01",
+            "UM-01-02",
+            "UM-01-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -8241,6 +9840,20 @@
           "responsibility": "Индивидуальные Grant и доступ к ресурсам",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "RI-02"
+          ],
+          "common_rule_ids": [
+            "UM-02-01",
+            "UM-02-02",
+            "UM-02-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -8287,6 +9900,20 @@
           "domain": "DP-15",
           "responsibility": "Подтверждение титула, права распоряжения и обременений; не подменяет договор",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "RI-03"
+          ],
+          "common_rule_ids": [
+            "UM-03-01",
+            "UM-03-02",
+            "UM-03-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
         }
       ]
     },
@@ -8335,6 +9962,27 @@
           "domain": "DP-19",
           "responsibility": "Операционный жизненный цикл предметной области Fleet Transactions — отдельный от юридического договора",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT007-02",
+          "source_rule_ids": [
+            "RI-04"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "RI-04"
+          ],
+          "common_rule_ids": [
+            "UM-04-01",
+            "UM-04-02",
+            "UM-04-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
         }
       ]
     },
@@ -8393,6 +10041,20 @@
           "responsibility": "Подтверждение права распоряжения для критических операций",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "RI-05"
+          ],
+          "common_rule_ids": [
+            "UM-05-01",
+            "UM-05-02",
+            "UM-05-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -8439,6 +10101,15 @@
           "domain": "DP-19",
           "responsibility": "Специализированные предметные обязательства Fleet Transactions",
           "role": "primary"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT007-01",
+          "source_rule_ids": [
+            "RI-06"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -8492,6 +10163,22 @@
           "domain": "DP-16",
           "responsibility": "Совместимость интервалов и резервирование в подтверждённом scope",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT007-01",
+          "source_rule_ids": [
+            "RI-07"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-CT007-02",
+          "source_rule_ids": [
+            "RI-07"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -8590,6 +10277,15 @@
           "responsibility": "Поставляет специализированный результат и доказательства Fleet Transactions",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT007-03",
+          "source_rule_ids": [
+            "RI-09"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -8641,6 +10337,15 @@
           "domain": "DP-09",
           "responsibility": "Поставляет договорные тарифы и основания расчёта",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT007-03",
+          "source_rule_ids": [
+            "RI-10"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -8839,6 +10544,15 @@
           "responsibility": "Атомарность резерва только в подтверждённом authority scope",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT007-02",
+          "source_rule_ids": [
+            "RI-13"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -9001,6 +10715,20 @@
           "responsibility": "Специализированная предметная модель: Fleet Transactions",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "RO-01"
+          ],
+          "common_rule_ids": [
+            "UM-01-01",
+            "UM-01-02",
+            "UM-01-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -9053,6 +10781,20 @@
           "responsibility": "Индивидуальные Grant и доступ к ресурсам",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "RO-02"
+          ],
+          "common_rule_ids": [
+            "UM-02-01",
+            "UM-02-02",
+            "UM-02-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -9099,6 +10841,20 @@
           "domain": "DP-15",
           "responsibility": "Подтверждение титула, права распоряжения и обременений; не подменяет договор",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "RO-03"
+          ],
+          "common_rule_ids": [
+            "UM-03-01",
+            "UM-03-02",
+            "UM-03-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
         }
       ]
     },
@@ -9147,6 +10903,27 @@
           "domain": "DP-19",
           "responsibility": "Операционный жизненный цикл предметной области Fleet Transactions — отдельный от юридического договора",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT013-02",
+          "source_rule_ids": [
+            "RO-04"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "RO-04"
+          ],
+          "common_rule_ids": [
+            "UM-04-01",
+            "UM-04-02",
+            "UM-04-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
         }
       ]
     },
@@ -9206,6 +10983,27 @@
           "responsibility": "Подтверждение права распоряжения для критических операций",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT013-01",
+          "source_rule_ids": [
+            "RO-05"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "RO-05"
+          ],
+          "common_rule_ids": [
+            "UM-05-01",
+            "UM-05-02",
+            "UM-05-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -9252,6 +11050,15 @@
           "domain": "DP-19",
           "responsibility": "Специализированные предметные обязательства Fleet Transactions",
           "role": "primary"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT013-01",
+          "source_rule_ids": [
+            "RO-06"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -9305,6 +11112,22 @@
           "domain": "DP-16",
           "responsibility": "Совместимость интервалов и резервирование в подтверждённом scope",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT013-01",
+          "source_rule_ids": [
+            "RO-07"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-CT013-02",
+          "source_rule_ids": [
+            "RO-07"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -9403,6 +11226,15 @@
           "responsibility": "Поставляет специализированный результат и доказательства Fleet Transactions",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT013-03",
+          "source_rule_ids": [
+            "RO-09"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -9454,6 +11286,15 @@
           "domain": "DP-09",
           "responsibility": "Поставляет договорные тарифы и основания расчёта",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT013-03",
+          "source_rule_ids": [
+            "RO-10"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -9652,6 +11493,15 @@
           "responsibility": "Атомарность резерва только в подтверждённом authority scope",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT013-02",
+          "source_rule_ids": [
+            "RO-13"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -9814,6 +11664,20 @@
           "responsibility": "Специализированная предметная модель: Fleet Transactions",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "SA-01"
+          ],
+          "common_rule_ids": [
+            "UM-01-01",
+            "UM-01-02",
+            "UM-01-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -9866,6 +11730,20 @@
           "responsibility": "Индивидуальные Grant и доступ к ресурсам",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "SA-02"
+          ],
+          "common_rule_ids": [
+            "UM-02-01",
+            "UM-02-02",
+            "UM-02-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -9914,6 +11792,27 @@
           "responsibility": "Подтверждение титула, права распоряжения и обременений; не подменяет договор",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT009-03",
+          "source_rule_ids": [
+            "SA-03"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "SA-03"
+          ],
+          "common_rule_ids": [
+            "UM-03-01",
+            "UM-03-02",
+            "UM-03-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -9961,6 +11860,27 @@
           "domain": "DP-19",
           "responsibility": "Операционный жизненный цикл предметной области Fleet Transactions — отдельный от юридического договора",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT009-03",
+          "source_rule_ids": [
+            "SA-04"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "SA-04"
+          ],
+          "common_rule_ids": [
+            "UM-04-01",
+            "UM-04-02",
+            "UM-04-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
         }
       ]
     },
@@ -10020,6 +11940,27 @@
           "responsibility": "Подтверждение права распоряжения для критических операций",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT009-01",
+          "source_rule_ids": [
+            "SA-05"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "SA-05"
+          ],
+          "common_rule_ids": [
+            "UM-05-01",
+            "UM-05-02",
+            "UM-05-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -10067,6 +12008,15 @@
           "responsibility": "Специализированные предметные обязательства Fleet Transactions",
           "role": "primary"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT009-01",
+          "source_rule_ids": [
+            "SA-06"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -10113,6 +12063,15 @@
           "domain": "DP-10",
           "responsibility": "Общие механизмы исполнения/WorkItem только при совпадении семантики",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT009-02",
+          "source_rule_ids": [
+            "SA-07"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -10211,6 +12170,15 @@
           "responsibility": "Поставляет специализированный результат и доказательства Fleet Transactions",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT009-02",
+          "source_rule_ids": [
+            "SA-09"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -10262,6 +12230,15 @@
           "domain": "DP-09",
           "responsibility": "Поставляет договорные тарифы и основания расчёта",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT009-02",
+          "source_rule_ids": [
+            "SA-10"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -10385,6 +12362,15 @@
           "responsibility": "Факты и события права распоряжения",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT009-03",
+          "source_rule_ids": [
+            "SA-12"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -10446,6 +12432,15 @@
           "domain": "DP-15",
           "responsibility": "Актуальность права распоряжения в критической точке",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT009-01",
+          "source_rule_ids": [
+            "SA-13"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -10609,6 +12604,20 @@
           "responsibility": "Специализированная предметная модель: Yard Operations",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "ST-01"
+          ],
+          "common_rule_ids": [
+            "UM-01-01",
+            "UM-01-02",
+            "UM-01-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -10661,6 +12670,20 @@
           "responsibility": "Индивидуальные Grant и доступ к ресурсам",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "ST-02"
+          ],
+          "common_rule_ids": [
+            "UM-02-01",
+            "UM-02-02",
+            "UM-02-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -10702,6 +12725,20 @@
           "domain": "DP-09",
           "responsibility": "Владелец договорных юридических фактов и версий",
           "role": "primary"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "ST-03"
+          ],
+          "common_rule_ids": [
+            "UM-03-01",
+            "UM-03-02",
+            "UM-03-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
         }
       ]
     },
@@ -10749,6 +12786,20 @@
           "domain": "DP-20",
           "responsibility": "Операционный жизненный цикл предметной области Yard Operations — отдельный от юридического договора",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "ST-04"
+          ],
+          "common_rule_ids": [
+            "UM-04-01",
+            "UM-04-02",
+            "UM-04-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
         }
       ]
     },
@@ -10802,6 +12853,20 @@
           "responsibility": "Договорное основание и Entitlement",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "ST-05"
+          ],
+          "common_rule_ids": [
+            "UM-05-01",
+            "UM-05-02",
+            "UM-05-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -10848,6 +12913,15 @@
           "domain": "DP-20",
           "responsibility": "Специализированные предметные обязательства Yard Operations",
           "role": "primary"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT005-01",
+          "source_rule_ids": [
+            "ST-06"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -10902,6 +12976,22 @@
           "responsibility": "Совместимость интервалов и резервирование в подтверждённом scope",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT005-01",
+          "source_rule_ids": [
+            "ST-07"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-CT005-02",
+          "source_rule_ids": [
+            "ST-07"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -10954,6 +13044,15 @@
           "responsibility": "Поставляет профильные события Yard Operations для измерения",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT005-03",
+          "source_rule_ids": [
+            "ST-08"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -11000,6 +13099,15 @@
           "domain": "DP-20",
           "responsibility": "Поставляет специализированный результат и доказательства Yard Operations",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT005-03",
+          "source_rule_ids": [
+            "ST-09"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -11052,6 +13160,15 @@
           "domain": "DP-09",
           "responsibility": "Поставляет договорные тарифы и основания расчёта",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT005-03",
+          "source_rule_ids": [
+            "ST-10"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -11175,6 +13292,15 @@
           "responsibility": "Решения и события резервирования",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT005-02",
+          "source_rule_ids": [
+            "ST-12"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -11236,6 +13362,15 @@
           "domain": "DP-16",
           "responsibility": "Атомарность резерва только в подтверждённом authority scope",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT005-01",
+          "source_rule_ids": [
+            "ST-13"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -11399,6 +13534,20 @@
           "responsibility": "Специализированная предметная модель: Scrap & Disposal",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "SC-01"
+          ],
+          "common_rule_ids": [
+            "UM-01-01",
+            "UM-01-02",
+            "UM-01-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -11450,6 +13599,20 @@
           "domain": "DP-06",
           "responsibility": "Индивидуальные Grant и доступ к ресурсам",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "SC-02"
+          ],
+          "common_rule_ids": [
+            "UM-02-01",
+            "UM-02-02",
+            "UM-02-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
         }
       ]
     },
@@ -11504,6 +13667,27 @@
           "responsibility": "Факты происхождения, образования и обработки лома; право на материал проверяется отдельно",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT010-03",
+          "source_rule_ids": [
+            "SC-03"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "SC-03"
+          ],
+          "common_rule_ids": [
+            "UM-03-01",
+            "UM-03-02",
+            "UM-03-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -11550,6 +13734,20 @@
           "domain": "DP-21",
           "responsibility": "Операционный жизненный цикл предметной области Scrap & Disposal — отдельный от юридического договора",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "SC-04"
+          ],
+          "common_rule_ids": [
+            "UM-04-01",
+            "UM-04-02",
+            "UM-04-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
         }
       ]
     },
@@ -11609,6 +13807,27 @@
           "responsibility": "Подтверждение права распоряжения для критических операций",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT010-01",
+          "source_rule_ids": [
+            "SC-05"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "SC-05"
+          ],
+          "common_rule_ids": [
+            "UM-05-01",
+            "UM-05-02",
+            "UM-05-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -11655,6 +13874,15 @@
           "domain": "DP-21",
           "responsibility": "Специализированные предметные обязательства Scrap & Disposal",
           "role": "primary"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT010-01",
+          "source_rule_ids": [
+            "SC-06"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -11703,6 +13931,22 @@
           "domain": "DP-10",
           "responsibility": "Общие механизмы исполнения/WorkItem только при совпадении семантики",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT010-01",
+          "source_rule_ids": [
+            "SC-07"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-CT010-02",
+          "source_rule_ids": [
+            "SC-07"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -11801,6 +14045,15 @@
           "responsibility": "Поставляет специализированный результат и доказательства Scrap & Disposal",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT010-02",
+          "source_rule_ids": [
+            "SC-09"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -11852,6 +14105,15 @@
           "domain": "DP-09",
           "responsibility": "Поставляет договорные тарифы и основания расчёта",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT010-03",
+          "source_rule_ids": [
+            "SC-10"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -11975,6 +14237,15 @@
           "responsibility": "Факты и события права распоряжения",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT010-03",
+          "source_rule_ids": [
+            "SC-12"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -12036,6 +14307,15 @@
           "domain": "DP-15",
           "responsibility": "Актуальность права распоряжения в критической точке",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT010-02",
+          "source_rule_ids": [
+            "SC-13"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -12199,6 +14479,20 @@
           "responsibility": "Специализированная предметная модель: Scrap & Disposal",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "DS-01"
+          ],
+          "common_rule_ids": [
+            "UM-01-01",
+            "UM-01-02",
+            "UM-01-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -12250,6 +14544,20 @@
           "domain": "DP-06",
           "responsibility": "Индивидуальные Grant и доступ к ресурсам",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "DS-02"
+          ],
+          "common_rule_ids": [
+            "UM-02-01",
+            "UM-02-02",
+            "UM-02-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
         }
       ]
     },
@@ -12303,6 +14611,20 @@
           "responsibility": "Факты происхождения, образования и обработки лома; право на материал проверяется отдельно",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "DS-03"
+          ],
+          "common_rule_ids": [
+            "UM-03-01",
+            "UM-03-02",
+            "UM-03-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -12349,6 +14671,20 @@
           "domain": "DP-21",
           "responsibility": "Операционный жизненный цикл предметной области Scrap & Disposal — отдельный от юридического договора",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "DS-04"
+          ],
+          "common_rule_ids": [
+            "UM-04-01",
+            "UM-04-02",
+            "UM-04-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
         }
       ]
     },
@@ -12408,6 +14744,27 @@
           "responsibility": "Подтверждение права распоряжения для критических операций",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT011-01",
+          "source_rule_ids": [
+            "DS-05"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        },
+        {
+          "uc_id": "UC-TB-01",
+          "source_rule_ids": [
+            "DS-05"
+          ],
+          "common_rule_ids": [
+            "UM-05-01",
+            "UM-05-02",
+            "UM-05-03"
+          ],
+          "mapping_kind": "shared_common_pattern"
+        }
       ]
     },
     {
@@ -12455,6 +14812,15 @@
           "responsibility": "Специализированные предметные обязательства Scrap & Disposal",
           "role": "primary"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT011-01",
+          "source_rule_ids": [
+            "DS-06"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -12501,6 +14867,15 @@
           "domain": "DP-10",
           "responsibility": "Общие механизмы исполнения/WorkItem только при совпадении семантики",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT011-02",
+          "source_rule_ids": [
+            "DS-07"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -12554,6 +14929,15 @@
           "responsibility": "Поставляет профильные события Scrap & Disposal для измерения",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT011-02",
+          "source_rule_ids": [
+            "DS-08"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -12600,6 +14984,15 @@
           "domain": "DP-21",
           "responsibility": "Поставляет специализированный результат и доказательства Scrap & Disposal",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT011-03",
+          "source_rule_ids": [
+            "DS-09"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -12652,6 +15045,15 @@
           "domain": "DP-09",
           "responsibility": "Поставляет договорные тарифы и основания расчёта",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT011-03",
+          "source_rule_ids": [
+            "DS-10"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
@@ -12775,6 +15177,15 @@
           "responsibility": "Факты и события права распоряжения",
           "role": "supporting"
         }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT011-03",
+          "source_rule_ids": [
+            "DS-12"
+          ],
+          "mapping_kind": "profile_rule_mapping"
+        }
       ]
     },
     {
@@ -12836,6 +15247,15 @@
           "domain": "DP-15",
           "responsibility": "Актуальность права распоряжения в критической точке",
           "role": "supporting"
+        }
+      ],
+      "uc_requirement_links": [
+        {
+          "uc_id": "UC-CT011-02",
+          "source_rule_ids": [
+            "DS-13"
+          ],
+          "mapping_kind": "profile_rule_mapping"
         }
       ]
     },
