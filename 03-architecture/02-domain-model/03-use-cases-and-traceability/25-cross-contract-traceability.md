@@ -5,233 +5,233 @@
 [CM](../02-contract-model/16-cross-contract-domain-matrix.md) · [DP](../01-ddd-foundations/19-ddd-domain-passports.md) · [VT](../01-ddd-foundations/24-ddd-verification-register.md)
 
 
-| ID | CT | Раздел | Прим. | Контур | Кандидат владельца | UC-кандидаты | Документ / правило | Общий ориентир | Кандидат VT | Статус |
+| ID | CT | Раздел | Прим. | Контур | Кандидат владельца | UC-кандидаты | UC-контроль | Документ / правило | Общий ориентир | Кандидат VT | Статус |
 |---|---|---|---|---|---|---|---|---|---|
-| TRM-001-01 | CT-001 | Бизнес-модель | A | CP | DP-04/DP-03 | UC-01, UC-02 | [JC-02](../02-contract-model/05-joining-contract.md), [JC-29](../02-contract-model/05-joining-contract.md) | UM-01 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-001-02 | CT-001 | Роли | A | CP | DP-04/DP-01/DP-02 | UC-01, UC-02, UC-03 | [JC-23](../02-contract-model/05-joining-contract.md), [JC-24](../02-contract-model/05-joining-contract.md) | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
-| TRM-001-03 | CT-001 | Юридические факты | A | CP | DP-04/DP-26 | UC-01, UC-02 | [JC-21](../02-contract-model/05-joining-contract.md), [JC-25](../02-contract-model/05-joining-contract.md), [JC-35](../02-contract-model/05-joining-contract.md) | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-001-04 | CT-001 | Жизненный цикл | A | CP | DP-04/DP-05 | UC-01, UC-02, UC-17, UC-18 | [JC-08](../02-contract-model/05-joining-contract.md), [JC-09](../02-contract-model/05-joining-contract.md), [JC-10](../02-contract-model/05-joining-contract.md) | UM-04 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-001-05 | CT-001 | Безопасность | A | CP | DP-02/DP-06/DP-04/DP-07 | UC-01, UC-02, UC-17, UC-18, UC-07, UC-08, UC-10 | [JC-14](../02-contract-model/05-joining-contract.md), [JC-74](../02-contract-model/05-joining-contract.md), [JC-75](../02-contract-model/05-joining-contract.md), [JC-80](../02-contract-model/05-joining-contract.md) | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-001-06 | CT-001 | Обязательства | A | CP | DP-04/DP-05 | UC-01, UC-02, UC-18 | [JC-29](../02-contract-model/05-joining-contract.md), [JC-30](../02-contract-model/05-joining-contract.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-001-07 | CT-001 | Исполнение | C | CP | DP-05/DP-04 | UC-01, UC-02, UC-18 | [JC-15](../02-contract-model/05-joining-contract.md), [JC-16](../02-contract-model/05-joining-contract.md), [JC-18](../02-contract-model/05-joining-contract.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-001-08 | CT-001 | SLA | — | CP | — (хозяйственная возможность) | — | [JC-49](../02-contract-model/05-joining-contract.md) | UM-08 | — | Not Applicable (Не применяется) |
-| TRM-001-09 | CT-001 | Приёмка | — | CP | — (хозяйственная возможность) | — | [JC-22](../02-contract-model/05-joining-contract.md), [JC-25](../02-contract-model/05-joining-contract.md) | UM-09 | — | Not Applicable (Не применяется) |
-| TRM-001-10 | CT-001 | Финансы | — | CP | — (хозяйственная возможность) | — | нет подтверждённого профильного правила | UM-10 | — | Not Applicable (Не применяется) |
-| TRM-001-11 | CT-001 | Агрегаты | S | CP | DP-04/DP-05 | UC-01, UC-02, UC-13 | [JC-02](../02-contract-model/05-joining-contract.md), [JC-07](../02-contract-model/05-joining-contract.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-001-12 | CT-001 | Команды и события | A | CP | DP-04/DP-05/DP-26 | UC-01, UC-02, UC-18, UC-19, UC-20 | [JC-431](../02-contract-model/05-joining-contract.md), [JC-432](../02-contract-model/05-joining-contract.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-001-13 | CT-001 | Транзакции | A | CP | DP-04/DP-05/DP-02 | UC-01, UC-02, UC-13, UC-18 | [JC-07](../02-contract-model/05-joining-contract.md), [JC-43](../02-contract-model/05-joining-contract.md), [JC-80](../02-contract-model/05-joining-contract.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
-| TRM-001-14 | CT-001 | Сервисные границы | S | CP | DP-04/DP-05 | — | [S1/S2](../contexts/joining-contracts/service-boundary-assessment.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
-| TRM-001-15 | CT-001 | Аудит | A | CP | DP-26/DP-04 | UC-01, UC-02, UC-18 | [JC-50](../02-contract-model/05-joining-contract.md), [JC-85](../02-contract-model/05-joining-contract.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-014-01 | CT-014 | Бизнес-модель | A | OB | DP-09 | UC-CT014-01, UC-CT014-02 | [IT-01](../02-contract-model/07-it-outsourcing-contract.md), [IT-02](../02-contract-model/07-it-outsourcing-contract.md) | UM-01 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-014-02 | CT-014 | Роли | A | OB | DP-09/DP-02/DP-06 | UC-CT014-03, UC-CT014-04 | [IT-08](../02-contract-model/07-it-outsourcing-contract.md), [IT-21](../02-contract-model/07-it-outsourcing-contract.md) | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
-| TRM-014-03 | CT-014 | Юридические факты | A | OB | DP-09 | UC-CT014-01, UC-CT014-02 | [IT-07](../02-contract-model/07-it-outsourcing-contract.md), [IT-11](../02-contract-model/07-it-outsourcing-contract.md), [IT-12](../02-contract-model/07-it-outsourcing-contract.md), [IT-13](../02-contract-model/07-it-outsourcing-contract.md) | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-014-04 | CT-014 | Жизненный цикл | A | OB | DP-09/DP-10 | UC-CT014-02, UC-CT014-11 | [IT-15](../02-contract-model/07-it-outsourcing-contract.md), [IT-19](../02-contract-model/07-it-outsourcing-contract.md), [IT-20](../02-contract-model/07-it-outsourcing-contract.md) | UM-04 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-014-05 | CT-014 | Безопасность | A | OB | DP-02/DP-06/DP-09/DP-26 | UC-CT014-03, UC-CT014-04, UC-CT014-11 | [IT-25](../02-contract-model/07-it-outsourcing-contract.md), [IT-27](../02-contract-model/07-it-outsourcing-contract.md), [IT-34](../02-contract-model/07-it-outsourcing-contract.md), [IT-35](../02-contract-model/07-it-outsourcing-contract.md) | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-014-06 | CT-014 | Обязательства | A | OB | DP-09/DP-10 | UC-CT014-05, UC-CT014-06 | [IT-37](../02-contract-model/07-it-outsourcing-contract.md), [IT-38](../02-contract-model/07-it-outsourcing-contract.md), [TX-02](../contexts/it-outsourcing/transactions.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-014-07 | CT-014 | Исполнение | A | OB | DP-10 | UC-CT014-05, UC-CT014-06, UC-CT014-07, UC-CT014-12 | [IT-39](../02-contract-model/07-it-outsourcing-contract.md), [IT-40](../02-contract-model/07-it-outsourcing-contract.md), [IT-41](../02-contract-model/07-it-outsourcing-contract.md), [TX-04](../contexts/it-outsourcing/transactions.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-014-08 | CT-014 | SLA | A | OB | DP-11/DP-09/DP-10 | UC-CT014-08 | [IT-62](../02-contract-model/07-it-outsourcing-contract.md), [IT-63](../02-contract-model/07-it-outsourcing-contract.md), [IT-64](../02-contract-model/07-it-outsourcing-contract.md) | UM-08 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-014-09 | CT-014 | Приёмка | A | OB | DP-12/DP-10 | UC-CT014-07, UC-CT014-09 | [IT-66](../02-contract-model/07-it-outsourcing-contract.md), [IT-67](../02-contract-model/07-it-outsourcing-contract.md), [TX-06](../contexts/it-outsourcing/transactions.md) | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
-| TRM-014-10 | CT-014 | Финансы | A | OB | DP-13/DP-12/DP-09 | UC-CT014-09, UC-CT014-10 | [IT-68](../02-contract-model/07-it-outsourcing-contract.md), [IT-69](../02-contract-model/07-it-outsourcing-contract.md), [IT-71](../02-contract-model/07-it-outsourcing-contract.md), [TX-08](../contexts/it-outsourcing/transactions.md) | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
-| TRM-014-11 | CT-014 | Агрегаты | A | OB | DP-09/DP-10/DP-11/DP-12/DP-13 | UC-CT014-05, UC-CT014-07, UC-CT014-11 | [IT-DDD-01](../contexts/it-outsourcing/README.md), [IT-DDD-04](../contexts/it-outsourcing/README.md), [IT-DDD-06](../contexts/it-outsourcing/README.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-014-12 | CT-014 | Команды и события | A | OB | DP-09/DP-10/DP-11/DP-12/DP-13 | UC-CT014-05, UC-CT014-06, UC-CT014-07, UC-CT014-08, UC-CT014-10, UC-CT014-12 | [IT-DDD-11](../contexts/it-outsourcing/commands-events.md), [IT-DDD-13](../contexts/it-outsourcing/commands-events.md), [IT-DDD-16](../contexts/it-outsourcing/commands-events.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-014-13 | CT-014 | Транзакции | A | OB | DP-09/DP-10/DP-12/DP-13 | UC-CT014-05, UC-CT014-06, UC-CT014-07, UC-CT014-09, UC-CT014-10, UC-CT014-12 | [IT-DDD-31](../contexts/it-outsourcing/transactions.md), [IT-DDD-34](../contexts/it-outsourcing/transactions.md), [IT-DDD-39](../contexts/it-outsourcing/transactions.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
-| TRM-014-14 | CT-014 | Сервисные границы | A | OB | DP-09/DP-10/DP-11/DP-12/DP-13 | UC-CT014-12 | [IT-DDD-51](../contexts/it-outsourcing/service-boundary-assessment.md), [IT-DDD-52](../contexts/it-outsourcing/service-boundary-assessment.md), [IT-DDD-60](../contexts/it-outsourcing/service-boundary-assessment.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
-| TRM-014-15 | CT-014 | Аудит | A | OB | DP-26/DP-09/DP-10/DP-12/DP-13 | UC-CT014-04, UC-CT014-11, UC-CT014-12 | [IT-DDD-40](../contexts/it-outsourcing/transactions.md), [IT-36](../02-contract-model/07-it-outsourcing-contract.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-015-01 | CT-015 | Бизнес-модель | A | OB | DP-09/DP-22 | — | [1C-D01-01](../02-contract-model/08-onec-support-contract.md), [1C-D01-02](../02-contract-model/08-onec-support-contract.md), [1C-D01-03](../02-contract-model/08-onec-support-contract.md) | UM-01 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-015-02 | CT-015 | Роли | A | OB | DP-09/DP-02/DP-06/DP-22 | — | [1C-D02-01](../02-contract-model/08-onec-support-contract.md), [1C-D02-02](../02-contract-model/08-onec-support-contract.md), [1C-D02-03](../02-contract-model/08-onec-support-contract.md) | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
-| TRM-015-03 | CT-015 | Юридические факты | A | OB | DP-09/DP-22 | UC-CT015-03 | [1C-D03-01](../02-contract-model/08-onec-support-contract.md), [1C-D03-02](../02-contract-model/08-onec-support-contract.md), [1C-D03-03](../02-contract-model/08-onec-support-contract.md) | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-015-04 | CT-015 | Жизненный цикл | A | OB | DP-09/DP-22 | — | [1C-D04-01](../02-contract-model/08-onec-support-contract.md), [1C-D04-02](../02-contract-model/08-onec-support-contract.md), [1C-D04-03](../02-contract-model/08-onec-support-contract.md) | UM-04 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-015-05 | CT-015 | Безопасность | A | OB | DP-02/DP-06/DP-09/DP-22/DP-26 | UC-CT015-01 | [1C-D05-01](../02-contract-model/08-onec-support-contract.md), [1C-D05-02](../02-contract-model/08-onec-support-contract.md), [1C-D05-03](../02-contract-model/08-onec-support-contract.md) | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-015-06 | CT-015 | Обязательства | A | OB | DP-09/DP-10/DP-22 | UC-CT015-01, UC-CT015-03 | [1C-D06-01](../02-contract-model/08-onec-support-contract.md), [1C-D06-02](../02-contract-model/08-onec-support-contract.md), [1C-D06-03](../02-contract-model/08-onec-support-contract.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-015-07 | CT-015 | Исполнение | A | OB | DP-10/DP-22 | UC-CT015-02, UC-CT015-03 | [1C-D07-01](../02-contract-model/08-onec-support-contract.md), [1C-D07-02](../02-contract-model/08-onec-support-contract.md), [1C-D07-03](../02-contract-model/08-onec-support-contract.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-015-08 | CT-015 | SLA | A | OB | DP-11/DP-09/DP-22 | UC-CT015-04 | [1C-D08-01](../02-contract-model/08-onec-support-contract.md), [1C-D08-02](../02-contract-model/08-onec-support-contract.md), [1C-D08-03](../02-contract-model/08-onec-support-contract.md) | UM-08 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-015-09 | CT-015 | Приёмка | A | OB | DP-12/DP-10/DP-22 | UC-CT015-04 | [1C-D09-01](../02-contract-model/08-onec-support-contract.md), [1C-D09-02](../02-contract-model/08-onec-support-contract.md), [1C-D09-03](../02-contract-model/08-onec-support-contract.md) | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
-| TRM-015-10 | CT-015 | Финансы | A | OB | DP-13/DP-09/DP-22 | UC-CT015-04 | [1C-D10-01](../02-contract-model/08-onec-support-contract.md), [1C-D10-02](../02-contract-model/08-onec-support-contract.md), [1C-D10-03](../02-contract-model/08-onec-support-contract.md) | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
-| TRM-015-11 | CT-015 | Агрегаты | A | OB | DP-09/DP-10/DP-11/DP-12/DP-13/DP-22 | UC-CT015-01 | [1C-D11-01](../02-contract-model/08-onec-support-contract.md), [1C-D11-02](../02-contract-model/08-onec-support-contract.md), [1C-D11-03](../02-contract-model/08-onec-support-contract.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-015-12 | CT-015 | Команды и события | A | OB | DP-09/DP-10/DP-22 | UC-CT015-02 | [1C-D12-01](../02-contract-model/08-onec-support-contract.md), [1C-D12-02](../02-contract-model/08-onec-support-contract.md), [1C-D12-03](../02-contract-model/08-onec-support-contract.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-015-13 | CT-015 | Транзакции | A | OB | DP-09/DP-10/DP-12/DP-13/DP-22 | UC-CT015-02 | [1C-D13-01](../02-contract-model/08-onec-support-contract.md), [1C-D13-02](../02-contract-model/08-onec-support-contract.md), [1C-D13-03](../02-contract-model/08-onec-support-contract.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
-| TRM-015-14 | CT-015 | Сервисные границы | A | OB | DP-09/DP-10/DP-11/DP-12/DP-13/DP-22 | — | [1C-D14-01](../02-contract-model/08-onec-support-contract.md), [1C-D14-02](../02-contract-model/08-onec-support-contract.md), [1C-D14-03](../02-contract-model/08-onec-support-contract.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
-| TRM-015-15 | CT-015 | Аудит | A | OB | DP-26/DP-22/DP-09 | — | [1C-D15-01](../02-contract-model/08-onec-support-contract.md), [1C-D15-02](../02-contract-model/08-onec-support-contract.md), [1C-D15-03](../02-contract-model/08-onec-support-contract.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-002-01 | CT-002 | Бизнес-модель | A | TB | DP-09 | — | [TR-01](../02-contract-model/10-transport-contract-group.md) | UM-01 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-002-02 | CT-002 | Роли | A | TB | DP-09 | — | [TR-02](../02-contract-model/10-transport-contract-group.md) | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
-| TRM-002-03 | CT-002 | Юридические факты | A | TB | DP-09 | — | [TR-03](../02-contract-model/10-transport-contract-group.md) | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-002-04 | CT-002 | Жизненный цикл | A | TB | DP-09 | — | [TR-04](../02-contract-model/10-transport-contract-group.md) | UM-04 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-002-05 | CT-002 | Безопасность | A | TB | DP-02/06/09 | — | [TR-05](../02-contract-model/10-transport-contract-group.md) | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-002-06 | CT-002 | Обязательства | A | TB | DP-09/10; профиль DP-17 | UC-CT002-01 | [TR-06](../02-contract-model/10-transport-contract-group.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-002-07 | CT-002 | Исполнение | A | TB | DP-10; профиль DP-17 | UC-CT002-01, UC-CT002-02 | [TR-07](../02-contract-model/10-transport-contract-group.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-002-08 | CT-002 | SLA | C | TB | DP-11 | — | [TR-08](../02-contract-model/10-transport-contract-group.md) | UM-08 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-002-09 | CT-002 | Приёмка | A | TB | DP-12 | UC-CT002-03 | [TR-09](../02-contract-model/10-transport-contract-group.md) | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
-| TRM-002-10 | CT-002 | Финансы | A | TB | DP-13 | UC-CT002-03 | [TR-10](../02-contract-model/10-transport-contract-group.md) | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
-| TRM-002-11 | CT-002 | Агрегаты | S | TB | DP-09–13; профиль DP-17 | — | [TR-11](../02-contract-model/10-transport-contract-group.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-002-12 | CT-002 | Команды и события | A | TB | DP-09–13; профиль DP-17 | UC-CT002-02 | [TR-12](../02-contract-model/10-transport-contract-group.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-002-13 | CT-002 | Транзакции | A | TB | DP-09–13; профиль DP-17 | UC-CT002-02 | [TR-13](../02-contract-model/10-transport-contract-group.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
-| TRM-002-14 | CT-002 | Сервисные границы | S | TB | DP-09–13; профиль DP-17 | — | [TR-14](../02-contract-model/10-transport-contract-group.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
-| TRM-002-15 | CT-002 | Аудит | A | TB | DP-26 | — | [TR-15](../02-contract-model/10-transport-contract-group.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-003-01 | CT-003 | Бизнес-модель | A | TB | DP-09 | — | [FF-01](../02-contract-model/10-transport-contract-group.md) | UM-01 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-003-02 | CT-003 | Роли | A | TB | DP-09 | — | [FF-02](../02-contract-model/10-transport-contract-group.md) | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
-| TRM-003-03 | CT-003 | Юридические факты | A | TB | DP-09 | — | [FF-03](../02-contract-model/10-transport-contract-group.md) | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-003-04 | CT-003 | Жизненный цикл | A | TB | DP-09 | — | [FF-04](../02-contract-model/10-transport-contract-group.md) | UM-04 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-003-05 | CT-003 | Безопасность | A | TB | DP-02/06/09 | — | [FF-05](../02-contract-model/10-transport-contract-group.md) | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-003-06 | CT-003 | Обязательства | A | TB | DP-09/10; профиль DP-17 | UC-CT003-01 | [FF-06](../02-contract-model/10-transport-contract-group.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-003-07 | CT-003 | Исполнение | A | TB | DP-10; профиль DP-17 | UC-CT003-01, UC-CT003-02 | [FF-07](../02-contract-model/10-transport-contract-group.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-003-08 | CT-003 | SLA | C | TB | DP-11 | UC-CT003-02 | [FF-08](../02-contract-model/10-transport-contract-group.md) | UM-08 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-003-09 | CT-003 | Приёмка | A | TB | DP-12 | UC-CT003-03 | [FF-09](../02-contract-model/10-transport-contract-group.md) | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
-| TRM-003-10 | CT-003 | Финансы | A | TB | DP-13 | UC-CT003-03 | [FF-10](../02-contract-model/10-transport-contract-group.md) | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
-| TRM-003-11 | CT-003 | Агрегаты | S | TB | DP-09–13; профиль DP-17 | — | [FF-11](../02-contract-model/10-transport-contract-group.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-003-12 | CT-003 | Команды и события | A | TB | DP-09–13; профиль DP-17 | UC-CT003-02 | [FF-12](../02-contract-model/10-transport-contract-group.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-003-13 | CT-003 | Транзакции | A | TB | DP-09–13; профиль DP-17 | UC-CT003-02 | [FF-13](../02-contract-model/10-transport-contract-group.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
-| TRM-003-14 | CT-003 | Сервисные границы | S | TB | DP-09–13; профиль DP-17 | — | [FF-14](../02-contract-model/10-transport-contract-group.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
-| TRM-003-15 | CT-003 | Аудит | A | TB | DP-26 | — | [FF-15](../02-contract-model/10-transport-contract-group.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-012-01 | CT-012 | Бизнес-модель | A | TB | DP-09 | — | [WP-01](../02-contract-model/10-transport-contract-group.md) | UM-01 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-012-02 | CT-012 | Роли | A | TB | DP-09 | — | [WP-02](../02-contract-model/10-transport-contract-group.md) | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
-| TRM-012-03 | CT-012 | Юридические факты | A | TB | DP-09 | — | [WP-03](../02-contract-model/10-transport-contract-group.md) | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-012-04 | CT-012 | Жизненный цикл | A | TB | DP-09 | — | [WP-04](../02-contract-model/10-transport-contract-group.md) | UM-04 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-012-05 | CT-012 | Безопасность | A | TB | DP-02/06/09 | — | [WP-05](../02-contract-model/10-transport-contract-group.md) | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-012-06 | CT-012 | Обязательства | A | TB | DP-09/10; профиль DP-15/16/19 | UC-CT012-01 | [WP-06](../02-contract-model/10-transport-contract-group.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-012-07 | CT-012 | Исполнение | A | TB | DP-19; профиль DP-15/16 | UC-CT012-01, UC-CT012-02 | [WP-07](../02-contract-model/10-transport-contract-group.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-012-08 | CT-012 | SLA | C | TB | DP-11 | UC-CT012-02 | [WP-08](../02-contract-model/10-transport-contract-group.md) | UM-08 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-012-09 | CT-012 | Приёмка | A | TB | DP-12 | UC-CT012-03 | [WP-09](../02-contract-model/10-transport-contract-group.md) | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
-| TRM-012-10 | CT-012 | Финансы | A | TB | DP-13 | UC-CT012-03 | [WP-10](../02-contract-model/10-transport-contract-group.md) | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
-| TRM-012-11 | CT-012 | Агрегаты | S | TB | DP-09–13; профиль DP-15/16/19 | — | [WP-11](../02-contract-model/10-transport-contract-group.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-012-12 | CT-012 | Команды и события | A | TB | DP-09–13; профиль DP-15/16/19 | UC-CT012-02 | [WP-12](../02-contract-model/10-transport-contract-group.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-012-13 | CT-012 | Транзакции | A | TB | DP-09–13; профиль DP-15/16/19 | UC-CT012-01 | [WP-13](../02-contract-model/10-transport-contract-group.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
-| TRM-012-14 | CT-012 | Сервисные границы | S | TB | DP-09–13; профиль DP-15/16/19 | — | [WP-14](../02-contract-model/10-transport-contract-group.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
-| TRM-012-15 | CT-012 | Аудит | A | TB | DP-26 | — | [WP-15](../02-contract-model/10-transport-contract-group.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-004-01 | CT-004 | Бизнес-модель | A | TB | DP-09 | — | [WR-01](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-01 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-004-02 | CT-004 | Роли | A | TB | DP-09 | — | [WR-02](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
-| TRM-004-03 | CT-004 | Юридические факты | A | TB | DP-09 | — | [WR-03](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-004-04 | CT-004 | Жизненный цикл | A | TB | DP-09 | — | [WR-04](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-04 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-004-05 | CT-004 | Безопасность | A | TB | DP-02/06/09 | — | [WR-05](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-004-06 | CT-004 | Обязательства | A | TB | DP-09/10; профиль DP-18 | UC-CT004-01, UC-CT004-02 | [WR-06](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-004-07 | CT-004 | Исполнение | A | TB | DP-10; профиль DP-18 | UC-CT004-01, UC-CT004-02, UC-CT004-03 | [WR-07](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-004-08 | CT-004 | SLA | C | TB | DP-11 | UC-CT004-03 | [WR-08](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-08 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-004-09 | CT-004 | Приёмка | A | TB | DP-12 | UC-CT004-03, UC-CT004-04 | [WR-09](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
-| TRM-004-10 | CT-004 | Финансы | A | TB | DP-13 | UC-CT004-04 | [WR-10](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
-| TRM-004-11 | CT-004 | Агрегаты | S | TB | DP-09–13; профиль DP-18 | — | [WR-11](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-004-12 | CT-004 | Команды и события | A | TB | DP-09–13; профиль DP-18 | UC-CT004-02 | [WR-12](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-004-13 | CT-004 | Транзакции | A | TB | DP-09–13; профиль DP-18 | UC-CT004-04 | [WR-13](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
-| TRM-004-14 | CT-004 | Сервисные границы | S | TB | DP-09–13; профиль DP-18 | — | [WR-14](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
-| TRM-004-15 | CT-004 | Аудит | A | TB | DP-26 | — | [WR-15](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-008-01 | CT-008 | Бизнес-модель | A | TB | DP-09 | — | [WC-01](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-01 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-008-02 | CT-008 | Роли | A | TB | DP-09 | — | [WC-02](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
-| TRM-008-03 | CT-008 | Юридические факты | A | TB | DP-09 | — | [WC-03](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-008-04 | CT-008 | Жизненный цикл | A | TB | DP-09 | — | [WC-04](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-04 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-008-05 | CT-008 | Безопасность | A | TB | DP-02/06/09 | — | [WC-05](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-008-06 | CT-008 | Обязательства | A | TB | DP-09/10; профиль DP-18 | UC-CT008-01 | [WC-06](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-008-07 | CT-008 | Исполнение | A | TB | DP-10; профиль DP-18 | UC-CT008-01, UC-CT008-02 | [WC-07](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-008-08 | CT-008 | SLA | C | TB | DP-11 | UC-CT008-02 | [WC-08](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-08 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-008-09 | CT-008 | Приёмка | A | TB | DP-12 | UC-CT008-03 | [WC-09](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
-| TRM-008-10 | CT-008 | Финансы | A | TB | DP-13 | UC-CT008-03 | [WC-10](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
-| TRM-008-11 | CT-008 | Агрегаты | S | TB | DP-09–13; профиль DP-18 | — | [WC-11](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-008-12 | CT-008 | Команды и события | A | TB | DP-09–13; профиль DP-18 | UC-CT008-02 | [WC-12](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-008-13 | CT-008 | Транзакции | A | TB | DP-09–13; профиль DP-18 | UC-CT008-03 | [WC-13](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
-| TRM-008-14 | CT-008 | Сервисные границы | S | TB | DP-09–13; профиль DP-18 | — | [WC-14](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
-| TRM-008-15 | CT-008 | Аудит | A | TB | DP-26 | — | [WC-15](../02-contract-model/11-wagon-maintenance-contract-group.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-006-01 | CT-006 | Бизнес-модель | A | TB | DP-09 | — | [LS-01](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-01 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-006-02 | CT-006 | Роли | A | TB | DP-09 | — | [LS-02](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
-| TRM-006-03 | CT-006 | Юридические факты | A | TB | DP-09 | UC-CT006-02 | [LS-03](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-006-04 | CT-006 | Жизненный цикл | A | TB | DP-09 | UC-CT006-02 | [LS-04](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-04 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-006-05 | CT-006 | Безопасность | A | TB | DP-02/06/09 | — | [LS-05](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-006-06 | CT-006 | Обязательства | A | TB | DP-09/10; профиль DP-19 | UC-CT006-01 | [LS-06](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-006-07 | CT-006 | Исполнение | A | TB | DP-10; профиль DP-19 | UC-CT006-01, UC-CT006-03 | [LS-07](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-006-08 | CT-006 | SLA | C | TB | DP-11 | — | [LS-08](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-08 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-006-09 | CT-006 | Приёмка | A | TB | DP-12 | UC-CT006-03 | [LS-09](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
-| TRM-006-10 | CT-006 | Финансы | A | TB | DP-13 | UC-CT006-02 | [LS-10](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
-| TRM-006-11 | CT-006 | Агрегаты | S | TB | DP-09–13; профиль DP-19 | — | [LS-11](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-006-12 | CT-006 | Команды и события | A | TB | DP-09–13; профиль DP-19 | — | [LS-12](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-006-13 | CT-006 | Транзакции | A | TB | DP-09–13; профиль DP-19 | UC-CT006-03 | [LS-13](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
-| TRM-006-14 | CT-006 | Сервисные границы | S | TB | DP-09–13; профиль DP-19 | — | [LS-14](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
-| TRM-006-15 | CT-006 | Аудит | A | TB | DP-26 | — | [LS-15](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-007-01 | CT-007 | Бизнес-модель | A | TB | DP-09 | — | [RI-01](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-01 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-007-02 | CT-007 | Роли | A | TB | DP-09 | — | [RI-02](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
-| TRM-007-03 | CT-007 | Юридические факты | A | TB | DP-09 | — | [RI-03](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-007-04 | CT-007 | Жизненный цикл | A | TB | DP-09 | UC-CT007-02 | [RI-04](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-04 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-007-05 | CT-007 | Безопасность | A | TB | DP-02/06/09 | — | [RI-05](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-007-06 | CT-007 | Обязательства | A | TB | DP-09/10; профиль DP-19 | UC-CT007-01 | [RI-06](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-007-07 | CT-007 | Исполнение | A | TB | DP-10; профиль DP-19 | UC-CT007-01, UC-CT007-02 | [RI-07](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-007-08 | CT-007 | SLA | C | TB | DP-11 | — | [RI-08](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-08 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-007-09 | CT-007 | Приёмка | A | TB | DP-12 | UC-CT007-03 | [RI-09](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
-| TRM-007-10 | CT-007 | Финансы | A | TB | DP-13 | UC-CT007-03 | [RI-10](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
-| TRM-007-11 | CT-007 | Агрегаты | S | TB | DP-09–13; профиль DP-19 | — | [RI-11](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-007-12 | CT-007 | Команды и события | A | TB | DP-09–13; профиль DP-19 | — | [RI-12](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-007-13 | CT-007 | Транзакции | A | TB | DP-09–13; профиль DP-19 | UC-CT007-02 | [RI-13](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
-| TRM-007-14 | CT-007 | Сервисные границы | S | TB | DP-09–13; профиль DP-19 | — | [RI-14](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
-| TRM-007-15 | CT-007 | Аудит | A | TB | DP-26 | — | [RI-15](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-013-01 | CT-013 | Бизнес-модель | A | TB | DP-09 | — | [RO-01](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-01 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-013-02 | CT-013 | Роли | A | TB | DP-09 | — | [RO-02](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
-| TRM-013-03 | CT-013 | Юридические факты | A | TB | DP-09 | — | [RO-03](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-013-04 | CT-013 | Жизненный цикл | A | TB | DP-09 | UC-CT013-02 | [RO-04](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-04 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-013-05 | CT-013 | Безопасность | A | TB | DP-02/06/09 | UC-CT013-01 | [RO-05](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-013-06 | CT-013 | Обязательства | A | TB | DP-09/10; профиль DP-19 | UC-CT013-01 | [RO-06](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-013-07 | CT-013 | Исполнение | A | TB | DP-10; профиль DP-19 | UC-CT013-01, UC-CT013-02 | [RO-07](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-013-08 | CT-013 | SLA | C | TB | DP-11 | — | [RO-08](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-08 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-013-09 | CT-013 | Приёмка | A | TB | DP-12 | UC-CT013-03 | [RO-09](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
-| TRM-013-10 | CT-013 | Финансы | A | TB | DP-13 | UC-CT013-03 | [RO-10](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
-| TRM-013-11 | CT-013 | Агрегаты | S | TB | DP-09–13; профиль DP-19 | — | [RO-11](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-013-12 | CT-013 | Команды и события | A | TB | DP-09–13; профиль DP-19 | — | [RO-12](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-013-13 | CT-013 | Транзакции | A | TB | DP-09–13; профиль DP-19 | UC-CT013-02 | [RO-13](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
-| TRM-013-14 | CT-013 | Сервисные границы | S | TB | DP-09–13; профиль DP-19 | — | [RO-14](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
-| TRM-013-15 | CT-013 | Аудит | A | TB | DP-26 | — | [RO-15](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-009-01 | CT-009 | Бизнес-модель | A | TB | DP-09 | — | [SA-01](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-01 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-009-02 | CT-009 | Роли | A | TB | DP-09 | — | [SA-02](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
-| TRM-009-03 | CT-009 | Юридические факты | A | TB | DP-09 | UC-CT009-03 | [SA-03](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-009-04 | CT-009 | Жизненный цикл | A | TB | DP-09 | UC-CT009-03 | [SA-04](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-04 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-009-05 | CT-009 | Безопасность | A | TB | DP-02/06/09 | UC-CT009-01 | [SA-05](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-009-06 | CT-009 | Обязательства | A | TB | DP-09/10; профиль DP-19 | UC-CT009-01 | [SA-06](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-009-07 | CT-009 | Исполнение | A | TB | DP-10; профиль DP-19 | UC-CT009-02 | [SA-07](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-009-08 | CT-009 | SLA | C | TB | DP-11 | — | [SA-08](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-08 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-009-09 | CT-009 | Приёмка | A | TB | DP-12 | UC-CT009-02 | [SA-09](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
-| TRM-009-10 | CT-009 | Финансы | A | TB | DP-13 | UC-CT009-02 | [SA-10](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
-| TRM-009-11 | CT-009 | Агрегаты | S | TB | DP-09–13; профиль DP-19 | — | [SA-11](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-009-12 | CT-009 | Команды и события | A | TB | DP-09–13; профиль DP-19 | UC-CT009-03 | [SA-12](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-009-13 | CT-009 | Транзакции | A | TB | DP-09–13; профиль DP-19 | UC-CT009-01 | [SA-13](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
-| TRM-009-14 | CT-009 | Сервисные границы | S | TB | DP-09–13; профиль DP-19 | — | [SA-14](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
-| TRM-009-15 | CT-009 | Аудит | A | TB | DP-26 | — | [SA-15](../02-contract-model/12-wagon-fleet-contract-group.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-005-01 | CT-005 | Бизнес-модель | A | TB | DP-09 | — | [ST-01](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-01 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-005-02 | CT-005 | Роли | A | TB | DP-09 | — | [ST-02](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
-| TRM-005-03 | CT-005 | Юридические факты | A | TB | DP-09 | — | [ST-03](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-005-04 | CT-005 | Жизненный цикл | A | TB | DP-09 | — | [ST-04](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-04 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-005-05 | CT-005 | Безопасность | A | TB | DP-02/06/09 | — | [ST-05](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-005-06 | CT-005 | Обязательства | A | TB | DP-09/10; профиль DP-20 | UC-CT005-01 | [ST-06](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-005-07 | CT-005 | Исполнение | A | TB | DP-10; профиль DP-20 | UC-CT005-01, UC-CT005-02 | [ST-07](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-005-08 | CT-005 | SLA | C | TB | DP-11 | UC-CT005-03 | [ST-08](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-08 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-005-09 | CT-005 | Приёмка | A | TB | DP-12 | UC-CT005-03 | [ST-09](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
-| TRM-005-10 | CT-005 | Финансы | A | TB | DP-13 | UC-CT005-03 | [ST-10](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
-| TRM-005-11 | CT-005 | Агрегаты | S | TB | DP-09–13; профиль DP-20 | — | [ST-11](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-005-12 | CT-005 | Команды и события | A | TB | DP-09–13; профиль DP-20 | UC-CT005-02 | [ST-12](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-005-13 | CT-005 | Транзакции | A | TB | DP-09–13; профиль DP-20 | UC-CT005-01 | [ST-13](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
-| TRM-005-14 | CT-005 | Сервисные границы | S | TB | DP-09–13; профиль DP-20 | — | [ST-14](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
-| TRM-005-15 | CT-005 | Аудит | A | TB | DP-26 | — | [ST-15](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-010-01 | CT-010 | Бизнес-модель | A | TB | DP-09 | — | [SC-01](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-01 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-010-02 | CT-010 | Роли | A | TB | DP-09 | — | [SC-02](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
-| TRM-010-03 | CT-010 | Юридические факты | A | TB | DP-09 | UC-CT010-03 | [SC-03](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-010-04 | CT-010 | Жизненный цикл | A | TB | DP-09 | — | [SC-04](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-04 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-010-05 | CT-010 | Безопасность | A | TB | DP-02/06/09 | UC-CT010-01 | [SC-05](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-010-06 | CT-010 | Обязательства | A | TB | DP-09/10; профиль DP-21 | UC-CT010-01 | [SC-06](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-010-07 | CT-010 | Исполнение | A | TB | DP-10; профиль DP-21 | UC-CT010-01, UC-CT010-02 | [SC-07](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-010-08 | CT-010 | SLA | C | TB | DP-11 | — | [SC-08](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-08 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-010-09 | CT-010 | Приёмка | A | TB | DP-12 | UC-CT010-02 | [SC-09](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
-| TRM-010-10 | CT-010 | Финансы | A | TB | DP-13 | UC-CT010-03 | [SC-10](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
-| TRM-010-11 | CT-010 | Агрегаты | S | TB | DP-09–13; профиль DP-21 | — | [SC-11](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-010-12 | CT-010 | Команды и события | A | TB | DP-09–13; профиль DP-21 | UC-CT010-03 | [SC-12](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-010-13 | CT-010 | Транзакции | A | TB | DP-09–13; профиль DP-21 | UC-CT010-02 | [SC-13](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
-| TRM-010-14 | CT-010 | Сервисные границы | S | TB | DP-09–13; профиль DP-21 | — | [SC-14](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
-| TRM-010-15 | CT-010 | Аудит | A | TB | DP-26 | — | [SC-15](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-011-01 | CT-011 | Бизнес-модель | A | TB | DP-09 | — | [DS-01](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-01 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-011-02 | CT-011 | Роли | A | TB | DP-09 | — | [DS-02](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
-| TRM-011-03 | CT-011 | Юридические факты | A | TB | DP-09 | — | [DS-03](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-011-04 | CT-011 | Жизненный цикл | A | TB | DP-09 | — | [DS-04](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-04 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-011-05 | CT-011 | Безопасность | A | TB | DP-02/06/09 | UC-CT011-01 | [DS-05](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-011-06 | CT-011 | Обязательства | A | TB | DP-09/10; профиль DP-21 | UC-CT011-01 | [DS-06](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-06 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-011-07 | CT-011 | Исполнение | A | TB | DP-10; профиль DP-21 | UC-CT011-02 | [DS-07](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-011-08 | CT-011 | SLA | C | TB | DP-11 | UC-CT011-02 | [DS-08](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-08 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-011-09 | CT-011 | Приёмка | A | TB | DP-12 | UC-CT011-03 | [DS-09](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
-| TRM-011-10 | CT-011 | Финансы | A | TB | DP-13 | UC-CT011-03 | [DS-10](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
-| TRM-011-11 | CT-011 | Агрегаты | S | TB | DP-09–13; профиль DP-21 | — | [DS-11](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-11 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-011-12 | CT-011 | Команды и события | A | TB | DP-09–13; профиль DP-21 | UC-CT011-03 | [DS-12](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-12 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-011-13 | CT-011 | Транзакции | A | TB | DP-09–13; профиль DP-21 | UC-CT011-02 | [DS-13](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
-| TRM-011-14 | CT-011 | Сервисные границы | S | TB | DP-09–13; профиль DP-21 | — | [DS-14](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
-| TRM-011-15 | CT-011 | Аудит | A | TB | DP-26 | — | [DS-15](../02-contract-model/13-wagon-storage-disposal-contract-group.md) | UM-15 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-001-01 | CT-001 | Бизнес-модель | A | CP | DP-04/DP-03 | UC-01, UC-02 | candidate_mapping | UM-01 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-001-02 | CT-001 | Роли | A | CP | DP-04/DP-01/DP-02 | UC-01, UC-02, UC-03 | candidate_mapping | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
+| TRM-001-03 | CT-001 | Юридические факты | A | CP | DP-04/DP-26 | UC-01, UC-02 | candidate_mapping | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-001-04 | CT-001 | Жизненный цикл | A | CP | DP-04/DP-05 | UC-01, UC-02, UC-17, UC-18 | candidate_mapping | UM-04 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-001-05 | CT-001 | Безопасность | A | CP | DP-02/DP-06/DP-04/DP-07 | UC-01, UC-02, UC-17, UC-18, UC-07, UC-08, UC-10 | candidate_mapping | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-001-06 | CT-001 | Обязательства | A | CP | DP-04/DP-05 | UC-01, UC-02, UC-18 | candidate_mapping | UM-06 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-001-07 | CT-001 | Исполнение | C | CP | DP-05/DP-04 | UC-01, UC-02, UC-18 | candidate_mapping | UM-07 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-001-08 | CT-001 | SLA | — | CP | — (хозяйственная возможность) | — | not_applicable | UM-08 | — | Not Applicable (Не применяется) |
+| TRM-001-09 | CT-001 | Приёмка | — | CP | — (хозяйственная возможность) | — | not_applicable | UM-09 | — | Not Applicable (Не применяется) |
+| TRM-001-10 | CT-001 | Финансы | — | CP | — (хозяйственная возможность) | — | not_applicable | UM-10 | — | Not Applicable (Не применяется) |
+| TRM-001-11 | CT-001 | Агрегаты | S | CP | DP-04/DP-05 | UC-01, UC-02, UC-13 | candidate_mapping | UM-11 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-001-12 | CT-001 | Команды и события | A | CP | DP-04/DP-05/DP-26 | UC-01, UC-02, UC-18, UC-19, UC-20 | candidate_mapping | UM-12 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-001-13 | CT-001 | Транзакции | A | CP | DP-04/DP-05/DP-02 | UC-01, UC-02, UC-13, UC-18 | candidate_mapping | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
+| TRM-001-14 | CT-001 | Сервисные границы | S | CP | DP-04/DP-05 | — | architecture_or_evidence_artifact | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
+| TRM-001-15 | CT-001 | Аудит | A | CP | DP-26/DP-04 | UC-01, UC-02, UC-18 | candidate_mapping | UM-15 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-014-01 | CT-014 | Бизнес-модель | A | OB | DP-09 | UC-CT014-01, UC-CT014-02 | candidate_mapping | UM-01 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-014-02 | CT-014 | Роли | A | OB | DP-09/DP-02/DP-06 | UC-CT014-03, UC-CT014-04 | candidate_mapping | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
+| TRM-014-03 | CT-014 | Юридические факты | A | OB | DP-09 | UC-CT014-01, UC-CT014-02 | candidate_mapping | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-014-04 | CT-014 | Жизненный цикл | A | OB | DP-09/DP-10 | UC-CT014-02, UC-CT014-11 | candidate_mapping | UM-04 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-014-05 | CT-014 | Безопасность | A | OB | DP-02/DP-06/DP-09/DP-26 | UC-CT014-03, UC-CT014-04, UC-CT014-11 | candidate_mapping | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-014-06 | CT-014 | Обязательства | A | OB | DP-09/DP-10 | UC-CT014-05, UC-CT014-06 | candidate_mapping | UM-06 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-014-07 | CT-014 | Исполнение | A | OB | DP-10 | UC-CT014-05, UC-CT014-06, UC-CT014-07, UC-CT014-12 | candidate_mapping | UM-07 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-014-08 | CT-014 | SLA | A | OB | DP-11/DP-09/DP-10 | UC-CT014-08 | candidate_mapping | UM-08 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-014-09 | CT-014 | Приёмка | A | OB | DP-12/DP-10 | UC-CT014-07, UC-CT014-09 | candidate_mapping | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
+| TRM-014-10 | CT-014 | Финансы | A | OB | DP-13/DP-12/DP-09 | UC-CT014-09, UC-CT014-10 | candidate_mapping | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
+| TRM-014-11 | CT-014 | Агрегаты | A | OB | DP-09/DP-10/DP-11/DP-12/DP-13 | UC-CT014-05, UC-CT014-07, UC-CT014-11 | candidate_mapping | UM-11 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-014-12 | CT-014 | Команды и события | A | OB | DP-09/DP-10/DP-11/DP-12/DP-13 | UC-CT014-05, UC-CT014-06, UC-CT014-07, UC-CT014-08, UC-CT014-10, UC-CT014-12 | candidate_mapping | UM-12 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-014-13 | CT-014 | Транзакции | A | OB | DP-09/DP-10/DP-12/DP-13 | UC-CT014-05, UC-CT014-06, UC-CT014-07, UC-CT014-09, UC-CT014-10, UC-CT014-12 | candidate_mapping | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
+| TRM-014-14 | CT-014 | Сервисные границы | A | OB | DP-09/DP-10/DP-11/DP-12/DP-13 | UC-CT014-12 | candidate_mapping | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
+| TRM-014-15 | CT-014 | Аудит | A | OB | DP-26/DP-09/DP-10/DP-12/DP-13 | UC-CT014-04, UC-CT014-11, UC-CT014-12 | candidate_mapping | UM-15 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-015-01 | CT-015 | Бизнес-модель | A | OB | DP-09/DP-22 | — | candidate_mapping | UM-01 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-015-02 | CT-015 | Роли | A | OB | DP-09/DP-02/DP-06/DP-22 | — | candidate_mapping | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
+| TRM-015-03 | CT-015 | Юридические факты | A | OB | DP-09/DP-22 | UC-CT015-03 | candidate_mapping | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-015-04 | CT-015 | Жизненный цикл | A | OB | DP-09/DP-22 | — | gap_uc_expected | UM-04 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-015-05 | CT-015 | Безопасность | A | OB | DP-02/DP-06/DP-09/DP-22/DP-26 | UC-CT015-01 | candidate_mapping | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-015-06 | CT-015 | Обязательства | A | OB | DP-09/DP-10/DP-22 | UC-CT015-01, UC-CT015-03 | candidate_mapping | UM-06 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-015-07 | CT-015 | Исполнение | A | OB | DP-10/DP-22 | UC-CT015-02, UC-CT015-03 | candidate_mapping | UM-07 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-015-08 | CT-015 | SLA | A | OB | DP-11/DP-09/DP-22 | UC-CT015-04 | candidate_mapping | UM-08 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-015-09 | CT-015 | Приёмка | A | OB | DP-12/DP-10/DP-22 | UC-CT015-04 | candidate_mapping | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
+| TRM-015-10 | CT-015 | Финансы | A | OB | DP-13/DP-09/DP-22 | UC-CT015-04 | candidate_mapping | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
+| TRM-015-11 | CT-015 | Агрегаты | A | OB | DP-09/DP-10/DP-11/DP-12/DP-13/DP-22 | UC-CT015-01 | candidate_mapping | UM-11 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-015-12 | CT-015 | Команды и события | A | OB | DP-09/DP-10/DP-22 | UC-CT015-02 | candidate_mapping | UM-12 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-015-13 | CT-015 | Транзакции | A | OB | DP-09/DP-10/DP-12/DP-13/DP-22 | UC-CT015-02 | candidate_mapping | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
+| TRM-015-14 | CT-015 | Сервисные границы | A | OB | DP-09/DP-10/DP-11/DP-12/DP-13/DP-22 | — | architecture_or_evidence_artifact | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
+| TRM-015-15 | CT-015 | Аудит | A | OB | DP-26/DP-22/DP-09 | — | architecture_or_evidence_artifact | UM-15 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-002-01 | CT-002 | Бизнес-модель | A | TB | DP-09 | — | gap_uc_expected | UM-01 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-002-02 | CT-002 | Роли | A | TB | DP-09 | — | gap_uc_expected | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
+| TRM-002-03 | CT-002 | Юридические факты | A | TB | DP-09 | — | gap_uc_expected | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-002-04 | CT-002 | Жизненный цикл | A | TB | DP-09 | — | gap_uc_expected | UM-04 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-002-05 | CT-002 | Безопасность | A | TB | DP-02/06/09 | — | gap_uc_expected | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-002-06 | CT-002 | Обязательства | A | TB | DP-09/10; профиль DP-17 | UC-CT002-01 | candidate_mapping | UM-06 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-002-07 | CT-002 | Исполнение | A | TB | DP-10; профиль DP-17 | UC-CT002-01, UC-CT002-02 | candidate_mapping | UM-07 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-002-08 | CT-002 | SLA | C | TB | DP-11 | — | gap_uc_expected | UM-08 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-002-09 | CT-002 | Приёмка | A | TB | DP-12 | UC-CT002-03 | candidate_mapping | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
+| TRM-002-10 | CT-002 | Финансы | A | TB | DP-13 | UC-CT002-03 | candidate_mapping | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
+| TRM-002-11 | CT-002 | Агрегаты | S | TB | DP-09–13; профиль DP-17 | — | supporting_artifact_gap | UM-11 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-002-12 | CT-002 | Команды и события | A | TB | DP-09–13; профиль DP-17 | UC-CT002-02 | candidate_mapping | UM-12 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-002-13 | CT-002 | Транзакции | A | TB | DP-09–13; профиль DP-17 | UC-CT002-02 | candidate_mapping | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
+| TRM-002-14 | CT-002 | Сервисные границы | S | TB | DP-09–13; профиль DP-17 | — | architecture_or_evidence_artifact | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
+| TRM-002-15 | CT-002 | Аудит | A | TB | DP-26 | — | architecture_or_evidence_artifact | UM-15 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-003-01 | CT-003 | Бизнес-модель | A | TB | DP-09 | — | gap_uc_expected | UM-01 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-003-02 | CT-003 | Роли | A | TB | DP-09 | — | gap_uc_expected | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
+| TRM-003-03 | CT-003 | Юридические факты | A | TB | DP-09 | — | gap_uc_expected | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-003-04 | CT-003 | Жизненный цикл | A | TB | DP-09 | — | gap_uc_expected | UM-04 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-003-05 | CT-003 | Безопасность | A | TB | DP-02/06/09 | — | gap_uc_expected | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-003-06 | CT-003 | Обязательства | A | TB | DP-09/10; профиль DP-17 | UC-CT003-01 | candidate_mapping | UM-06 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-003-07 | CT-003 | Исполнение | A | TB | DP-10; профиль DP-17 | UC-CT003-01, UC-CT003-02 | candidate_mapping | UM-07 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-003-08 | CT-003 | SLA | C | TB | DP-11 | UC-CT003-02 | candidate_mapping | UM-08 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-003-09 | CT-003 | Приёмка | A | TB | DP-12 | UC-CT003-03 | candidate_mapping | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
+| TRM-003-10 | CT-003 | Финансы | A | TB | DP-13 | UC-CT003-03 | candidate_mapping | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
+| TRM-003-11 | CT-003 | Агрегаты | S | TB | DP-09–13; профиль DP-17 | — | supporting_artifact_gap | UM-11 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-003-12 | CT-003 | Команды и события | A | TB | DP-09–13; профиль DP-17 | UC-CT003-02 | candidate_mapping | UM-12 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-003-13 | CT-003 | Транзакции | A | TB | DP-09–13; профиль DP-17 | UC-CT003-02 | candidate_mapping | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
+| TRM-003-14 | CT-003 | Сервисные границы | S | TB | DP-09–13; профиль DP-17 | — | architecture_or_evidence_artifact | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
+| TRM-003-15 | CT-003 | Аудит | A | TB | DP-26 | — | architecture_or_evidence_artifact | UM-15 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-012-01 | CT-012 | Бизнес-модель | A | TB | DP-09 | — | gap_uc_expected | UM-01 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-012-02 | CT-012 | Роли | A | TB | DP-09 | — | gap_uc_expected | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
+| TRM-012-03 | CT-012 | Юридические факты | A | TB | DP-09 | — | gap_uc_expected | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-012-04 | CT-012 | Жизненный цикл | A | TB | DP-09 | — | gap_uc_expected | UM-04 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-012-05 | CT-012 | Безопасность | A | TB | DP-02/06/09 | — | gap_uc_expected | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-012-06 | CT-012 | Обязательства | A | TB | DP-09/10; профиль DP-15/16/19 | UC-CT012-01 | candidate_mapping | UM-06 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-012-07 | CT-012 | Исполнение | A | TB | DP-19; профиль DP-15/16 | UC-CT012-01, UC-CT012-02 | candidate_mapping | UM-07 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-012-08 | CT-012 | SLA | C | TB | DP-11 | UC-CT012-02 | candidate_mapping | UM-08 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-012-09 | CT-012 | Приёмка | A | TB | DP-12 | UC-CT012-03 | candidate_mapping | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
+| TRM-012-10 | CT-012 | Финансы | A | TB | DP-13 | UC-CT012-03 | candidate_mapping | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
+| TRM-012-11 | CT-012 | Агрегаты | S | TB | DP-09–13; профиль DP-15/16/19 | — | supporting_artifact_gap | UM-11 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-012-12 | CT-012 | Команды и события | A | TB | DP-09–13; профиль DP-15/16/19 | UC-CT012-02 | candidate_mapping | UM-12 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-012-13 | CT-012 | Транзакции | A | TB | DP-09–13; профиль DP-15/16/19 | UC-CT012-01 | candidate_mapping | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
+| TRM-012-14 | CT-012 | Сервисные границы | S | TB | DP-09–13; профиль DP-15/16/19 | — | architecture_or_evidence_artifact | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
+| TRM-012-15 | CT-012 | Аудит | A | TB | DP-26 | — | architecture_or_evidence_artifact | UM-15 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-004-01 | CT-004 | Бизнес-модель | A | TB | DP-09 | — | gap_uc_expected | UM-01 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-004-02 | CT-004 | Роли | A | TB | DP-09 | — | gap_uc_expected | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
+| TRM-004-03 | CT-004 | Юридические факты | A | TB | DP-09 | — | gap_uc_expected | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-004-04 | CT-004 | Жизненный цикл | A | TB | DP-09 | — | gap_uc_expected | UM-04 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-004-05 | CT-004 | Безопасность | A | TB | DP-02/06/09 | — | gap_uc_expected | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-004-06 | CT-004 | Обязательства | A | TB | DP-09/10; профиль DP-18 | UC-CT004-01, UC-CT004-02 | candidate_mapping | UM-06 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-004-07 | CT-004 | Исполнение | A | TB | DP-10; профиль DP-18 | UC-CT004-01, UC-CT004-02, UC-CT004-03 | candidate_mapping | UM-07 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-004-08 | CT-004 | SLA | C | TB | DP-11 | UC-CT004-03 | candidate_mapping | UM-08 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-004-09 | CT-004 | Приёмка | A | TB | DP-12 | UC-CT004-03, UC-CT004-04 | candidate_mapping | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
+| TRM-004-10 | CT-004 | Финансы | A | TB | DP-13 | UC-CT004-04 | candidate_mapping | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
+| TRM-004-11 | CT-004 | Агрегаты | S | TB | DP-09–13; профиль DP-18 | — | supporting_artifact_gap | UM-11 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-004-12 | CT-004 | Команды и события | A | TB | DP-09–13; профиль DP-18 | UC-CT004-02 | candidate_mapping | UM-12 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-004-13 | CT-004 | Транзакции | A | TB | DP-09–13; профиль DP-18 | UC-CT004-04 | candidate_mapping | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
+| TRM-004-14 | CT-004 | Сервисные границы | S | TB | DP-09–13; профиль DP-18 | — | architecture_or_evidence_artifact | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
+| TRM-004-15 | CT-004 | Аудит | A | TB | DP-26 | — | architecture_or_evidence_artifact | UM-15 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-008-01 | CT-008 | Бизнес-модель | A | TB | DP-09 | — | gap_uc_expected | UM-01 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-008-02 | CT-008 | Роли | A | TB | DP-09 | — | gap_uc_expected | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
+| TRM-008-03 | CT-008 | Юридические факты | A | TB | DP-09 | — | gap_uc_expected | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-008-04 | CT-008 | Жизненный цикл | A | TB | DP-09 | — | gap_uc_expected | UM-04 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-008-05 | CT-008 | Безопасность | A | TB | DP-02/06/09 | — | gap_uc_expected | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-008-06 | CT-008 | Обязательства | A | TB | DP-09/10; профиль DP-18 | UC-CT008-01 | candidate_mapping | UM-06 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-008-07 | CT-008 | Исполнение | A | TB | DP-10; профиль DP-18 | UC-CT008-01, UC-CT008-02 | candidate_mapping | UM-07 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-008-08 | CT-008 | SLA | C | TB | DP-11 | UC-CT008-02 | candidate_mapping | UM-08 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-008-09 | CT-008 | Приёмка | A | TB | DP-12 | UC-CT008-03 | candidate_mapping | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
+| TRM-008-10 | CT-008 | Финансы | A | TB | DP-13 | UC-CT008-03 | candidate_mapping | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
+| TRM-008-11 | CT-008 | Агрегаты | S | TB | DP-09–13; профиль DP-18 | — | supporting_artifact_gap | UM-11 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-008-12 | CT-008 | Команды и события | A | TB | DP-09–13; профиль DP-18 | UC-CT008-02 | candidate_mapping | UM-12 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-008-13 | CT-008 | Транзакции | A | TB | DP-09–13; профиль DP-18 | UC-CT008-03 | candidate_mapping | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
+| TRM-008-14 | CT-008 | Сервисные границы | S | TB | DP-09–13; профиль DP-18 | — | architecture_or_evidence_artifact | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
+| TRM-008-15 | CT-008 | Аудит | A | TB | DP-26 | — | architecture_or_evidence_artifact | UM-15 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-006-01 | CT-006 | Бизнес-модель | A | TB | DP-09 | — | gap_uc_expected | UM-01 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-006-02 | CT-006 | Роли | A | TB | DP-09 | — | gap_uc_expected | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
+| TRM-006-03 | CT-006 | Юридические факты | A | TB | DP-09 | UC-CT006-02 | candidate_mapping | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-006-04 | CT-006 | Жизненный цикл | A | TB | DP-09 | UC-CT006-02 | candidate_mapping | UM-04 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-006-05 | CT-006 | Безопасность | A | TB | DP-02/06/09 | — | gap_uc_expected | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-006-06 | CT-006 | Обязательства | A | TB | DP-09/10; профиль DP-19 | UC-CT006-01 | candidate_mapping | UM-06 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-006-07 | CT-006 | Исполнение | A | TB | DP-10; профиль DP-19 | UC-CT006-01, UC-CT006-03 | candidate_mapping | UM-07 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-006-08 | CT-006 | SLA | C | TB | DP-11 | — | gap_uc_expected | UM-08 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-006-09 | CT-006 | Приёмка | A | TB | DP-12 | UC-CT006-03 | candidate_mapping | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
+| TRM-006-10 | CT-006 | Финансы | A | TB | DP-13 | UC-CT006-02 | candidate_mapping | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
+| TRM-006-11 | CT-006 | Агрегаты | S | TB | DP-09–13; профиль DP-19 | — | supporting_artifact_gap | UM-11 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-006-12 | CT-006 | Команды и события | A | TB | DP-09–13; профиль DP-19 | — | supporting_artifact_gap | UM-12 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-006-13 | CT-006 | Транзакции | A | TB | DP-09–13; профиль DP-19 | UC-CT006-03 | candidate_mapping | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
+| TRM-006-14 | CT-006 | Сервисные границы | S | TB | DP-09–13; профиль DP-19 | — | architecture_or_evidence_artifact | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
+| TRM-006-15 | CT-006 | Аудит | A | TB | DP-26 | — | architecture_or_evidence_artifact | UM-15 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-007-01 | CT-007 | Бизнес-модель | A | TB | DP-09 | — | gap_uc_expected | UM-01 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-007-02 | CT-007 | Роли | A | TB | DP-09 | — | gap_uc_expected | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
+| TRM-007-03 | CT-007 | Юридические факты | A | TB | DP-09 | — | gap_uc_expected | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-007-04 | CT-007 | Жизненный цикл | A | TB | DP-09 | UC-CT007-02 | candidate_mapping | UM-04 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-007-05 | CT-007 | Безопасность | A | TB | DP-02/06/09 | — | gap_uc_expected | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-007-06 | CT-007 | Обязательства | A | TB | DP-09/10; профиль DP-19 | UC-CT007-01 | candidate_mapping | UM-06 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-007-07 | CT-007 | Исполнение | A | TB | DP-10; профиль DP-19 | UC-CT007-01, UC-CT007-02 | candidate_mapping | UM-07 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-007-08 | CT-007 | SLA | C | TB | DP-11 | — | gap_uc_expected | UM-08 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-007-09 | CT-007 | Приёмка | A | TB | DP-12 | UC-CT007-03 | candidate_mapping | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
+| TRM-007-10 | CT-007 | Финансы | A | TB | DP-13 | UC-CT007-03 | candidate_mapping | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
+| TRM-007-11 | CT-007 | Агрегаты | S | TB | DP-09–13; профиль DP-19 | — | supporting_artifact_gap | UM-11 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-007-12 | CT-007 | Команды и события | A | TB | DP-09–13; профиль DP-19 | — | supporting_artifact_gap | UM-12 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-007-13 | CT-007 | Транзакции | A | TB | DP-09–13; профиль DP-19 | UC-CT007-02 | candidate_mapping | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
+| TRM-007-14 | CT-007 | Сервисные границы | S | TB | DP-09–13; профиль DP-19 | — | architecture_or_evidence_artifact | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
+| TRM-007-15 | CT-007 | Аудит | A | TB | DP-26 | — | architecture_or_evidence_artifact | UM-15 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-013-01 | CT-013 | Бизнес-модель | A | TB | DP-09 | — | gap_uc_expected | UM-01 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-013-02 | CT-013 | Роли | A | TB | DP-09 | — | gap_uc_expected | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
+| TRM-013-03 | CT-013 | Юридические факты | A | TB | DP-09 | — | gap_uc_expected | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-013-04 | CT-013 | Жизненный цикл | A | TB | DP-09 | UC-CT013-02 | candidate_mapping | UM-04 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-013-05 | CT-013 | Безопасность | A | TB | DP-02/06/09 | UC-CT013-01 | candidate_mapping | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-013-06 | CT-013 | Обязательства | A | TB | DP-09/10; профиль DP-19 | UC-CT013-01 | candidate_mapping | UM-06 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-013-07 | CT-013 | Исполнение | A | TB | DP-10; профиль DP-19 | UC-CT013-01, UC-CT013-02 | candidate_mapping | UM-07 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-013-08 | CT-013 | SLA | C | TB | DP-11 | — | gap_uc_expected | UM-08 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-013-09 | CT-013 | Приёмка | A | TB | DP-12 | UC-CT013-03 | candidate_mapping | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
+| TRM-013-10 | CT-013 | Финансы | A | TB | DP-13 | UC-CT013-03 | candidate_mapping | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
+| TRM-013-11 | CT-013 | Агрегаты | S | TB | DP-09–13; профиль DP-19 | — | supporting_artifact_gap | UM-11 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-013-12 | CT-013 | Команды и события | A | TB | DP-09–13; профиль DP-19 | — | supporting_artifact_gap | UM-12 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-013-13 | CT-013 | Транзакции | A | TB | DP-09–13; профиль DP-19 | UC-CT013-02 | candidate_mapping | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
+| TRM-013-14 | CT-013 | Сервисные границы | S | TB | DP-09–13; профиль DP-19 | — | architecture_or_evidence_artifact | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
+| TRM-013-15 | CT-013 | Аудит | A | TB | DP-26 | — | architecture_or_evidence_artifact | UM-15 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-009-01 | CT-009 | Бизнес-модель | A | TB | DP-09 | — | gap_uc_expected | UM-01 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-009-02 | CT-009 | Роли | A | TB | DP-09 | — | gap_uc_expected | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
+| TRM-009-03 | CT-009 | Юридические факты | A | TB | DP-09 | UC-CT009-03 | candidate_mapping | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-009-04 | CT-009 | Жизненный цикл | A | TB | DP-09 | UC-CT009-03 | candidate_mapping | UM-04 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-009-05 | CT-009 | Безопасность | A | TB | DP-02/06/09 | UC-CT009-01 | candidate_mapping | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-009-06 | CT-009 | Обязательства | A | TB | DP-09/10; профиль DP-19 | UC-CT009-01 | candidate_mapping | UM-06 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-009-07 | CT-009 | Исполнение | A | TB | DP-10; профиль DP-19 | UC-CT009-02 | candidate_mapping | UM-07 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-009-08 | CT-009 | SLA | C | TB | DP-11 | — | gap_uc_expected | UM-08 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-009-09 | CT-009 | Приёмка | A | TB | DP-12 | UC-CT009-02 | candidate_mapping | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
+| TRM-009-10 | CT-009 | Финансы | A | TB | DP-13 | UC-CT009-02 | candidate_mapping | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
+| TRM-009-11 | CT-009 | Агрегаты | S | TB | DP-09–13; профиль DP-19 | — | supporting_artifact_gap | UM-11 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-009-12 | CT-009 | Команды и события | A | TB | DP-09–13; профиль DP-19 | UC-CT009-03 | candidate_mapping | UM-12 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-009-13 | CT-009 | Транзакции | A | TB | DP-09–13; профиль DP-19 | UC-CT009-01 | candidate_mapping | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
+| TRM-009-14 | CT-009 | Сервисные границы | S | TB | DP-09–13; профиль DP-19 | — | architecture_or_evidence_artifact | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
+| TRM-009-15 | CT-009 | Аудит | A | TB | DP-26 | — | architecture_or_evidence_artifact | UM-15 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-005-01 | CT-005 | Бизнес-модель | A | TB | DP-09 | — | gap_uc_expected | UM-01 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-005-02 | CT-005 | Роли | A | TB | DP-09 | — | gap_uc_expected | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
+| TRM-005-03 | CT-005 | Юридические факты | A | TB | DP-09 | — | gap_uc_expected | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-005-04 | CT-005 | Жизненный цикл | A | TB | DP-09 | — | gap_uc_expected | UM-04 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-005-05 | CT-005 | Безопасность | A | TB | DP-02/06/09 | — | gap_uc_expected | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-005-06 | CT-005 | Обязательства | A | TB | DP-09/10; профиль DP-20 | UC-CT005-01 | candidate_mapping | UM-06 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-005-07 | CT-005 | Исполнение | A | TB | DP-10; профиль DP-20 | UC-CT005-01, UC-CT005-02 | candidate_mapping | UM-07 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-005-08 | CT-005 | SLA | C | TB | DP-11 | UC-CT005-03 | candidate_mapping | UM-08 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-005-09 | CT-005 | Приёмка | A | TB | DP-12 | UC-CT005-03 | candidate_mapping | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
+| TRM-005-10 | CT-005 | Финансы | A | TB | DP-13 | UC-CT005-03 | candidate_mapping | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
+| TRM-005-11 | CT-005 | Агрегаты | S | TB | DP-09–13; профиль DP-20 | — | supporting_artifact_gap | UM-11 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-005-12 | CT-005 | Команды и события | A | TB | DP-09–13; профиль DP-20 | UC-CT005-02 | candidate_mapping | UM-12 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-005-13 | CT-005 | Транзакции | A | TB | DP-09–13; профиль DP-20 | UC-CT005-01 | candidate_mapping | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
+| TRM-005-14 | CT-005 | Сервисные границы | S | TB | DP-09–13; профиль DP-20 | — | architecture_or_evidence_artifact | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
+| TRM-005-15 | CT-005 | Аудит | A | TB | DP-26 | — | architecture_or_evidence_artifact | UM-15 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-010-01 | CT-010 | Бизнес-модель | A | TB | DP-09 | — | gap_uc_expected | UM-01 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-010-02 | CT-010 | Роли | A | TB | DP-09 | — | gap_uc_expected | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
+| TRM-010-03 | CT-010 | Юридические факты | A | TB | DP-09 | UC-CT010-03 | candidate_mapping | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-010-04 | CT-010 | Жизненный цикл | A | TB | DP-09 | — | gap_uc_expected | UM-04 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-010-05 | CT-010 | Безопасность | A | TB | DP-02/06/09 | UC-CT010-01 | candidate_mapping | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-010-06 | CT-010 | Обязательства | A | TB | DP-09/10; профиль DP-21 | UC-CT010-01 | candidate_mapping | UM-06 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-010-07 | CT-010 | Исполнение | A | TB | DP-10; профиль DP-21 | UC-CT010-01, UC-CT010-02 | candidate_mapping | UM-07 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-010-08 | CT-010 | SLA | C | TB | DP-11 | — | gap_uc_expected | UM-08 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-010-09 | CT-010 | Приёмка | A | TB | DP-12 | UC-CT010-02 | candidate_mapping | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
+| TRM-010-10 | CT-010 | Финансы | A | TB | DP-13 | UC-CT010-03 | candidate_mapping | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
+| TRM-010-11 | CT-010 | Агрегаты | S | TB | DP-09–13; профиль DP-21 | — | supporting_artifact_gap | UM-11 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-010-12 | CT-010 | Команды и события | A | TB | DP-09–13; профиль DP-21 | UC-CT010-03 | candidate_mapping | UM-12 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-010-13 | CT-010 | Транзакции | A | TB | DP-09–13; профиль DP-21 | UC-CT010-02 | candidate_mapping | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
+| TRM-010-14 | CT-010 | Сервисные границы | S | TB | DP-09–13; профиль DP-21 | — | architecture_or_evidence_artifact | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
+| TRM-010-15 | CT-010 | Аудит | A | TB | DP-26 | — | architecture_or_evidence_artifact | UM-15 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-011-01 | CT-011 | Бизнес-модель | A | TB | DP-09 | — | gap_uc_expected | UM-01 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-011-02 | CT-011 | Роли | A | TB | DP-09 | — | gap_uc_expected | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
+| TRM-011-03 | CT-011 | Юридические факты | A | TB | DP-09 | — | gap_uc_expected | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-011-04 | CT-011 | Жизненный цикл | A | TB | DP-09 | — | gap_uc_expected | UM-04 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-011-05 | CT-011 | Безопасность | A | TB | DP-02/06/09 | UC-CT011-01 | candidate_mapping | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
+| TRM-011-06 | CT-011 | Обязательства | A | TB | DP-09/10; профиль DP-21 | UC-CT011-01 | candidate_mapping | UM-06 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-011-07 | CT-011 | Исполнение | A | TB | DP-10; профиль DP-21 | UC-CT011-02 | candidate_mapping | UM-07 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-011-08 | CT-011 | SLA | C | TB | DP-11 | UC-CT011-02 | candidate_mapping | UM-08 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-011-09 | CT-011 | Приёмка | A | TB | DP-12 | UC-CT011-03 | candidate_mapping | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
+| TRM-011-10 | CT-011 | Финансы | A | TB | DP-13 | UC-CT011-03 | candidate_mapping | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
+| TRM-011-11 | CT-011 | Агрегаты | S | TB | DP-09–13; профиль DP-21 | — | supporting_artifact_gap | UM-11 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-011-12 | CT-011 | Команды и события | A | TB | DP-09–13; профиль DP-21 | UC-CT011-03 | candidate_mapping | UM-12 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-011-13 | CT-011 | Транзакции | A | TB | DP-09–13; профиль DP-21 | UC-CT011-02 | candidate_mapping | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
+| TRM-011-14 | CT-011 | Сервисные границы | S | TB | DP-09–13; профиль DP-21 | — | architecture_or_evidence_artifact | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
+| TRM-011-15 | CT-011 | Аудит | A | TB | DP-26 | — | architecture_or_evidence_artifact | UM-15 | — | Partially Mapped (Частично сопоставлено) |
 
 
 
