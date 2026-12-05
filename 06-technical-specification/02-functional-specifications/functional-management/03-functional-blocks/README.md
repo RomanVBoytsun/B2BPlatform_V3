@@ -16,7 +16,7 @@
 
 ## Каталоги паспортов
 
-Индивидуальные спецификации Core приведены в каталоге [Core](core/README.md). Функциональные блоки Basic и Industry определены в [модульной функциональной архитектуре](../../../../01-requirements/functional-model/52-modular-functional-architecture.md) и [матрице приоритетов](../../../../01-requirements/functional-model/53-functional-priorities.md); их индивидуальная детализация относится к этапу 14 подготовки ТЗ.
+Индивидуальные спецификации Core приведены в каталоге [Core](core/README.md). Функциональные блоки Basic и Industry определены в [модульной функциональной архитектуре](../../../../02-functional-requirements/functional-model/52-modular-functional-architecture.md) и [матрице приоритетов](../../../../02-functional-requirements/functional-model/53-functional-priorities.md); их индивидуальная детализация относится к этапу 14 подготовки ТЗ.
 
 ## Состав паспорта
 
