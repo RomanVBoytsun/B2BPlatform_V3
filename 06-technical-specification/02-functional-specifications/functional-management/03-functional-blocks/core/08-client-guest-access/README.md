@@ -270,11 +270,11 @@ CORE-08 должен поддержать:
 ## 9. Связанные документы
 
 - [Единый шаблон функционального блока](../../00-functional-block-template.md).
-- [Требования: полномочия и жизненный цикл тенанта](../../../../../../01-requirements/02-authority-and-tenant-lifecycle.md).
-- [Подключение Клиента — вариант Б](../../../../../../02-architecture/03-business-processes/02-client-onboarding.md).
-- [Приложение B — подключение и первичное назначение](../../../../../../01-requirements/appendices/b-onboarding-and-initial-assignment.md).
-- [Приложение C — смена и восстановление администраторов](../../../../../../01-requirements/appendices/c-administrator-recovery.md).
-- [Приложение D — клиентская авторизация и матрица полномочий](../../../../../../01-requirements/appendices/d-client-authorization.md).
-- [Организационная модель OM-01–OM-09](../../../../../../02-architecture/02-domain-model/03-organizational-model.md).
-- [Модульная функциональная архитектура](../../../../../../01-requirements/functional-model/52-modular-functional-architecture.md).
-- [Функциональный состав прототипа P1](../../../../../../01-requirements/functional-model/54-prototype-functional-scope.md).
+- [Требования: полномочия и жизненный цикл тенанта](../../../../../../02-functional-requirements/02-authority-and-tenant-lifecycle.md).
+- [Подключение Клиента — вариант Б](../../../../../../03-architecture/03-business-processes/02-client-onboarding.md).
+- [Приложение B — подключение и первичное назначение](../../../../../../02-functional-requirements/appendices/b-onboarding-and-initial-assignment.md).
+- [Приложение C — смена и восстановление администраторов](../../../../../../02-functional-requirements/appendices/c-administrator-recovery.md).
+- [Приложение D — клиентская авторизация и матрица полномочий](../../../../../../02-functional-requirements/appendices/d-client-authorization.md).
+- [Организационная модель OM-01–OM-09](../../../../../../03-architecture/02-domain-model/03-organizational-model.md).
+- [Модульная функциональная архитектура](../../../../../../02-functional-requirements/functional-model/52-modular-functional-architecture.md).
+- [Функциональный состав прототипа P1](../../../../../../02-functional-requirements/functional-model/54-prototype-functional-scope.md).
