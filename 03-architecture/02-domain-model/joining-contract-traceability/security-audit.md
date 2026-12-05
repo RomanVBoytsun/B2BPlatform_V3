@@ -1,5 +1,7 @@
 # Безопасность, полномочия и юридические доказательства CT-001
 
+Режим MD/JSON: сводное представление; машинные записи проверок — в security-audit.json.
+
 [CT-001](../05-joining-contract.md) · [CT-V](residual-guarantees.md) · [TD](technical-decisions.md).
 
 | ID | Область | CT-V | TD | Предмет проверки |
