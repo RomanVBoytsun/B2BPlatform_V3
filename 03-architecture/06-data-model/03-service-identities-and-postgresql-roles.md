@@ -43,6 +43,37 @@ DB_OWNER, а также групповые роли привилегий дол�
 
 Чтение данных другой области выполняется через её API/контракт или разрешённую проекцию. Наличие технической возможности подключения к PostgreSQL instance не означает право подключаться к каждой логической БД внутри него.
 
+## 3.1 Соответствие контейнерам C4 L2
+
+Матрица ниже опирается на текущие логические контейнеры C4 L2. Контейнер — архитектурная граница; отдельная Service Identity и DB login назначаются ему как исполняемой компоненте. Имена в таблице — логические обозначения, не утверждённые физические имена учётных записей.
+
+| Контейнер C4 | Логическая Service Identity | Целевая БД | Runtime DB role | Прямой доступ к другим БД |
+|---|---|---|---|---|
+| Platform Management API | platform-management | Central Owner DB | CP_APP_RW | Запрещён |
+| Owner Business API | owner-business | Owner Business DB | OB_APP_RW | Запрещён |
+| Tenant Business API | tenant-business | Только выбранная Tenant DB | TB_APP_RW для конкретного tenant_id | Запрещён к Central Owner, Owner Business, IAM и другим Tenant DB |
+| IAM | iam | IAM DB | IAM_APP_RW | Запрещён к хозяйственным БД |
+| API Gateway | api-gateway | Нет DB login | Нет | Только API |
+| BFF | bff | Нет DB login | Нет | Только API |
+| Workflow Workers | workflow-workers | По умолчанию нет DB login | Нет; при отдельном обосновании — отдельная ограниченная роль в БД владельца | Не получают универсальный доступ; команды через API владельца |
+| Event Broker | event-broker | Собственное хранилище брокера по отдельной модели | Не DB role бизнес-БД | Нет доступа к бизнес-БД |
+| Notification Adapter | notification-adapter | Нет доступа к бизнес-БД | Нет | API/каналы уведомлений |
+| Observability | observability | Нет доступа к авторитетным бизнес-БД | Только собственное telemetry storage по отдельной модели | Не читать бизнес-БД напрямую |
+
+Соответствие следует текущим связям C4: Platform Management API записывает в Central Owner DB; Owner Business API — в Owner Business DB; IAM — в IAM DB; Tenant Business API — в выбранную Tenant DB. Между Management, Owner Business и Tenant Business используются API/контракты. Gateway/BFF не подключаются к БД. Worker доставляет команды владельцам, а не становится обходным писателем.
+
+### 3.2 Логические имена ролей
+
+Примеры алиасов для обсуждения и последующей генерации конфигурации:
+- CP_APP_RW — runtime роль Platform Management API в Central Owner DB;
+- OB_APP_RW — runtime роль Owner Business API в Owner Business DB;
+- IAM_APP_RW — runtime роль IAM в IAM DB;
+- TB_APP_RW — роль Tenant Business API, выдаваемая отдельно для каждой выбранной Tenant DB, не общая роль с правами на все БД;
+- *_MIGRATOR — временная миграционная роль соответствующей БД;
+- *_OWNER — NOLOGIN владелец объектов соответствующей БД/схемы.
+
+Эти обозначения не являются готовыми именами PostgreSQL roles. Физические имена и конкретные grants будут утверждены после детализации схем и операций.
+
 ## 4. Правила выдачи DB grants
 
 ### 4.1 Общие ограничения runtime
