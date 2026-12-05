@@ -4,7 +4,7 @@
 
 ## Классы
 
-![Классы операций](../diagrams/critical-operation-classes.svg)
+![Классы операций](../diagrams/documents-and-operations/critical-operation-classes.svg)
 
 | Код | Наименование | Контроль |
 |---|---|---|
@@ -92,9 +92,9 @@ CE — отдельная защитная категория, не ступен
 
 ## Процесс
 
-![Подтверждение операций](../diagrams/critical-operation-approval.svg)
+![Подтверждение операций](../diagrams/documents-and-operations/critical-operation-approval.svg)
 
-![Жизненный цикл заявки](../diagrams/critical-operation-lifecycle.svg)
+![Жизненный цикл заявки](../diagrams/documents-and-operations/critical-operation-lifecycle.svg)
 
 C2: инициатор → независимый утверждающий → серверное исполнение. C3: инициатор → два независимых утверждающих → исполнение. Руководитель и Security — пример состава C3, не универсальное назначение; если один из них инициатор, требуется другой уполномоченный независимый участник. При отсутствии необходимого состава операция не выполняется. CE: уполномоченное лицо → немедленная защитная операция → последующий независимый контроль.
 
