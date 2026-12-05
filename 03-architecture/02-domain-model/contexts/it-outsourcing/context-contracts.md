@@ -3,7 +3,7 @@
 
 [DDD-паспорт](README.md) · [Команды и события](commands-events.md) · [CT-014](../../07-it-outsourcing-contract.md)
 
-![Карта контрактов CT-014](../../../diagrams/ct-014-ddd-contracts.svg)
+![Карта контрактов CT-014](../../../diagrams/ct-014/ct-014-ddd-contracts.svg)
 
 ## 1. Реестр IC-01–10
 
