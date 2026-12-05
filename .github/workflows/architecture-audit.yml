@@ -5,10 +5,15 @@ on:
     branches: [main]
     paths:
       - '**.md'
+      - '**/*.md'
       - '**.json'
+      - '**/*.json'
       - '**.py'
+      - '**/*.py'
       - '**.svg'
+      - '**/*.svg'
       - '**.png'
+      - '**/*.png'
       - '.github/workflows/architecture-audit.yml'
   pull_request:
     paths:
