@@ -2637,7 +2637,7 @@
       "common": "UM-04",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "Сценарий UC-CT015-05 сформирован по 1C-D04-01–03; юридическая применимость состояний и семантическое покрытие требуют проверки.",
       "references": [
         {
           "id": "1C-D04-01",
@@ -2659,9 +2659,11 @@
       "rule_verified_at": "1f83867dff81fb1260da1ab29a87560881b1980e",
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-CT015-05"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
       "owner_candidates": [
@@ -2677,7 +2679,7 @@
         }
       ],
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected"
+      "uc_mapping_class": "candidate_mapping"
     },
     {
       "id": "TRM-015-05",
