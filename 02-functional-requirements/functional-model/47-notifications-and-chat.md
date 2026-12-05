@@ -38,4 +38,4 @@ Notification, NotificationPreference, NotificationDelivery, Chat, ChatParticipan
 ## Состав прототипа
 Уведомления по основным событиям, центр, интерфейс и email; настройки категорий/каналов; личные и групповые внутренние чаты; чат с Клиентом по договору; вложения и ссылки; упоминания; доставка/прочтение; история; серверная изоляция и аудит. Email — канал уведомлений, не полноценный почтовый клиент. Правила хранения и доступ к архиву подлежат отдельной детализации.
 
-Источники: [авторизация](../../02-architecture/07-security-model/01-authorization-draft.md), [организационная модель](../../02-architecture/02-domain-model/03-organizational-model.md), [договорная функциональность](43-contract-management-coverage.md), [технический проект](../../02-architecture/41-prototype-technical-design.md).
+Источники: [авторизация](../../03-architecture/07-security-model/01-authorization-draft.md), [организационная модель](../../03-architecture/02-domain-model/03-organizational-model.md), [договорная функциональность](43-contract-management-coverage.md), [технический проект](../../03-architecture/41-prototype-technical-design.md).
