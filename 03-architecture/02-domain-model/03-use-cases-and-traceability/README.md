@@ -17,6 +17,7 @@
 - [33-uc-passport-index.json](33-uc-passport-index.json)
 - [34-uc-appendix-audit.md](34-uc-appendix-audit.md)
 - [34-uc-appendix-audit.json](34-uc-appendix-audit.json)
+- [35-uc-candidate-source-mapping-review.md](35-uc-candidate-source-mapping-review.md) — аудит 242 кандидатных связей UC с исходными требованиями.
 - [uc-passport-standard.md](uc-passport-standard.md)
 
 [К доменной модели](../README.md)
