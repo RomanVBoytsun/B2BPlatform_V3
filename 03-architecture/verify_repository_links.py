@@ -8,7 +8,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 CANONICAL = ("RomanVBoytsun", "B2BPlatform_V3")
-TEXT_SUFFIXES = {".md", ".yml", ".yaml", ".json", ".dsl", ".txt", ".py"}
+TEXT_SUFFIXES = {".md", ".mdx", ".yml", ".yaml", ".json", ".dsl", ".txt", ".py", ".svg", ".html", ".xml", ".sh", ".toml", ".cs", ".csproj", ".sln", ".ts", ".tsx", ".js", ".jsx", ".css"}
 URL_RE = re.compile(r"https?://[^\s<>\x22']+")
 SSH_RE = re.compile(r"(?:git@|ssh://git@)github\.com[:/]([^/\s:]+)/([^/\s]+?)(?:\.git)?(?:$|[\s\x22'])")
 
