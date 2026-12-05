@@ -2,7 +2,7 @@
 
 Модель TD-01–TD-20 определяет требования к происхождению, целостности и допуску артефактов. Продукты, физическая топология, доказательства и числовые критерии требуют выбора.
 
-![Доверенный CI/CD](../diagrams/trusted-deployment-pipeline.svg)
+![Доверенный CI/CD](../diagrams/platform-and-deployment/trusted-deployment-pipeline.svg)
 
 В эксплуатационной среде допускаются только идентифицированные, проверенные и разрешённые артефакты. Защищённый CI/CD проверяет происхождение, целостность и разрешённость; его наличие само по себе не исключает обход через привилегированный инфраструктурный доступ.
 
@@ -12,7 +12,7 @@ Source Management, Build Management, Quality Verification, Security Verification
 
 ## Build Once — Deploy Many
 
-![Продвижение одного артефакта](../diagrams/trusted-artifact-promotion.svg)
+![Продвижение одного артефакта](../diagrams/platform-and-deployment/trusted-artifact-promotion.svg)
 
 В рамках релиза продвигается один проверенный артефакт с фиксированным digest, а не повторная сборка для Production. Конфигурация, секреты и служебные идентичности изолированы по средам. Development/Test/Staging — возможные среды, Prototype/MVP/Production — этапы развития; карта сред открыта.
 
@@ -24,7 +24,7 @@ Artifact ID, Component ID, Version, Source Commit, Build ID, Build Identity, Art
 
 ## Deployment Gate
 
-![Допуск к развёртыванию](../diagrams/deployment-gate.svg)
+![Допуск к развёртыванию](../diagrams/platform-and-deployment/deployment-gate.svg)
 
 Проверяются служебная идентичность, происхождение, digest, доверенная подпись, результаты обязательных проверок, целевая среда, подтверждения CRIT, совместимость конфигурации и миграций. При невыполненной или неподтверждённой обязательной проверке — блокировка. Отключение обязательного Gate и развёртывание неподтверждённых артефактов запрещены.
 
@@ -48,19 +48,19 @@ Artifact ID, Component ID, Version, Source Commit, Build ID, Build Identity, Art
 
 ## Служебные идентичности CI/CD
 
-![Разделение идентичностей](../diagrams/deployment-identities.svg)
+![Разделение идентичностей](../diagrams/platform-and-deployment/deployment-identities.svg)
 
 Build Identity — чтение исходников и сборка; Verification Identity — проверки; Signing Identity — подпись по политике; Publish Identity — публикация; Deployment Identity — развёртывание в конкретной среде. Раздельные полномочия; точное количество технических идентичностей определяется позднее. Компрометация сборки не должна автоматически предоставлять право подписывать и устанавливать в Production.
 
 ## Жизненный цикл и откат
 
-![Жизненный цикл развёртывания](../diagrams/deployment-lifecycle.svg)
+![Жизненный цикл развёртывания](../diagrams/platform-and-deployment/deployment-lifecycle.svg)
 
 Requested → Verified → Approved → Deploying → Validating → Completed. Альтернативные состояния: Rejected, Cancelled, Failed, RollingBack, RolledBack, RecoveryRequired. Концептуальная модель, точные переходы и компенсации открыты. Откат только на допустимую проверенную версию с учётом схем БД, миграций (включая необратимые), API, событий, политик безопасности и запрета скомпрометированных версий.
 
 ## Контроль фактического состояния
 
-![Контроль отклонений](../diagrams/deployment-drift.svg)
+![Контроль отклонений](../diagrams/platform-and-deployment/deployment-drift.svg)
 
 Desired State сопоставляется с Actual State по версии, digest, конфигурации и идентичности. Configuration Drift фиксируется; реакция по политике с учётом риска остановки хозяйственных операций. Достоверность источника фактического состояния и защита от обхода требуют проверки.
 
