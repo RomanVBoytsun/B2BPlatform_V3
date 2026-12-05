@@ -2,7 +2,7 @@
 
 **Статус:** Accepted (Согласовано), TR-01–15, FF-01–15, WP-01–15. [Стандарт](contract-development-standard.md) · [Реестр](02-contract-types.md)
 
-![Разделение перевозочных договоров](../diagrams/transport-contract-group.svg)
+![Разделение перевозочных договоров](../diagrams/domains-and-contracts/transport-contract-group.svg)
 
 ## CT-002 — Организация перевозок
 
