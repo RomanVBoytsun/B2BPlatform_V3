@@ -20,7 +20,7 @@ def main():
     args = parser.parse_args()
     ah, uc, rv, ev = [load(n) for n in ("34-uc-appendix-audit.json", "33-uc-passport-index.json", "36-rv-acceptance-criteria.json", "37-ev-evidence-plan.json")]
     checks = {}
-    for name, data, count in (("AH", ah, 44), ("UC", uc, 76), ("RV", rv, 60), ("EV", ev, 15)):
+    for name, data, count in (("AH", ah, 44), ("UC", uc, 78), ("RV", rv, 60), ("EV", ev, 15)):
         ids = [r["id"] for r in data["records"]]
         checks[name+"_count_unique"] = len(ids) == len(set(ids)) == count
     ids = {r["id"] for r in uc["records"]}
