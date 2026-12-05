@@ -1,0 +1,90 @@
+name: Architecture audit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.md'
+      - '**.json'
+      - '**.py'
+      - '**.svg'
+      - '**.png'
+      - '.github/workflows/architecture-audit.yml'
+  pull_request:
+    paths:
+      - '**.md'
+      - '**.json'
+      - '**.py'
+      - '**.svg'
+      - '**.png'
+      - '.github/workflows/architecture-audit.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: architecture-audit-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate architecture artifacts and repository links
+        run: python 03-architecture/verify_architecture.py --report architecture-audit.json
+
+      - name: Validate EV structure
+        if: always()
+        run: python 03-architecture/02-domain-model/verify_ev_structure.py --report ev-structure.json
+
+      - name: Detect traceability rendering changes
+        id: render_changes
+        env:
+          BASE_SHA: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ] || [ -z "$BASE_SHA" ] || echo "$BASE_SHA" | grep -q '^0\+$'; then
+            echo "needed=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          git diff --name-only "$BASE_SHA" "$GITHUB_SHA" > changed-files.txt
+          if grep -Eq '^03-architecture/02-domain-model/joining-contract-traceability/.*\.svg$|^03-architecture/02-domain-model/joining-contract-traceability/image-review\.json$|^03-architecture/02-domain-model/render_traceability_ci\.py$|^03-architecture/02-domain-model/verify_joining_images\.py$' changed-files.txt; then
+            echo "needed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "needed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install traceability rendering dependencies
+        if: steps.render_changes.outputs.needed == 'true'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libcairo2 fonts-dejavu
+          python -m pip install --disable-pip-version-check --no-cache-dir CairoSVG==2.7.1
+
+      - name: Render traceability SVGs
+        if: steps.render_changes.outputs.needed == 'true'
+        run: python 03-architecture/02-domain-model/render_traceability_ci.py --output traceability-render
+
+      - name: Preserve audit evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: architecture-audit-evidence
+          path: |
+            architecture-audit.json
+            ev-structure.json
+            traceability-render/
+          if-no-files-found: warn
+          retention-days: 7

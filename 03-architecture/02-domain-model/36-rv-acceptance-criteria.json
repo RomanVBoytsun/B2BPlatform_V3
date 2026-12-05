@@ -1,0 +1,485 @@
+{
+  "status": "Accepted (Согласовано)",
+  "records": [
+    {
+      "id": "RV-01.1",
+      "section": "Требования",
+      "criterion": "полнота",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-01.2",
+      "section": "Требования",
+      "criterion": "атомарность",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-01.3",
+      "section": "Требования",
+      "criterion": "непротиворечивость",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-01.4",
+      "section": "Требования",
+      "criterion": "двусторонняя трассируемость",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-02.1",
+      "section": "UC",
+      "criterion": "основной сценарий",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-02.2",
+      "section": "UC",
+      "criterion": "альтернативы",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-02.3",
+      "section": "UC",
+      "criterion": "исключения",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-02.4",
+      "section": "UC",
+      "criterion": "критерии приёмки",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-03.1",
+      "section": "Договоры",
+      "criterion": "стороны",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-03.2",
+      "section": "Договоры",
+      "criterion": "юридические основания",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-03.3",
+      "section": "Договоры",
+      "criterion": "обязательства",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-03.4",
+      "section": "Договоры",
+      "criterion": "прекращение",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-04.1",
+      "section": "DDD",
+      "criterion": "границы контекстов",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-04.2",
+      "section": "DDD",
+      "criterion": "агрегаты",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-04.3",
+      "section": "DDD",
+      "criterion": "инварианты",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-04.4",
+      "section": "DDD",
+      "criterion": "межконтекстные зависимости",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-05.1",
+      "section": "Данные",
+      "criterion": "владение",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-05.2",
+      "section": "Данные",
+      "criterion": "идентификация",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-05.3",
+      "section": "Данные",
+      "criterion": "версионирование",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-05.4",
+      "section": "Данные",
+      "criterion": "жизненный цикл",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-06.1",
+      "section": "Состояния",
+      "criterion": "полнота статусов",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-06.2",
+      "section": "Состояния",
+      "criterion": "допустимость переходов",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-06.3",
+      "section": "Состояния",
+      "criterion": "условия переходов",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-06.4",
+      "section": "Состояния",
+      "criterion": "терминальные состояния",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-07.1",
+      "section": "Интеграции",
+      "criterion": "команды",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-07.2",
+      "section": "Интеграции",
+      "criterion": "события",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-07.3",
+      "section": "Интеграции",
+      "criterion": "API-контракты",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-07.4",
+      "section": "Интеграции",
+      "criterion": "ошибки",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-08.1",
+      "section": "Транзакции",
+      "criterion": "атомарность",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-08.2",
+      "section": "Транзакции",
+      "criterion": "конкурентность",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-08.3",
+      "section": "Транзакции",
+      "criterion": "идемпотентность",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-08.4",
+      "section": "Транзакции",
+      "criterion": "восстановление",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-09.1",
+      "section": "Безопасность",
+      "criterion": "аутентификация",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-09.2",
+      "section": "Безопасность",
+      "criterion": "авторизация",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-09.3",
+      "section": "Безопасность",
+      "criterion": "изоляция",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-09.4",
+      "section": "Безопасность",
+      "criterion": "отзыв полномочий",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-10.1",
+      "section": "Финансы",
+      "criterion": "основание начисления",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-10.2",
+      "section": "Финансы",
+      "criterion": "приёмка",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-10.3",
+      "section": "Финансы",
+      "criterion": "расчёты",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-10.4",
+      "section": "Финансы",
+      "criterion": "корректировки",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-11.1",
+      "section": "Микросервисы",
+      "criterion": "связанность",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-11.2",
+      "section": "Микросервисы",
+      "criterion": "автономность",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-11.3",
+      "section": "Микросервисы",
+      "criterion": "зависимости",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-11.4",
+      "section": "Микросервисы",
+      "criterion": "обоснование декомпозиции",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-12.1",
+      "section": "NFR",
+      "criterion": "производительность",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-12.2",
+      "section": "NFR",
+      "criterion": "доступность",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-12.3",
+      "section": "NFR",
+      "criterion": "масштабирование",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-12.4",
+      "section": "NFR",
+      "criterion": "восстановление",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-13.1",
+      "section": "TD/PoC",
+      "criterion": "полнота реестра",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-13.2",
+      "section": "TD/PoC",
+      "criterion": "зависимости",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-13.3",
+      "section": "TD/PoC",
+      "criterion": "критерии выбора",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-13.4",
+      "section": "TD/PoC",
+      "criterion": "доказательства",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-14.1",
+      "section": "Документация",
+      "criterion": "навигация",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-14.2",
+      "section": "Документация",
+      "criterion": "MD/JSON",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-14.3",
+      "section": "Документация",
+      "criterion": "SVG/PNG",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-14.4",
+      "section": "Документация",
+      "criterion": "оформление",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-15.1",
+      "section": "CI",
+      "criterion": "структурные проверки",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-15.2",
+      "section": "CI",
+      "criterion": "архитектурные проверки",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-15.3",
+      "section": "CI",
+      "criterion": "технические испытания",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "RV-15.4",
+      "section": "CI",
+      "criterion": "воспроизводимость",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    }
+  ]
+}

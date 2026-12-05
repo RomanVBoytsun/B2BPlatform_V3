@@ -1,0 +1,800 @@
+{
+  "id": "TD-08",
+  "status": "Open (Открыто)",
+  "detail_status": "Ready for Review (Готово к рассмотрению)",
+  "topics": [
+    {
+      "id": "EV-T01",
+      "title": "Концептуальная модель взаимодействия",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "EV-T02",
+      "title": "Реестр событий и авторитетные источники",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "EV-T03",
+      "title": "Контракты сообщений и версионность",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "EV-T04",
+      "title": "Transactional Outbox / Inbox",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "EV-T05",
+      "title": "Брокер сообщений и гарантии доставки",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "EV-T06",
+      "title": "Порядок обработки и дедупликация",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "EV-T07",
+      "title": "Retry, DLQ и Replay",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "EV-T08",
+      "title": "Безопасность критических взаимодействий",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "EV-T09",
+      "title": "Критерии технической приёмки",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    }
+  ],
+  "interaction_model": {
+    "status": "Approved (Согласовано)",
+    "types": [
+      {
+        "name": "Command (Команда)",
+        "purpose": "Запрос изменения состояния"
+      },
+      {
+        "name": "Domain Event (Доменное событие)",
+        "purpose": "Фиксация состоявшегося факта"
+      },
+      {
+        "name": "Integration Event (Интеграционное событие)",
+        "purpose": "Передача необходимых сведений между контекстами"
+      },
+      {
+        "name": "Query (Запрос)",
+        "purpose": "Получение сведений"
+      },
+      {
+        "name": "Execution Result (Результат исполнения)",
+        "purpose": "Сообщение о результате операции"
+      }
+    ],
+    "checks": [
+      {
+        "id": "EV-I01",
+        "criterion": "Событие публикуется после устойчивой фиксации факта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-I02",
+        "criterion": "Каждый тип события имеет авторитетный источник",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-I03",
+        "criterion": "Повторная доставка не создаёт повторного бизнес-эффекта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-I04",
+        "criterion": "Порядок доставки не заменяет проверку версии",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-I05",
+        "criterion": "Событие не является универсальным разрешением на операцию",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-I06",
+        "criterion": "Защитная блокировка не зависит исключительно от асинхронной доставки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-I07",
+        "criterion": "Replay не обходит CRIT/SOD",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-I08",
+        "criterion": "История событий не заменяет защищённый аудит",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-08-interaction-model.svg",
+    "source_refs": [
+      "JC-431–JC-460",
+      "TD-03",
+      "ET-01–ET-05"
+    ],
+    "scope": "Логическая модель; не предписание брокера, микросервисов или физической топологии. Не всякая команда создаёт факт или событие; событие публикуется только при устойчивой фиксации соответствующего факта."
+  },
+  "next_package": "TD-09: Хранение, архивирование и выдача документов",
+  "verification_status": "Not Run (Не выполнено)",
+  "event_registry": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "EV-R01",
+        "criterion": "Сохранение всех 88 канонических наименований событий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-R02",
+        "criterion": "Определение авторитетного источника каждого события",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-R03",
+        "criterion": "Разграничение внутренних и публикуемых событий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-R04",
+        "criterion": "Трассировка событий к требованиям JC",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-R05",
+        "criterion": "Разграничение события регистрации запроса и команды исполнения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-R06",
+        "criterion": "Исключение повторного эффекта при описании одного факта разными событиями",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "canonical_reference": "../05-joining-contract.md",
+    "canonical_section": "Предварительный единый реестр событий",
+    "declared_count": 88,
+    "observed_unique_count": 88,
+    "observed_list_count": 88,
+    "registry_count_verification": "Passed (Пройдено)",
+    "diagram": "../../diagrams/joining-event-ownership.svg",
+    "source_refs": [
+      "JC-431–JC-434",
+      "JC-443",
+      "JC-458",
+      "JC-459"
+    ],
+    "verification_status": "Not Run (Не выполнено)",
+    "open": [
+      "Индивидуальная трассировка типов к JC",
+      "Окончательный авторитетный владелец каждого типа",
+      "Граница внутренней и внешней публикации",
+      "Формальные контракты"
+    ]
+  },
+  "message_contract": {
+    "status": "Approved (Согласовано)",
+    "fields": [
+      {
+        "id": "event_id",
+        "meaning": "Уникальный идентификатор события"
+      },
+      {
+        "id": "event_type",
+        "meaning": "Тип события"
+      },
+      {
+        "id": "schema_version",
+        "meaning": "Версия структуры"
+      },
+      {
+        "id": "source",
+        "meaning": "Авторитетный источник"
+      },
+      {
+        "id": "occurred_at",
+        "meaning": "Время факта"
+      },
+      {
+        "id": "recorded_at",
+        "meaning": "Время регистрации"
+      },
+      {
+        "id": "aggregate_id",
+        "meaning": "Доменный объект"
+      },
+      {
+        "id": "aggregate_version",
+        "meaning": "Версия доменного объекта"
+      },
+      {
+        "id": "organization_id",
+        "meaning": "Организационная принадлежность"
+      },
+      {
+        "id": "tenant_id",
+        "meaning": "Тенант, если применимо"
+      },
+      {
+        "id": "correlation_id",
+        "meaning": "Связь событий процесса"
+      },
+      {
+        "id": "causation_id",
+        "meaning": "Причина события"
+      },
+      {
+        "id": "operation_id",
+        "meaning": "Связанная операция, если применимо"
+      },
+      {
+        "id": "payload",
+        "meaning": "Минимально необходимые данные"
+      }
+    ],
+    "version_rule": "schema_version и aggregate_version независимы; обязательность определяется контрактом; центральное событие может возникнуть до регистрации tenant_id.",
+    "diagram": "td-08-message-versioning.svg",
+    "source_refs": [
+      "JC-437–JC-442",
+      "JC-444–JC-446",
+      "JC-454",
+      "JC-455",
+      "ET-03"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "outbox_inbox": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "EV-O01",
+        "criterion": "Атомарная фиксация факта и обязательства публикации",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-O02",
+        "criterion": "Публикация только после успешного Commit",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-O03",
+        "criterion": "Сохранение обязательства публикации при сбое",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-O04",
+        "criterion": "Сохранение event_id при повторной отправке",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-O05",
+        "criterion": "Устойчивая идентификация обработки получателем",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-O06",
+        "criterion": "Атомарность локального бизнес-эффекта и регистрации обработки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-O07",
+        "criterion": "Подтверждение обработки после Commit",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-O08",
+        "criterion": "Самостоятельная защита и сверка внешних эффектов",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "../../diagrams/joining-event-transaction-boundaries.svg",
+    "source_refs": [
+      "JC-435–JC-437",
+      "JC-443",
+      "JC-451",
+      "ET-01",
+      "ET-02",
+      "TX-14"
+    ],
+    "scope": "Transactional Outbox/Inbox либо эквивалентные механизмы с доказанными гарантиями; локальная атомарность не распространяется автоматически на внешние эффекты.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "delivery_guarantees": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "EV-D01",
+        "criterion": "Устойчивость обязательства доставки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-D02",
+        "criterion": "Восстановление доставки после сбоя",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-D03",
+        "criterion": "Подтверждение приёма сообщения брокером",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-D04",
+        "criterion": "Разграничение транспортного подтверждения и бизнес-результата",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-D05",
+        "criterion": "Контролируемая обработка повторных сообщений",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-D06",
+        "criterion": "Изоляция ошибок отдельных получателей",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-D07",
+        "criterion": "Наблюдаемость состояния доставки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-D08",
+        "criterion": "Подтверждение гарантий посредством PoC",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "models": [
+      {
+        "name": "At-most-once",
+        "meaning": "Не более одного раза",
+        "decision": "Недостаточна для обязательных событий"
+      },
+      {
+        "name": "At-least-once",
+        "meaning": "Не менее одного раза при выполнении условий устойчивой доставки",
+        "decision": "Предпочтительная модель"
+      },
+      {
+        "name": "Exactly-once",
+        "meaning": "Ровно один раз в определённых границах",
+        "decision": "Не является обязательным требованием"
+      }
+    ],
+    "preferred_model": "At-least-once",
+    "diagram": "../../diagrams/joining-event-transaction-boundaries.svg",
+    "source_refs": [
+      "JC-435–JC-436",
+      "JC-443",
+      "JC-451–JC-452",
+      "JC-460",
+      "ET-01",
+      "ET-02",
+      "TX-14"
+    ],
+    "open": [
+      "Брокер и физическая топология",
+      "Условия устойчивого приёма, маршрутизация, сроки хранения и политика повторов",
+      "SLO доставки, восстановления и нагрузка"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "ordering_deduplication": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "EV-S01",
+        "criterion": "Устойчивая идентификация обработки события получателем",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-S02",
+        "criterion": "Защита от конкурентной обработки дубликатов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-S03",
+        "criterion": "Проверка актуальности версии доменного объекта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-S04",
+        "criterion": "Контролируемая обработка пропущенных версий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-S05",
+        "criterion": "Выявление противоречивых сведений одной версии",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-S06",
+        "criterion": "Проверка организационной и тенантной принадлежности",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-S07",
+        "criterion": "Безопасная очистка истории дедупликации",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-S08",
+        "criterion": "Авторитетная сверка при невозможности определить результат",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "../../diagrams/joining-event-reconciliation.svg",
+    "source_refs": [
+      "JC-437–JC-446",
+      "JC-451",
+      "ET-02",
+      "ET-03",
+      "TX-14",
+      "TX-15"
+    ],
+    "scope": "Дедупликация по устойчивой идентичности обработки в пределах получателя; конфликт содержимого не считается безопасным дубликатом. Универсальная непрерывность версий не требуется. Безопасная очистка не разрешает повторный эффект.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "retry_dlq_replay": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "EV-P01",
+        "criterion": "Классификация ошибок обработки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-P02",
+        "criterion": "Управляемая политика повторных попыток",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-P03",
+        "criterion": "Сохранение идентичности исходного события",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-P04",
+        "criterion": "Изоляция необрабатываемых сообщений",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-P05",
+        "criterion": "Сохранение причины ошибки и истории попыток",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-P06",
+        "criterion": "Контроль полномочий на Replay",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-P07",
+        "criterion": "Проверка актуальных обязательных условий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-P08",
+        "criterion": "Запрет повторного необратимого действия без самостоятельного разрешения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-P09",
+        "criterion": "Контроль восстановления проекций",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-P10",
+        "criterion": "Аудит повторной обработки и урегулирования",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-08-retry-dlq-replay.svg",
+    "source_refs": [
+      "JC-447–JC-457",
+      "ET-04",
+      "LT-04",
+      "TX-14–TX-16"
+    ],
+    "scope": "Retry при устранимой ошибке; изоляция и урегулирование при необрабатываемой; Replay не является новым разрешением. Неизвестный внешний эффект требует сверки. Не каждое повторное исполнение является replay.",
+    "verification_status": "Not Run (Не выполнено)",
+    "open": [
+      "Числовые параметры retry и backoff",
+      "Физическая реализация DLQ и политика хранения",
+      "Политика очистки дедупликации и replay после очистки",
+      "Разграничение полномочий и эксплуатационные SLO"
+    ]
+  },
+  "critical_interactions": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "EV-C01",
+        "criterion": "Проверка актуальных оснований исполнения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-C02",
+        "criterion": "Соблюдение CRIT/SOD",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-C03",
+        "criterion": "Защита от устаревших команд",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-C04",
+        "criterion": "Независимость защитных блокировок от асинхронной доставки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-C05",
+        "criterion": "Fencing непосредственно на границе необратимого действия",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-C06",
+        "criterion": "Координация в пределах общего инварианта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-C07",
+        "criterion": "Сохранение независимых оснований доступа",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "EV-C08",
+        "criterion": "Аудит критических взаимодействий",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "canonical_constraints": [
+      {
+        "event": "JoiningContractBecameEffective",
+        "prohibited_action": "Безусловное открытие рабочего доступа"
+      },
+      {
+        "event": "JoiningContractTerminated",
+        "prohibited_action": "Безусловное отключение при непрерывной замене"
+      },
+      {
+        "event": "JoiningContractReplaced",
+        "prohibited_action": "Создание второго тенанта"
+      },
+      {
+        "event": "ContractFactCorrected",
+        "prohibited_action": "Автоматическая реактивация"
+      },
+      {
+        "event": "ContractReverificationCompleted",
+        "prohibited_action": "Безусловное снятие блокировок"
+      },
+      {
+        "event": "TenantReactivationCancelled",
+        "prohibited_action": "Автоматическое удаление БД"
+      },
+      {
+        "event": "TenantDecommissioningApproved",
+        "prohibited_action": "Немедленное необратимое удаление"
+      },
+      {
+        "event": "TenantWorkingDatabaseDeleted",
+        "prohibited_action": "Создание нового tenant_id без остальных проверок"
+      },
+      {
+        "event": "OrganizationAdministratorAssigned",
+        "prohibited_action": "Автоматическая выдача хозяйственных Grant"
+      }
+    ],
+    "diagram": "td-08-critical-interactions.svg",
+    "source_refs": [
+      "JC-442",
+      "JC-445",
+      "JC-447–JC-450",
+      "JC-453",
+      "JC-460",
+      "ET-05",
+      "TX-16",
+      "TX-18",
+      "TD-02",
+      "TD-04",
+      "TD-06"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "acceptance": {
+    "status": "Approved (Согласовано)",
+    "groups": [
+      {
+        "scope": "Инварианты",
+        "criterion_refs": [
+          "EV-I01",
+          "EV-I02",
+          "EV-I03",
+          "EV-I04",
+          "EV-I05",
+          "EV-I06",
+          "EV-I07",
+          "EV-I08"
+        ]
+      },
+      {
+        "scope": "Реестр событий",
+        "criterion_refs": [
+          "EV-R01",
+          "EV-R02",
+          "EV-R03",
+          "EV-R04",
+          "EV-R05",
+          "EV-R06"
+        ]
+      },
+      {
+        "scope": "Outbox / Inbox",
+        "criterion_refs": [
+          "EV-O01",
+          "EV-O02",
+          "EV-O03",
+          "EV-O04",
+          "EV-O05",
+          "EV-O06",
+          "EV-O07",
+          "EV-O08"
+        ]
+      },
+      {
+        "scope": "Гарантии доставки",
+        "criterion_refs": [
+          "EV-D01",
+          "EV-D02",
+          "EV-D03",
+          "EV-D04",
+          "EV-D05",
+          "EV-D06",
+          "EV-D07",
+          "EV-D08"
+        ]
+      },
+      {
+        "scope": "Порядок и дедупликация",
+        "criterion_refs": [
+          "EV-S01",
+          "EV-S02",
+          "EV-S03",
+          "EV-S04",
+          "EV-S05",
+          "EV-S06",
+          "EV-S07",
+          "EV-S08"
+        ]
+      },
+      {
+        "scope": "Retry, DLQ, Replay",
+        "criterion_refs": [
+          "EV-P01",
+          "EV-P02",
+          "EV-P03",
+          "EV-P04",
+          "EV-P05",
+          "EV-P06",
+          "EV-P07",
+          "EV-P08",
+          "EV-P09",
+          "EV-P10"
+        ]
+      },
+      {
+        "scope": "Безопасность",
+        "criterion_refs": [
+          "EV-C01",
+          "EV-C02",
+          "EV-C03",
+          "EV-C04",
+          "EV-C05",
+          "EV-C06",
+          "EV-C07",
+          "EV-C08"
+        ]
+      },
+      {
+        "scope": "Канонические правила",
+        "criterion_refs": [
+          "JC-431",
+          "JC-432",
+          "JC-433",
+          "JC-434",
+          "JC-435",
+          "JC-436",
+          "JC-437",
+          "JC-438",
+          "JC-439",
+          "JC-440",
+          "JC-441",
+          "JC-442",
+          "JC-443",
+          "JC-444",
+          "JC-445",
+          "JC-446",
+          "JC-447",
+          "JC-448",
+          "JC-449",
+          "JC-450",
+          "JC-451",
+          "JC-452",
+          "JC-453",
+          "JC-454",
+          "JC-455",
+          "JC-456",
+          "JC-457",
+          "JC-458",
+          "JC-459",
+          "JC-460"
+        ]
+      },
+      {
+        "scope": "Транзакционные сценарии",
+        "criterion_refs": [
+          "TX-14",
+          "TX-15",
+          "TX-16",
+          "TX-18"
+        ]
+      }
+    ],
+    "reference_count": 90,
+    "additional_checks": [
+      "88 типов событий: индивидуальная трассировка и окончательные владельцы",
+      "14 атрибутов сообщений: физические контракты и совместимость",
+      "9 канонических критических взаимодействий"
+    ],
+    "scope": "90 ссылок, не 90 независимых испытаний; существующие TX и PoC сохраняются",
+    "verification_status": "Not Run (Не выполнено)",
+    "closure_conditions": [
+      {
+        "criterion": "Утверждены формальные контракты и авторитетные владельцы",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Проверены потери, дубликаты, нарушение порядка и восстановление",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Подтверждены критические ограничения, внешние эффекты и fencing",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Выбраны и проверены физические механизмы, брокер, параметры и SLO",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Зарегистрированы доказательства технических испытаний",
+        "status": "Not Confirmed (Не подтверждено)"
+      }
+    ]
+  },
+  "documentation_assessment": {
+    "status": "Ready for Review (Готово к рассмотрению)",
+    "topics_approved": 9,
+    "acceptance_references": 90,
+    "verification_status": "Not Run (Не выполнено)",
+    "ci": "Not Confirmed (Не подтверждено)",
+    "visual_review": "Not Confirmed (Не подтверждено)"
+  }
+}

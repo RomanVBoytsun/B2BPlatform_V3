@@ -1,0 +1,1634 @@
+{
+  "base_sha": "594b36deff280747bf57f60368a3283bcd20c325",
+  "status": "Accepted (Согласовано) — концептуальный реестр",
+  "original": [
+    {
+      "id": "UC-01",
+      "source_hint": "B.1; JC-21–30",
+      "owner_candidate": "DP-04/05",
+      "proposal": "Подтвердить юридическое основание до provision",
+      "exception": "Неподтверждённое основание — не активировать",
+      "existing_jc_count": 278,
+      "existing_trm": [
+        "TRM-001-01",
+        "TRM-001-02",
+        "TRM-001-03",
+        "TRM-001-04",
+        "TRM-001-05",
+        "TRM-001-06",
+        "TRM-001-07",
+        "TRM-001-11",
+        "TRM-001-12",
+        "TRM-001-13",
+        "TRM-001-15"
+      ],
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
+    },
+    {
+      "id": "UC-02",
+      "source_hint": "B.1; JC-14/20/29/30",
+      "owner_candidate": "DP-05",
+      "proposal": "Проверить готовность БД, Active и назначение",
+      "exception": "Сбой подключения не создаёт второй тенант",
+      "existing_jc_count": 278,
+      "existing_trm": [
+        "TRM-001-01",
+        "TRM-001-02",
+        "TRM-001-03",
+        "TRM-001-04",
+        "TRM-001-05",
+        "TRM-001-06",
+        "TRM-001-07",
+        "TRM-001-11",
+        "TRM-001-12",
+        "TRM-001-13",
+        "TRM-001-15"
+      ],
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
+    },
+    {
+      "id": "UC-03",
+      "source_hint": "B.3–B.4; C",
+      "owner_candidate": "DP-01/02",
+      "proposal": "Проверить назначение, приглашение и MFA",
+      "exception": "Конкурирующее назначение не создаёт второго администратора",
+      "existing_jc_count": 27,
+      "existing_trm": [
+        "TRM-001-02"
+      ],
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
+    },
+    {
+      "id": "UC-04",
+      "source_hint": "B.2; §8",
+      "owner_candidate": "DP-03/06",
+      "proposal": "Проверить заказчика и согласование подключения",
+      "exception": "Спорная идентичность — сверка",
+      "existing_jc_count": 20,
+      "existing_trm": [],
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
+    },
+    {
+      "id": "UC-05",
+      "source_hint": "B.2; §8",
+      "owner_candidate": "DP-08/09",
+      "proposal": "Проверить локальный признак и отдельные договорные основания",
+      "exception": "Признак не заменяет Grant",
+      "existing_jc_count": 20,
+      "existing_trm": [],
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
+    },
+    {
+      "id": "UC-06",
+      "source_hint": "D; §8",
+      "owner_candidate": "DP-06",
+      "proposal": "Администратор Клиента выдаёт права в пределах Entitlement",
+      "exception": "Превышение scope — отказ",
+      "existing_jc_count": 8,
+      "existing_trm": [],
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
+    },
+    {
+      "id": "UC-07",
+      "source_hint": "§9; D",
+      "owner_candidate": "DP-07",
+      "proposal": "Запросить гостевой доступ с ресурсами, действиями и сроком",
+      "exception": "Нет согласования — нет доступа",
+      "existing_jc_count": 9,
+      "existing_trm": [
+        "TRM-001-05"
+      ],
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
+    },
+    {
+      "id": "UC-08",
+      "source_hint": "§9; G",
+      "owner_candidate": "DP-07/02",
+      "proposal": "Подтвердить принимающей стороной и проверить локального представителя",
+      "exception": "Недействующее полномочие — отказ",
+      "existing_jc_count": 9,
+      "existing_trm": [
+        "TRM-001-05"
+      ],
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
+    },
+    {
+      "id": "UC-09",
+      "source_hint": "D.7; E.1",
+      "owner_candidate": "DP-06/09/23",
+      "proposal": "Единый список разрешённых договоров; отдельный Grant на документ",
+      "exception": "Частичный сбой списка и снятая публикация — по E.1/D.7",
+      "existing_jc_count": 0,
+      "existing_trm": [],
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
+    },
+    {
+      "id": "UC-10",
+      "source_hint": "§9; D; G",
+      "owner_candidate": "DP-07/06",
+      "proposal": "Отозвать любой стороной или по истечении",
+      "exception": "Новые запросы запрещены в установленном SLO",
+      "existing_jc_count": 2,
+      "existing_trm": [
+        "TRM-001-05"
+      ],
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
+    },
+    {
+      "id": "UC-11",
+      "source_hint": "§13; PoC-1",
+      "owner_candidate": "DP-02/06/09",
+      "proposal": "Проверить серверную изоляцию ресурсов и БД",
+      "exception": "Подмена tenant_id/IDOR — отказ без утечки",
+      "existing_jc_count": 5,
+      "existing_trm": [],
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
+    },
+    {
+      "id": "UC-12",
+      "source_hint": "§12; исходный UC-12",
+      "owner_candidate": "DP-01",
+      "proposal": "Зафиксировать применимое основание обработки ПДн и уведомления",
+      "exception": "Нет необходимого основания — не продолжать соответствующую обработку",
+      "existing_jc_count": 0,
+      "existing_trm": [],
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
+    },
+    {
+      "id": "UC-13",
+      "source_hint": "A.1–A.2",
+      "owner_candidate": "DP-03",
+      "proposal": "Подтвердить однозначное сопоставление реквизитов",
+      "exception": "Неоднозначность — ручная проверка",
+      "existing_jc_count": 7,
+      "existing_trm": [
+        "TRM-001-11",
+        "TRM-001-13"
+      ],
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
+    },
+    {
+      "id": "UC-14",
+      "source_hint": "A.2–A.5",
+      "owner_candidate": "DP-03",
+      "proposal": "Исправить ошибочное сопоставление с сохранением истории",
+      "exception": "Старые зависимые полномочия отозвать по применимости",
+      "existing_jc_count": 8,
+      "existing_trm": [],
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
+    },
+    {
+      "id": "UC-15",
+      "source_hint": "F; G",
+      "owner_candidate": "DP-08/02",
+      "proposal": "Раздельные команды изменения карточки, версии и подтверждение",
+      "exception": "Конфликт версии и отзыв перед записью — отказ",
+      "existing_jc_count": 1,
+      "existing_trm": [],
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
+    },
+    {
+      "id": "UC-16",
+      "source_hint": "C; B.3–B.4",
+      "owner_candidate": "DP-02/01",
+      "proposal": "Смена или восстановление администратора по установленному основанию",
+      "exception": "Не создавать двух действующих администраторов",
+      "existing_jc_count": 25,
+      "existing_trm": [],
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
+    },
+    {
+      "id": "UC-17",
+      "source_hint": "§10; JC-74/75",
+      "owner_candidate": "DP-05/06",
+      "proposal": "Каскадная блокировка в нужном scope и контролируемое возобновление",
+      "exception": "Независимые доступы сохраняются",
+      "existing_jc_count": 39,
+      "existing_trm": [
+        "TRM-001-04",
+        "TRM-001-05"
+      ],
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
+    },
+    {
+      "id": "UC-18",
+      "source_hint": "§10; JC-94–114",
+      "owner_candidate": "DP-05",
+      "proposal": "Реактивация после миграции и Gate",
+      "exception": "Нет безопасной миграции — отказ без автоматического удаления",
+      "existing_jc_count": 241,
+      "existing_trm": [
+        "TRM-001-04",
+        "TRM-001-05",
+        "TRM-001-06",
+        "TRM-001-07",
+        "TRM-001-12",
+        "TRM-001-13",
+        "TRM-001-15"
+      ],
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
+    },
+    {
+      "id": "UC-19",
+      "source_hint": "H.2–H.3; §11",
+      "owner_candidate": "DP-05/26",
+      "proposal": "Уведомление, срок 30 дней, выгрузка и подтверждение удаления",
+      "exception": "Нет подтверждения готовности — не удалять",
+      "existing_jc_count": 129,
+      "existing_trm": [
+        "TRM-001-12"
+      ],
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
+    },
+    {
+      "id": "UC-20",
+      "source_hint": "§10–11; JC-115–118",
+      "owner_candidate": "DP-05",
+      "proposal": "Создать новый tenant_id после Decommissioned",
+      "exception": "Старая рабочая БД и Grant не восстанавливаются автоматически",
+      "existing_jc_count": 110,
+      "existing_trm": [
+        "TRM-001-12"
+      ],
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
+    },
+    {
+      "id": "UC-21",
+      "source_hint": "E.2",
+      "owner_candidate": "DP-09",
+      "proposal": "Создать карточку, проверить публикацию и исправление версии",
+      "exception": "Черновик скрыт; contract_id сохраняется",
+      "existing_jc_count": 0,
+      "existing_trm": [],
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
+    },
+    {
+      "id": "UC-22",
+      "source_hint": "E.2; D.7",
+      "owner_candidate": "DP-09/23/06",
+      "proposal": "Загрузить, опубликовать, заменить или снять документ",
+      "exception": "Новый запрос старой версии запрещён независимо от TTL",
+      "existing_jc_count": 0,
+      "existing_trm": [],
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
+    },
+    {
+      "id": "UC-23",
+      "source_hint": "E.2; D; G",
+      "owner_candidate": "DP-09/06",
+      "proposal": "Отозвать прежнее основание, подтвердить нового заказчика и публикацию",
+      "exception": "Старые Grant не переносятся",
+      "existing_jc_count": 0,
+      "existing_trm": [],
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "ua_status": "Accepted (Согласовано) — уточнение"
+    }
+  ],
+  "existing_ct014": [
+    {
+      "id": "UC-CT014-01",
+      "ct": "CT-014",
+      "name": "Регистрация и вступление договора в силу",
+      "criterion": "Подтверждённый юридический факт и применимые даты",
+      "exception": "Неподтверждённый факт",
+      "source": "contexts/it-outsourcing/use-cases.md",
+      "status": "Existing candidate (Существующий кандидат)"
+    },
+    {
+      "id": "UC-CT014-02",
+      "ct": "CT-014",
+      "name": "Версии условий, продление и бессрочность",
+      "criterion": "История версий не переписывается; бессрочность явная",
+      "exception": "Конфликт версии",
+      "source": "contexts/it-outsourcing/use-cases.md",
+      "status": "Existing candidate (Существующий кандидат)"
+    },
+    {
+      "id": "UC-CT014-03",
+      "ct": "CT-014",
+      "name": "Подключение Клиента и публикация",
+      "criterion": "Доступ только к разрешённой публикации",
+      "exception": "Чужой договор",
+      "source": "contexts/it-outsourcing/use-cases.md",
+      "status": "Existing candidate (Существующий кандидат)"
+    },
+    {
+      "id": "UC-CT014-04",
+      "ct": "CT-014",
+      "name": "Предоставление и отзыв доступа",
+      "criterion": "Отзыв в SLO; критическая запись защищена",
+      "exception": "Недействующий Grant",
+      "source": "contexts/it-outsourcing/use-cases.md",
+      "status": "Existing candidate (Существующий кандидат)"
+    },
+    {
+      "id": "UC-CT014-05",
+      "ct": "CT-014",
+      "name": "Плановое исполнение",
+      "criterion": "Один WorkItem на обязательство",
+      "exception": "Повтор триггера",
+      "source": "contexts/it-outsourcing/use-cases.md",
+      "status": "Existing candidate (Существующий кандидат)"
+    },
+    {
+      "id": "UC-CT014-06",
+      "ct": "CT-014",
+      "name": "Заявки, инциденты и изменения",
+      "criterion": "Принятие по основанию; тип не подменяет приоритет",
+      "exception": "Работа вне объёма",
+      "source": "contexts/it-outsourcing/use-cases.md",
+      "status": "Existing candidate (Существующий кандидат)"
+    },
+    {
+      "id": "UC-CT014-07",
+      "ct": "CT-014",
+      "name": "Работы, задачи и результаты",
+      "criterion": "Обязательные задачи проверены; результат версионный",
+      "exception": "Незавершённая задача",
+      "source": "contexts/it-outsourcing/use-cases.md",
+      "status": "Existing candidate (Существующий кандидат)"
+    },
+    {
+      "id": "UC-CT014-08",
+      "ct": "CT-014",
+      "name": "Управление SLA",
+      "criterion": "Расчёт воспроизводим по событиям и календарю",
+      "exception": "Необоснованная пауза",
+      "source": "contexts/it-outsourcing/use-cases.md",
+      "status": "Existing candidate (Существующий кандидат)"
+    },
+    {
+      "id": "UC-CT014-09",
+      "ct": "CT-014",
+      "name": "Приёмка, частичная приёмка и доработка",
+      "criterion": "Совокупный объём в допустимых границах",
+      "exception": "Превышение остатка",
+      "source": "contexts/it-outsourcing/use-cases.md",
+      "status": "Existing candidate (Существующий кандидат)"
+    },
+    {
+      "id": "UC-CT014-10",
+      "ct": "CT-014",
+      "name": "Расчёты, документы и оплата",
+      "criterion": "Нет повторного начисления; история корректировок",
+      "exception": "Повтор доставки",
+      "source": "contexts/it-outsourcing/use-cases.md",
+      "status": "Existing candidate (Существующий кандидат)"
+    },
+    {
+      "id": "UC-CT014-11",
+      "ct": "CT-014",
+      "name": "Прекращение и остаточные права",
+      "criterion": "Независимые права и остаточные обязательства сохранены",
+      "exception": "Отсутствие остаточного основания",
+      "source": "contexts/it-outsourcing/use-cases.md",
+      "status": "Existing candidate (Существующий кандидат)"
+    },
+    {
+      "id": "UC-CT014-12",
+      "ct": "CT-014",
+      "name": "Отказы, восстановление и сверка",
+      "criterion": "Повторы и восстановление без повторного бизнес-эффекта",
+      "exception": "Потеря подтверждения",
+      "source": "contexts/it-outsourcing/use-cases.md",
+      "status": "Existing candidate (Существующий кандидат)"
+    }
+  ],
+  "proposed_profiles": [
+    {
+      "id": "UC-CT002-01",
+      "ct": "CT-002",
+      "name": "Регистрация заказа и маршрута",
+      "source": "10-transport-contract-group.md",
+      "rules": [
+        "TR-06",
+        "TR-07"
+      ],
+      "trm": [
+        "TRM-002-06",
+        "TRM-002-07"
+      ],
+      "criterion": "Заказ по действующей позиции; повтор не создаёт второй заказ",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT002-02",
+      "ct": "CT-002",
+      "name": "Регистрация транспортного этапа",
+      "source": "10-transport-contract-group.md",
+      "rules": [
+        "TR-07",
+        "TR-12",
+        "TR-13"
+      ],
+      "trm": [
+        "TRM-002-07",
+        "TRM-002-12",
+        "TRM-002-13"
+      ],
+      "criterion": "Внешний факт с источником; поздний факт сохраняется",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT002-03",
+      "ct": "CT-002",
+      "name": "Предъявление результата перевозки",
+      "source": "10-transport-contract-group.md",
+      "rules": [
+        "TR-09",
+        "TR-10"
+      ],
+      "trm": [
+        "TRM-002-09",
+        "TRM-002-10"
+      ],
+      "criterion": "Прибытие не равно приёмке; расчёт по основанию",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT003-01",
+      "ct": "CT-003",
+      "name": "Регистрация поручения и участка",
+      "source": "10-transport-contract-group.md",
+      "rules": [
+        "FF-06",
+        "FF-07"
+      ],
+      "trm": [
+        "TRM-003-06",
+        "TRM-003-07"
+      ],
+      "criterion": "Территория, направление и условия подтверждены",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT003-02",
+      "ct": "CT-003",
+      "name": "Факт иностранного участка и сверка",
+      "source": "10-transport-contract-group.md",
+      "rules": [
+        "FF-07",
+        "FF-08",
+        "FF-12",
+        "FF-13"
+      ],
+      "trm": [
+        "TRM-003-07",
+        "TRM-003-08",
+        "TRM-003-12",
+        "TRM-003-13"
+      ],
+      "criterion": "Повтор документа не создаёт второй факт",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT003-03",
+      "ct": "CT-003",
+      "name": "Результат и расчёт иностранного участка",
+      "source": "10-transport-contract-group.md",
+      "rules": [
+        "FF-09",
+        "FF-10"
+      ],
+      "trm": [
+        "TRM-003-09",
+        "TRM-003-10"
+      ],
+      "criterion": "Валюта и принятый объём по договору",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT004-01",
+      "ct": "CT-004",
+      "name": "Заказ и приём вагона в ремонт",
+      "source": "11-wagon-maintenance-contract-group.md",
+      "rules": [
+        "WR-06",
+        "WR-07"
+      ],
+      "trm": [
+        "TRM-004-06",
+        "TRM-004-07"
+      ],
+      "criterion": "Право и совместимость посещения проверены",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT004-02",
+      "ct": "CT-004",
+      "name": "Дефектация и согласование дополнительных работ",
+      "source": "11-wagon-maintenance-contract-group.md",
+      "rules": [
+        "WR-06",
+        "WR-07",
+        "WR-12"
+      ],
+      "trm": [
+        "TRM-004-06",
+        "TRM-004-07",
+        "TRM-004-12"
+      ],
+      "criterion": "Дополнительный объём только по основанию",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT004-03",
+      "ct": "CT-004",
+      "name": "Выпуск и предъявление результата",
+      "source": "11-wagon-maintenance-contract-group.md",
+      "rules": [
+        "WR-07",
+        "WR-08",
+        "WR-09"
+      ],
+      "trm": [
+        "TRM-004-07",
+        "TRM-004-08",
+        "TRM-004-09"
+      ],
+      "criterion": "Выпуск не равен юридической приёмке",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT004-04",
+      "ct": "CT-004",
+      "name": "Расчёт и гарантийная претензия",
+      "source": "11-wagon-maintenance-contract-group.md",
+      "rules": [
+        "WR-09",
+        "WR-10",
+        "WR-13"
+      ],
+      "trm": [
+        "TRM-004-09",
+        "TRM-004-10",
+        "TRM-004-13"
+      ],
+      "criterion": "Повтор результата не создаёт начисление",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT005-01",
+      "ct": "CT-005",
+      "name": "Заказ и резервирование ёмкости",
+      "source": "13-wagon-storage-disposal-contract-group.md",
+      "rules": [
+        "ST-06",
+        "ST-07",
+        "ST-13"
+      ],
+      "trm": [
+        "TRM-005-06",
+        "TRM-005-07",
+        "TRM-005-13"
+      ],
+      "criterion": "Конкурирующие резервы не превышают подтверждённую ёмкость",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT005-02",
+      "ct": "CT-005",
+      "name": "Въезд, размещение и перемещение",
+      "source": "13-wagon-storage-disposal-contract-group.md",
+      "rules": [
+        "ST-07",
+        "ST-12"
+      ],
+      "trm": [
+        "TRM-005-07",
+        "TRM-005-12"
+      ],
+      "criterion": "Резерв переходит в факт без двойного потребления",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT005-03",
+      "ct": "CT-005",
+      "name": "Выезд и расчёт периода",
+      "source": "13-wagon-storage-disposal-contract-group.md",
+      "rules": [
+        "ST-08",
+        "ST-09",
+        "ST-10"
+      ],
+      "trm": [
+        "TRM-005-08",
+        "TRM-005-09",
+        "TRM-005-10"
+      ],
+      "criterion": "Факт выезда не равен приёмке; период и ставка подтверждены",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT006-01",
+      "ct": "CT-006",
+      "name": "Регистрация графика и передача",
+      "source": "12-wagon-fleet-contract-group.md",
+      "rules": [
+        "LS-06",
+        "LS-07"
+      ],
+      "trm": [
+        "TRM-006-06",
+        "TRM-006-07"
+      ],
+      "criterion": "Право и объект подтверждены, передача не титул автоматически",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT006-02",
+      "ct": "CT-006",
+      "name": "Изменение графика и выкуп",
+      "source": "12-wagon-fleet-contract-group.md",
+      "rules": [
+        "LS-03",
+        "LS-04",
+        "LS-10"
+      ],
+      "trm": [
+        "TRM-006-03",
+        "TRM-006-04",
+        "TRM-006-10"
+      ],
+      "criterion": "Версия графика и отдельное основание выкупа",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT006-03",
+      "ct": "CT-006",
+      "name": "Возврат или переход собственности",
+      "source": "12-wagon-fleet-contract-group.md",
+      "rules": [
+        "LS-07",
+        "LS-09",
+        "LS-13"
+      ],
+      "trm": [
+        "TRM-006-07",
+        "TRM-006-09",
+        "TRM-006-13"
+      ],
+      "criterion": "Правовой факт отдельно от оплаты и передачи",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT007-01",
+      "ct": "CT-007",
+      "name": "Приём вагона и период аренды",
+      "source": "12-wagon-fleet-contract-group.md",
+      "rules": [
+        "RI-06",
+        "RI-07"
+      ],
+      "trm": [
+        "TRM-007-06",
+        "TRM-007-07"
+      ],
+      "criterion": "Право пользования, состояние и период подтверждены",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT007-02",
+      "ct": "CT-007",
+      "name": "Продление или замена",
+      "source": "12-wagon-fleet-contract-group.md",
+      "rules": [
+        "RI-04",
+        "RI-07",
+        "RI-13"
+      ],
+      "trm": [
+        "TRM-007-04",
+        "TRM-007-07",
+        "TRM-007-13"
+      ],
+      "criterion": "Конфликт интервалов проверяется в авторитетном scope",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT007-03",
+      "ct": "CT-007",
+      "name": "Возврат и начисление",
+      "source": "12-wagon-fleet-contract-group.md",
+      "rules": [
+        "RI-09",
+        "RI-10"
+      ],
+      "trm": [
+        "TRM-007-09",
+        "TRM-007-10"
+      ],
+      "criterion": "Возврат, повреждение и расчёт раздельны",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT008-01",
+      "ct": "CT-008",
+      "name": "Заказ и проверка допустимости обработки",
+      "source": "11-wagon-maintenance-contract-group.md",
+      "rules": [
+        "WC-06",
+        "WC-07"
+      ],
+      "trm": [
+        "TRM-008-06",
+        "TRM-008-07"
+      ],
+      "criterion": "Тип обработки и ограничения предыдущего груза подтверждены",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT008-02",
+      "ct": "CT-008",
+      "name": "Обработка и контроль качества",
+      "source": "11-wagon-maintenance-contract-group.md",
+      "rules": [
+        "WC-07",
+        "WC-08",
+        "WC-12"
+      ],
+      "trm": [
+        "TRM-008-07",
+        "TRM-008-08",
+        "TRM-008-12"
+      ],
+      "criterion": "Повтор обработки не равен новому начислению",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT008-03",
+      "ct": "CT-008",
+      "name": "Выпуск, результат и приёмка",
+      "source": "11-wagon-maintenance-contract-group.md",
+      "rules": [
+        "WC-09",
+        "WC-10",
+        "WC-13"
+      ],
+      "trm": [
+        "TRM-008-09",
+        "TRM-008-10",
+        "TRM-008-13"
+      ],
+      "criterion": "Качество не заменяет юридическое решение",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT009-01",
+      "ct": "CT-009",
+      "name": "Проверка права отчуждения и предмета сделки",
+      "source": "12-wagon-fleet-contract-group.md",
+      "rules": [
+        "SA-05",
+        "SA-06",
+        "SA-13"
+      ],
+      "trm": [
+        "TRM-009-05",
+        "TRM-009-06",
+        "TRM-009-13"
+      ],
+      "criterion": "Конфликт титула блокирует операцию",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT009-02",
+      "ct": "CT-009",
+      "name": "Оплата, передача и риск",
+      "source": "12-wagon-fleet-contract-group.md",
+      "rules": [
+        "SA-07",
+        "SA-09",
+        "SA-10"
+      ],
+      "trm": [
+        "TRM-009-07",
+        "TRM-009-09",
+        "TRM-009-10"
+      ],
+      "criterion": "Оплата не доказывает переход собственности",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT009-03",
+      "ct": "CT-009",
+      "name": "Подтверждение перехода титула",
+      "source": "12-wagon-fleet-contract-group.md",
+      "rules": [
+        "SA-03",
+        "SA-04",
+        "SA-12"
+      ],
+      "trm": [
+        "TRM-009-03",
+        "TRM-009-04",
+        "TRM-009-12"
+      ],
+      "criterion": "Юридическое основание и даты проверены",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT010-01",
+      "ct": "CT-010",
+      "name": "Регистрация партии и происхождения",
+      "source": "13-wagon-storage-disposal-contract-group.md",
+      "rules": [
+        "SC-05",
+        "SC-06",
+        "SC-07"
+      ],
+      "trm": [
+        "TRM-010-05",
+        "TRM-010-06",
+        "TRM-010-07"
+      ],
+      "criterion": "Происхождение и право на партию подтверждены",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT010-02",
+      "ct": "CT-010",
+      "name": "Взвешивание и качество",
+      "source": "13-wagon-storage-disposal-contract-group.md",
+      "rules": [
+        "SC-07",
+        "SC-09",
+        "SC-13"
+      ],
+      "trm": [
+        "TRM-010-07",
+        "TRM-010-09",
+        "TRM-010-13"
+      ],
+      "criterion": "Повтор взвешивания не увеличивает массу автоматически",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT010-03",
+      "ct": "CT-010",
+      "name": "Передача, титул и расчёт",
+      "source": "13-wagon-storage-disposal-contract-group.md",
+      "rules": [
+        "SC-03",
+        "SC-10",
+        "SC-12"
+      ],
+      "trm": [
+        "TRM-010-03",
+        "TRM-010-10",
+        "TRM-010-12"
+      ],
+      "criterion": "Титул и принятая масса подтверждены отдельно",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT011-01",
+      "ct": "CT-011",
+      "name": "Проверка полномочий и разрешений",
+      "source": "13-wagon-storage-disposal-contract-group.md",
+      "rules": [
+        "DS-05",
+        "DS-06"
+      ],
+      "trm": [
+        "TRM-011-05",
+        "TRM-011-06"
+      ],
+      "criterion": "Без применимого основания работы не начинаются",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT011-02",
+      "ct": "CT-011",
+      "name": "Выполнение этапов и подтверждение разделки",
+      "source": "13-wagon-storage-disposal-contract-group.md",
+      "rules": [
+        "DS-07",
+        "DS-08",
+        "DS-13"
+      ],
+      "trm": [
+        "TRM-011-07",
+        "TRM-011-08",
+        "TRM-011-13"
+      ],
+      "criterion": "Повтор этапа не создаёт новый факт",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT011-03",
+      "ct": "CT-011",
+      "name": "Материалы, отходы и приёмка",
+      "source": "13-wagon-storage-disposal-contract-group.md",
+      "rules": [
+        "DS-09",
+        "DS-10",
+        "DS-12"
+      ],
+      "trm": [
+        "TRM-011-09",
+        "TRM-011-10",
+        "TRM-011-12"
+      ],
+      "criterion": "Происхождение и титул материалов отдельно от подряда",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT012-01",
+      "ct": "CT-012",
+      "name": "Заказ и резервирование вагона",
+      "source": "10-transport-contract-group.md",
+      "rules": [
+        "WP-06",
+        "WP-07",
+        "WP-13"
+      ],
+      "trm": [
+        "TRM-012-06",
+        "TRM-012-07",
+        "TRM-012-13"
+      ],
+      "criterion": "Право и совместимость назначения проверены",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT012-02",
+      "ct": "CT-012",
+      "name": "Предоставление, замена и освобождение",
+      "source": "10-transport-contract-group.md",
+      "rules": [
+        "WP-07",
+        "WP-08",
+        "WP-12"
+      ],
+      "trm": [
+        "TRM-012-07",
+        "TRM-012-08",
+        "TRM-012-12"
+      ],
+      "criterion": "История назначений сохранена",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT012-03",
+      "ct": "CT-012",
+      "name": "Предъявление объёма и расчёт",
+      "source": "10-transport-contract-group.md",
+      "rules": [
+        "WP-09",
+        "WP-10"
+      ],
+      "trm": [
+        "TRM-012-09",
+        "TRM-012-10"
+      ],
+      "criterion": "Освобождение не равно приёмке",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT013-01",
+      "ct": "CT-013",
+      "name": "Резервирование и передача арендатору",
+      "source": "12-wagon-fleet-contract-group.md",
+      "rules": [
+        "RO-05",
+        "RO-06",
+        "RO-07"
+      ],
+      "trm": [
+        "TRM-013-05",
+        "TRM-013-06",
+        "TRM-013-07"
+      ],
+      "criterion": "Право сдачи и отсутствие несовместимого резерва",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT013-02",
+      "ct": "CT-013",
+      "name": "Продление и возврат",
+      "source": "12-wagon-fleet-contract-group.md",
+      "rules": [
+        "RO-04",
+        "RO-07",
+        "RO-13"
+      ],
+      "trm": [
+        "TRM-013-04",
+        "TRM-013-07",
+        "TRM-013-13"
+      ],
+      "criterion": "Изменение периода и состояние подтверждены",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT013-03",
+      "ct": "CT-013",
+      "name": "Начисление и претензия",
+      "source": "12-wagon-fleet-contract-group.md",
+      "rules": [
+        "RO-09",
+        "RO-10"
+      ],
+      "trm": [
+        "TRM-013-09",
+        "TRM-013-10"
+      ],
+      "criterion": "Повтор передачи не создаёт второй расчёт",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT015-01",
+      "ct": "CT-015",
+      "name": "Регистрация объекта и scope",
+      "source": "08-onec-support-contract.md",
+      "rules": [
+        "1C-D05-01",
+        "1C-D05-02",
+        "1C-D05-03",
+        "1C-D06-01",
+        "1C-D06-02",
+        "1C-D06-03",
+        "1C-D11-01",
+        "1C-D11-02",
+        "1C-D11-03"
+      ],
+      "trm": [
+        "TRM-015-05",
+        "TRM-015-06",
+        "TRM-015-11"
+      ],
+      "criterion": "Конфигурация, база и договорная связь различаются",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT015-02",
+      "ct": "CT-015",
+      "name": "Плановое обновление и контроль результата",
+      "source": "08-onec-support-contract.md",
+      "rules": [
+        "1C-D07-01",
+        "1C-D07-02",
+        "1C-D07-03",
+        "1C-D12-01",
+        "1C-D12-02",
+        "1C-D12-03",
+        "1C-D13-01",
+        "1C-D13-02",
+        "1C-D13-03"
+      ],
+      "trm": [
+        "TRM-015-07",
+        "TRM-015-12",
+        "TRM-015-13"
+      ],
+      "criterion": "При неизвестном эффекте сверка до повтора; откат отдельно",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT015-03",
+      "ct": "CT-015",
+      "name": "Доработка и изменение объёма",
+      "source": "08-onec-support-contract.md",
+      "rules": [
+        "1C-D03-01",
+        "1C-D03-02",
+        "1C-D03-03",
+        "1C-D06-01",
+        "1C-D06-02",
+        "1C-D06-03",
+        "1C-D07-01",
+        "1C-D07-02",
+        "1C-D07-03"
+      ],
+      "trm": [
+        "TRM-015-03",
+        "TRM-015-06",
+        "TRM-015-07"
+      ],
+      "criterion": "Вне позиции отдельное основание",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "UC-CT015-04",
+      "ct": "CT-015",
+      "name": "SLA, приёмка и расчёт",
+      "source": "08-onec-support-contract.md",
+      "rules": [
+        "1C-D08-01",
+        "1C-D08-02",
+        "1C-D08-03",
+        "1C-D09-01",
+        "1C-D09-02",
+        "1C-D09-03",
+        "1C-D10-01",
+        "1C-D10-02",
+        "1C-D10-03"
+      ],
+      "trm": [
+        "TRM-015-08",
+        "TRM-015-09",
+        "TRM-015-10"
+      ],
+      "criterion": "Установка не равна приёмке; начисление идемпотентно",
+      "status": "Accepted (Согласовано) — кандидат UC",
+      "verification": "Not Run (Не выполнено)"
+    }
+  ],
+  "reverse_trm_candidates": {
+    "TRM-001-01": [],
+    "TRM-001-02": [],
+    "TRM-001-03": [],
+    "TRM-001-04": [],
+    "TRM-001-05": [],
+    "TRM-001-06": [],
+    "TRM-001-07": [],
+    "TRM-001-08": [],
+    "TRM-001-09": [],
+    "TRM-001-10": [],
+    "TRM-001-11": [],
+    "TRM-001-12": [],
+    "TRM-001-13": [],
+    "TRM-001-14": [],
+    "TRM-001-15": [],
+    "TRM-014-01": [],
+    "TRM-014-02": [],
+    "TRM-014-03": [],
+    "TRM-014-04": [],
+    "TRM-014-05": [],
+    "TRM-014-06": [],
+    "TRM-014-07": [],
+    "TRM-014-08": [],
+    "TRM-014-09": [],
+    "TRM-014-10": [],
+    "TRM-014-11": [],
+    "TRM-014-12": [],
+    "TRM-014-13": [],
+    "TRM-014-14": [],
+    "TRM-014-15": [],
+    "TRM-015-01": [],
+    "TRM-015-02": [],
+    "TRM-015-03": [
+      "UC-CT015-03"
+    ],
+    "TRM-015-04": [],
+    "TRM-015-05": [
+      "UC-CT015-01"
+    ],
+    "TRM-015-06": [
+      "UC-CT015-01",
+      "UC-CT015-03"
+    ],
+    "TRM-015-07": [
+      "UC-CT015-02",
+      "UC-CT015-03"
+    ],
+    "TRM-015-08": [
+      "UC-CT015-04"
+    ],
+    "TRM-015-09": [
+      "UC-CT015-04"
+    ],
+    "TRM-015-10": [
+      "UC-CT015-04"
+    ],
+    "TRM-015-11": [
+      "UC-CT015-01"
+    ],
+    "TRM-015-12": [
+      "UC-CT015-02"
+    ],
+    "TRM-015-13": [
+      "UC-CT015-02"
+    ],
+    "TRM-015-14": [],
+    "TRM-015-15": [],
+    "TRM-002-01": [],
+    "TRM-002-02": [],
+    "TRM-002-03": [],
+    "TRM-002-04": [],
+    "TRM-002-05": [],
+    "TRM-002-06": [
+      "UC-CT002-01"
+    ],
+    "TRM-002-07": [
+      "UC-CT002-01",
+      "UC-CT002-02"
+    ],
+    "TRM-002-08": [],
+    "TRM-002-09": [
+      "UC-CT002-03"
+    ],
+    "TRM-002-10": [
+      "UC-CT002-03"
+    ],
+    "TRM-002-11": [],
+    "TRM-002-12": [
+      "UC-CT002-02"
+    ],
+    "TRM-002-13": [
+      "UC-CT002-02"
+    ],
+    "TRM-002-14": [],
+    "TRM-002-15": [],
+    "TRM-003-01": [],
+    "TRM-003-02": [],
+    "TRM-003-03": [],
+    "TRM-003-04": [],
+    "TRM-003-05": [],
+    "TRM-003-06": [
+      "UC-CT003-01"
+    ],
+    "TRM-003-07": [
+      "UC-CT003-01",
+      "UC-CT003-02"
+    ],
+    "TRM-003-08": [
+      "UC-CT003-02"
+    ],
+    "TRM-003-09": [
+      "UC-CT003-03"
+    ],
+    "TRM-003-10": [
+      "UC-CT003-03"
+    ],
+    "TRM-003-11": [],
+    "TRM-003-12": [
+      "UC-CT003-02"
+    ],
+    "TRM-003-13": [
+      "UC-CT003-02"
+    ],
+    "TRM-003-14": [],
+    "TRM-003-15": [],
+    "TRM-012-01": [],
+    "TRM-012-02": [],
+    "TRM-012-03": [],
+    "TRM-012-04": [],
+    "TRM-012-05": [],
+    "TRM-012-06": [
+      "UC-CT012-01"
+    ],
+    "TRM-012-07": [
+      "UC-CT012-01",
+      "UC-CT012-02"
+    ],
+    "TRM-012-08": [
+      "UC-CT012-02"
+    ],
+    "TRM-012-09": [
+      "UC-CT012-03"
+    ],
+    "TRM-012-10": [
+      "UC-CT012-03"
+    ],
+    "TRM-012-11": [],
+    "TRM-012-12": [
+      "UC-CT012-02"
+    ],
+    "TRM-012-13": [
+      "UC-CT012-01"
+    ],
+    "TRM-012-14": [],
+    "TRM-012-15": [],
+    "TRM-004-01": [],
+    "TRM-004-02": [],
+    "TRM-004-03": [],
+    "TRM-004-04": [],
+    "TRM-004-05": [],
+    "TRM-004-06": [
+      "UC-CT004-01",
+      "UC-CT004-02"
+    ],
+    "TRM-004-07": [
+      "UC-CT004-01",
+      "UC-CT004-02",
+      "UC-CT004-03"
+    ],
+    "TRM-004-08": [
+      "UC-CT004-03"
+    ],
+    "TRM-004-09": [
+      "UC-CT004-03",
+      "UC-CT004-04"
+    ],
+    "TRM-004-10": [
+      "UC-CT004-04"
+    ],
+    "TRM-004-11": [],
+    "TRM-004-12": [
+      "UC-CT004-02"
+    ],
+    "TRM-004-13": [
+      "UC-CT004-04"
+    ],
+    "TRM-004-14": [],
+    "TRM-004-15": [],
+    "TRM-008-01": [],
+    "TRM-008-02": [],
+    "TRM-008-03": [],
+    "TRM-008-04": [],
+    "TRM-008-05": [],
+    "TRM-008-06": [
+      "UC-CT008-01"
+    ],
+    "TRM-008-07": [
+      "UC-CT008-01",
+      "UC-CT008-02"
+    ],
+    "TRM-008-08": [
+      "UC-CT008-02"
+    ],
+    "TRM-008-09": [
+      "UC-CT008-03"
+    ],
+    "TRM-008-10": [
+      "UC-CT008-03"
+    ],
+    "TRM-008-11": [],
+    "TRM-008-12": [
+      "UC-CT008-02"
+    ],
+    "TRM-008-13": [
+      "UC-CT008-03"
+    ],
+    "TRM-008-14": [],
+    "TRM-008-15": [],
+    "TRM-006-01": [],
+    "TRM-006-02": [],
+    "TRM-006-03": [
+      "UC-CT006-02"
+    ],
+    "TRM-006-04": [
+      "UC-CT006-02"
+    ],
+    "TRM-006-05": [],
+    "TRM-006-06": [
+      "UC-CT006-01"
+    ],
+    "TRM-006-07": [
+      "UC-CT006-01",
+      "UC-CT006-03"
+    ],
+    "TRM-006-08": [],
+    "TRM-006-09": [
+      "UC-CT006-03"
+    ],
+    "TRM-006-10": [
+      "UC-CT006-02"
+    ],
+    "TRM-006-11": [],
+    "TRM-006-12": [],
+    "TRM-006-13": [
+      "UC-CT006-03"
+    ],
+    "TRM-006-14": [],
+    "TRM-006-15": [],
+    "TRM-007-01": [],
+    "TRM-007-02": [],
+    "TRM-007-03": [],
+    "TRM-007-04": [
+      "UC-CT007-02"
+    ],
+    "TRM-007-05": [],
+    "TRM-007-06": [
+      "UC-CT007-01"
+    ],
+    "TRM-007-07": [
+      "UC-CT007-01",
+      "UC-CT007-02"
+    ],
+    "TRM-007-08": [],
+    "TRM-007-09": [
+      "UC-CT007-03"
+    ],
+    "TRM-007-10": [
+      "UC-CT007-03"
+    ],
+    "TRM-007-11": [],
+    "TRM-007-12": [],
+    "TRM-007-13": [
+      "UC-CT007-02"
+    ],
+    "TRM-007-14": [],
+    "TRM-007-15": [],
+    "TRM-013-01": [],
+    "TRM-013-02": [],
+    "TRM-013-03": [],
+    "TRM-013-04": [
+      "UC-CT013-02"
+    ],
+    "TRM-013-05": [
+      "UC-CT013-01"
+    ],
+    "TRM-013-06": [
+      "UC-CT013-01"
+    ],
+    "TRM-013-07": [
+      "UC-CT013-01",
+      "UC-CT013-02"
+    ],
+    "TRM-013-08": [],
+    "TRM-013-09": [
+      "UC-CT013-03"
+    ],
+    "TRM-013-10": [
+      "UC-CT013-03"
+    ],
+    "TRM-013-11": [],
+    "TRM-013-12": [],
+    "TRM-013-13": [
+      "UC-CT013-02"
+    ],
+    "TRM-013-14": [],
+    "TRM-013-15": [],
+    "TRM-009-01": [],
+    "TRM-009-02": [],
+    "TRM-009-03": [
+      "UC-CT009-03"
+    ],
+    "TRM-009-04": [
+      "UC-CT009-03"
+    ],
+    "TRM-009-05": [
+      "UC-CT009-01"
+    ],
+    "TRM-009-06": [
+      "UC-CT009-01"
+    ],
+    "TRM-009-07": [
+      "UC-CT009-02"
+    ],
+    "TRM-009-08": [],
+    "TRM-009-09": [
+      "UC-CT009-02"
+    ],
+    "TRM-009-10": [
+      "UC-CT009-02"
+    ],
+    "TRM-009-11": [],
+    "TRM-009-12": [
+      "UC-CT009-03"
+    ],
+    "TRM-009-13": [
+      "UC-CT009-01"
+    ],
+    "TRM-009-14": [],
+    "TRM-009-15": [],
+    "TRM-005-01": [],
+    "TRM-005-02": [],
+    "TRM-005-03": [],
+    "TRM-005-04": [],
+    "TRM-005-05": [],
+    "TRM-005-06": [
+      "UC-CT005-01"
+    ],
+    "TRM-005-07": [
+      "UC-CT005-01",
+      "UC-CT005-02"
+    ],
+    "TRM-005-08": [
+      "UC-CT005-03"
+    ],
+    "TRM-005-09": [
+      "UC-CT005-03"
+    ],
+    "TRM-005-10": [
+      "UC-CT005-03"
+    ],
+    "TRM-005-11": [],
+    "TRM-005-12": [
+      "UC-CT005-02"
+    ],
+    "TRM-005-13": [
+      "UC-CT005-01"
+    ],
+    "TRM-005-14": [],
+    "TRM-005-15": [],
+    "TRM-010-01": [],
+    "TRM-010-02": [],
+    "TRM-010-03": [
+      "UC-CT010-03"
+    ],
+    "TRM-010-04": [],
+    "TRM-010-05": [
+      "UC-CT010-01"
+    ],
+    "TRM-010-06": [
+      "UC-CT010-01"
+    ],
+    "TRM-010-07": [
+      "UC-CT010-01",
+      "UC-CT010-02"
+    ],
+    "TRM-010-08": [],
+    "TRM-010-09": [
+      "UC-CT010-02"
+    ],
+    "TRM-010-10": [
+      "UC-CT010-03"
+    ],
+    "TRM-010-11": [],
+    "TRM-010-12": [
+      "UC-CT010-03"
+    ],
+    "TRM-010-13": [
+      "UC-CT010-02"
+    ],
+    "TRM-010-14": [],
+    "TRM-010-15": [],
+    "TRM-011-01": [],
+    "TRM-011-02": [],
+    "TRM-011-03": [],
+    "TRM-011-04": [],
+    "TRM-011-05": [
+      "UC-CT011-01"
+    ],
+    "TRM-011-06": [
+      "UC-CT011-01"
+    ],
+    "TRM-011-07": [
+      "UC-CT011-02"
+    ],
+    "TRM-011-08": [
+      "UC-CT011-02"
+    ],
+    "TRM-011-09": [
+      "UC-CT011-03"
+    ],
+    "TRM-011-10": [
+      "UC-CT011-03"
+    ],
+    "TRM-011-11": [],
+    "TRM-011-12": [
+      "UC-CT011-03"
+    ],
+    "TRM-011-13": [
+      "UC-CT011-02"
+    ],
+    "TRM-011-14": [],
+    "TRM-011-15": []
+  }
+}

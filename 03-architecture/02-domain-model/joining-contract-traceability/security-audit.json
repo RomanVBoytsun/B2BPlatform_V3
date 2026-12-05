@@ -1,0 +1,1660 @@
+{
+  "schema_version": 1,
+  "scope": "Документационная проработка безопасности, полномочий и юридических доказательств; не изменение утверждённых требований",
+  "handoff_ctv_ids": [
+    "CT-V04",
+    "CT-V06",
+    "CT-V08",
+    "CT-V09",
+    "CT-V11",
+    "CT-V12",
+    "CT-V14",
+    "CT-V15",
+    "CT-V17",
+    "CT-V19",
+    "CT-V21",
+    "CT-V22",
+    "CT-V23",
+    "CT-V24",
+    "CT-V25",
+    "CT-V26",
+    "CT-V28",
+    "CT-V29",
+    "CT-V30",
+    "CT-V34",
+    "CT-V39",
+    "CT-V47",
+    "CT-V54",
+    "CT-V55",
+    "CT-V57",
+    "CT-V58",
+    "CT-V59",
+    "CT-V60",
+    "CT-V61",
+    "CT-V62",
+    "CT-V63",
+    "CT-V67",
+    "CT-V68"
+  ],
+  "records": [
+    {
+      "id": "ST-01",
+      "title": "Юридический факт, признание и прекращение",
+      "ctv_ids": [
+        "CT-V04",
+        "CT-V14",
+        "CT-V17",
+        "CT-V28"
+      ],
+      "td_ids": [
+        "TD-01",
+        "TD-07"
+      ],
+      "scope": "Проверить юридическое основание, доказательства, даты, независимость системной регистрации и юридического факта.",
+      "verification_status": "Not Run (Не выполнено)",
+      "responsible": null,
+      "evidence": null
+    },
+    {
+      "id": "ST-02",
+      "title": "Permission, SOD и C2",
+      "ctv_ids": [
+        "CT-V06",
+        "CT-V09",
+        "CT-V11"
+      ],
+      "td_ids": [
+        "TD-01",
+        "TD-02",
+        "TD-10"
+      ],
+      "scope": "Сопоставить полномочие, версию операции, актуальность разрешения и ранее завершённой проверки.",
+      "verification_status": "Not Run (Не выполнено)",
+      "responsible": null,
+      "evidence": null
+    },
+    {
+      "id": "ST-03",
+      "title": "Корректировки и повторная проверка",
+      "ctv_ids": [
+        "CT-V19",
+        "CT-V21",
+        "CT-V22",
+        "CT-V23",
+        "CT-V24",
+        "CT-V25",
+        "CT-V26"
+      ],
+      "td_ids": [
+        "TD-01",
+        "TD-02",
+        "TD-04",
+        "TD-07"
+      ],
+      "scope": "Классы CC-L, IA-V, защитные ограничения, независимое подтверждение, устаревшие версии, последствия.",
+      "verification_status": "Not Run (Не выполнено)",
+      "responsible": null,
+      "evidence": null
+    },
+    {
+      "id": "ST-04",
+      "title": "Отзыв, восстановление и независимые права",
+      "ctv_ids": [
+        "CT-V08",
+        "CT-V15",
+        "CT-V29",
+        "CT-V47"
+      ],
+      "td_ids": [
+        "TD-02",
+        "TD-04",
+        "TD-10"
+      ],
+      "scope": "Адресный и каскадный отзыв; G/D.7; запрет автоматического восстановления, независимые основания.",
+      "verification_status": "Not Run (Не выполнено)",
+      "responsible": null,
+      "evidence": null
+    },
+    {
+      "id": "ST-05",
+      "title": "Административное назначение и восстановление",
+      "ctv_ids": [
+        "CT-V34",
+        "CT-V39",
+        "CT-V54",
+        "CT-V55"
+      ],
+      "td_ids": [
+        "TD-02",
+        "TD-04"
+      ],
+      "scope": "B.1–B.4, C, базовая активация учётной записи (MFA — P2), единственность назначения, независимость представительства, окончательный CRIT.",
+      "verification_status": "Not Run (Не выполнено)",
+      "responsible": null,
+      "evidence": null
+    },
+    {
+      "id": "ST-06",
+      "title": "Выдача и изоляция документов",
+      "ctv_ids": [
+        "CT-V30",
+        "CT-V57",
+        "CT-V58"
+      ],
+      "td_ids": [
+        "TD-02",
+        "TD-04",
+        "TD-09"
+      ],
+      "scope": "Центральная выдача, СТП, H.2/H.3, полномочия, отдельные действия просмотра/скачивания, запрет доступа к чужому архиву.",
+      "verification_status": "Not Run (Не выполнено)",
+      "responsible": null,
+      "evidence": null
+    },
+    {
+      "id": "ST-07",
+      "title": "Хранение, уничтожение и нормативы",
+      "ctv_ids": [
+        "CT-V59",
+        "CT-V60",
+        "CT-V61",
+        "CT-V62",
+        "CT-V63"
+      ],
+      "td_ids": [
+        "TD-09",
+        "TD-10"
+      ],
+      "scope": "Версии нормативных политик, уведомления, выгрузки, ПДн, учёт копий и подтверждение уничтожения.",
+      "verification_status": "Not Run (Не выполнено)",
+      "responsible": null,
+      "evidence": null
+    },
+    {
+      "id": "ST-08",
+      "title": "Защищённый аудит и критические события",
+      "ctv_ids": [
+        "CT-V12",
+        "CT-V67",
+        "CT-V68"
+      ],
+      "td_ids": [
+        "TD-01",
+        "TD-02",
+        "TD-04",
+        "TD-07",
+        "TD-11"
+      ],
+      "scope": "WORM, независимый аудит, доказательства, CRIT/SOD при replay; история событий не заменяет защищённый аудит.",
+      "verification_status": "Not Run (Не выполнено)",
+      "responsible": null,
+      "evidence": null
+    }
+  ],
+  "additional_cross_cutting_topics": [
+    "C3 и необратимое удаление: TX-09–12, CT-V50–52; совместно с транзакционной матрицей, не исключать из матрицы полномочий.",
+    "Root Authority, Technical Root of Trust, МЧД/IAD, подписи, независимый аудит и компрометация — сверить с каноническими документами; не утверждать новые правовые нормы.",
+    "Отдельно проверить правовую применимость, техническое исполнение и доказательство; класс C2 первого назначения Пользователя остаётся кандидатным."
+  ],
+  "checks": [
+    {
+      "id": "ST-01.01",
+      "operation": "Регистрация договора",
+      "condition": "Подтверждаемое юридическое основание",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-21–29, JC-124–126"
+    },
+    {
+      "id": "ST-01.02",
+      "operation": "Признание действующим",
+      "condition": "Независимая проверка, актуальность доказательств",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-26–29, JC-146–154, JC-166–167"
+    },
+    {
+      "id": "ST-01.03",
+      "operation": "Прекращение договора",
+      "condition": "Наличие юридического основания",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-61–71"
+    },
+    {
+      "id": "ST-01.04",
+      "operation": "Пролонгация",
+      "condition": "Подтверждённые условия продления",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-37, JC-49, JC-171–178"
+    },
+    {
+      "id": "ST-01.05",
+      "operation": "Запоздалое получение сведений",
+      "condition": "Сохранение истории без доступа задним числом",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-150, JC-154, JC-178–179"
+    },
+    {
+      "id": "ST-02.01",
+      "operation": "Подтверждение C2",
+      "condition": "Независимость физических лиц",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-23, JC-125–126"
+    },
+    {
+      "id": "ST-02.02",
+      "operation": "Исполнение операции",
+      "condition": "Действующие применимые Permission и разрешение",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-127–133, JC-156–159"
+    },
+    {
+      "id": "ST-02.03",
+      "operation": "Изменение параметров",
+      "condition": "Соответствие подтверждённой версии",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-157, JC-164, JC-267, JC-294"
+    },
+    {
+      "id": "ST-02.04",
+      "operation": "Истечение разрешения C2",
+      "condition": "Запрет исполнения ранее неисполненной операции",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-158–159"
+    },
+    {
+      "id": "ST-02.05",
+      "operation": "Отложенное применение",
+      "condition": "Актуальность ранее полученного результата",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-160–168"
+    },
+    {
+      "id": "ST-02.06",
+      "operation": "Необратимая операция C3",
+      "condition": "Все обязательные защитные условия",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-251, JC-358"
+    },
+    {
+      "id": "ST-03.01",
+      "operation": "Несущественная корректировка",
+      "condition": "CC-L01 / C1",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-244, JC-251"
+    },
+    {
+      "id": "ST-03.02",
+      "operation": "Существенная договорная корректировка",
+      "condition": "CC-L02 / C2",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-249–252"
+    },
+    {
+      "id": "ST-03.03",
+      "operation": "Корректировка, затрагивающая доступ",
+      "condition": "CC-L03 / C2",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-250–252, JC-261–263"
+    },
+    {
+      "id": "ST-03.04",
+      "operation": "Ошибка идентичности организации",
+      "condition": "CC-L04 / C3",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-258–260"
+    },
+    {
+      "id": "ST-03.05",
+      "operation": "Нарушение изоляции данных",
+      "condition": "CC-L05 / CRIT/REC",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-259–260"
+    },
+    {
+      "id": "ST-03.06",
+      "operation": "Оценка последствий",
+      "condition": "Проверка IA-V01–14",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-189–190, JC-252–253, JC-264–265"
+    },
+    {
+      "id": "ST-03.07",
+      "operation": "Устаревшее подтверждение",
+      "condition": "Запрет применения к новой версии",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-267, JC-283–286, JC-294"
+    },
+    {
+      "id": "ST-03.08",
+      "operation": "Отмена повторной проверки",
+      "condition": "Сохранение самостоятельных ограничений",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-295–297"
+    },
+    {
+      "id": "ST-03.09",
+      "operation": "Исправление юридического факта",
+      "condition": "Сохранение первоначальной истории",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-173–178, JC-245–248, JC-268–270"
+    },
+    {
+      "id": "ST-04.01",
+      "operation": "Адресный отзыв",
+      "condition": "Прекращение соответствующего полномочия",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-46–48, JC-78–79"
+    },
+    {
+      "id": "ST-04.02",
+      "operation": "Каскадный отзыв",
+      "condition": "Проверка зависимых оснований",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-72–75, JC-86–90"
+    },
+    {
+      "id": "ST-04.03",
+      "operation": "Независимые права",
+      "condition": "Сохранение самостоятельных действующих оснований",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-188, JC-292, JC-317"
+    },
+    {
+      "id": "ST-04.04",
+      "operation": "Восстановление доступа",
+      "condition": "Повторная проверка применимых условий",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-181–187, JC-306–317"
+    },
+    {
+      "id": "ST-04.05",
+      "operation": "Ранее отозванные права",
+      "condition": "Запрет автоматического восстановления",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-187"
+    },
+    {
+      "id": "ST-04.06",
+      "operation": "Истечение полномочий",
+      "condition": "Запрет использования недействующего основания",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-186–187, JC-313–315"
+    },
+    {
+      "id": "ST-04.07",
+      "operation": "Самостоятельные блокировки",
+      "condition": "Запрет автоматического снятия",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-183, JC-263, JC-291, JC-297"
+    },
+    {
+      "id": "ST-04.08",
+      "operation": "Конкурентный отзыв",
+      "condition": "Проверка актуальности полномочий при исполнении",
+      "verification_status": "Not Run (Не выполнено)",
+      "jc_refs": "JC-293, JC-313–315, JC-319"
+    },
+    {
+      "id": "ST-05.01",
+      "operation": "Единственность назначения",
+      "condition": "Один действующий администратор организации",
+      "jc_refs": "JC-361–363",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.02",
+      "operation": "Первичное назначение Пользователя",
+      "condition": "Действующий CT-001, процедура B.1",
+      "jc_refs": "JC-364",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.03",
+      "operation": "Первичное назначение Клиента",
+      "condition": "Процедуры B.2–B.3",
+      "jc_refs": "JC-365",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.04",
+      "operation": "Существующее назначение",
+      "condition": "Проверка актуальности",
+      "jc_refs": "JC-366",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.05",
+      "operation": "Утрата назначения",
+      "condition": "Восстановление по C",
+      "jc_refs": "JC-367",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.06",
+      "operation": "Юридическое представительство",
+      "condition": "Независимость административных полномочий",
+      "jc_refs": "JC-368–369",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.07",
+      "operation": "Независимое подтверждение",
+      "condition": "Соблюдение SOD/CRIT",
+      "jc_refs": "JC-370",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.08",
+      "operation": "Активация назначения",
+      "condition": "Принятие приглашения и базовая активация учётной записи; MFA — P2",
+      "jc_refs": "JC-371",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.09",
+      "operation": "Исполнение назначения",
+      "condition": "Актуальность основания и идентичности",
+      "jc_refs": "JC-372",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.10",
+      "operation": "Рабочий доступ",
+      "condition": "Готовность БД и выполнение условий активации",
+      "jc_refs": "JC-373–374",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.11",
+      "operation": "Конкурентное назначение",
+      "condition": "Запрет второго действующего назначения",
+      "jc_refs": "JC-375",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.12",
+      "operation": "Реактивация",
+      "condition": "Не является первичным назначением",
+      "jc_refs": "JC-376",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.13",
+      "operation": "Независимые права",
+      "condition": "Сохранение действующих оснований; отсутствие автоматических Grant",
+      "jc_refs": "JC-377–378",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-05.14",
+      "operation": "Аудит назначения",
+      "condition": "Фиксация основания, версии, проверки и результата; PoC",
+      "jc_refs": "JC-379–380",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.01",
+      "operation": "Центральные документы",
+      "condition": "Самостоятельное основание доступа",
+      "jc_refs": "JC-381–384",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.02",
+      "operation": "Изоляция организаций",
+      "condition": "Запрет получения чужих документов",
+      "jc_refs": "JC-385",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.03",
+      "operation": "Полномочия заявителя",
+      "condition": "Актуальность на момент выдачи",
+      "jc_refs": "JC-386–387",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.04",
+      "operation": "Обращение через СТП",
+      "condition": "Выдача без восстановления тенанта",
+      "jc_refs": "JC-388",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.05",
+      "operation": "Внутренние материалы",
+      "condition": "Запрет автоматического раскрытия",
+      "jc_refs": "JC-389",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.06",
+      "operation": "Просмотр и скачивание",
+      "condition": "Самостоятельные контролируемые действия",
+      "jc_refs": "JC-390",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.07",
+      "operation": "Выгрузка рабочей БД",
+      "condition": "Соблюдение H.2",
+      "jc_refs": "JC-391",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.08",
+      "operation": "Архивные документы",
+      "condition": "Соблюдение H.3",
+      "jc_refs": "JC-392",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.09",
+      "operation": "Архивный бэкап",
+      "condition": "Запрет прямого доступа",
+      "jc_refs": "JC-393",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.10",
+      "operation": "Среда извлечения",
+      "condition": "Изоляция от рабочих тенантов",
+      "jc_refs": "JC-394",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.11",
+      "operation": "Новый тенант",
+      "condition": "Отсутствие автоматического доступа к прежним данным",
+      "jc_refs": "JC-395",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.12",
+      "operation": "Незавершённая выгрузка",
+      "condition": "Блокирование удаления БД",
+      "jc_refs": "JC-396",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.13",
+      "operation": "Хранение и уничтожение копий",
+      "condition": "Самостоятельные контролируемые политики",
+      "jc_refs": "JC-397–398",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-06.14",
+      "operation": "Защищённый аудит",
+      "condition": "Фиксация запросов, выдачи, отказов и уничтожения",
+      "jc_refs": "JC-399",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-07.01",
+      "operation": "Версионность нормативных политик",
+      "condition": "Версионность нормативных политик",
+      "jc_refs": "JC-401–406",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-07.02",
+      "operation": "Наступление срока не разрешает автоматическое удаление",
+      "condition": "Наступление срока не разрешает автоматическое удаление",
+      "jc_refs": "JC-407–409",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-07.03",
+      "operation": "Подтверждение доставки уведомлений",
+      "condition": "Подтверждение доставки уведомлений",
+      "jc_refs": "JC-410–415",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-07.04",
+      "operation": "Полнота и целостность выгрузки",
+      "condition": "Полнота и целостность выгрузки",
+      "jc_refs": "JC-416–419",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-07.05",
+      "operation": "Разграничение нормативов и SLA",
+      "condition": "Разграничение нормативов и SLA",
+      "jc_refs": "JC-420–421",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-07.06",
+      "operation": "Соблюдение сроков хранения и уничтожения ПДн",
+      "condition": "Соблюдение сроков хранения и уничтожения ПДн",
+      "jc_refs": "JC-422–424",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-07.07",
+      "operation": "Учёт всех копий данных",
+      "condition": "Учёт всех копий данных",
+      "jc_refs": "JC-425",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-07.08",
+      "operation": "Подтверждение уничтожения каждой копии",
+      "condition": "Подтверждение уничтожения каждой копии",
+      "jc_refs": "JC-426–427",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-07.09",
+      "operation": "Документированное основание продления хранения",
+      "condition": "Документированное основание продления хранения",
+      "jc_refs": "JC-428",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-07.10",
+      "operation": "Независимые сроки хранения документов и аудита",
+      "condition": "Независимые сроки хранения документов и аудита",
+      "jc_refs": "JC-429–430",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-08.01",
+      "operation": "Авторитетность и устойчивость фиксации факта",
+      "condition": "Авторитетность и устойчивость фиксации факта",
+      "jc_refs": "JC-431–436",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-08.02",
+      "operation": "Идентификация, версионность и корреляция",
+      "condition": "Идентификация, версионность и корреляция",
+      "jc_refs": "JC-437–440",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-08.03",
+      "operation": "Минимизация данных и изоляция тенантов",
+      "condition": "Минимизация данных и изоляция тенантов",
+      "jc_refs": "JC-441–442",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-08.04",
+      "operation": "Идемпотентность и актуальность событий",
+      "condition": "Идемпотентность и актуальность событий",
+      "jc_refs": "JC-443–446",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-08.05",
+      "operation": "Обязательность CRIT/SOD",
+      "condition": "Обязательность CRIT/SOD",
+      "jc_refs": "JC-447–450",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-08.06",
+      "operation": "Контролируемая обработка и replay",
+      "condition": "Контролируемая обработка и replay",
+      "jc_refs": "JC-451–455",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-08.07",
+      "operation": "Независимость юридических фактов от проекций",
+      "condition": "Независимость юридических фактов от проекций",
+      "jc_refs": "JC-456",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-08.08",
+      "operation": "Разделение истории событий и защищённого аудита",
+      "condition": "Разделение истории событий и защищённого аудита",
+      "jc_refs": "JC-457",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-08.09",
+      "operation": "Подтверждение технических гарантий",
+      "condition": "Подтверждение технических гарантий",
+      "jc_refs": "JC-458–460",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "ST-01.06",
+      "operation": "Признание и отмена регистрации",
+      "condition": "Без проверки, даты и условий признание запрещено; отмена регистрации не прекращает договор юридически.",
+      "jc_refs": "JC-10, JC-13",
+      "verification_status": "Not Run (Не выполнено)",
+      "status": "Draft (Черновик)",
+      "ctv_refs": [
+        "CT-V04"
+      ]
+    },
+    {
+      "id": "ST-01.07",
+      "operation": "Последствия ошибочного прекращения",
+      "condition": "Оценка последствий отдельно от исправления основания; история и результаты урегулирования аудируются.",
+      "jc_refs": "JC-189, JC-190",
+      "verification_status": "Not Run (Не выполнено)",
+      "status": "Draft (Черновик)",
+      "ctv_refs": [
+        "CT-V17"
+      ]
+    },
+    {
+      "id": "ST-02.07",
+      "operation": "Разделение подписания, регистрации и подтверждения",
+      "condition": "Внешнее подписание по SM; самостоятельные операции и Permission; соглашения проверяются независимо; служебный исполнитель ограничен подтверждённым основанием.",
+      "jc_refs": "JC-21, JC-22, JC-24, JC-33, JC-124, JC-143",
+      "verification_status": "Not Run (Не выполнено)",
+      "status": "Draft (Черновик)",
+      "ctv_refs": [
+        "CT-V06"
+      ]
+    },
+    {
+      "id": "ST-02.08",
+      "operation": "Допустимость бизнес-операции",
+      "condition": "Прямое изменение статуса запрещено; проверяется исходное состояние.",
+      "jc_refs": "JC-121, JC-122, JC-123",
+      "verification_status": "Not Run (Не выполнено)",
+      "status": "Draft (Черновик)",
+      "ctv_refs": [
+        "CT-V09"
+      ]
+    },
+    {
+      "id": "ST-03.10",
+      "operation": "Повторная проверка и действующий доступ",
+      "condition": "Начало проверки не прекращает эксплуатацию; при утрате основания затронутый доступ блокируется; незатронутые операции допустимы только при безопасном разграничении.",
+      "jc_refs": "JC-271, JC-272, JC-273, JC-274, JC-275, JC-276, JC-277, JC-278",
+      "verification_status": "Not Run (Не выполнено)",
+      "status": "Draft (Черновик)",
+      "ctv_refs": [
+        "CT-V23"
+      ]
+    },
+    {
+      "id": "ST-03.11",
+      "operation": "Результат и жизненный цикл проверки",
+      "condition": "Отрицательный результат не считается технической ошибкой; результат отделён от состояния процесса.",
+      "jc_refs": "JC-280, JC-281, JC-282",
+      "verification_status": "Not Run (Не выполнено)",
+      "status": "Draft (Черновик)",
+      "ctv_refs": [
+        "CT-V24"
+      ]
+    },
+    {
+      "id": "ST-03.12",
+      "operation": "Последствия повторной проверки",
+      "condition": "Ошибка регистрации направляется на коррекцию, юридическое прекращение — в штатную процедуру; недостаток доказательств не равен прекращению; автоматическая активация и снятие ограничений запрещены.",
+      "jc_refs": "JC-287, JC-288, JC-289, JC-290, JC-291, JC-292",
+      "verification_status": "Not Run (Не выполнено)",
+      "status": "Draft (Черновик)",
+      "ctv_refs": [
+        "CT-V25"
+      ]
+    },
+    {
+      "id": "ST-03.13",
+      "operation": "Конкурентная повторная проверка",
+      "condition": "Конфликтующие договорные операции не применяются конкурентно в нарушение инвариантов.",
+      "jc_refs": "JC-293",
+      "verification_status": "Not Run (Не выполнено)",
+      "status": "Draft (Черновик)",
+      "ctv_refs": [
+        "CT-V26"
+      ]
+    },
+    {
+      "id": "ST-04.09",
+      "operation": "Запрет ретроактивного доступа",
+      "condition": "Корректировка не выдаёт рабочий доступ задним числом.",
+      "jc_refs": "JC-179",
+      "verification_status": "Not Run (Не выполнено)",
+      "status": "Draft (Черновик)",
+      "ctv_refs": [
+        "CT-V15"
+      ]
+    },
+    {
+      "id": "ST-05.15",
+      "operation": "Реактивация и назначения",
+      "condition": "Проверяются администратор и индивидуальные основания; нет второго назначения или автоматического восстановления отозванных/истёкших прав; независимые отношения сохраняются.",
+      "jc_refs": "JC-105, JC-106, JC-107, JC-108, JC-109, JC-110, JC-111, JC-112",
+      "verification_status": "Not Run (Не выполнено)",
+      "status": "Draft (Черновик)",
+      "ctv_refs": [
+        "CT-V34"
+      ]
+    },
+    {
+      "id": "ST-05.16",
+      "operation": "Отмена подключения и независимые назначения",
+      "condition": "Приглашения и назначения оцениваются по самостоятельным основаниям; независимые назначения и клиентские доступы не прекращаются автоматически.",
+      "jc_refs": "JC-207, JC-208, JC-209",
+      "verification_status": "Not Run (Не выполнено)",
+      "status": "Draft (Черновик)",
+      "ctv_refs": [
+        "CT-V39"
+      ]
+    },
+    {
+      "id": "ST-06.15",
+      "operation": "Прекращение и выдача данных",
+      "condition": "Прекращение не удаляет организацию, Employment, хозяйственные договоры или БД автоматически; контролируемая выгрузка не требует рабочего доступа.",
+      "jc_refs": "JC-76, JC-77, JC-81, JC-82, JC-83",
+      "verification_status": "Not Run (Не выполнено)",
+      "status": "Draft (Черновик)",
+      "ctv_refs": [
+        "CT-V30"
+      ]
+    },
+    {
+      "id": "ST-07.11",
+      "operation": "Политики копий и доказательства выдачи",
+      "condition": "Самостоятельное хранение центральных документов, контроль временных копий, аудит выдачи и уничтожения; изоляция и полнота проверяются в PoC.",
+      "jc_refs": "JC-397, JC-398, JC-399, JC-400",
+      "verification_status": "Not Run (Не выполнено)",
+      "status": "Draft (Черновик)",
+      "ctv_refs": [
+        "CT-V59"
+      ]
+    },
+    {
+      "id": "ST-08.10",
+      "operation": "Полнота защищённой истории",
+      "condition": "Фиксируются проверенная версия, доказательства, проверяющий, продление, корректировки, отказы, расхождения и автоматические операции; история не переписывается.",
+      "jc_refs": "JC-25, JC-50, JC-144, JC-155, JC-169, JC-170",
+      "verification_status": "Not Run (Не выполнено)",
+      "status": "Draft (Черновик)",
+      "ctv_refs": [
+        "CT-V12"
+      ]
+    }
+  ],
+  "diagram": "security-operation-control.svg",
+  "additional_diagrams": [
+    "security-access-restoration.svg",
+    "security-admin-assignment.svg",
+    "security-document-delivery.svg",
+    "security-audit-event-separation.svg"
+  ],
+  "ctv_traceability": [
+    {
+      "id": "CT-V04",
+      "group": "ST-01",
+      "jc_ids": [
+        "JC-10",
+        "JC-13",
+        "JC-26",
+        "JC-27",
+        "JC-28",
+        "JC-29",
+        "JC-146",
+        "JC-147",
+        "JC-149",
+        "JC-150",
+        "JC-151",
+        "JC-152",
+        "JC-153",
+        "JC-154"
+      ],
+      "check_ids": [
+        "ST-01.01",
+        "ST-01.02",
+        "ST-01.05",
+        "ST-01.06"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V14",
+      "group": "ST-01",
+      "jc_ids": [
+        "JC-171",
+        "JC-172",
+        "JC-173",
+        "JC-174",
+        "JC-175",
+        "JC-176",
+        "JC-177",
+        "JC-178"
+      ],
+      "check_ids": [
+        "ST-01.04",
+        "ST-01.05"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V17",
+      "group": "ST-01",
+      "jc_ids": [
+        "JC-189",
+        "JC-190"
+      ],
+      "check_ids": [
+        "ST-01.07"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V28",
+      "group": "ST-01",
+      "jc_ids": [
+        "JC-61",
+        "JC-62",
+        "JC-63",
+        "JC-64",
+        "JC-65",
+        "JC-66",
+        "JC-67",
+        "JC-68",
+        "JC-69",
+        "JC-70",
+        "JC-71"
+      ],
+      "check_ids": [
+        "ST-01.03"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V06",
+      "group": "ST-02",
+      "jc_ids": [
+        "JC-21",
+        "JC-22",
+        "JC-23",
+        "JC-24",
+        "JC-33",
+        "JC-124",
+        "JC-125",
+        "JC-126",
+        "JC-143"
+      ],
+      "check_ids": [
+        "ST-02.01",
+        "ST-02.07"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V09",
+      "group": "ST-02",
+      "jc_ids": [
+        "JC-121",
+        "JC-122",
+        "JC-123",
+        "JC-127",
+        "JC-128",
+        "JC-129",
+        "JC-130",
+        "JC-131",
+        "JC-132",
+        "JC-133"
+      ],
+      "check_ids": [
+        "ST-02.02",
+        "ST-02.08"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V11",
+      "group": "ST-02",
+      "jc_ids": [
+        "JC-156",
+        "JC-157",
+        "JC-158",
+        "JC-159",
+        "JC-160",
+        "JC-161",
+        "JC-162",
+        "JC-163",
+        "JC-164",
+        "JC-165",
+        "JC-166",
+        "JC-167",
+        "JC-168"
+      ],
+      "check_ids": [
+        "ST-02.02",
+        "ST-02.03",
+        "ST-02.04",
+        "ST-02.05"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V19",
+      "group": "ST-03",
+      "jc_ids": [
+        "JC-249",
+        "JC-250",
+        "JC-251",
+        "JC-252",
+        "JC-253",
+        "JC-267"
+      ],
+      "check_ids": [
+        "ST-03.01",
+        "ST-03.02",
+        "ST-03.03",
+        "ST-03.06",
+        "ST-03.07"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V21",
+      "group": "ST-03",
+      "jc_ids": [
+        "JC-258",
+        "JC-259",
+        "JC-260"
+      ],
+      "check_ids": [
+        "ST-03.04",
+        "ST-03.05"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V22",
+      "group": "ST-03",
+      "jc_ids": [
+        "JC-261",
+        "JC-262",
+        "JC-263",
+        "JC-264",
+        "JC-265",
+        "JC-268",
+        "JC-269",
+        "JC-270"
+      ],
+      "check_ids": [
+        "ST-03.03",
+        "ST-03.06",
+        "ST-03.09"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V23",
+      "group": "ST-03",
+      "jc_ids": [
+        "JC-271",
+        "JC-272",
+        "JC-273",
+        "JC-274",
+        "JC-275",
+        "JC-276",
+        "JC-277",
+        "JC-278"
+      ],
+      "check_ids": [
+        "ST-03.10"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V24",
+      "group": "ST-03",
+      "jc_ids": [
+        "JC-280",
+        "JC-281",
+        "JC-282",
+        "JC-283",
+        "JC-284",
+        "JC-285",
+        "JC-286",
+        "JC-294"
+      ],
+      "check_ids": [
+        "ST-03.07",
+        "ST-03.11"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V25",
+      "group": "ST-03",
+      "jc_ids": [
+        "JC-287",
+        "JC-288",
+        "JC-289",
+        "JC-290",
+        "JC-291",
+        "JC-292"
+      ],
+      "check_ids": [
+        "ST-03.12"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V26",
+      "group": "ST-03",
+      "jc_ids": [
+        "JC-293",
+        "JC-295",
+        "JC-296",
+        "JC-297"
+      ],
+      "check_ids": [
+        "ST-03.08",
+        "ST-03.13"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V08",
+      "group": "ST-04",
+      "jc_ids": [
+        "JC-46",
+        "JC-47",
+        "JC-48"
+      ],
+      "check_ids": [
+        "ST-04.01"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V15",
+      "group": "ST-04",
+      "jc_ids": [
+        "JC-179",
+        "JC-181",
+        "JC-182",
+        "JC-183",
+        "JC-185",
+        "JC-186",
+        "JC-187",
+        "JC-188"
+      ],
+      "check_ids": [
+        "ST-04.03",
+        "ST-04.04",
+        "ST-04.05",
+        "ST-04.06",
+        "ST-04.07",
+        "ST-04.09"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V29",
+      "group": "ST-04",
+      "jc_ids": [
+        "JC-72",
+        "JC-73",
+        "JC-74",
+        "JC-75",
+        "JC-78",
+        "JC-79",
+        "JC-86",
+        "JC-87",
+        "JC-88",
+        "JC-89",
+        "JC-90"
+      ],
+      "check_ids": [
+        "ST-04.01",
+        "ST-04.02"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V47",
+      "group": "ST-04",
+      "jc_ids": [
+        "JC-306",
+        "JC-307",
+        "JC-308",
+        "JC-310",
+        "JC-311",
+        "JC-312",
+        "JC-313",
+        "JC-314",
+        "JC-315",
+        "JC-316",
+        "JC-317"
+      ],
+      "check_ids": [
+        "ST-04.03",
+        "ST-04.04",
+        "ST-04.06",
+        "ST-04.08"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V34",
+      "group": "ST-05",
+      "jc_ids": [
+        "JC-105",
+        "JC-106",
+        "JC-107",
+        "JC-108",
+        "JC-109",
+        "JC-110",
+        "JC-111",
+        "JC-112"
+      ],
+      "check_ids": [
+        "ST-05.15"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V39",
+      "group": "ST-05",
+      "jc_ids": [
+        "JC-207",
+        "JC-208",
+        "JC-209"
+      ],
+      "check_ids": [
+        "ST-05.16"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V54",
+      "group": "ST-05",
+      "jc_ids": [
+        "JC-361",
+        "JC-362",
+        "JC-363",
+        "JC-364",
+        "JC-365",
+        "JC-366",
+        "JC-367",
+        "JC-376",
+        "JC-377"
+      ],
+      "check_ids": [
+        "ST-05.01",
+        "ST-05.02",
+        "ST-05.03",
+        "ST-05.04",
+        "ST-05.05",
+        "ST-05.12",
+        "ST-05.13"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V55",
+      "group": "ST-05",
+      "jc_ids": [
+        "JC-368",
+        "JC-369",
+        "JC-370",
+        "JC-371",
+        "JC-372",
+        "JC-378"
+      ],
+      "check_ids": [
+        "ST-05.06",
+        "ST-05.07",
+        "ST-05.08",
+        "ST-05.09",
+        "ST-05.13"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V30",
+      "group": "ST-06",
+      "jc_ids": [
+        "JC-76",
+        "JC-77",
+        "JC-81",
+        "JC-82",
+        "JC-83"
+      ],
+      "check_ids": [
+        "ST-06.15"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V57",
+      "group": "ST-06",
+      "jc_ids": [
+        "JC-381",
+        "JC-382",
+        "JC-383",
+        "JC-384",
+        "JC-385",
+        "JC-386",
+        "JC-387",
+        "JC-388",
+        "JC-389",
+        "JC-390"
+      ],
+      "check_ids": [
+        "ST-06.01",
+        "ST-06.02",
+        "ST-06.03",
+        "ST-06.04",
+        "ST-06.05",
+        "ST-06.06"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V58",
+      "group": "ST-06",
+      "jc_ids": [
+        "JC-391",
+        "JC-392",
+        "JC-393",
+        "JC-394",
+        "JC-395",
+        "JC-396"
+      ],
+      "check_ids": [
+        "ST-06.07",
+        "ST-06.08",
+        "ST-06.09",
+        "ST-06.10",
+        "ST-06.11",
+        "ST-06.12"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V59",
+      "group": "ST-07",
+      "jc_ids": [
+        "JC-397",
+        "JC-398",
+        "JC-399",
+        "JC-400"
+      ],
+      "check_ids": [
+        "ST-07.11"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V60",
+      "group": "ST-07",
+      "jc_ids": [
+        "JC-401",
+        "JC-402",
+        "JC-403",
+        "JC-404",
+        "JC-405",
+        "JC-406"
+      ],
+      "check_ids": [
+        "ST-07.01"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V61",
+      "group": "ST-07",
+      "jc_ids": [
+        "JC-407",
+        "JC-408",
+        "JC-409",
+        "JC-410",
+        "JC-411",
+        "JC-412",
+        "JC-413",
+        "JC-414",
+        "JC-415"
+      ],
+      "check_ids": [
+        "ST-07.02",
+        "ST-07.03"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V62",
+      "group": "ST-07",
+      "jc_ids": [
+        "JC-416",
+        "JC-417",
+        "JC-418",
+        "JC-419",
+        "JC-420",
+        "JC-421"
+      ],
+      "check_ids": [
+        "ST-07.04",
+        "ST-07.05"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V63",
+      "group": "ST-07",
+      "jc_ids": [
+        "JC-422",
+        "JC-423",
+        "JC-424",
+        "JC-425",
+        "JC-426",
+        "JC-427",
+        "JC-428",
+        "JC-429",
+        "JC-430"
+      ],
+      "check_ids": [
+        "ST-07.06",
+        "ST-07.07",
+        "ST-07.08",
+        "ST-07.09",
+        "ST-07.10"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V12",
+      "group": "ST-08",
+      "jc_ids": [
+        "JC-25",
+        "JC-50",
+        "JC-144",
+        "JC-155",
+        "JC-169",
+        "JC-170"
+      ],
+      "check_ids": [
+        "ST-08.10"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V67",
+      "group": "ST-08",
+      "jc_ids": [
+        "JC-447",
+        "JC-448",
+        "JC-449",
+        "JC-450",
+        "JC-453"
+      ],
+      "check_ids": [
+        "ST-08.05",
+        "ST-08.06"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    },
+    {
+      "id": "CT-V68",
+      "group": "ST-08",
+      "jc_ids": [
+        "JC-456",
+        "JC-457",
+        "JC-460"
+      ],
+      "check_ids": [
+        "ST-08.07",
+        "ST-08.08",
+        "ST-08.09"
+      ],
+      "unmapped_jc_ids": [],
+      "status": "Candidate (Кандидатная связь)"
+    }
+  ],
+  "negative_scenarios": [
+    {
+      "id": "SN-01",
+      "scenario": "Самоподтверждение C2",
+      "expected": "Отказ",
+      "refs": "CRIT-03, CRIT-05",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-02",
+      "scenario": "Недостаточное число независимых участников C3",
+      "expected": "Отказ",
+      "refs": "CRIT-04",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-03",
+      "scenario": "Отзыв полномочий перед исполнением",
+      "expected": "Блокирование",
+      "refs": "CRIT-09, AUTH-06",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-04",
+      "scenario": "МЧД без необходимого Permission",
+      "expected": "Отказ",
+      "refs": "AUTH-04",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-05",
+      "scenario": "Повышение привилегий через CE",
+      "expected": "Запрет",
+      "refs": "CRIT-12",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-06",
+      "scenario": "Повторный штатный Bootstrap",
+      "expected": "Запрет",
+      "refs": "BOOT-10",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-07",
+      "scenario": "Устаревшее подтверждение",
+      "expected": "Отказ для новой операции; не аннулировать автоматически правомерно завершённый результат",
+      "refs": "CRIT-06–09, CRIT-16–19",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-08",
+      "scenario": "Доступ к документам другой организации",
+      "expected": "Отказ",
+      "refs": "JC-385",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-09",
+      "scenario": "Уничтожение защищённого аудита администратором",
+      "expected": "Запрет",
+      "refs": "TRUST-11",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-10",
+      "scenario": "Обход CRIT при replay",
+      "expected": "Запрет",
+      "refs": "JC-450, JC-453",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-11",
+      "scenario": "Компрометация рабочего контура",
+      "expected": "Проверка независимости доверия и аудита",
+      "refs": "TRUST-03, TRUST-12, TRUST-15",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-12",
+      "scenario": "Независимое основание при каскадном отзыве",
+      "expected": "Сохранение действующих независимых прав",
+      "refs": "JC-188, JC-263, JC-317",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-13",
+      "scenario": "Нарушение нормативов хранения аудита",
+      "expected": "12 месяцев с события для входов, отказов, просмотра/скачивания; 36 месяцев с события для критических действий; 36 месяцев с закрытия инцидента для материалов A.4; поисковая копия 90 дней, не источник истины",
+      "refs": "H.1 and applicable retention policy",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-14",
+      "scenario": "Недоступность центрального аудита при CE",
+      "expected": "Немедленная защитная операция не задерживается; максимально надёжная доступная локальная фиксация и последующая доставка",
+      "refs": "CRIT-11–14",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-15",
+      "scenario": "Нет подтверждения доставки уведомления или выгрузка незавершена",
+      "expected": "Ручное удаление БД заблокировано",
+      "refs": "H.2, JC-412, JC-418, JC-396",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "SN-16",
+      "scenario": "Нет подтверждения уничтожения хотя бы одной просроченной копии",
+      "expected": "Операция уничтожения не признаётся завершённой",
+      "refs": "H.2, JC-425–427",
+      "verification_status": "Not Run (Не выполнено)"
+    }
+  ]
+}

@@ -1,0 +1,703 @@
+{
+  "id": "TD-04",
+  "status": "Open (Открыто)",
+  "detail_status": "Ready for Review (Готово к рассмотрению)",
+  "topics": [
+    {
+      "id": "AC-T01",
+      "title": "Модель ограничений доступа",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AC-T02",
+      "title": "Основания блокировки",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AC-T03",
+      "title": "Адресный отзыв",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AC-T04",
+      "title": "Каскадный отзыв",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AC-T05",
+      "title": "Независимые основания доступа",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AC-T06",
+      "title": "Отзыв сессий и токенов",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AC-T07",
+      "title": "Многобазовый отзыв",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AC-T08",
+      "title": "Восстановление доступа",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AC-T09",
+      "title": "Критерии технической приёмки",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    }
+  ],
+  "access_model": {
+    "status": "Approved (Согласовано)",
+    "scope": "Логические обязательные условия рабочего доступа; применимость зависит от вида операции и основания",
+    "levels": [
+      {
+        "name": "Договорное основание",
+        "meaning": "Применимость договора"
+      },
+      {
+        "name": "Состояние тенанта",
+        "meaning": "Допустимость эксплуатации"
+      },
+      {
+        "name": "Организационные полномочия",
+        "meaning": "Актуальность основания доступа"
+      },
+      {
+        "name": "Индивидуальные разрешения",
+        "meaning": "Permission / Grant / Entitlement"
+      },
+      {
+        "name": "Защитные ограничения",
+        "meaning": "Отсутствие применимой блокировки"
+      }
+    ],
+    "rules": [
+      "Блокировка доступа не изменяет автоматически юридическое состояние договора.",
+      "Ограничения применяются адресно, с сохранением независимых оснований.",
+      "Самостоятельные блокировки учитываются независимо друг от друга.",
+      "Снятие одного ограничения не отменяет остальные.",
+      "Восстановление доступа требует актуальной проверки обязательных условий.",
+      "Экстренная защитная блокировка не ожидает предварительного согласования."
+    ],
+    "diagram": "td-04-access-restrictions.svg",
+    "source_refs": [
+      "JC-14",
+      "JC-20",
+      "JC-141",
+      "JC-153",
+      "JC-183",
+      "JC-187",
+      "JC-263",
+      "JC-273–JC-278",
+      "JC-291",
+      "JC-297",
+      "JC-306",
+      "JC-314–JC-320",
+      "JC-328",
+      "CRIT-11–CRIT-13"
+    ]
+  },
+  "next_package": "TD-05: жизненный цикл тенанта",
+  "verification_status": "Not Run (Не выполнено)",
+  "blocking_grounds": {
+    "status": "Approved (Согласовано)",
+    "rows": [
+      {
+        "id": "AC-B01",
+        "basis": "Прекращение договора без непрерывной замены",
+        "scope": "Соответствующий тенант",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-B02",
+        "basis": "Приостановление эксплуатации тенанта",
+        "scope": "Рабочий доступ к тенанту",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-B03",
+        "basis": "Утрата применимости договорного основания",
+        "scope": "Зависимые операции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-B04",
+        "basis": "Прекращение Employment",
+        "scope": "Полномочия сотрудника, связанные с Employment",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-B05",
+        "basis": "Отзыв Permission / Grant",
+        "scope": "Соответствующие операции и ресурсы",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-B06",
+        "basis": "Инцидент безопасности",
+        "scope": "Скомпрометированная область",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-B07",
+        "basis": "Нарушение изоляции данных",
+        "scope": "Затронутый контур",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-B08",
+        "basis": "Несогласованность авторитетных состояний",
+        "scope": "Операции, для которых обязательные условия не подтверждены",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "source_refs": [
+      "JC-72–JC-90",
+      "JC-153",
+      "JC-260",
+      "JC-274–JC-278",
+      "JC-314–JC-320",
+      "CRIT-11–CRIT-13"
+    ]
+  },
+  "targeted_revocation": {
+    "status": "Approved (Согласовано)",
+    "fields": [
+      {
+        "id": "restriction_id",
+        "meaning": "Идентификатор ограничения"
+      },
+      {
+        "id": "restriction_type",
+        "meaning": "Вид ограничения"
+      },
+      {
+        "id": "basis_ref",
+        "meaning": "Основание применения"
+      },
+      {
+        "id": "organization_id",
+        "meaning": "Организация"
+      },
+      {
+        "id": "tenant_id",
+        "meaning": "Затронутый тенант"
+      },
+      {
+        "id": "subject_scope",
+        "meaning": "Затронутые субъекты"
+      },
+      {
+        "id": "resource_scope",
+        "meaning": "Затронутые ресурсы"
+      },
+      {
+        "id": "operation_scope",
+        "meaning": "Ограничиваемые операции"
+      },
+      {
+        "id": "applied_at",
+        "meaning": "Момент применения"
+      },
+      {
+        "id": "released_at",
+        "meaning": "Момент снятия"
+      }
+    ],
+    "diagram": "td-04-targeted-revocation.svg",
+    "scope": "Логические атрибуты; применимость и обязательность отдельных полей определяются видом ограничения",
+    "source_refs": [
+      "JC-75",
+      "JC-77",
+      "JC-87–JC-90",
+      "JC-188",
+      "JC-263",
+      "JC-292",
+      "JC-317"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "cascade_revocation": {
+    "status": "Approved (Согласовано)",
+    "rows": [
+      {
+        "id": "AC-C01",
+        "object": "Собственный тенант",
+        "consequence": "Блокировка рабочего доступа",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-C02",
+        "object": "Сотрудники Пользователя",
+        "consequence": "Отзыв зависимого доступа",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-C03",
+        "object": "Клиенты",
+        "consequence": "Прекращение доступа к тенанту",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-C04",
+        "object": "Гостевые разрешения",
+        "consequence": "Прекращение зависимого доступа",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-C05",
+        "object": "Служебные операции",
+        "consequence": "Запрет операций, утративших основание",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-C06",
+        "object": "Внешняя запись профиля",
+        "consequence": "Прекращение зависимых полномочий",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-04-cascade-and-recovery.svg",
+    "source_refs": [
+      "JC-72–JC-90"
+    ]
+  },
+  "independent_basis": {
+    "status": "Approved (Согласовано)",
+    "rows": [
+      {
+        "object": "Идентичность организации",
+        "consequence": "Сохраняется"
+      },
+      {
+        "object": "Account",
+        "consequence": "Не удаляется автоматически"
+      },
+      {
+        "object": "Employment",
+        "consequence": "Не прекращается автоматически"
+      },
+      {
+        "object": "Хозяйственные договоры",
+        "consequence": "Не прекращаются автоматически"
+      },
+      {
+        "object": "Доступ к другим тенантам",
+        "consequence": "Сохраняется при актуальных основаниях"
+      },
+      {
+        "object": "Исторические данные",
+        "consequence": "Сохраняются"
+      },
+      {
+        "object": "Самостоятельные ограничения безопасности",
+        "consequence": "Продолжают действовать"
+      }
+    ],
+    "source_refs": [
+      "JC-75–JC-77",
+      "JC-88–JC-90",
+      "JC-263",
+      "JC-317"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "sessions_and_tokens": {
+    "status": "Approved (Согласовано)",
+    "rows": [
+      {
+        "id": "AC-S01",
+        "situation": "Действующий JWT при прекращении основания",
+        "action": "Запрет зависимого доступа",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-S02",
+        "situation": "Активная пользовательская сессия",
+        "action": "Ограничение затронутых полномочий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-S03",
+        "situation": "Обновление токена",
+        "action": "Проверка актуальности оснований",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-S04",
+        "situation": "Устаревший кэш полномочий",
+        "action": "Отказ при отсутствии актуального подтверждения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-S05",
+        "situation": "Независимый доступ к другому тенанту",
+        "action": "Сохранение при актуальных основаниях",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-S06",
+        "situation": "Скомпрометированная учётная запись",
+        "action": "Экстренная блокировка",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-S07",
+        "situation": "Восстановление сессии",
+        "action": "Повторная авторизация",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "source_refs": [
+      "JC-79",
+      "D.7",
+      "CRIT-11–CRIT-13"
+    ]
+  },
+  "multi_database_revocation": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "AC-M01",
+        "criterion": "Устойчивый перечень затронутых БД",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-M02",
+        "criterion": "Версионность операции отзыва",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-M03",
+        "criterion": "Подтверждение локального закрытия полномочий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-M04",
+        "criterion": "Идемпотентность команд",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-M05",
+        "criterion": "Контроль конкурентной перепривязки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-M06",
+        "criterion": "Повтор и эскалация неподтверждённых операций",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-M07",
+        "criterion": "Завершение только после всех обязательных подтверждений",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "timing_parameters": [
+      {
+        "parameter": "SLO отзыва доступа на чтение",
+        "value": "≤ 5 минут",
+        "source": "D.7",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "parameter": "TTL Grant / Entitlement / Employment",
+        "value": "До 60 секунд, исходные параметры",
+        "source": "Авторизация Draft",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "parameter": "TTL TenantState",
+        "value": "До 30 секунд, исходный параметр",
+        "source": "Авторизация Draft",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "parameter": "Разовое подтверждение защищённой записи",
+        "value": "5 секунд — исходная цель PoC",
+        "source": "G; TX-05",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "parameter": "Эскалация неподтверждённого отзыва",
+        "value": "5 минут, не подтверждение завершения",
+        "source": "G.4–G.5; TX-17",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "../../diagrams/joining-write-revocation-transaction.svg",
+    "source_refs": [
+      "G.1–G.5",
+      "F.1",
+      "TX-05",
+      "TX-17",
+      "AT-03"
+    ]
+  },
+  "recovery": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "AC-H01",
+        "criterion": "Наличие актуального договорного основания",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-H02",
+        "criterion": "Допустимое состояние тенанта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-H03",
+        "criterion": "Актуальность организационных полномочий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-H04",
+        "criterion": "Актуальность Permission / Grant / Entitlement",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-H05",
+        "criterion": "Устранение причины блокировки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-H06",
+        "criterion": "Независимое подтверждение согласно CRIT",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-H07",
+        "criterion": "Отсутствие других применимых ограничений",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-H08",
+        "criterion": "Подтверждение технической готовности",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AC-H09",
+        "criterion": "Аудит восстановления",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-04-cascade-and-recovery.svg",
+    "source_refs": [
+      "JC-183",
+      "JC-186",
+      "JC-187",
+      "JC-262",
+      "JC-263",
+      "JC-297",
+      "JC-328"
+    ]
+  },
+  "acceptance": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "AC-V01",
+        "scenario": "Прекращение собственного договорного основания",
+        "expected": "Зависимый рабочий доступ закрыт",
+        "source_refs": [
+          "JC-72–JC-80"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "AC-V02",
+        "scenario": "Каскадный отзыв клиентских и гостевых доступов",
+        "expected": "Доступ к затронутому тенанту прекращён",
+        "source_refs": [
+          "JC-74/86/87"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "AC-V03",
+        "scenario": "Сохранение независимых оснований",
+        "expected": "Актуальные независимые основания сохранены",
+        "source_refs": [
+          "JC-75/88/89/317"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "AC-V04",
+        "scenario": "Использование ранее выданного JWT",
+        "expected": "JWT не обходит проверку основания",
+        "source_refs": [
+          "JC-79"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "AC-V05",
+        "scenario": "Использование устаревшего кэша",
+        "expected": "Отказ при неподтверждённом обязательном условии",
+        "source_refs": [
+          "D.7"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "AC-V06",
+        "scenario": "Конкурентная защищённая запись",
+        "expected": "Порядок локальной фиксации по G.1",
+        "source_refs": [
+          "TX-05"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "AC-V07",
+        "scenario": "Многобазовый отзыв",
+        "expected": "Завершение только после всех подтверждений",
+        "source_refs": [
+          "TX-17"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "AC-V08",
+        "scenario": "Конкурентная перепривязка БД",
+        "expected": "Новая БД учтена или проверена новая версия",
+        "source_refs": [
+          "TX-17; G.4"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "AC-V09",
+        "scenario": "Недоступность одной из БД",
+        "expected": "Не считается подтверждением",
+        "source_refs": [
+          "TX-17"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "AC-V10",
+        "scenario": "Экстренная защитная блокировка",
+        "expected": "Без ожидания предварительного подтверждения",
+        "source_refs": [
+          "CRIT-11–CRIT-13"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "AC-V11",
+        "scenario": "Одновременное действие нескольких ограничений",
+        "expected": "Снятие одного не снимает остальные",
+        "source_refs": [
+          "JC-183/263/291/297"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "AC-V12",
+        "scenario": "Восстановление доступа",
+        "expected": "Все применимые обязательные условия выполнены",
+        "source_refs": [
+          "JC-186/328"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "AC-V13",
+        "scenario": "Запрет восстановления отозванных разрешений",
+        "expected": "Отозванные и истёкшие разрешения не восстановлены автоматически",
+        "source_refs": [
+          "JC-187"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "AC-V14",
+        "scenario": "Соблюдение временных нормативов отзыва",
+        "expected": "Измерены применимые SLO и отдельно эскалация",
+        "source_refs": [
+          "D.7; TX-05/17"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "AC-V15",
+        "scenario": "Полнота аудита",
+        "expected": "Сохранены доказательства и история",
+        "source_refs": [
+          "JC-84/190/298/329"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      }
+    ],
+    "scope": "Дополняет исходные TX и PoC, не заменяет их"
+  },
+  "documentation_assessment": {
+    "status": "Ready for Review (Готово к рассмотрению)",
+    "topics_approved": 9,
+    "checks": 15,
+    "verification_status": "Not Run (Не выполнено)",
+    "ci": "Not Confirmed (Не подтверждено)",
+    "visual_review": "Not Confirmed (Не подтверждено)"
+  }
+}

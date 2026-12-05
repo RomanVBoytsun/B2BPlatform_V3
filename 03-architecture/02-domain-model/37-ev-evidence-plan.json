@@ -1,0 +1,140 @@
+{
+  "status": "Accepted (Согласовано)",
+  "records": [
+    {
+      "id": "EV-01",
+      "section": "Требования",
+      "deliverable": "Реестр атомарных требований с точными ссылками",
+      "rv": "RV-01",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "EV-02",
+      "section": "UC",
+      "deliverable": "Матрица требований и 76 сценариев",
+      "rv": "RV-02",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "EV-03",
+      "section": "Договоры",
+      "deliverable": "Индивидуальная применимость CT-001–015",
+      "rv": "RV-03",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "EV-04",
+      "section": "DDD",
+      "deliverable": "Контексты, агрегаты и инварианты",
+      "rv": "RV-04",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "EV-05",
+      "section": "Данные",
+      "deliverable": "Сущности, владельцы и источники истины",
+      "rv": "RV-05",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "EV-06",
+      "section": "Состояния",
+      "deliverable": "Допустимые и запрещённые переходы",
+      "rv": "RV-06",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "EV-07",
+      "section": "Интеграции",
+      "deliverable": "Команды, события, API и потребители",
+      "rv": "RV-07",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "EV-08",
+      "section": "Транзакции",
+      "deliverable": "Отказы, конкурентность и восстановление",
+      "rv": "RV-08",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "EV-09",
+      "section": "Безопасность",
+      "deliverable": "Субъекты, ресурсы, действия и условия",
+      "rv": "RV-09",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "EV-10",
+      "section": "Финансы",
+      "deliverable": "Основания начисления и корректировок",
+      "rv": "RV-10",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "EV-11",
+      "section": "Микросервисы",
+      "deliverable": "Распределение контекстов по кандидатам в сервисы",
+      "rv": "RV-11",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "EV-12",
+      "section": "NFR",
+      "deliverable": "Измеримые требования и методы измерения",
+      "rv": "RV-12",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "EV-13",
+      "section": "TD/PoC",
+      "deliverable": "Решения, блокеры, испытания и зависимости",
+      "rv": "RV-13",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "EV-14",
+      "section": "Документация",
+      "deliverable": "Документы, изображения и результаты проверки",
+      "rv": "RV-14",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    },
+    {
+      "id": "EV-15",
+      "section": "CI",
+      "deliverable": "Автоматизированные проверки и доказательства",
+      "rv": "RV-15",
+      "approval": "Accepted (Согласовано)",
+      "verification": "Not Run (Не выполнено)",
+      "evidence": []
+    }
+  ]
+}

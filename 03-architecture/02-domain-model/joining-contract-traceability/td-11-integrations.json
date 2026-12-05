@@ -1,0 +1,941 @@
+{
+  "id": "TD-11",
+  "status": "Open (Открыто)",
+  "detail_status": "Ready for Review (Готово к рассмотрению)",
+  "topics": [
+    {
+      "id": "IN-T01",
+      "title": "Концептуальная модель интеграций",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "IN-T02",
+      "title": "Интеграция с Контур.Диадок",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "IN-T03",
+      "title": "Внешние доказательства и их проверка",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "IN-T04",
+      "title": "Интеграция с IAM",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "IN-T05",
+      "title": "Интеграции с инфраструктурными исполнителями",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "IN-T06",
+      "title": "Интеграции с СТП и каналами уведомлений",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "IN-T07",
+      "title": "Интеграционные контракты, ACL и Published Language",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "IN-T08",
+      "title": "Недоступность, повторные операции и сверка результатов",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "IN-T09",
+      "title": "Критерии технической приёмки",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    }
+  ],
+  "integration_model": {
+    "status": "Approved (Согласовано)",
+    "areas": [
+      {
+        "name": "Контур.Диадок",
+        "purpose": "Документы и доказательства подписания"
+      },
+      {
+        "name": "IAM",
+        "purpose": "Идентичность и полномочия"
+      },
+      {
+        "name": "Инфраструктурные исполнители",
+        "purpose": "БД, миграции, архивирование"
+      },
+      {
+        "name": "СТП и уведомления",
+        "purpose": "Запросы, доставка, подтверждения"
+      }
+    ],
+    "checks": [
+      {
+        "id": "IN-I01",
+        "criterion": "Определение авторитетного источника интеграционных данных",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-I02",
+        "criterion": "Разграничение внешнего результата и внутреннего бизнес-решения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-I03",
+        "criterion": "Проверка идентичности и принадлежности данных",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-I04",
+        "criterion": "Версионность интеграционных контрактов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-I05",
+        "criterion": "Проверка подлинности и применимости доказательств",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-I06",
+        "criterion": "Соблюдение CRIT/SOD при интеграционных операциях",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-I07",
+        "criterion": "Защита от повторного бизнес-эффекта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-I08",
+        "criterion": "Контролируемое урегулирование неизвестных результатов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-I09",
+        "criterion": "Сохранение защитных ограничений при недоступности интеграции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-I10",
+        "criterion": "Прослеживаемость интеграционных операций и аудит",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-11-integration-model.svg",
+    "source_refs": [
+      "JC-21",
+      "JC-33",
+      "JC-143",
+      "JC-149",
+      "JC-162",
+      "JC-249",
+      "JC-322",
+      "JC-339",
+      "JC-344",
+      "JC-347–JC-348",
+      "JC-371",
+      "JC-388",
+      "JC-413",
+      "JC-440",
+      "JC-442",
+      "JC-454–JC-455",
+      "JC-505–JC-506",
+      "TD-01",
+      "TD-02",
+      "TD-03",
+      "TD-08"
+    ],
+    "scope": "Логическая модель, не предписание отдельного сервиса или универсальной шины. Внешний результат не подменяет бизнес-решение. Недоступность не отменяет обязательные защитные ограничения. Конкретные интерфейсы и физические адаптеры открыты."
+  },
+  "next_package": "TD-12: DDD, агрегаты и сервисные границы",
+  "verification_status": "Not Run (Не выполнено)",
+  "diadoc_integration": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "IN-D01",
+        "criterion": "Сохранение внешних идентификаторов документов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-D02",
+        "criterion": "Получение электронного оригинала",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-D03",
+        "criterion": "Получение применимых доказательств подписания",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-D04",
+        "criterion": "Проверка целостности документа",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-D05",
+        "criterion": "Проверка идентичности сторон",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-D06",
+        "criterion": "Проверка полномочий подписантов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-D07",
+        "criterion": "Контроль соответствия версии документа",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-D08",
+        "criterion": "Защита от повторной регистрации",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-D09",
+        "criterion": "Независимое подтверждение C2",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-D10",
+        "criterion": "Контролируемая обработка ошибок интеграции",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-11-diadoc-integration.svg",
+    "source_refs": [
+      "SM-02",
+      "JC-21–JC-30",
+      "JC-33–JC-34",
+      "JC-133",
+      "JC-149",
+      "JC-155",
+      "JC-156–JC-170",
+      "LF-T03/04",
+      "LF-T05",
+      "LF-V03",
+      "TD-01",
+      "TD-02"
+    ],
+    "scope": "SM-02 — внешнее подписание. Логические возможности получения оригинала и доказательств не означают согласованного автоматического ЭДО или выбора API. Статус внешнего документа не заменяет проверку и независимое C2. Положительная проверка не признаёт договор действующим автоматически. SM-01 сохраняется; SM-03 для CT-001 запрещён.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "external_evidence": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "IN-E01",
+        "criterion": "Идентификация источника доказательства",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-E02",
+        "criterion": "Проверка подлинности и целостности",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-E03",
+        "criterion": "Проверка применимости к юридическому факту",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-E04",
+        "criterion": "Связь с конкретной версией документа",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-E05",
+        "criterion": "Сохранение исходного доказательства",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-E06",
+        "criterion": "Сохранение истории результатов проверки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-E07",
+        "criterion": "Выявление противоречивых доказательств",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-E08",
+        "criterion": "Контролируемая повторная проверка",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-E09",
+        "criterion": "Защита от несанкционированного раскрытия",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-E10",
+        "criterion": "Соблюдение нормативов хранения и аудита",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "logical_fields": [
+      {
+        "id": "evidence_id",
+        "meaning": "Внутренний идентификатор"
+      },
+      {
+        "id": "source",
+        "meaning": "Источник доказательства"
+      },
+      {
+        "id": "external_ref",
+        "meaning": "Внешний идентификатор"
+      },
+      {
+        "id": "evidence_type",
+        "meaning": "Тип доказательства"
+      },
+      {
+        "id": "document_version_ref",
+        "meaning": "Связанная версия документа"
+      },
+      {
+        "id": "organization_id",
+        "meaning": "Принадлежность организации"
+      },
+      {
+        "id": "received_at",
+        "meaning": "Дата получения"
+      },
+      {
+        "id": "checksum",
+        "meaning": "Контрольная сумма, если применима"
+      },
+      {
+        "id": "verification_ref",
+        "meaning": "Результат проверки"
+      },
+      {
+        "id": "policy_version",
+        "meaning": "Применённая версия политики"
+      }
+    ],
+    "diagram": "td-01-signing-evidence.svg",
+    "source_refs": [
+      "JC-33–JC-34",
+      "JC-133",
+      "JC-149",
+      "JC-150",
+      "JC-155",
+      "JC-160–JC-165",
+      "JC-169",
+      "JC-249",
+      "JC-397–JC-399",
+      "LF-T03/04",
+      "LF-T06",
+      "TD-01",
+      "TD-07",
+      "TD-09"
+    ],
+    "scope": "Логическая модель, не физическая схема. Проверки и версия политики связаны с доказательством; новые результаты не переписывают историю. Контрольная сумма не подтверждает сама по себе подлинность бумажного оригинала или юридическую достаточность. Сроки хранения и допустимость раскрытия определяются самостоятельными основаниями.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "iam_integration": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "IN-A01",
+        "criterion": "Использование авторитетных идентификаторов личности",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-A02",
+        "criterion": "Проверка актуальности учётной записи",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-A03",
+        "criterion": "Проверка применимых требований MFA",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-A04",
+        "criterion": "Проверка действующего Employment",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-A05",
+        "criterion": "Проверка Permission, Grant и области полномочий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-A06",
+        "criterion": "Независимая проверка служебной идентичности",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-A07",
+        "criterion": "Проверка пользовательских полномочий при OBO",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-A08",
+        "criterion": "Защита от конкурентного создания назначений",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-A09",
+        "criterion": "Контролируемый отзыв полномочий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-A10",
+        "criterion": "Аудит интеграционных операций IAM",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-11-iam-integration.svg",
+    "source_refs": [
+      "JC-105",
+      "JC-107",
+      "JC-110",
+      "JC-143",
+      "JC-207",
+      "JC-371–JC-380",
+      "TD-02",
+      "TD-04",
+      "TD-05",
+      "TD-10",
+      "TX-05",
+      "TX-13",
+      "TX-17"
+    ],
+    "scope": "Аутентификация не равна разрешению бизнес-операции. Проверки Employment, MFA, Grant и Permission применяются согласно конкретному основанию; чисто служебная операция не требует фиктивного пользователя. При OBO проверяются служебная идентичность и применимые пользовательские полномочия. Недоступность не позволяет обход обязательных проверок.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "infrastructure_integration": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "IN-F01",
+        "criterion": "Однозначная идентификация операции и ресурсов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-F02",
+        "criterion": "Проверка организационной и тенантной принадлежности",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-F03",
+        "criterion": "Контроль актуальной версии процесса",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-F04",
+        "criterion": "Самостоятельная авторизация исполнителя",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-F05",
+        "criterion": "Защита от повторного создания ресурсов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-F06",
+        "criterion": "Проверка фактической версии схемы БД",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-F07",
+        "criterion": "Защита от устаревшего исполнителя на границе необратимого действия",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-F08",
+        "criterion": "Подтверждение фактического результата",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-F09",
+        "criterion": "Сверка при неопределённом результате",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-F10",
+        "criterion": "Защищённый аудит технического исполнения",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-11-infrastructure-integration.svg",
+    "source_refs": [
+      "JC-143",
+      "JC-203",
+      "JC-223",
+      "JC-259–JC-260",
+      "JC-322",
+      "JC-339",
+      "JC-344",
+      "JC-347–JC-348",
+      "JC-351",
+      "TD-03",
+      "TD-05",
+      "TD-06",
+      "TD-09",
+      "TX-06–TX-12"
+    ],
+    "scope": "Принятие команды не подтверждает фактическое исполнение. Неизвестный результат требует сверки. Fencing применяется на фактической границе необратимого действия. Confirmed и Reconciliation Required обозначают классификацию результата, не новые состояния тенанта. Физические API, адаптеры, гарантии и испытания открыты.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "support_notifications": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "IN-N01",
+        "criterion": "Однозначная идентификация обращения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-N02",
+        "criterion": "Проверка личности и полномочий заявителя",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-N03",
+        "criterion": "Проверка принадлежности организации",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-N04",
+        "criterion": "Контроль актуальности контактных данных",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-N05",
+        "criterion": "Раздельный учёт отправки и фактической доставки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-N06",
+        "criterion": "Сохранение доказательств доставки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-N07",
+        "criterion": "Поддержка резервного канала уведомления",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-N08",
+        "criterion": "Контроль сроков и эскалации",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-N09",
+        "criterion": "Защита от повторного бизнес-эффекта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-N10",
+        "criterion": "Аудит обращений, уведомлений и результатов",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-11-support-notifications.svg",
+    "source_refs": [
+      "JC-388",
+      "JC-399",
+      "JC-410–JC-415",
+      "NR-03–NR-07",
+      "H.2–H.3",
+      "TD-09",
+      "TD-10"
+    ],
+    "scope": "СТП обрабатывает обращения по самостоятельным основаниям; уведомления учитывают отправку и подтверждённую фактическую доставку раздельно. Без подтверждения доставки ручное удаление блокируется. Сохраняются NR-03–07, запрос до уведомления и пересчёт при поздней доставке.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "integration_contracts": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "IN-K01",
+        "criterion": "Документирование межконтекстных зависимостей",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-K02",
+        "criterion": "Определение владельца интеграционного контракта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-K03",
+        "criterion": "Самостоятельная версионность контракта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-K04",
+        "criterion": "Разграничение команд, событий, запросов и результатов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-K05",
+        "criterion": "Проверка совместимости версий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-K06",
+        "criterion": "Проверка принадлежности передаваемых данных",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-K07",
+        "criterion": "Минимизация состава передаваемых данных",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-K08",
+        "criterion": "Оценка необходимости ACL",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-K09",
+        "criterion": "Оценка необходимости Published Language",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-K10",
+        "criterion": "Контролируемая миграция интеграционных контрактов",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-11-integration-contracts.svg",
+    "source_refs": [
+      "JC-431–JC-459",
+      "JC-502–JC-509",
+      "TD-03",
+      "TD-08"
+    ],
+    "scope": "ACL и Published Language оцениваются отдельно, допускают совместное использование и не обязательны для всех интеграций. Контракты имеют собственные версии, авторитетный источник и проверку совместимости. Неподдерживаемые версии требуют контролируемого урегулирования. Физические API, протоколы и сервисные границы открыты.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "integration_failure_reconciliation": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "IN-R01",
+        "criterion": "Классификация интеграционных ошибок",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-R02",
+        "criterion": "Разграничение временных и постоянных ошибок",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-R03",
+        "criterion": "Контролируемая политика повторов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-R04",
+        "criterion": "Сохранение идентификатора исходной операции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-R05",
+        "criterion": "Проверка актуальности полномочий перед исполнением",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-R06",
+        "criterion": "Защита от повторного бизнес-эффекта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-R07",
+        "criterion": "Сверка неопределённого результата",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-R08",
+        "criterion": "Запрет неконтролируемого повтора необратимых операций",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-R09",
+        "criterion": "Сохранение защитных ограничений при недоступности",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "IN-R10",
+        "criterion": "Аудит ошибок, повторов и урегулирования",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "availability_matrix": [
+      {
+        "integration": "Диадок",
+        "reaction": "Не признавать неподтверждённые доказательства проверенными"
+      },
+      {
+        "integration": "IAM",
+        "reaction": "Не обходить обязательные проверки полномочий"
+      },
+      {
+        "integration": "Инфраструктурные исполнители",
+        "reaction": "Сверять фактическое состояние ресурсов"
+      },
+      {
+        "integration": "СТП",
+        "reaction": "Не признавать незавершённое обращение исполненным"
+      },
+      {
+        "integration": "Каналы уведомлений",
+        "reaction": "Не считать отправку подтверждённой доставкой"
+      },
+      {
+        "integration": "Брокер событий",
+        "reaction": "Сохранять обязательство публикации и защитные ограничения"
+      }
+    ],
+    "diagram": "td-11-integration-failure.svg",
+    "source_refs": [
+      "JC-143",
+      "JC-203",
+      "JC-223",
+      "JC-312",
+      "JC-339",
+      "JC-344",
+      "JC-347–JC-348",
+      "JC-351",
+      "JC-435–JC-460",
+      "TD-03",
+      "TD-04",
+      "TD-05",
+      "TD-06",
+      "TD-08",
+      "TD-10"
+    ],
+    "scope": "Неизвестный результат требует авторитетной сверки; повтор допускается только при применимых условиях и отсутствии повторного бизнес-эффекта. Постоянные ошибки и конфликты требуют урегулирования. Недоступность не отменяет независимые защитные ограничения. Подтверждённый результат используется только в пределах его актуальности. Физические механизмы и числовые параметры открыты.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "acceptance": {
+    "status": "Approved (Согласовано)",
+    "groups": [
+      {
+        "scope": "Инварианты",
+        "criterion_refs": [
+          "IN-I01",
+          "IN-I02",
+          "IN-I03",
+          "IN-I04",
+          "IN-I05",
+          "IN-I06",
+          "IN-I07",
+          "IN-I08",
+          "IN-I09",
+          "IN-I10"
+        ]
+      },
+      {
+        "scope": "Диадок",
+        "criterion_refs": [
+          "IN-D01",
+          "IN-D02",
+          "IN-D03",
+          "IN-D04",
+          "IN-D05",
+          "IN-D06",
+          "IN-D07",
+          "IN-D08",
+          "IN-D09",
+          "IN-D10"
+        ]
+      },
+      {
+        "scope": "Внешние доказательства",
+        "criterion_refs": [
+          "IN-E01",
+          "IN-E02",
+          "IN-E03",
+          "IN-E04",
+          "IN-E05",
+          "IN-E06",
+          "IN-E07",
+          "IN-E08",
+          "IN-E09",
+          "IN-E10"
+        ]
+      },
+      {
+        "scope": "IAM",
+        "criterion_refs": [
+          "IN-A01",
+          "IN-A02",
+          "IN-A03",
+          "IN-A04",
+          "IN-A05",
+          "IN-A06",
+          "IN-A07",
+          "IN-A08",
+          "IN-A09",
+          "IN-A10"
+        ]
+      },
+      {
+        "scope": "Инфраструктурные исполнители",
+        "criterion_refs": [
+          "IN-F01",
+          "IN-F02",
+          "IN-F03",
+          "IN-F04",
+          "IN-F05",
+          "IN-F06",
+          "IN-F07",
+          "IN-F08",
+          "IN-F09",
+          "IN-F10"
+        ]
+      },
+      {
+        "scope": "СТП и уведомления",
+        "criterion_refs": [
+          "IN-N01",
+          "IN-N02",
+          "IN-N03",
+          "IN-N04",
+          "IN-N05",
+          "IN-N06",
+          "IN-N07",
+          "IN-N08",
+          "IN-N09",
+          "IN-N10"
+        ]
+      },
+      {
+        "scope": "Интеграционные контракты",
+        "criterion_refs": [
+          "IN-K01",
+          "IN-K02",
+          "IN-K03",
+          "IN-K04",
+          "IN-K05",
+          "IN-K06",
+          "IN-K07",
+          "IN-K08",
+          "IN-K09",
+          "IN-K10"
+        ]
+      },
+      {
+        "scope": "Повторы и сверка",
+        "criterion_refs": [
+          "IN-R01",
+          "IN-R02",
+          "IN-R03",
+          "IN-R04",
+          "IN-R05",
+          "IN-R06",
+          "IN-R07",
+          "IN-R08",
+          "IN-R09",
+          "IN-R10"
+        ]
+      },
+      {
+        "scope": "События и интеграционные взаимодействия",
+        "criterion_refs": [
+          "JC-431",
+          "JC-432",
+          "JC-433",
+          "JC-434",
+          "JC-435",
+          "JC-436",
+          "JC-437",
+          "JC-438",
+          "JC-439",
+          "JC-440",
+          "JC-441",
+          "JC-442",
+          "JC-443",
+          "JC-444",
+          "JC-445",
+          "JC-446",
+          "JC-447",
+          "JC-448",
+          "JC-449",
+          "JC-450",
+          "JC-451",
+          "JC-452",
+          "JC-453",
+          "JC-454",
+          "JC-455",
+          "JC-456",
+          "JC-457",
+          "JC-458",
+          "JC-459",
+          "JC-460"
+        ]
+      },
+      {
+        "scope": "Межконтекстные контракты",
+        "criterion_refs": [
+          "JC-505",
+          "JC-506"
+        ]
+      },
+      {
+        "scope": "Нормативы уведомлений",
+        "criterion_refs": [
+          "NR-03",
+          "NR-04",
+          "NR-05",
+          "NR-06",
+          "NR-07"
+        ]
+      }
+    ],
+    "reference_count": 117,
+    "additional_checks": [
+      "Ранее согласованные TX и PoC"
+    ],
+    "scope": "117 ссылок, не 117 независимых испытаний; существующие сценарии TX, PoC и нормативы сохраняются",
+    "verification_status": "Not Run (Не выполнено)",
+    "closure_conditions": [
+      {
+        "criterion": "Согласованы физические интерфейсы, контракты и владельцы интеграций",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Проверены внешние доказательства и глубина интеграции Диадока",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Подтверждены IAM, инфраструктурные операции, СТП и доказательства доставки",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Проверены недоступность, повтор, сверка, совместимость и сохранение защитных ограничений",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Зарегистрированы технические доказательства и результаты применимых PoC",
+        "status": "Not Confirmed (Не подтверждено)"
+      }
+    ]
+  },
+  "documentation_assessment": {
+    "status": "Ready for Review (Готово к рассмотрению)",
+    "topics_approved": 9,
+    "acceptance_references": 117,
+    "verification_status": "Not Run (Не выполнено)",
+    "ci": "Not Confirmed (Не подтверждено)",
+    "visual_review": "Not Confirmed (Не подтверждено)"
+  }
+}

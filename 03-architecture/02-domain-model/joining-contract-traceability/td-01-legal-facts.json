@@ -1,0 +1,650 @@
+{
+  "id": "TD-01",
+  "status": "Open (Открыто)",
+  "scope": "Логическая детализация; не утверждение физической модели или юридическое заключение",
+  "topics": [
+    {
+      "id": "LF-T01",
+      "title": "Модель юридического факта",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "LF-T02",
+      "title": "Юридические и системные даты",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "LF-T03",
+      "title": "Доказательства бумажного подписания",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "LF-T04",
+      "title": "Доказательства подписания через Диадок",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "LF-T05",
+      "title": "Независимое подтверждение C2",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "LF-T06",
+      "title": "Противоречивые юридические основания",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "LF-T07",
+      "title": "Прекращение и пролонгация",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "LF-T08",
+      "title": "Корректировка юридических фактов",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "LF-T09",
+      "title": "Критерии технической приёмки",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    }
+  ],
+  "fields": [
+    {
+      "id": "legal_fact_id",
+      "meaning": "Уникальный идентификатор факта"
+    },
+    {
+      "id": "contract_id",
+      "meaning": "Связанный договор"
+    },
+    {
+      "id": "fact_type",
+      "meaning": "Вид юридического факта LF-01–11"
+    },
+    {
+      "id": "occurred_at",
+      "meaning": "Дата или момент наступления"
+    },
+    {
+      "id": "discovered_at",
+      "meaning": "Момент обнаружения"
+    },
+    {
+      "id": "registered_at",
+      "meaning": "Момент регистрации"
+    },
+    {
+      "id": "confirmed_at",
+      "meaning": "Момент подтверждения"
+    },
+    {
+      "id": "applied_at",
+      "meaning": "Момент применения последствий"
+    },
+    {
+      "id": "evidence_refs",
+      "meaning": "Ссылки на доказательства"
+    },
+    {
+      "id": "contract_version",
+      "meaning": "Связанная версия договора"
+    }
+  ],
+  "diagram": "td-01-legal-fact-timeline.svg",
+  "source_jc": [
+    "JC-25",
+    "JC-69",
+    "JC-146",
+    "JC-149",
+    "JC-150",
+    "JC-151",
+    "JC-153",
+    "JC-154",
+    "JC-155"
+  ],
+  "next_package": "TD-02: Permission, C2/C3 и полномочия",
+  "signing_evidence": {
+    "status": "Approved (Согласовано)",
+    "scope": "Проектная матрица, не утверждение юридической достаточности или обязательности каждого доказательства",
+    "rows": [
+      {
+        "evidence": "Подписанный оригинал",
+        "paper": "Сведения о местонахождении",
+        "diadoc": "Электронный оригинал"
+      },
+      {
+        "evidence": "Электронный образ",
+        "paper": "Скан-копия",
+        "diadoc": "Представление документа"
+      },
+      {
+        "evidence": "Подписанты",
+        "paper": "ФИО и полномочия",
+        "diadoc": "Идентификация и полномочия"
+      },
+      {
+        "evidence": "Подтверждение подписания",
+        "paper": "Проверка оригинала",
+        "diadoc": "Электронные подписи и результаты их проверки"
+      },
+      {
+        "evidence": "Идентификаторы",
+        "paper": "Реквизиты документа",
+        "diadoc": "Внешние идентификаторы документа"
+      },
+      {
+        "evidence": "Контроль целостности",
+        "paper": "Контрольная сумма электронной копии",
+        "diadoc": "Контрольная сумма электронного оригинала"
+      },
+      {
+        "evidence": "Независимая проверка C2",
+        "paper": "Обязательна",
+        "diadoc": "Обязательна"
+      }
+    ],
+    "rules": [
+      "Электронная копия бумажного договора не приравнивается автоматически к оригиналу.",
+      "Статус документа в Диадоке недостаточен без проверки применимых доказательств.",
+      "Подписанные оригиналы неизменяемы; дополнение доказательств сохраняет историю."
+    ],
+    "diagram": "td-01-signing-evidence.svg",
+    "source_jc": [
+      "JC-21",
+      "JC-22",
+      "JC-23",
+      "JC-24",
+      "JC-25",
+      "JC-26",
+      "JC-33",
+      "JC-34",
+      "JC-133",
+      "JC-149",
+      "JC-155"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "c2_confirmation": {
+    "status": "Approved (Согласовано)",
+    "rows": [
+      {
+        "situation": "Инициатор и утверждающий имеют одинаковый person_id",
+        "decision": "Запрет подтверждения"
+      },
+      {
+        "situation": "Изменились существенные параметры операции",
+        "decision": "Аннулирование подтверждения"
+      },
+      {
+        "situation": "Истёк срок разрешения C2 до исполнения",
+        "decision": "Запрет исполнения"
+      },
+      {
+        "situation": "Истёк срок уже исполненного разрешения C2",
+        "decision": "Результат автоматически не аннулируется"
+      },
+      {
+        "situation": "Изменилась проверенная версия документа",
+        "decision": "Повторная оценка актуальности; существенное изменение требует повторной проверки"
+      },
+      {
+        "situation": "Наступила подтверждённая дата вступления в силу",
+        "decision": "Автоматическая проверка условий без обязательного повторного ручного C2 только по причине даты"
+      }
+    ],
+    "source_jc": [
+      "JC-23",
+      "JC-25",
+      "JC-156",
+      "JC-157",
+      "JC-158",
+      "JC-159",
+      "JC-160",
+      "JC-161",
+      "JC-162",
+      "JC-163",
+      "JC-164",
+      "JC-165",
+      "JC-166",
+      "JC-167",
+      "JC-168",
+      "JC-169",
+      "JC-170"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "legal_conflicts": {
+    "status": "Approved (Согласовано)",
+    "rows": [
+      {
+        "id": "LF-C01",
+        "situation": "Противоречивые документы",
+        "action": "Повторная проверка"
+      },
+      {
+        "id": "LF-C02",
+        "situation": "Недостаточно доказательств",
+        "action": "Запрет неподтверждённого юридического перехода"
+      },
+      {
+        "id": "LF-C03",
+        "situation": "Достоверно установлено прекращение договора",
+        "action": "Защитная блокировка"
+      },
+      {
+        "id": "LF-C04",
+        "situation": "Обнаружена ошибка регистрации",
+        "action": "Contract Correction"
+      },
+      {
+        "id": "LF-C05",
+        "situation": "Конфликт действующих договорных оснований",
+        "action": "Контролируемое урегулирование"
+      },
+      {
+        "id": "LF-C06",
+        "situation": "Противоречие устранено",
+        "action": "Проверка всех условий восстановления доступа"
+      }
+    ],
+    "diagram": "td-01-legal-conflict.svg",
+    "source_jc": [
+      "JC-153",
+      "JC-180",
+      "JC-254",
+      "JC-271",
+      "JC-274",
+      "JC-275",
+      "JC-276",
+      "JC-277",
+      "JC-278",
+      "JC-287",
+      "JC-289",
+      "JC-297",
+      "JC-328"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "termination_and_renewal": {
+    "status": "Approved (Согласовано)",
+    "rows": [
+      {
+        "id": "LF-P01",
+        "situation": "Истечение подтверждённого срока",
+        "decision": "Автоматическая обработка"
+      },
+      {
+        "id": "LF-P02",
+        "situation": "Подтверждённая автоматическая пролонгация",
+        "decision": "Сохранение contract_id"
+      },
+      {
+        "id": "LF-P03",
+        "situation": "Неподтверждённые условия пролонгации",
+        "decision": "Запрет фиксации пролонгации"
+      },
+      {
+        "id": "LF-P04",
+        "situation": "Бессрочный договор",
+        "decision": "Отсутствие автоматического истечения"
+      },
+      {
+        "id": "LF-P05",
+        "situation": "Будущая дата прекращения",
+        "decision": "Сохранение действующего состояния до наступления основания"
+      },
+      {
+        "id": "LF-P06",
+        "situation": "Непрерывная замена договора",
+        "decision": "Новый contract_id, сохранение tenant_id"
+      },
+      {
+        "id": "LF-P07",
+        "situation": "Позднее обнаружение пролонгации",
+        "decision": "Контролируемая корректировка"
+      }
+    ],
+    "source_jc": [
+      "JC-36",
+      "JC-37",
+      "JC-38",
+      "JC-39",
+      "JC-41",
+      "JC-42",
+      "JC-44",
+      "JC-51",
+      "JC-53",
+      "JC-55",
+      "JC-56",
+      "JC-59",
+      "JC-61",
+      "JC-62",
+      "JC-66",
+      "JC-67",
+      "JC-68",
+      "JC-69",
+      "JC-70",
+      "JC-171",
+      "JC-172",
+      "JC-173",
+      "JC-174",
+      "JC-175",
+      "JC-176",
+      "JC-177",
+      "JC-178",
+      "JC-179",
+      "JC-180"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "correction": {
+    "status": "Approved (Согласовано)",
+    "rows": [
+      {
+        "id": "LF-K01",
+        "criterion": "Самостоятельный correction_id"
+      },
+      {
+        "id": "LF-K02",
+        "criterion": "Ссылка на первоначальный юридический факт"
+      },
+      {
+        "id": "LF-K03",
+        "criterion": "Сохранение первоначальных записей"
+      },
+      {
+        "id": "LF-K04",
+        "criterion": "Подтверждение корректирующих доказательств"
+      },
+      {
+        "id": "LF-K05",
+        "criterion": "Оценка юридических и технических последствий"
+      },
+      {
+        "id": "LF-K06",
+        "criterion": "Независимое подтверждение по применимому CRIT"
+      },
+      {
+        "id": "LF-K07",
+        "criterion": "Контроль конфликтующих договорных оснований"
+      },
+      {
+        "id": "LF-K08",
+        "criterion": "Запрет предоставления доступа задним числом"
+      }
+    ],
+    "diagram": "td-01-legal-correction.svg",
+    "source_jc": [
+      "JC-241",
+      "JC-242",
+      "JC-243",
+      "JC-245",
+      "JC-247",
+      "JC-248",
+      "JC-249",
+      "JC-250",
+      "JC-251",
+      "JC-252",
+      "JC-253",
+      "JC-254",
+      "JC-255",
+      "JC-256",
+      "JC-257",
+      "JC-261",
+      "JC-262",
+      "JC-263",
+      "JC-264",
+      "JC-265",
+      "JC-266",
+      "JC-267",
+      "JC-268",
+      "JC-269"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "acceptance": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "LF-V01",
+        "scenario": "Юридические и системные даты",
+        "expected": "Раздельный учёт",
+        "source_refs": [
+          "JC-150"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "LF-V02",
+        "scenario": "Бумажное подписание",
+        "expected": "Проверена достаточность доказательств",
+        "source_refs": [
+          "JC-21",
+          "JC-25"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "LF-V03",
+        "scenario": "Подписание через Диадок",
+        "expected": "Проверены документ и подписи",
+        "source_refs": [
+          "JC-21",
+          "JC-25"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "LF-V04",
+        "scenario": "Изменение подписанного оригинала",
+        "expected": "Запрещено",
+        "source_refs": [
+          "JC-34",
+          "JC-133"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "LF-V05",
+        "scenario": "Самоподтверждение C2",
+        "expected": "Запрещено",
+        "source_refs": [
+          "JC-23",
+          "CRIT-03",
+          "CRIT-05"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "LF-V06",
+        "scenario": "Просроченное подтверждение C2",
+        "expected": "Исполнение запрещено",
+        "source_refs": [
+          "JC-158",
+          "CRIT-08"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "LF-V07",
+        "scenario": "Противоречивые основания",
+        "expected": "Контролируемое урегулирование",
+        "source_refs": [
+          "JC-274",
+          "JC-276",
+          "JC-289"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "LF-V08",
+        "scenario": "Автоматическая пролонгация",
+        "expected": "Только на подтверждённом основании",
+        "source_refs": [
+          "JC-37",
+          "JC-38",
+          "JC-39"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "LF-V09",
+        "scenario": "Непрерывная замена",
+        "expected": "Сохранение организационного инварианта",
+        "source_refs": [
+          "JC-41",
+          "JC-42",
+          "JC-44"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "LF-V10",
+        "scenario": "Поздняя пролонгация",
+        "expected": "Корректировка с сохранением истории",
+        "source_refs": [
+          "JC-171",
+          "JC-173",
+          "JC-174",
+          "JC-178",
+          "JC-179"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "LF-V11",
+        "scenario": "Конкурентные корректировки",
+        "expected": "Отсутствие конфликтующего применения",
+        "source_refs": [
+          "JC-266",
+          "JC-267"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "LF-V12",
+        "scenario": "Восстановление доступа",
+        "expected": "Только после обязательных проверок",
+        "source_refs": [
+          "JC-262",
+          "JC-297",
+          "JC-328"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "LF-V13",
+        "scenario": "Частичный технический сбой",
+        "expected": "Сохранение юридической истории",
+        "source_refs": [
+          "JC-248",
+          "JC-264",
+          "JC-265",
+          "JC-270"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      },
+      {
+        "id": "LF-V14",
+        "scenario": "Аудит операций",
+        "expected": "Полнота и целостность доказательств",
+        "source_refs": [
+          "JC-155",
+          "JC-170",
+          "JC-269",
+          "JC-472",
+          "JC-473"
+        ],
+        "verification_status": "Not Run (Не выполнено)",
+        "evidence_references": [],
+        "responsible": null,
+        "verified_version": null
+      }
+    ],
+    "closure_conditions": [
+      {
+        "criterion": "Юридическое согласование состава доказательств",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Утверждение технических решений и применимых ADR",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Определение форматов данных и интеграционных контрактов",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Назначение ответственных",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Выполнение обязательных испытаний",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Регистрация и подтверждение доказательств",
+        "status": "Not Confirmed (Не подтверждено)"
+      }
+    ]
+  },
+  "documentation_assessment": {
+    "status": "Ready for Review (Готово к рассмотрению)",
+    "topics_approved": 9,
+    "checks": 14,
+    "verification_status": "Not Run (Не выполнено)",
+    "ci": "Not Confirmed (Не подтверждено)",
+    "visual_review": "Not Confirmed (Не подтверждено)"
+  },
+  "detail_status": "Ready for Review (Готово к рассмотрению)",
+  "verification_status": "Not Run (Не выполнено)"
+}

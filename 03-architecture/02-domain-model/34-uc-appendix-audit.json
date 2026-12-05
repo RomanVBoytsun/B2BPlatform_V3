@@ -1,0 +1,768 @@
+{
+  "base_sha": "0bc04e8176e36141dbc2432cbefa9b7c3c19c1f9",
+  "status": "Accepted (Согласовано) — концептуальная первичная сверка",
+  "records": [
+    {
+      "id": "A.1",
+      "source": "a-organization-identity.md",
+      "uc": [
+        "UC-13",
+        "UC-14"
+      ],
+      "finding": "Ключ РФ: страна и ОГРН/ОГРНИП; филиал использует ID головного лица, КПП локален; иностранные компании вручную.",
+      "proposal": "Раздельные правила идентификации и проверки несовпадающих реквизитов.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "A.2",
+      "source": "a-organization-identity.md",
+      "uc": [
+        "UC-01",
+        "UC-04",
+        "UC-13",
+        "UC-14"
+      ],
+      "finding": "Подтверждённый ключ и карточка заказчика; две действующие компании-пользователя не склеиваются.",
+      "proposal": "Запрет автоматического объединения при конфликте.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "A.3",
+      "source": "a-organization-identity.md",
+      "uc": [
+        "UC-14",
+        "UC-16",
+        "UC-10"
+      ],
+      "finding": "Сохранить прежние УЗ первого Клиента; отозвать вторую связь; аннулировать все УЗ после склейки, включая первого Клиента.",
+      "proposal": "Развести УЗ до/после; сохранять person_id; только второй Исполнитель повторно подаёт заявку.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "A.4",
+      "source": "a-organization-identity.md",
+      "uc": [
+        "UC-14",
+        "UC-09",
+        "UC-11"
+      ],
+      "finding": "Протокол доступа по двум группам УЗ; пробелы аудита; внутренний СТП без уведомления компаний о наличии протокола.",
+      "proposal": "Отдельная ветвь протокола и ограниченной выдачи.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "A.5",
+      "source": "a-organization-identity.md",
+      "uc": [
+        "UC-13",
+        "UC-14",
+        "UC-16"
+      ],
+      "finding": "PoC-6: однозначность, конфликт, запрет склейки двух Пользователей, отзыв и протокол.",
+      "proposal": "Добавить критерии PoC-6.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "B.1",
+      "source": "b-onboarding-and-initial-assignment.md",
+      "uc": [
+        "UC-01",
+        "UC-02",
+        "UC-03",
+        "UC-20"
+      ],
+      "finding": "Действующий подтверждённый договор, существующий ID/назначение при применимости, готовая БД, Active и IAM назначение.",
+      "proposal": "Подготовка БД параллельно приглашению; доступ после всех трёх условий.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "B.2",
+      "source": "b-onboarding-and-initial-assignment.md",
+      "uc": [
+        "UC-04",
+        "UC-05",
+        "UC-03",
+        "UC-06"
+      ],
+      "finding": "Первый запрос без кандидатуры; существующее назначение переиспользуется; Клиент распределяет Grant.",
+      "proposal": "Развести согласование связи и завершение подключения.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "B.3",
+      "source": "b-onboarding-and-initial-assignment.md",
+      "uc": [
+        "UC-03",
+        "UC-04",
+        "UC-16"
+      ],
+      "finding": "Один процесс на organization_id; сбор 5 рабочих дней, принятие приглашения и базовая активация 3, отправка 1; MFA — P2; Europe/Moscow; день события исключён.",
+      "proposal": "Первый корректно зафиксированный ответ, подтверждение канала, остаток окна, поздние заявки, молчание не отказ.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "B.4",
+      "source": "b-onboarding-and-initial-assignment.md",
+      "uc": [
+        "UC-03",
+        "UC-04",
+        "UC-16"
+      ],
+      "finding": "Критерии первичного назначения.",
+      "proposal": "Сверить календарные и конкурентные сценарии с B.3–B.4 и PoC-6.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "C.1",
+      "source": "c-administrator-recovery.md",
+      "uc": [
+        "UC-03",
+        "UC-10",
+        "UC-16"
+      ],
+      "finding": "Смена до увольнения; атомарная смена назначения; потеря доступа и компрометация различаются.",
+      "proposal": "Развести смену, увольнение, восстановление УЗ и компрометацию.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "C.2",
+      "source": "c-administrator-recovery.md",
+      "uc": [
+        "UC-16",
+        "UC-12"
+      ],
+      "finding": "Восстановление действующего администратора по внешнему заявлению и версии назначения.",
+      "proposal": "Не создавать новое назначение автоматически.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "C.3",
+      "source": "c-administrator-recovery.md",
+      "uc": [
+        "UC-16",
+        "UC-10"
+      ],
+      "finding": "Восстановление всей компании: блокировка прежних УЗ, отзыв сессий, новое назначение.",
+      "proposal": "Отдельная ветвь восстановления компании.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "C.4",
+      "source": "c-administrator-recovery.md",
+      "uc": [
+        "UC-16",
+        "UC-03"
+      ],
+      "finding": "Аварийное восстановление Владельца; заявки ждут при отсутствии утверждающего.",
+      "proposal": "Повторная проверка очереди; не смешивать с recovery Клиента.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "C.5",
+      "source": "c-administrator-recovery.md",
+      "uc": [
+        "UC-16",
+        "UC-03"
+      ],
+      "finding": "Исходные критерии восстановления.",
+      "proposal": "Сохранить сроки таблицы C.3 и критерии C.5; не вводить единый срок.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "D.1",
+      "source": "d-client-authorization.md",
+      "uc": [
+        "UC-06",
+        "UC-07",
+        "UC-08",
+        "UC-09",
+        "UC-16",
+        "UC-19"
+      ],
+      "finding": "Матрица ролей MVP.",
+      "proposal": "Раздельные полномочия просмотра, скачивания, Grant, публикации, гостевого доступа и архива.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "D.2",
+      "source": "d-client-authorization.md",
+      "uc": [
+        "UC-05",
+        "UC-06",
+        "UC-11"
+      ],
+      "finding": "Исполнитель не управляет индивидуальными Grant Клиента.",
+      "proposal": "Проверка границ ответственности.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "D.3",
+      "source": "d-client-authorization.md",
+      "uc": [
+        "UC-03",
+        "UC-05",
+        "UC-06",
+        "UC-10",
+        "UC-11",
+        "UC-16",
+        "UC-17",
+        "UC-23"
+      ],
+      "finding": "AUTH-01–18: УЗ, работодатель, Entitlement, generation, employment_id, Deny.",
+      "proposal": "Новая generation после окончательного прекращения; пауза сохраняет её; компрометация без увольнения отдельно.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "D.4",
+      "source": "d-client-authorization.md",
+      "uc": [
+        "UC-06",
+        "UC-11",
+        "UC-23"
+      ],
+      "finding": "Владение данными и версии.",
+      "proposal": "Сверить Entitlement/Grant/appointment_version с DP/RC.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "D.5",
+      "source": "d-client-authorization.md",
+      "uc": [
+        "UC-06",
+        "UC-16"
+      ],
+      "finding": "Grant связан с entitlement_id, generation, employment_id.",
+      "proposal": "Проверка старой generation и просроченного подтверждения.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "D.6",
+      "source": "d-client-authorization.md",
+      "uc": [
+        "UC-09",
+        "UC-11",
+        "UC-22"
+      ],
+      "finding": "Runtime-проверка ресурса и основания; JWT недостаточен.",
+      "proposal": "Проверять принадлежность, действие, generation сервером.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "D.7",
+      "source": "d-client-authorization.md",
+      "uc": [
+        "UC-09",
+        "UC-10",
+        "UC-14",
+        "UC-17",
+        "UC-22",
+        "UC-23"
+      ],
+      "finding": "SLO новых запросов ≤5 минут от вступления изменения в силу; начатая передача по D.7.",
+      "proposal": "Раздельно измерять отзыв новых запросов и полный отзыв записи G.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "D.8",
+      "source": "d-client-authorization.md",
+      "uc": [
+        "UC-06",
+        "UC-10",
+        "UC-17",
+        "UC-23",
+        "UC-18"
+      ],
+      "finding": "Переходы доступа.",
+      "proposal": "Не смешивать окончательное прекращение и паузу.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "D.9",
+      "source": "d-client-authorization.md",
+      "uc": [
+        "UC-09",
+        "UC-10",
+        "UC-11",
+        "UC-16"
+      ],
+      "finding": "PoC-3 и критерии IAM.",
+      "proposal": "Проверить Keycloak и альтернативы по источнику.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "E.1",
+      "source": "e-contracts-and-documents.md",
+      "uc": [
+        "UC-09",
+        "UC-21",
+        "UC-22"
+      ],
+      "finding": "Единый список, карточка, отдельные Grant; проверка до первого байта.",
+      "proposal": "Раздельные сценарии списка, карточки, выдачи.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "E.2",
+      "source": "e-contracts-and-documents.md",
+      "uc": [
+        "UC-21",
+        "UC-22",
+        "UC-23"
+      ],
+      "finding": "Черновик скрыт; обычная правка сохраняет ID; ошибочный заказчик — отзыв и новое основание.",
+      "proposal": "История Grant; публикация после проверки новой стороны.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "E.3",
+      "source": "e-contracts-and-documents.md",
+      "uc": [
+        "UC-09",
+        "UC-11",
+        "UC-22"
+      ],
+      "finding": "Авторизация до выдачи; BFF получает разрешённые строки.",
+      "proposal": "Запрет прямой ссылки снятой версии.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "E.4",
+      "source": "e-contracts-and-documents.md",
+      "uc": [
+        "UC-09"
+      ],
+      "finding": "Общая граница курсора; до N+1 разрешённых строк от источника.",
+      "proposal": "Глобальный порядок, отсутствие дублей при неизменных данных, фиксированный состав источников.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "E.5",
+      "source": "e-contracts-and-documents.md",
+      "uc": [
+        "UC-09"
+      ],
+      "finding": "Поиск и фильтры.",
+      "proposal": "Авторизация и фильтрация до LIMIT.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "E.6",
+      "source": "e-contracts-and-documents.md",
+      "uc": [
+        "UC-09"
+      ],
+      "finding": "Частичная первая страница допустима; сбой участвующего источника далее прерывает обход.",
+      "proposal": "Без строк и нового курсора; новый обход с первой страницы.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "E.7",
+      "source": "e-contracts-and-documents.md",
+      "uc": [
+        "UC-09"
+      ],
+      "finding": "p95 списка/поиска ≤600 мс; дедлайн 800 мс; 25 RPS 30 минут; страницы 25/50; 1/5/10 Исполнителей.",
+      "proposal": "Отдельный бюджет BFF, не заменять PoC-1 300 мс; пик 50 RPS по исходному профилю.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "E.8",
+      "source": "e-contracts-and-documents.md",
+      "uc": [
+        "UC-09",
+        "UC-11"
+      ],
+      "finding": "PoC-3 для ADR-019.",
+      "proposal": "Полнота, сбои, порядок, задержки и нагрузка по источнику.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "F.1",
+      "source": "f-cross-tenant-card-editing.md",
+      "uc": [
+        "UC-15"
+      ],
+      "finding": "Две отдельные команды с разными полномочиями.",
+      "proposal": "Развести собственный профиль и внутренние метаданные.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "F.2",
+      "source": "f-cross-tenant-card-editing.md",
+      "uc": [
+        "UC-13",
+        "UC-15"
+      ],
+      "finding": "Неизвестное или внутреннее поле профиля отклоняет весь запрос.",
+      "proposal": "Whitelist; ответ только разрешённых полей; идентификаторы отдельно.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "F.3",
+      "source": "f-cross-tenant-card-editing.md",
+      "uc": [
+        "UC-15"
+      ],
+      "finding": "Аудит автора, организации, карточки, полей, версии; карточки независимы.",
+      "proposal": "Раздельные версии и запрет изменения другой карточки.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "F.4",
+      "source": "f-cross-tenant-card-editing.md",
+      "uc": [
+        "UC-15",
+        "UC-17"
+      ],
+      "finding": "Возврат права после подтверждения Владельца по конкретной карточке.",
+      "proposal": "До подтверждения запись закрыта; чтение отдельно.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "F.5",
+      "source": "f-cross-tenant-card-editing.md",
+      "uc": [
+        "UC-15",
+        "UC-11"
+      ],
+      "finding": "PoC-8: изоляция полей, параллельные правки, возврат права.",
+      "proposal": "Смешанный запрос отклоняется целиком.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "G.1",
+      "source": "g-authority-confirmation-and-write-revocation.md",
+      "uc": [
+        "UC-06",
+        "UC-10",
+        "UC-15",
+        "UC-16",
+        "UC-23"
+      ],
+      "finding": "Локальная блокировка одной строки полномочия.",
+      "proposal": "Оба порядка commit: запись раньше сохраняется; отзыв раньше отклоняет запись.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "G.2",
+      "source": "g-authority-confirmation-and-write-revocation.md",
+      "uc": [
+        "UC-06",
+        "UC-15",
+        "UC-16"
+      ],
+      "finding": "Авторитетные источники и версии.",
+      "proposal": "Раздельные назначения/основания профиля; внутренние метаданные отдельно.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "G.3",
+      "source": "g-authority-confirmation-and-write-revocation.md",
+      "uc": [
+        "UC-06",
+        "UC-15",
+        "UC-16",
+        "UC-23"
+      ],
+      "finding": "Локальная версия в БД назначения; новое право после закрытия старого.",
+      "proposal": "Проверка appointment_version, IAM, generation по применимости.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "G.4",
+      "source": "g-authority-confirmation-and-write-revocation.md",
+      "uc": [
+        "UC-06",
+        "UC-10",
+        "UC-14",
+        "UC-15",
+        "UC-16",
+        "UC-23"
+      ],
+      "finding": "Разовое подтверждение; 5 секунд PoC до локальной блокировки; все БД; эскалация 5 минут.",
+      "proposal": "Эскалация не SLO полного отзыва; новая БД включается; повтор с тем же ID.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "G.5",
+      "source": "g-authority-confirmation-and-write-revocation.md",
+      "uc": [
+        "UC-06",
+        "UC-10",
+        "UC-15",
+        "UC-16"
+      ],
+      "finding": "PoC-3/8: оба порядка, тайм-аут, потеря подтверждения, перепривязка.",
+      "proposal": "Проверить просрочку подтверждения и недоступную БД.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "H.1",
+      "source": "h-audit-export-and-archive.md",
+      "uc": [
+        "UC-09",
+        "UC-10",
+        "UC-14",
+        "UC-15",
+        "UC-16",
+        "UC-19",
+        "UC-22"
+      ],
+      "finding": "WORM — источник; 12 месяцев входы/чтение; 36 месяцев критические действия; 36 месяцев от закрытия инцидента; поиск 90 дней.",
+      "proposal": "Продление расследования, восстановление индекса, контроль целостности, исключить документы/секреты.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "H.2",
+      "source": "h-audit-export-and-archive.md",
+      "uc": [
+        "UC-19",
+        "UC-20",
+        "UC-18"
+      ],
+      "finding": "30 календарных дней от подтверждённой доставки; 5/10 рабочих дней резервный канал/эскалация; пересмотр 30 календарных дней; архив до 90 дней.",
+      "proposal": "Gate доставки, запросов, получения, читаемости бэкапа, отсутствия реактивации; подтверждение всех копий.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "H.3",
+      "source": "h-audit-export-and-archive.md",
+      "uc": [
+        "UC-19",
+        "UC-20"
+      ],
+      "finding": "Архив через СТП, юридическое согласование, изолированное восстановление; 50/150 ГБ за 1/2 рабочих дня для выгрузки.",
+      "proposal": "Не открывать новый тенант; проверить полноту, передачу, повтор и уничтожение копий.",
+      "status": "Partially Mapped (Частично сопоставлено)",
+      "verification": "Not Run (Не выполнено)"
+    }
+  ],
+  "reverse_uc": {
+    "UC-01": [
+      "A.2",
+      "B.1"
+    ],
+    "UC-02": [
+      "B.1"
+    ],
+    "UC-03": [
+      "B.1",
+      "B.2",
+      "B.3",
+      "B.4",
+      "C.1",
+      "C.4",
+      "C.5",
+      "D.3"
+    ],
+    "UC-04": [
+      "A.2",
+      "B.2",
+      "B.3",
+      "B.4"
+    ],
+    "UC-05": [
+      "B.2",
+      "D.2",
+      "D.3"
+    ],
+    "UC-06": [
+      "B.2",
+      "D.1",
+      "D.2",
+      "D.3",
+      "D.4",
+      "D.5",
+      "D.8",
+      "G.1",
+      "G.2",
+      "G.3",
+      "G.4",
+      "G.5"
+    ],
+    "UC-07": [
+      "D.1"
+    ],
+    "UC-08": [
+      "D.1"
+    ],
+    "UC-09": [
+      "A.4",
+      "D.1",
+      "D.6",
+      "D.7",
+      "D.9",
+      "E.1",
+      "E.3",
+      "E.4",
+      "E.5",
+      "E.6",
+      "E.7",
+      "E.8",
+      "H.1"
+    ],
+    "UC-10": [
+      "A.3",
+      "C.1",
+      "C.3",
+      "D.3",
+      "D.7",
+      "D.8",
+      "D.9",
+      "G.1",
+      "G.4",
+      "G.5",
+      "H.1"
+    ],
+    "UC-11": [
+      "A.4",
+      "D.2",
+      "D.3",
+      "D.4",
+      "D.6",
+      "D.9",
+      "E.3",
+      "E.8",
+      "F.5"
+    ],
+    "UC-12": [
+      "C.2"
+    ],
+    "UC-13": [
+      "A.1",
+      "A.2",
+      "A.5",
+      "F.2"
+    ],
+    "UC-14": [
+      "A.1",
+      "A.2",
+      "A.3",
+      "A.4",
+      "A.5",
+      "D.7",
+      "G.4",
+      "H.1"
+    ],
+    "UC-15": [
+      "F.1",
+      "F.2",
+      "F.3",
+      "F.4",
+      "F.5",
+      "G.1",
+      "G.2",
+      "G.3",
+      "G.4",
+      "G.5",
+      "H.1"
+    ],
+    "UC-16": [
+      "A.3",
+      "A.5",
+      "B.3",
+      "B.4",
+      "C.1",
+      "C.2",
+      "C.3",
+      "C.4",
+      "C.5",
+      "D.1",
+      "D.3",
+      "D.5",
+      "D.9",
+      "G.1",
+      "G.2",
+      "G.3",
+      "G.4",
+      "G.5",
+      "H.1"
+    ],
+    "UC-17": [
+      "D.3",
+      "D.7",
+      "D.8",
+      "F.4"
+    ],
+    "UC-18": [
+      "D.8",
+      "H.2"
+    ],
+    "UC-19": [
+      "D.1",
+      "H.1",
+      "H.2",
+      "H.3"
+    ],
+    "UC-20": [
+      "B.1",
+      "H.2",
+      "H.3"
+    ],
+    "UC-21": [
+      "E.1",
+      "E.2"
+    ],
+    "UC-22": [
+      "D.6",
+      "D.7",
+      "E.1",
+      "E.2",
+      "E.3",
+      "H.1"
+    ],
+    "UC-23": [
+      "D.3",
+      "D.4",
+      "D.7",
+      "D.8",
+      "E.2",
+      "G.1",
+      "G.3",
+      "G.4"
+    ]
+  }
+}

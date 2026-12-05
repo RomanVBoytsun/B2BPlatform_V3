@@ -1,0 +1,41 @@
+{
+  "status": "Accepted (Согласовано)",
+  "records": [
+    {
+      "id": "FND-001",
+      "ev": [
+        "EV-01",
+        "EV-02"
+      ],
+      "rv": [
+        "RV-01.4",
+        "RV-02.1"
+      ],
+      "source": "34-uc-appendix-audit.json#reverse_uc.UC-18",
+      "expected": "Подтверждённая связь с применимым исходным требованием",
+      "actual": "UC-18 имеет прямое основание в §10–11 и §18 UC-18, а также применимые связи D.8/H.2; паспорт не указывает D.8 и PoC-4/7 явно.",
+      "severity": "P2 (предварительно)",
+      "resolution": "Уточнить паспорт и прямой/обратный индекс D.8/H.2; проверить PoC-4/7 и ADR-021 без заявления о прохождении испытаний.",
+      "status": "Closed (Закрыто) — документарное несоответствие",
+      "evidence": [
+        "01-requirements/02-authority-and-tenant-lifecycle.md:74–90",
+        "01-requirements/04-design-validation-and-acceptance.md:22,38,41,70,129",
+        "Control: 76 passports / 1140 sections MD-JSON parity; UC-18 forward/reverse D.8 H.2; Architecture audit success on bf07901. PoC-4/7 not verified."
+      ],
+      "commit_sha": "bf07901ba9c108ef77d6706b8967df0dcf9ff3b4"
+    }
+  ],
+  "fields": [
+    "id",
+    "ev",
+    "rv",
+    "source",
+    "expected",
+    "actual",
+    "severity",
+    "resolution",
+    "status",
+    "evidence",
+    "commit_sha"
+  ]
+}

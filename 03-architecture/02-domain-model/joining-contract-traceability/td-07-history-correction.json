@@ -1,0 +1,663 @@
+{
+  "id": "TD-07",
+  "status": "Open (Открыто)",
+  "detail_status": "Ready for Review (Готово к рассмотрению)",
+  "topics": [
+    {
+      "id": "HF-T01",
+      "title": "Концептуальная модель истории",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "HF-T02",
+      "title": "Двухвременная модель данных",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "HF-T03",
+      "title": "Версионность фактов и договорных условий",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "HF-T04",
+      "title": "Классификация ошибок и корректировок",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "HF-T05",
+      "title": "Процесс корректировки юридических фактов",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "HF-T06",
+      "title": "Исправление ошибок идентификации стороны",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "HF-T07",
+      "title": "Восстановление согласованности проекций",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "HF-T08",
+      "title": "Аудит и сохранение исторических доказательств",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "HF-T09",
+      "title": "Критерии технической приёмки",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    }
+  ],
+  "history_model": {
+    "status": "Approved (Согласовано)",
+    "areas": [
+      {
+        "name": "Юридические факты",
+        "purpose": "Наступление, основания и доказательства"
+      },
+      {
+        "name": "Версии договорных условий",
+        "purpose": "История применимости условий договора"
+      },
+      {
+        "name": "Системные действия",
+        "purpose": "Фактически выполненные операции и результаты"
+      },
+      {
+        "name": "Корректировки",
+        "purpose": "Связь первоначальных и исправленных сведений"
+      },
+      {
+        "name": "Защищённый аудит",
+        "purpose": "Участники, подтверждения и доказательства исполнения"
+      }
+    ],
+    "checks": [
+      {
+        "id": "HF-I01",
+        "criterion": "Подписанные оригиналы неизменяемы",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-I02",
+        "criterion": "Первоначальные ошибочные сведения сохраняются",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-I03",
+        "criterion": "Корректировка имеет самостоятельную историю",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-I04",
+        "criterion": "Юридические даты отделены от дат системных действий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-I05",
+        "criterion": "Исправление факта не предоставляет доступ задним числом",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-I06",
+        "criterion": "Ошибочная корректировка исправляется новой корректировкой",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-I07",
+        "criterion": "Исправление проекции не изменяет авторитетный факт",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-I08",
+        "criterion": "История событий не заменяет защищённый аудит",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-I09",
+        "criterion": "Хранение истории учитывает обязательные сроки хранения и уничтожения данных",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-07-history-model.svg",
+    "source_refs": [
+      "JC-34",
+      "JC-35",
+      "JC-133–JC-138",
+      "JC-149–JC-155",
+      "JC-169",
+      "JC-178",
+      "JC-179",
+      "JC-245–JC-270",
+      "JC-327",
+      "JC-404",
+      "JC-405",
+      "JC-425–JC-429",
+      "JC-456",
+      "JC-457",
+      "JC-502",
+      "JC-503"
+    ],
+    "scope": "Логические области, не отдельные физические хранилища; сохранение истории в пределах применимых правовых оснований и сроков."
+  },
+  "next_package": "TD-08: Доменные события и доставка",
+  "verification_status": "Not Run (Не выполнено)",
+  "bitemporal_history": {
+    "status": "Approved (Согласовано)",
+    "axes": [
+      {
+        "name": "Valid Time (Юридическое время)",
+        "meaning": "Когда юридический факт или условие применимо"
+      },
+      {
+        "name": "Transaction Time (Системное время)",
+        "meaning": "Когда соответствующая версия сведений зафиксирована в системе"
+      }
+    ],
+    "dates": [
+      {
+        "id": "occurred_at",
+        "meaning": "Наступление факта"
+      },
+      {
+        "id": "discovered_at",
+        "meaning": "Обнаружение"
+      },
+      {
+        "id": "registered_at",
+        "meaning": "Регистрация"
+      },
+      {
+        "id": "confirmed_at",
+        "meaning": "Подтверждение"
+      },
+      {
+        "id": "applied_at",
+        "meaning": "Применение последствий"
+      }
+    ],
+    "diagram": "td-07-bitemporal-history.svg",
+    "source_refs": [
+      "JC-69",
+      "JC-149–JC-155",
+      "JC-171–JC-179",
+      "JC-245–JC-248",
+      "JC-261",
+      "TD-01"
+    ],
+    "scope": "Логическая модель; юридическая применимость, история знаний и фактические системные действия не отождествляются. Физический механизм и интервальные границы не утверждены.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "versioning": {
+    "status": "Approved (Согласовано)",
+    "categories": [
+      {
+        "object": "Подписанный документ",
+        "principle": "Оригинал неизменяем"
+      },
+      {
+        "object": "Договорные условия",
+        "principle": "История периодов применимости"
+      },
+      {
+        "object": "Юридический факт",
+        "principle": "Первоначальная запись и связанные корректировки"
+      },
+      {
+        "object": "Результат проверки",
+        "principle": "Самостоятельная запись с привязкой к проверенной версии"
+      },
+      {
+        "object": "Подтверждение C2/C3",
+        "principle": "Привязка к актуальной версии операции"
+      },
+      {
+        "object": "Нормативная политика",
+        "principle": "Версия применённого нормативного основания"
+      },
+      {
+        "object": "Проекция",
+        "principle": "Версия обработанных авторитетных данных"
+      }
+    ],
+    "rule": "Изменение одной категории версии не означает автоматического изменения остальных.",
+    "source_refs": [
+      "JC-25",
+      "JC-34",
+      "JC-35",
+      "JC-133",
+      "JC-162",
+      "JC-164",
+      "JC-165",
+      "JC-169",
+      "JC-245",
+      "JC-268",
+      "JC-283",
+      "JC-285",
+      "JC-294",
+      "JC-404",
+      "JC-405",
+      "JC-456",
+      "TD-01",
+      "TD-02",
+      "TD-03"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "correction_classification": {
+    "status": "Approved (Согласовано)",
+    "canonical_refs": [
+      "CC-L01",
+      "CC-L02",
+      "CC-L03",
+      "CC-L04",
+      "CC-L05"
+    ],
+    "source": "../05-joining-contract.md",
+    "rule": "Класс определяется характером и фактическими последствиями корректировки; канонические классы не изменены.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "correction_workflow": {
+    "status": "Approved (Согласовано)",
+    "canonical_transition_refs": [
+      "CC-T01",
+      "CC-T02",
+      "CC-T03",
+      "CC-T04",
+      "CC-T05",
+      "CC-T06",
+      "CC-T07",
+      "CC-T08",
+      "CC-T09",
+      "CC-T10",
+      "CC-T11",
+      "CC-T12",
+      "CC-T13"
+    ],
+    "canonical_criteria_refs": [
+      "CC-V01",
+      "CC-V02",
+      "CC-V03",
+      "CC-V04",
+      "CC-V05",
+      "CC-V06",
+      "CC-V07",
+      "CC-V08",
+      "CC-V09",
+      "CC-V10",
+      "CC-V11",
+      "CC-V12",
+      "CC-V13",
+      "CC-V14",
+      "CC-V15",
+      "CC-V16",
+      "CC-V17",
+      "CC-V18"
+    ],
+    "diagram": "td-07-correction-workflow.svg",
+    "source_refs": [
+      "JC-241–JC-270",
+      "TD-01",
+      "TD-02",
+      "TD-03"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "identity_correction": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "HF-E01",
+        "criterion": "Запрет произвольной замены organization_id",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-E02",
+        "criterion": "Запрет автоматического переноса тенанта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-E03",
+        "criterion": "Запрет автоматического межтенантного переноса данных",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-E04",
+        "criterion": "Незамедлительная защита при угрозе изоляции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-E05",
+        "criterion": "Раздельная оценка юридических и технических последствий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-E06",
+        "criterion": "Сохранение независимых оснований доступа",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-E07",
+        "criterion": "Восстановление доступа после обязательных проверок",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-E08",
+        "criterion": "Сохранение истории ошибки и её урегулирования",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-07-identity-correction.svg",
+    "source_refs": [
+      "CC-L04",
+      "CC-L05",
+      "CC-V09–CC-V13",
+      "JC-252–JC-265",
+      "JC-320",
+      "TD-02",
+      "TD-04"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "projection_reconciliation": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "HF-S01",
+        "criterion": "Определение авторитетного источника",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-S02",
+        "criterion": "Сверка версий и принадлежности данных",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-S03",
+        "criterion": "Регистрация выявленных расхождений",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-S04",
+        "criterion": "Применение необходимых защитных ограничений",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-S05",
+        "criterion": "Контролируемое восстановление проекции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-S06",
+        "criterion": "Запрет изменения юридического факта при восстановлении проекции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-S07",
+        "criterion": "Соблюдение CRIT/SOD",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-S08",
+        "criterion": "Проверка и аудит результата урегулирования",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-07-projection-reconciliation.svg",
+    "source_refs": [
+      "JC-321–JC-329",
+      "JC-450–JC-457",
+      "JC-502",
+      "JC-503",
+      "TD-03"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "audit_evidence": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "HF-A01",
+        "criterion": "Защита целостности исторических записей",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-A02",
+        "criterion": "Прослеживаемость первоначальных и корректирующих фактов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-A03",
+        "criterion": "Фиксация участников и полномочий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-A04",
+        "criterion": "Сохранение версий доказательств и подтверждений",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-A05",
+        "criterion": "Аудит автоматических и ручных операций",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-A06",
+        "criterion": "Разграничение доступа к историческим сведениям",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-A07",
+        "criterion": "Независимость истории событий и защищённого аудита",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "HF-A08",
+        "criterion": "Соблюдение нормативов хранения и уничтожения",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "canonical_norm_refs": [
+      "NR-13",
+      "NR-14",
+      "NR-15",
+      "NR-16"
+    ],
+    "diagram": "td-07-audit-evidence.svg",
+    "source_refs": [
+      "JC-25",
+      "JC-144",
+      "JC-155",
+      "JC-170",
+      "JC-178",
+      "JC-190",
+      "JC-269",
+      "JC-298",
+      "JC-329",
+      "JC-399",
+      "JC-404",
+      "JC-405",
+      "JC-425–JC-429",
+      "JC-457"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "acceptance": {
+    "status": "Approved (Согласовано)",
+    "groups": [
+      {
+        "scope": "Инварианты истории",
+        "criterion_refs": [
+          "HF-I01",
+          "HF-I02",
+          "HF-I03",
+          "HF-I04",
+          "HF-I05",
+          "HF-I06",
+          "HF-I07",
+          "HF-I08",
+          "HF-I09"
+        ]
+      },
+      {
+        "scope": "Категории корректировок",
+        "criterion_refs": [
+          "CC-L01",
+          "CC-L02",
+          "CC-L03",
+          "CC-L04",
+          "CC-L05"
+        ]
+      },
+      {
+        "scope": "Переходы процесса",
+        "criterion_refs": [
+          "CC-T01",
+          "CC-T02",
+          "CC-T03",
+          "CC-T04",
+          "CC-T05",
+          "CC-T06",
+          "CC-T07",
+          "CC-T08",
+          "CC-T09",
+          "CC-T10",
+          "CC-T11",
+          "CC-T12",
+          "CC-T13"
+        ]
+      },
+      {
+        "scope": "Контрольные критерии",
+        "criterion_refs": [
+          "CC-V01",
+          "CC-V02",
+          "CC-V03",
+          "CC-V04",
+          "CC-V05",
+          "CC-V06",
+          "CC-V07",
+          "CC-V08",
+          "CC-V09",
+          "CC-V10",
+          "CC-V11",
+          "CC-V12",
+          "CC-V13",
+          "CC-V14",
+          "CC-V15",
+          "CC-V16",
+          "CC-V17",
+          "CC-V18"
+        ]
+      },
+      {
+        "scope": "Поздняя пролонгация",
+        "criterion_refs": [
+          "LC-V01",
+          "LC-V02",
+          "LC-V03",
+          "LC-V04",
+          "LC-V05",
+          "LC-V06",
+          "LC-V07",
+          "LC-V08",
+          "LC-V09",
+          "LC-V10",
+          "LC-V11",
+          "LC-V12"
+        ]
+      },
+      {
+        "scope": "Ошибки идентификации",
+        "criterion_refs": [
+          "HF-E01",
+          "HF-E02",
+          "HF-E03",
+          "HF-E04",
+          "HF-E05",
+          "HF-E06",
+          "HF-E07",
+          "HF-E08"
+        ]
+      },
+      {
+        "scope": "Согласованность проекций",
+        "criterion_refs": [
+          "HF-S01",
+          "HF-S02",
+          "HF-S03",
+          "HF-S04",
+          "HF-S05",
+          "HF-S06",
+          "HF-S07",
+          "HF-S08"
+        ]
+      },
+      {
+        "scope": "Аудит",
+        "criterion_refs": [
+          "HF-A01",
+          "HF-A02",
+          "HF-A03",
+          "HF-A04",
+          "HF-A05",
+          "HF-A06",
+          "HF-A07",
+          "HF-A08"
+        ]
+      },
+      {
+        "scope": "Нормативы",
+        "criterion_refs": [
+          "NR-13",
+          "NR-14",
+          "NR-15",
+          "NR-16"
+        ]
+      }
+    ],
+    "reference_count": 85,
+    "additional_checks": [
+      "Двухвременная модель: юридическая применимость на заданную дату с учётом сведений на заданный системный момент",
+      "Семь категорий версионности и независимость их семантики"
+    ],
+    "scope": "85 ссылок на критерии, категории, переходы и нормативы, не 85 независимых испытаний; исходные TX и PoC сохраняются",
+    "verification_status": "Not Run (Не выполнено)",
+    "closure_conditions": [
+      {
+        "criterion": "Утверждена физическая модель истории и версионности",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Подтверждены целостность и аудит корректировок",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Проверены конкурентные исправления, межтенантные ошибки и восстановление проекций",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Зарегистрированы доказательства технических испытаний",
+        "status": "Not Confirmed (Не подтверждено)"
+      }
+    ]
+  },
+  "documentation_assessment": {
+    "status": "Ready for Review (Готово к рассмотрению)",
+    "topics_approved": 9,
+    "acceptance_references": 85,
+    "verification_status": "Not Run (Не выполнено)",
+    "ci": "Not Confirmed (Не подтверждено)",
+    "visual_review": "Not Confirmed (Не подтверждено)"
+  }
+}

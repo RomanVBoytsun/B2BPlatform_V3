@@ -1,0 +1,482 @@
+{
+  "schema_version": 1,
+  "scope": "Актуальный реестр SVG для структурной проверки и рендеринга; статусы визуального и семантического подтверждения независимы.",
+  "records": [
+    {
+      "image": "joining-contract-traceability/ddd-audit-boundaries.svg",
+      "blob": "03e09b25924a86a02ade2dae90451539f8fedfac",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/ddd-audit-consistency.svg",
+      "blob": "ddc7d6ce753317e38c361430a6220338348b448e",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/ddd-audit-context-interaction.svg",
+      "blob": "eeed8842abb04f353dd0c7686a1213986fb9eedb",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/ddd-audit-context-map.svg",
+      "blob": "a10146f0997e33337f21d090ddc5a5691c30ae0d",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/ddd-audit-service-evolution.svg",
+      "blob": "18a33943084519d9d7b8ae1d567c2e95c4d85363",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/security-access-restoration.svg",
+      "blob": "0239c1bc3d1354da8c70806401e43d73d12da635",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/security-admin-assignment.svg",
+      "blob": "06a596a693bbf018bb1241ce204a64defdd42953",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/security-audit-event-separation.svg",
+      "blob": "305d3ece10f0a2796e79e4438614be3afd4772db",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/security-document-delivery.svg",
+      "blob": "1454e934f7d9e232f9facb23199baf97221289fb",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/security-operation-control.svg",
+      "blob": "d8eb1c69bb9da976d8cbdedca9ec26e19d332307",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-01-legal-conflict.svg",
+      "blob": "879a90c14e9ab30e21f0c44d4354571be67e7d64",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-01-legal-correction.svg",
+      "blob": "ae081a903df6fb4a645d0db327c224e6f7d9df25",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-01-legal-fact-timeline.svg",
+      "blob": "6c36f041cc6f90baacc5411bb141eeebff4d8b95",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-01-signing-evidence.svg",
+      "blob": "f380df173de69b467dcb694fe70ccedd310f9982",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-02-approval-lifecycle.svg",
+      "blob": "037d8333cc6004d931ca6b51ba486a4199668f19",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-02-authority-domains.svg",
+      "blob": "aac500e2d89ff41a8a6f377c4090d1d829aa9d2d",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-02-authorization-layers.svg",
+      "blob": "7d473c5cdd5c73972979397f2e4f08b586359706",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-02-criticality-sod.svg",
+      "blob": "e9bab36a6004d69c5e326e9de804b790e871af4e",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-02-service-execution.svg",
+      "blob": "e7562209588aa4e8487b9f00bf77e32565188c3c",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-03-atomic-replacement.svg",
+      "blob": "5391969551cbeb22fd7d191511b524ec73663f7d",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-03-idempotency.svg",
+      "blob": "0daf04ec1bcdcf42babc3b72b87a3aecd854c196",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-03-outbox-inbox.svg",
+      "blob": "6badb04f6e33bb202b40036651f7798642be02ee",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-03-transaction-boundaries.svg",
+      "blob": "b133822d4b8a412b1ce64211511af46ad8b6b5fe",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-04-access-restrictions.svg",
+      "blob": "2d4e5cac9f822e2034d3bd7f02f782bad7ff3d15",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-04-cascade-and-recovery.svg",
+      "blob": "1ebcad49222849e370cef9a02090b9534683e70a",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-04-targeted-revocation.svg",
+      "blob": "2a9fb3c3b6bfd2eab2f6935fbae592a91d387644",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-05-provisioning-gate.svg",
+      "blob": "6835216c03ba72990a8ba8507d88aee85d4d70f4",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-05-reactivation-gate.svg",
+      "blob": "eaa8babcc54652575c7fb11a6e6a2e93a7e9d21a",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-05-retry-reconciliation.svg",
+      "blob": "86c46b2731a83b818bb0c7e4dff8ef5278277b36",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-05-tenant-lifecycle.svg",
+      "blob": "781ab7e018fc5c519485d15dd50d4dec0a1c16ca",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-06-completion-archive.svg",
+      "blob": "4e6efdf165d422f65da1f98066dd44ac494c94d0",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-06-deletion-lifecycle.svg",
+      "blob": "fd0438367db60147e03e33b42357a8ae3a44904d",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-06-irreversibility.svg",
+      "blob": "b252d4f8a7316c3bbf025593670ae5ccbeae0dc3",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-06-reconciliation.svg",
+      "blob": "81ed2f01e22945f6ece01668514230ba64748020",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-06-retention-approval.svg",
+      "blob": "d6993517e3e27e1491ad4e2445390e750ccd7e5c",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-07-audit-evidence.svg",
+      "blob": "875deaa48c1a7fbb4a9735160827bfe8cc005403",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-07-bitemporal-history.svg",
+      "blob": "35792681978e2af57151f3b4fd65445c5431908b",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-07-correction-workflow.svg",
+      "blob": "15dc81719854f9b7cdb6bbb12ebf3d2e3c19b526",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-07-history-model.svg",
+      "blob": "11ab363a80f9d498a9d7db38758c3584350e7b11",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-07-identity-correction.svg",
+      "blob": "6c86533e0130731158213606e3b7d41a7ee22789",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-07-projection-reconciliation.svg",
+      "blob": "076c1c0f972b8d651e8802fc071175e6775ae6c6",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-08-critical-interactions.svg",
+      "blob": "09285f8c73dfb00582861c2122180b7136ac2d39",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-08-interaction-model.svg",
+      "blob": "bf7b906cc94a0a57d7c6a01e5d388afcfd5a3534",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-08-message-versioning.svg",
+      "blob": "0f2e81c2747fcf68f836bb102c22fda77a83fa21",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-08-retry-dlq-replay.svg",
+      "blob": "001fd19c01970a3f6fc4e906926fb252a41d9b51",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-09-archive-isolation.svg",
+      "blob": "d0549bc0b23f685832407086ba045c80e348cdce",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-09-destruction-evidence.svg",
+      "blob": "2a8c6768494fd1a9172f7430dd6de66f1e399ce0",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-09-export-manifest.svg",
+      "blob": "5fdf76e8b16e2b2db4df2cf2cd18dd7bda2adc8a",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-09-storage-model.svg",
+      "blob": "378dfe17e01636f606fca0c0440214daf2cf3fbb",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-09-temporary-extraction.svg",
+      "blob": "9ed2ccad99d95c02dec168b249d39937aa600835",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-10-cache-ttl.svg",
+      "blob": "bcb31e9c05c34092a02c80a460450a84d7e7c137",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-10-policy-model.svg",
+      "blob": "d5abdb563962b1bf9a1544f1a76ea065c6c60e7e",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-10-policy-versioning.svg",
+      "blob": "b488aece6c2a0aeb4f36186dddb09d1a3c107e42",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-10-quality-metrics.svg",
+      "blob": "9fa5fc7ee7fdcdf2d4865aa5354919d3311d5ed4",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-10-retry-escalation.svg",
+      "blob": "48e06f83fb8e7a37eb5c696eef3b9697fb182dc1",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-11-diadoc-integration.svg",
+      "blob": "4b506d97fa41c323b21df28569409204f3c13485",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-11-iam-integration.svg",
+      "blob": "1f5e5e56f850e5c65b56dbf2ffbac34a23d45931",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-11-infrastructure-integration.svg",
+      "blob": "2118e7624bb95788572628a5731cff95b1f83b7c",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-11-integration-contracts.svg",
+      "blob": "16d10053835da8119f1866b5e22f814e9fd6d9ce",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-11-integration-failure.svg",
+      "blob": "42821a5c1595b38cb2c87bbc7385e8b479d9ac30",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-11-integration-model.svg",
+      "blob": "5bfce5dcee605ce27b008fa81d2f37abb6e00a44",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-11-support-notifications.svg",
+      "blob": "b22bc3c93127fc446d5d3698b8730de2481f4c7e",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-12-command-event-projection.svg",
+      "blob": "28abdaa36e289d35b961664aefa30af9bbd32eb5",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-12-domain-model.svg",
+      "blob": "a368f56004bbcf2169637f5b4e9ebaa7c43ce38c",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "joining-contract-traceability/td-12-evidence-ownership.svg",
+      "blob": "ed2765eef18f98ca9c6943ca02d3059908e3c0f6",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "../diagrams/joining-deletion-execution-boundary.svg",
+      "blob": "ff192529c6d75f710315b79ee9349d0dee5b193c",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "../diagrams/joining-event-transaction-boundaries.svg",
+      "blob": "d55140c78c83b6f90700fa92dd9962a60f382f3e",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    },
+    {
+      "image": "../diagrams/joining-write-revocation-transaction.svg",
+      "blob": "bf2c2711d7d33b71f02de40f5233188e70f24498",
+      "visual_status": "Not Run (Не выполнено)",
+      "semantic_status": "Not Run (Не выполнено)",
+      "render_status": "Not Run (Не выполнено)"
+    }
+  ]
+}

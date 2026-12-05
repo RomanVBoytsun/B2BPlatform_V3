@@ -1,0 +1,54 @@
+name: C4 validation and export
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '03-architecture/01-c4/*.dsl'
+      - '03-architecture/01-c4/**/*.dsl'
+      - '.github/workflows/c4.yml'
+  pull_request:
+    paths:
+      - '03-architecture/01-c4/*.dsl'
+      - '03-architecture/01-c4/**/*.dsl'
+      - '.github/workflows/c4.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: c4-validation-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  c4:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate and export Structurizr DSL
+        run: |
+          mkdir -p c4-output
+          chmod a+rwx c4-output
+          docker run --rm -v "$PWD:/usr/local/structurizr" structurizr/structurizr validate -workspace 03-architecture/01-c4/workspace.dsl
+          docker run --rm -v "$PWD:/usr/local/structurizr" structurizr/structurizr export -workspace 03-architecture/01-c4/workspace.dsl -format plantuml -output c4-output
+
+      - name: Render SVG and PNG
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y plantuml graphviz fonts-dejavu
+          find c4-output -name '*.puml' -print0 | xargs -0 -r plantuml -charset UTF-8 -tsvg
+          find c4-output -name '*.puml' -print0 | xargs -0 -r plantuml -charset UTF-8 -tpng
+          test "$(find c4-output -name '*.svg' | wc -l)" -ge 2
+          test "$(find c4-output -name '*.png' | wc -l)" -ge 2
+          printf '%s\n' "$GITHUB_SHA" > c4-output/source-commit.txt
+
+      - name: Preserve C4 export
+        uses: actions/upload-artifact@v4
+        with:
+          name: c4-diagrams
+          path: c4-output/
+          if-no-files-found: error
+          retention-days: 7

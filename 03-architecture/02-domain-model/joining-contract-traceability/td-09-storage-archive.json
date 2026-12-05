@@ -1,0 +1,908 @@
+{
+  "id": "TD-09",
+  "status": "Open (Открыто)",
+  "detail_status": "Ready for Review (Готово к рассмотрению)",
+  "topics": [
+    {
+      "id": "AR-T01",
+      "title": "Концептуальная модель хранения",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AR-T02",
+      "title": "Независимый доступ к центральным документам",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AR-T03",
+      "title": "Выгрузка данных сохранённой рабочей БД",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AR-T04",
+      "title": "Изоляция архивного хранения",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AR-T05",
+      "title": "Временная среда извлечения документов",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AR-T06",
+      "title": "Манифест и контроль полноты выгрузки",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AR-T07",
+      "title": "Нормативы и управление сроками хранения",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AR-T08",
+      "title": "Контролируемое уничтожение и доказательства",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "AR-T09",
+      "title": "Критерии технической приёмки",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    }
+  ],
+  "storage_model": {
+    "status": "Approved (Согласовано)",
+    "areas": [
+      "Центральные документы",
+      "Рабочая БД",
+      "Архив"
+    ],
+    "checks": [
+      {
+        "id": "AR-I01",
+        "criterion": "Центральные документы имеют независимый жизненный цикл",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-I02",
+        "criterion": "Выдача документов не восстанавливает статус Пользователя",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-I03",
+        "criterion": "Выгрузка не требует восстановления рабочего доступа",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-I04",
+        "criterion": "Прямой доступ к архивному бэкапу запрещён",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-I05",
+        "criterion": "Временная среда извлечения изолирована",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-I06",
+        "criterion": "Новый тенант не получает автоматически данные прежнего",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-I07",
+        "criterion": "Незавершённая согласованная выгрузка блокирует удаление рабочей БД",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-I08",
+        "criterion": "Все временные и архивные копии подлежат учёту",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-I09",
+        "criterion": "Уничтожение подтверждается отдельно по каждой копии",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-I10",
+        "criterion": "Полномочия заявителя проверяются на момент выдачи",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-09-storage-model.svg",
+    "source_refs": [
+      "JC-81–JC-84",
+      "JC-117",
+      "JC-131",
+      "JC-133",
+      "JC-333",
+      "JC-334",
+      "JC-353–JC-354",
+      "JC-381–JC-400",
+      "JC-425–JC-429",
+      "TD-02",
+      "TD-06"
+    ],
+    "scope": "Логические области, не предписание физических хранилищ. Уничтожение подтверждается по каждой копии с истёкшим применимым сроком."
+  },
+  "next_package": "TD-10: Нормативы, TTL, SLA/SLO",
+  "verification_status": "Not Run (Не выполнено)",
+  "document_access": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "AR-D01",
+        "criterion": "Независимость доступа от состояния тенанта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-D02",
+        "criterion": "Проверка личности заявителя",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-D03",
+        "criterion": "Проверка organization_id",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-D04",
+        "criterion": "Проверка актуальных полномочий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-D05",
+        "criterion": "Проверка основания получения документа",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-D06",
+        "criterion": "Раздельный контроль просмотра и скачивания",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-D07",
+        "criterion": "Исключение раскрытия защищённых материалов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-D08",
+        "criterion": "Альтернативный канал получения через СТП",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-D09",
+        "criterion": "Аудит выдачи и отказов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-D10",
+        "criterion": "Запрет автоматического восстановления статуса Пользователя",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "../../diagrams/joining-document-access-gate.svg",
+    "source_refs": [
+      "JC-381–JC-390",
+      "JC-397",
+      "JC-399",
+      "DA-P01–DA-P04",
+      "TD-02",
+      "H.1–H.3"
+    ],
+    "scope": "Самостоятельное основание; штатный канал либо СТП с внешней проверкой. Только разрешённые документы соответствующей организации; без восстановления тенанта или статуса.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "working_database_export": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "AR-E01",
+        "criterion": "Самостоятельная регистрация запроса",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-E02",
+        "criterion": "Проверка полномочий и основания",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-E03",
+        "criterion": "Согласование состава выгрузки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-E04",
+        "criterion": "Изолированная подготовка пакета",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-E05",
+        "criterion": "Проверка полноты и читаемости",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-E06",
+        "criterion": "Контрольные суммы",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-E07",
+        "criterion": "Защищённый канал передачи",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-E08",
+        "criterion": "Контроль получения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-E09",
+        "criterion": "Блокировка удаления при незавершённой выгрузке",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-E10",
+        "criterion": "Аудит всех этапов",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "../../diagrams/joining-termination-export.svg",
+    "norm_refs": [
+      "NR-09",
+      "NR-10"
+    ],
+    "source_refs": [
+      "JC-83",
+      "JC-391",
+      "JC-396",
+      "JC-398",
+      "JC-399",
+      "JC-410–JC-420",
+      "DC-V06–DC-V13",
+      "DA-P05",
+      "DA-P06",
+      "TD-06",
+      "H.2",
+      "UC-19"
+    ],
+    "scope": "Цели NR-09/10 измеряются от согласования состава до готовности проверенного пакета; доставка и получение исключены. Не подтверждённые SLA.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "archive_isolation": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "AR-A01",
+        "criterion": "Изоляция архива от рабочих тенантов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-A02",
+        "criterion": "Шифрование полного архивного бэкапа",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-A03",
+        "criterion": "Однозначная принадлежность архива",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-A04",
+        "criterion": "Контроль целостности и читаемости",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-A05",
+        "criterion": "Запрет прямого доступа бывшего Пользователя",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-A06",
+        "criterion": "Запрет автоматического доступа нового тенанта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-A07",
+        "criterion": "Самостоятельные полномочия на архивные операции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-A08",
+        "criterion": "Аудит операций с архивом",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-09-archive-isolation.svg",
+    "source_refs": [
+      "JC-117",
+      "JC-353",
+      "JC-354",
+      "JC-392–JC-395",
+      "JC-398–JC-400",
+      "DC-V10–DC-V12",
+      "DA-P07–DA-P09",
+      "H.3",
+      "TD-02",
+      "TD-06"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "temporary_extraction": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "AR-TM01",
+        "criterion": "Самостоятельное основание извлечения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-TM02",
+        "criterion": "Согласование юристом",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-TM03",
+        "criterion": "Изолированная временная среда",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-TM04",
+        "criterion": "Ограниченные служебные полномочия",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-TM05",
+        "criterion": "Запрет подключения среды как рабочего тенанта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-TM06",
+        "criterion": "Извлечение только согласованных документов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-TM07",
+        "criterion": "Проверка полноты результата",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-TM08",
+        "criterion": "Защищённая передача",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-TM09",
+        "criterion": "Подтверждённое уничтожение временной копии",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-TM10",
+        "criterion": "Аудит полного жизненного цикла временной среды",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-09-temporary-extraction.svg",
+    "norm_refs": [
+      "NR-11",
+      "NR-12"
+    ],
+    "source_refs": [
+      "JC-392–JC-395",
+      "JC-398–JC-400",
+      "JC-421",
+      "JC-425–JC-427",
+      "DA-P07",
+      "DA-P12",
+      "H.3",
+      "UC-20"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "export_manifest": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "AR-M01",
+        "criterion": "Уникальная идентификация манифеста",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-M02",
+        "criterion": "Привязка к согласованному запросу",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-M03",
+        "criterion": "Версионность состава выгрузки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-M04",
+        "criterion": "Перечень фактически подготовленных файлов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-M05",
+        "criterion": "Контрольные суммы",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-M06",
+        "criterion": "Проверка соответствия согласованному составу",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-M07",
+        "criterion": "Проверка читаемости",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-M08",
+        "criterion": "Запрет признания неполной выгрузки завершённой",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-M09",
+        "criterion": "Фиксация результатов проверки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-M10",
+        "criterion": "Связь с доказательствами выдачи и получения",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "logical_fields": [
+      {
+        "area": "Идентификация",
+        "description": "Запрос, организация, тенант при применимости"
+      },
+      {
+        "area": "Согласованный состав",
+        "description": "Документы, данные, ограничения, версия состава"
+      },
+      {
+        "area": "Фактический состав",
+        "description": "Файлы, размеры, контрольные суммы"
+      },
+      {
+        "area": "Результаты проверки",
+        "description": "Полнота, читаемость, соответствие"
+      },
+      {
+        "area": "Сведения о выдаче",
+        "description": "Версия пакета, получатель, подтверждение или связанное доказательство"
+      }
+    ],
+    "diagram": "td-09-export-manifest.svg",
+    "source_refs": [
+      "JC-396",
+      "JC-398–JC-400",
+      "JC-416–JC-420",
+      "H.2",
+      "H.3",
+      "DA-P06",
+      "DA-P11",
+      "UC-19",
+      "UC-20"
+    ],
+    "scope": "Логическая модель, не физическая схема. Версия проверенного пакета связана с согласованным составом; доказательства выдачи и получения регистрируются отдельно и связываются с манифестом. Физический формат, алгоритм контрольных сумм и защита доказательств открыты.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "retention_policy": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "AR-R01",
+        "criterion": "Единый реестр нормативов NR-01–16",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-R02",
+        "criterion": "Версионность нормативных политик",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-R03",
+        "criterion": "Самостоятельный расчёт срока каждого объекта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-R04",
+        "criterion": "Учёт обязательных правовых ограничений",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-R05",
+        "criterion": "Приоритет более раннего обязательного срока уничтожения ПДн",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-R06",
+        "criterion": "Запрет перезапуска срока обработки ПДн при Decommissioned",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-R07",
+        "criterion": "Документированное основание продления хранения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-R08",
+        "criterion": "Учёт резервных, временных и архивных копий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-R09",
+        "criterion": "Разграничение настраиваемых и обязательных нормативов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-R10",
+        "criterion": "Аудит изменения и применения политик",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "canonical_norm_refs": [
+      "NR-01",
+      "NR-02",
+      "NR-03",
+      "NR-04",
+      "NR-05",
+      "NR-06",
+      "NR-07",
+      "NR-08",
+      "NR-09",
+      "NR-10",
+      "NR-11",
+      "NR-12",
+      "NR-13",
+      "NR-14",
+      "NR-15",
+      "NR-16"
+    ],
+    "diagram": "../../diagrams/joining-document-retention.svg",
+    "source_refs": [
+      "JC-401–JC-430",
+      "TD-06",
+      "H.1–H.3"
+    ],
+    "scope": "Единый канонический реестр NR-01–16 без изменения значений. NR-01/02 настраиваемые; NR-09–12 цели и измерения приёмки, не подтверждённые SLA; NR-16 поисковая копия. Более раннее обязательное уничтожение ПДн приоритетно; конфликт требует юридического урегулирования, а не обхода Decommissioning Gate.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "destruction_evidence": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "AR-X01",
+        "criterion": "Полный учёт подлежащих уничтожению копий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-X02",
+        "criterion": "Идентификация каждого ресурса",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-X03",
+        "criterion": "Проверка применимого срока хранения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-X04",
+        "criterion": "Проверка правовых оснований и ограничений",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-X05",
+        "criterion": "Проверка полномочий и применимого CRIT/SOD",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-X06",
+        "criterion": "Контроль фактического результата уничтожения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-X07",
+        "criterion": "Самостоятельное доказательство по каждой копии",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-X08",
+        "criterion": "Урегулирование неподтверждённых результатов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-X09",
+        "criterion": "Запрет преждевременного признания уничтожения завершённым",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "AR-X10",
+        "criterion": "Защищённый аудит уничтожения",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "logical_fields": [
+      {
+        "id": "evidence_id",
+        "meaning": "Идентификатор доказательства"
+      },
+      {
+        "id": "resource_id",
+        "meaning": "Идентификатор уничтоженного ресурса"
+      },
+      {
+        "id": "operation_id",
+        "meaning": "Связанная операция"
+      },
+      {
+        "id": "policy_version",
+        "meaning": "Применённая нормативная политика"
+      },
+      {
+        "id": "destroyed_at",
+        "meaning": "Подтверждённое время уничтожения"
+      },
+      {
+        "id": "verification_result",
+        "meaning": "Результат проверки"
+      },
+      {
+        "id": "executor_ref",
+        "meaning": "Исполнитель"
+      },
+      {
+        "id": "evidence_refs",
+        "meaning": "Подтверждающие материалы"
+      }
+    ],
+    "diagram": "td-09-destruction-evidence.svg",
+    "source_refs": [
+      "JC-398–JC-399",
+      "JC-422–JC-430",
+      "DC-V12",
+      "DC-V13",
+      "DC-V19",
+      "DC-V20",
+      "TD-06",
+      "H.1–H.3"
+    ],
+    "scope": "Логические сведения о подтверждённом уничтожении; destroyed_at не заполняется предположением при неизвестном результате. Подтверждение на каждую копию с истёкшим применимым сроком. Confirmed и Reconciliation Required — классификация результата, не новые канонические состояния тенанта или процесса. Физический формат и методы уничтожения открыты.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "acceptance": {
+    "status": "Approved (Согласовано)",
+    "groups": [
+      {
+        "scope": "Инварианты",
+        "criterion_refs": [
+          "AR-I01",
+          "AR-I02",
+          "AR-I03",
+          "AR-I04",
+          "AR-I05",
+          "AR-I06",
+          "AR-I07",
+          "AR-I08",
+          "AR-I09",
+          "AR-I10"
+        ]
+      },
+      {
+        "scope": "Доступ к документам",
+        "criterion_refs": [
+          "AR-D01",
+          "AR-D02",
+          "AR-D03",
+          "AR-D04",
+          "AR-D05",
+          "AR-D06",
+          "AR-D07",
+          "AR-D08",
+          "AR-D09",
+          "AR-D10"
+        ]
+      },
+      {
+        "scope": "Выгрузка",
+        "criterion_refs": [
+          "AR-E01",
+          "AR-E02",
+          "AR-E03",
+          "AR-E04",
+          "AR-E05",
+          "AR-E06",
+          "AR-E07",
+          "AR-E08",
+          "AR-E09",
+          "AR-E10"
+        ]
+      },
+      {
+        "scope": "Изоляция архива",
+        "criterion_refs": [
+          "AR-A01",
+          "AR-A02",
+          "AR-A03",
+          "AR-A04",
+          "AR-A05",
+          "AR-A06",
+          "AR-A07",
+          "AR-A08"
+        ]
+      },
+      {
+        "scope": "Временная среда",
+        "criterion_refs": [
+          "AR-TM01",
+          "AR-TM02",
+          "AR-TM03",
+          "AR-TM04",
+          "AR-TM05",
+          "AR-TM06",
+          "AR-TM07",
+          "AR-TM08",
+          "AR-TM09",
+          "AR-TM10"
+        ]
+      },
+      {
+        "scope": "Манифест",
+        "criterion_refs": [
+          "AR-M01",
+          "AR-M02",
+          "AR-M03",
+          "AR-M04",
+          "AR-M05",
+          "AR-M06",
+          "AR-M07",
+          "AR-M08",
+          "AR-M09",
+          "AR-M10"
+        ]
+      },
+      {
+        "scope": "Нормативная политика",
+        "criterion_refs": [
+          "AR-R01",
+          "AR-R02",
+          "AR-R03",
+          "AR-R04",
+          "AR-R05",
+          "AR-R06",
+          "AR-R07",
+          "AR-R08",
+          "AR-R09",
+          "AR-R10"
+        ]
+      },
+      {
+        "scope": "Уничтожение",
+        "criterion_refs": [
+          "AR-X01",
+          "AR-X02",
+          "AR-X03",
+          "AR-X04",
+          "AR-X05",
+          "AR-X06",
+          "AR-X07",
+          "AR-X08",
+          "AR-X09",
+          "AR-X10"
+        ]
+      },
+      {
+        "scope": "Нормативы",
+        "criterion_refs": [
+          "NR-01",
+          "NR-02",
+          "NR-03",
+          "NR-04",
+          "NR-05",
+          "NR-06",
+          "NR-07",
+          "NR-08",
+          "NR-09",
+          "NR-10",
+          "NR-11",
+          "NR-12",
+          "NR-13",
+          "NR-14",
+          "NR-15",
+          "NR-16"
+        ]
+      },
+      {
+        "scope": "Контрольные сценарии",
+        "criterion_refs": [
+          "DA-P01",
+          "DA-P02",
+          "DA-P03",
+          "DA-P04",
+          "DA-P05",
+          "DA-P06",
+          "DA-P07",
+          "DA-P08",
+          "DA-P09",
+          "DA-P10",
+          "DA-P11",
+          "DA-P12"
+        ]
+      },
+      {
+        "scope": "Условия контролируемого удаления",
+        "criterion_refs": [
+          "DC-V01",
+          "DC-V02",
+          "DC-V03",
+          "DC-V04",
+          "DC-V05",
+          "DC-V06",
+          "DC-V07",
+          "DC-V08",
+          "DC-V09",
+          "DC-V10",
+          "DC-V11",
+          "DC-V12",
+          "DC-V13",
+          "DC-V14",
+          "DC-V15",
+          "DC-V16",
+          "DC-V17",
+          "DC-V18",
+          "DC-V19",
+          "DC-V20"
+        ]
+      }
+    ],
+    "reference_count": 126,
+    "additional_checks": [
+      "UC-19/20",
+      "TD-02 и TD-06",
+      "Цели NR-09/10 на 50/150 ГБ и отдельные измерения NR-11/12"
+    ],
+    "scope": "126 ссылок, не 126 независимых испытаний; канонические сценарии, PoC и правила сохраняются",
+    "verification_status": "Not Run (Не выполнено)",
+    "closure_conditions": [
+      {
+        "criterion": "Подтверждены авторизация и изоляция каналов выдачи",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Подтверждены полнота, читаемость, контрольные суммы и целевые показатели выгрузки",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Проверены независимые сроки, изоляция архива и временной среды",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Подтверждено уничтожение каждой применимой копии и защищённый аудит",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Зарегистрированы доказательства технических испытаний",
+        "status": "Not Confirmed (Не подтверждено)"
+      }
+    ]
+  },
+  "documentation_assessment": {
+    "status": "Ready for Review (Готово к рассмотрению)",
+    "topics_approved": 9,
+    "acceptance_references": 126,
+    "verification_status": "Not Run (Не выполнено)",
+    "ci": "Not Confirmed (Не подтверждено)",
+    "visual_review": "Not Confirmed (Не подтверждено)"
+  }
+}

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">CT-014 — плановое и заявочное исполнение</title>
+<desc id="desc">Два независимых входных потока формируют Work Item, затем результат, приёмку и отдельную передачу подтверждённого объёма в финансовый контур.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#526579"/></marker></defs>
+<rect width="1200" height="760" fill="#f8fafc"/>
+<g font-family="Arial,sans-serif" fill="#172b40">
+<text x="600" y="38" text-anchor="middle" font-size="25" font-weight="bold">CT-014 — плановое и заявочное исполнение</text>
+<text x="600" y="64" text-anchor="middle" font-size="14" fill="#526579">IT-73–84 · логическая модель, не физическая сервисная декомпозиция</text>
+<rect x="35" y="100" width="1130" height="86" rx="10" fill="#e8effb" stroke="#456c9a" stroke-width="2"/>
+<text x="600" y="128" text-anchor="middle" font-size="19" font-weight="bold">Договорная позиция и версия условий</text>
+<text x="600" y="153" text-anchor="middle" font-size="15">Услуга · способ исполнения · период/триггер · объём · применимые условия</text>
+<rect x="55" y="235" width="500" height="140" rx="10" fill="#e4f3ec" stroke="#31785a" stroke-width="2"/>
+<text x="305" y="265" text-anchor="middle" font-size="20" font-weight="bold">Плановый поток</text>
+<text x="305" y="295" text-anchor="middle" font-size="15">Наступление календарного / периодического</text>
+<text x="305" y="318" text-anchor="middle" font-size="15">договорного триггера</text>
+<text x="305" y="349" text-anchor="middle" font-size="14">Идемпотентное создание Planned Work Item</text>
+<rect x="645" y="235" width="500" height="140" rx="10" fill="#fff1d8" stroke="#99701e" stroke-width="2"/>
+<text x="895" y="265" text-anchor="middle" font-size="20" font-weight="bold">Заявочный / событийный поток</text>
+<text x="895" y="295" text-anchor="middle" font-size="15">Service Request · Incident · Change</text>
+<text x="895" y="318" text-anchor="middle" font-size="15">Проверка договора, scope и полномочий</text>
+<text x="895" y="349" text-anchor="middle" font-size="14">Принятие / уточнение / отклонение</text>
+<path d="M300 186 V215 H305 V233 M900 186 V215 H895 V233" fill="none" stroke="#526579" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="300" y="430" width="600" height="105" rx="10" fill="#e8effb" stroke="#456c9a" stroke-width="2"/>
+<text x="600" y="463" text-anchor="middle" font-size="21" font-weight="bold">Общее управление исполнением</text>
+<text x="600" y="491" text-anchor="middle" font-size="16">Work Item → Task / этапы / исполнители / зависимости</text>
+<text x="600" y="516" text-anchor="middle" font-size="14">Объекты сохраняют собственные ID, связи и историю</text>
+<path d="M305 375 V402 H600 V428 M895 375 V402 H600" fill="none" stroke="#526579" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="330" y="585" width="260" height="95" rx="10" fill="#f0eafa" stroke="#7963a8" stroke-width="2"/>
+<text x="460" y="617" text-anchor="middle" font-size="19" font-weight="bold">Work Result</text>
+<text x="460" y="644" text-anchor="middle" font-size="14">Факт · объём · период</text>
+<text x="460" y="664" text-anchor="middle" font-size="14">Доказательства</text>
+<rect x="650" y="585" width="220" height="95" rx="10" fill="#fff1d8" stroke="#99701e" stroke-width="2"/>
+<text x="760" y="617" text-anchor="middle" font-size="19" font-weight="bold">Acceptance</text>
+<text x="760" y="644" text-anchor="middle" font-size="14">Принято / частично</text>
+<text x="760" y="664" text-anchor="middle" font-size="14">/ на доработку</text>
+<path d="M600 535 V560 H460 V583 M590 632 H648" fill="none" stroke="#526579" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="930" y="585" width="235" height="95" rx="10" fill="#e4f3ec" stroke="#31785a" stroke-width="2"/>
+<text x="1047" y="617" text-anchor="middle" font-size="19" font-weight="bold">Financial Settlement</text>
+<text x="1047" y="644" text-anchor="middle" font-size="14">Только принятый</text>
+<text x="1047" y="664" text-anchor="middle" font-size="14">расчётный объём</text>
+<path d="M870 632 H928" fill="none" stroke="#526579" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="600" y="720" text-anchor="middle" font-size="14" fill="#526579">Приёмка ≠ расчёт ≠ счёт ≠ оплата · повторная передача не создаёт повторного начисления</text>
+</g></svg>

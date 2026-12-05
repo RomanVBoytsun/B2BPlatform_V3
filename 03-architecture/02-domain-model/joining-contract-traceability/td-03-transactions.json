@@ -1,0 +1,532 @@
+{
+  "id": "TD-03",
+  "status": "Open (Открыто)",
+  "detail_status": "Ready for Review (Готово к рассмотрению)",
+  "topics": [
+    {
+      "id": "TX-T01",
+      "title": "Транзакционные границы",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TX-T02",
+      "title": "Атомарная замена договора",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TX-T03",
+      "title": "Контроль версий",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TX-T04",
+      "title": "Идемпотентность",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TX-T05",
+      "title": "Конкурентная защита",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TX-T06",
+      "title": "Межконтекстная согласованность",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TX-T07",
+      "title": "Частичные сбои и компенсации",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TX-T08",
+      "title": "Защищённая запись и отзыв доступа",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TX-T09",
+      "title": "Критерии технической приёмки",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    }
+  ],
+  "transaction_boundaries": {
+    "status": "Approved (Согласовано)",
+    "scope": "Логические границы, без утверждения физической топологии и механизмов",
+    "authoritative_context": "Control Plane / Joining Contracts",
+    "dependent_areas": [
+      "Tenant Lifecycle",
+      "IAM / Authority",
+      "Audit / Events"
+    ],
+    "rules": [
+      "Атомарное соблюдение договорных инвариантов.",
+      "Отсутствие общей распределённой транзакции как обязательного архитектурного механизма.",
+      "Самостоятельные транзакции зависимых контекстов.",
+      "Идемпотентная межконтекстная координация.",
+      "Защитная блокировка не ожидает завершения асинхронной обработки.",
+      "Сохранение истории при частичных сбоях."
+    ],
+    "diagram": "td-03-transaction-boundaries.svg",
+    "source_refs": [
+      "JC-42",
+      "JC-44",
+      "JC-142",
+      "JC-320",
+      "TX-01",
+      "TX-02",
+      "TX-14",
+      "TX-16",
+      "TX-18"
+    ]
+  },
+  "source_audit": "transaction-audit.json",
+  "next_package": "TD-04: блокировка и отзыв доступа",
+  "verification_status": "Not Run (Не выполнено)",
+  "atomic_replacement": {
+    "status": "Approved (Согласовано)",
+    "scope": "Вариант A, при подтверждении единой авторитетной реляционной БД договоров; физический механизм открыт",
+    "criteria": [
+      {
+        "id": "TX-B01",
+        "criterion": "Не более одного действующего основания на организацию",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-B02",
+        "criterion": "Отсутствие промежуточного зафиксированного разрыва при непрерывной замене",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-B03",
+        "criterion": "Полный откат незавершённой авторитетной транзакции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-B04",
+        "criterion": "Повтор команды не создаёт вторую замену",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-B05",
+        "criterion": "Устаревшее событие прекращения не отменяет новое действующее основание",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-03-atomic-replacement.svg",
+    "source_refs": [
+      "TX-01",
+      "TX-02",
+      "TX-03",
+      "TX-14",
+      "TX-15",
+      "JC-42",
+      "JC-44",
+      "JC-142",
+      "JC-305"
+    ]
+  },
+  "version_control": {
+    "status": "Approved (Согласовано)",
+    "scope": "Логические категории, не утверждённые поля API или БД",
+    "fields": [
+      {
+        "id": "contract_version",
+        "meaning": "Договор"
+      },
+      {
+        "id": "basis_version",
+        "meaning": "Действующее договорное основание"
+      },
+      {
+        "id": "operation_version",
+        "meaning": "Параметры операции"
+      },
+      {
+        "id": "workflow_version",
+        "meaning": "Состояние процесса"
+      },
+      {
+        "id": "aggregate_version",
+        "meaning": "Версия агрегата, отражаемая в событии"
+      },
+      {
+        "id": "schema_version",
+        "meaning": "Формат сообщения"
+      }
+    ],
+    "rules": [
+      "Проверка актуальности на защищённой границе фиксации.",
+      "Несовместимый устаревший результат не применяется; история сохраняется.",
+      "Версия схемы и версия агрегата имеют независимую семантику."
+    ],
+    "source_refs": [
+      "TX-04",
+      "TX-11",
+      "TX-15",
+      "TX-19",
+      "JC-157",
+      "JC-267",
+      "JC-294",
+      "JC-321"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "idempotency": {
+    "status": "Approved (Согласовано)",
+    "rows": [
+      {
+        "id": "TX-I01",
+        "situation": "Повтор идентичной команды",
+        "decision": "Без повторного бизнес-эффекта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-I02",
+        "situation": "Тот же идентификатор, другие параметры",
+        "decision": "Отказ и регистрация конфликта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-I03",
+        "situation": "Потеря ответа после commit",
+        "decision": "Получение ранее зафиксированного результата",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-I04",
+        "situation": "Сбой до commit",
+        "decision": "Допустимый повтор после проверки условий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-I05",
+        "situation": "Повтор события",
+        "decision": "Дедупликация на стороне получателя",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-I06",
+        "situation": "Неопределённый внешний результат",
+        "decision": "Сверка фактического состояния",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-I07",
+        "situation": "Повтор необратимой операции",
+        "decision": "Самостоятельная проверка оснований и подтверждений",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-03-idempotency.svg",
+    "source_refs": [
+      "TX-04",
+      "TX-06",
+      "TX-12",
+      "TX-14",
+      "TX-15",
+      "TX-16",
+      "CRIT-10",
+      "ET-01",
+      "ET-02",
+      "LT-04"
+    ]
+  },
+  "concurrency": {
+    "status": "Approved (Согласовано)",
+    "scopes": [
+      {
+        "scope": "organization_id",
+        "invariant": "Один действующий договор"
+      },
+      {
+        "scope": "contract_id",
+        "invariant": "Согласованность изменений договора"
+      },
+      {
+        "scope": "tenant_id",
+        "invariant": "Совместимость активации, реактивации и удаления"
+      },
+      {
+        "scope": "operation_id",
+        "invariant": "Отсутствие повторного бизнес-эффекта"
+      },
+      {
+        "scope": "workflow_id",
+        "invariant": "Запрет применения устаревших результатов процесса"
+      },
+      {
+        "scope": "Локальная запись полномочия",
+        "invariant": "Защищённая запись и отзыв доступа"
+      },
+      {
+        "scope": "Фактическая граница исполнения",
+        "invariant": "Запрет необратимого действия устаревшим исполнителем"
+      }
+    ],
+    "source_refs": [
+      "TX-01",
+      "TX-04",
+      "TX-05",
+      "TX-07",
+      "TX-09",
+      "TX-11",
+      "TX-13",
+      "TX-17",
+      "TX-18",
+      "TX-19",
+      "AT-01",
+      "LT-03",
+      "ET-05"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "cross_context_consistency": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "TX-E01",
+        "criterion": "Публикация только зафиксированных фактов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-E02",
+        "criterion": "Устойчивое хранение обязательства публикации",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-E03",
+        "criterion": "Сохранение event_id при повторной доставке",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-E04",
+        "criterion": "Дедупликация на стороне получателя",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-E05",
+        "criterion": "Подтверждение обработки после устойчивой фиксации",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-E06",
+        "criterion": "Проверка версии и принадлежности события",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-E07",
+        "criterion": "Запрет обхода CRIT/SOD при Replay",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-03-outbox-inbox.svg",
+    "source_refs": [
+      "TX-14",
+      "TX-15",
+      "TX-16",
+      "TX-18",
+      "ET-01",
+      "ET-02",
+      "ET-03",
+      "ET-04",
+      "ET-05"
+    ],
+    "scope": "Логические механизмы Outbox/Inbox, не утверждение брокера или физической схемы"
+  },
+  "partial_failures": {
+    "status": "Approved (Согласовано)",
+    "rows": [
+      {
+        "id": "TX-F01",
+        "situation": "Сбой до commit",
+        "reaction": "Откат локальной транзакции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-F02",
+        "situation": "Сбой публикации после commit",
+        "reaction": "Повтор публикации",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-F03",
+        "situation": "Сбой получателя",
+        "reaction": "Повтор обработки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-F04",
+        "situation": "Неизвестный результат внешней операции",
+        "reaction": "ReconciliationRequired (Требуется сверка)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-F05",
+        "situation": "Частично выполненный процесс",
+        "reaction": "Контролируемое продолжение или компенсация",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-F06",
+        "situation": "Необратимое действие",
+        "reaction": "Сверка последствий и отдельное решение",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-F07",
+        "situation": "Сбой компенсации",
+        "reaction": "Сохранение истории и урегулирование",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "source_refs": [
+      "TX-02",
+      "TX-06",
+      "TX-08",
+      "TX-09",
+      "TX-10",
+      "TX-12",
+      "TX-14",
+      "LT-01",
+      "LT-04",
+      "ET-01",
+      "ET-02"
+    ]
+  },
+  "protected_write": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "TX-W01",
+        "criterion": "Локальная проверка полномочий и версии",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-W02",
+        "criterion": "Единая транзакция проверки и защищённой записи",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-W03",
+        "criterion": "Запрет записи после локального закрытия полномочия",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-W04",
+        "criterion": "Устойчивый перечень БД, участвующих в отзыве",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-W05",
+        "criterion": "Подтверждение отзыва каждой затронутой БД",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-W06",
+        "criterion": "Защита от конкурентной перепривязки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-W07",
+        "criterion": "Недоступность БД не считается подтверждением отзыва",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TX-W08",
+        "criterion": "Сохранение независимых оснований доступа",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "../../diagrams/joining-write-revocation-transaction.svg",
+    "source_refs": [
+      "G.1–G.5",
+      "F.1",
+      "TX-05",
+      "TX-17",
+      "AT-01",
+      "AT-03"
+    ]
+  },
+  "acceptance": {
+    "status": "Approved (Согласовано)",
+    "source": "transaction-audit.json",
+    "groups": [
+      {
+        "title": "Договорные транзакции",
+        "scenario_ids": [
+          "TX-01",
+          "TX-02",
+          "TX-03",
+          "TX-04",
+          "TX-19"
+        ]
+      },
+      {
+        "title": "Полномочия и отзыв",
+        "scenario_ids": [
+          "TX-05",
+          "TX-13",
+          "TX-17"
+        ]
+      },
+      {
+        "title": "Жизненный цикл тенанта",
+        "scenario_ids": [
+          "TX-06",
+          "TX-07",
+          "TX-08",
+          "TX-09",
+          "TX-10",
+          "TX-11",
+          "TX-12"
+        ]
+      },
+      {
+        "title": "События и согласованность",
+        "scenario_ids": [
+          "TX-14",
+          "TX-15",
+          "TX-16",
+          "TX-18"
+        ]
+      }
+    ],
+    "scenario_count": 19,
+    "verification_status": "Not Run (Не выполнено)",
+    "closure_conditions": [
+      {
+        "criterion": "Утверждение физических транзакционных границ",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Проверка конкурентных операций в обоих порядках исполнения",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Испытания повторов и частичных сбоев",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Регистрация доказательств",
+        "status": "Not Confirmed (Не подтверждено)"
+      }
+    ]
+  },
+  "documentation_assessment": {
+    "status": "Ready for Review (Готово к рассмотрению)",
+    "topics_approved": 9,
+    "scenario_count": 19,
+    "verification_status": "Not Run (Не выполнено)",
+    "ci": "Not Confirmed (Не подтверждено)",
+    "visual_review": "Not Confirmed (Не подтверждено)"
+  }
+}

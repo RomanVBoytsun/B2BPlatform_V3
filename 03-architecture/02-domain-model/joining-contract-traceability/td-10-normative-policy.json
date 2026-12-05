@@ -1,0 +1,1100 @@
+{
+  "id": "TD-10",
+  "status": "Open (Открыто)",
+  "detail_status": "Ready for Review (Готово к рассмотрению)",
+  "topics": [
+    {
+      "id": "NP-T01",
+      "title": "Концептуальная модель нормативной политики",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "NP-T02",
+      "title": "Реестр нормативов и версионность",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "NP-T03",
+      "title": "Сроки действия договорных оснований",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "NP-T04",
+      "title": "Сроки разрешений и подтверждений CRIT/SOD",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "NP-T05",
+      "title": "TTL кешей, токенов и полномочий",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "NP-T06",
+      "title": "Сроки повторных попыток и урегулирования",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "NP-T07",
+      "title": "Нормативы хранения и уничтожения",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "NP-T08",
+      "title": "SLA, SLO и показатели приёмки",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "NP-T09",
+      "title": "Критерии технической приёмки",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    }
+  ],
+  "policy_model": {
+    "status": "Approved (Согласовано)",
+    "categories": [
+      {
+        "id": "NP-K01",
+        "title": "Обязательный норматив",
+        "example": "Срок подачи запроса выгрузки"
+      },
+      {
+        "id": "NP-K02",
+        "title": "Настраиваемый норматив",
+        "example": "Период повторной задачи рассмотрения удаления"
+      },
+      {
+        "id": "NP-K03",
+        "title": "Юридический срок",
+        "example": "Дата прекращения договора"
+      },
+      {
+        "id": "NP-K04",
+        "title": "Срок разрешения",
+        "example": "Период действия подтверждения C2/C3 на исполнение"
+      },
+      {
+        "id": "NP-K05",
+        "title": "Технический TTL",
+        "example": "Срок актуальности кешированной информации"
+      },
+      {
+        "id": "NP-K06",
+        "title": "Операционный интервал",
+        "example": "Retry и периодичность контроля"
+      },
+      {
+        "id": "NP-K07",
+        "title": "SLO",
+        "example": "Целевой показатель качества работы системы"
+      },
+      {
+        "id": "NP-K08",
+        "title": "SLA",
+        "example": "Согласованное обязательство по уровню обслуживания"
+      },
+      {
+        "id": "NP-K09",
+        "title": "Acceptance Target (Цель приёмки)",
+        "example": "Выгрузка 150 ГБ за два рабочих дня"
+      }
+    ],
+    "checks": [
+      {
+        "id": "NP-I01",
+        "criterion": "Единая идентификация нормативов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-I02",
+        "criterion": "Версионность нормативных политик",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-I03",
+        "criterion": "Настройки не ослабляют обязательные требования",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-I04",
+        "criterion": "Независимость юридического и системного времени",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-I05",
+        "criterion": "Независимость срока разрешения и актуальности результата проверки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-I06",
+        "criterion": "Наступление срока не заменяет разрешение на критическую операцию",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-I07",
+        "criterion": "TTL не отменяет обязательные проверки безопасности",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-I08",
+        "criterion": "Разграничение SLA, SLO и целей приёмки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-I09",
+        "criterion": "Аудит изменения и применения нормативов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-I10",
+        "criterion": "Подтверждение технических гарантий испытаниями",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-10-policy-model.svg",
+    "source_refs": [
+      "JC-69",
+      "JC-150",
+      "JC-156–JC-168",
+      "JC-333",
+      "JC-401–JC-430",
+      "JC-452",
+      "TD-01",
+      "TD-02",
+      "TD-04",
+      "TD-06",
+      "TD-08",
+      "TD-09"
+    ],
+    "scope": "Логическая модель, не новый независимый источник истины и не решение о физическом сервисе. Девять категорий различаются по семантике, могут пересекаться по назначению. Существующие нормативы не меняются; новые значения и технические гарантии открыты."
+  },
+  "next_package": "TD-11: Интеграции",
+  "verification_status": "Not Run (Не выполнено)",
+  "policy_registry": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "NP-R01",
+        "criterion": "Уникальная идентификация нормативов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-R02",
+        "criterion": "Сохранение канонического реестра NR-01–16",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-R03",
+        "criterion": "Сохранение истории версий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-R04",
+        "criterion": "Однозначность применимой версии",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-R05",
+        "criterion": "Контроль допустимости изменения параметра",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-R06",
+        "criterion": "Запрет ослабления обязательных нормативов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-R07",
+        "criterion": "Прослеживаемость расчёта срока до версии политики",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-R08",
+        "criterion": "Контролируемый пересчёт ранее установленных сроков",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-R09",
+        "criterion": "Аудит изменения нормативов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-R10",
+        "criterion": "Запрет автоматического предоставления полномочий при изменении политики",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "logical_fields": [
+      {
+        "id": "policy_id",
+        "meaning": "Постоянный идентификатор политики"
+      },
+      {
+        "id": "policy_version",
+        "meaning": "Версия политики"
+      },
+      {
+        "id": "parameter_code",
+        "meaning": "Код параметра"
+      },
+      {
+        "id": "value",
+        "meaning": "Значение"
+      },
+      {
+        "id": "unit",
+        "meaning": "Единица измерения"
+      },
+      {
+        "id": "scope",
+        "meaning": "Область применения"
+      },
+      {
+        "id": "effective_from",
+        "meaning": "Начало действия версии"
+      },
+      {
+        "id": "effective_to",
+        "meaning": "Окончание действия, если применимо"
+      },
+      {
+        "id": "basis_ref",
+        "meaning": "Основание установления или изменения"
+      },
+      {
+        "id": "configurable",
+        "meaning": "Допустимость настройки"
+      }
+    ],
+    "canonical_norm_refs": [
+      "NR-01",
+      "NR-02",
+      "NR-03",
+      "NR-04",
+      "NR-05",
+      "NR-06",
+      "NR-07",
+      "NR-08",
+      "NR-09",
+      "NR-10",
+      "NR-11",
+      "NR-12",
+      "NR-13",
+      "NR-14",
+      "NR-15",
+      "NR-16"
+    ],
+    "diagram": "td-10-policy-versioning.svg",
+    "source_refs": [
+      "JC-401–JC-406",
+      "JC-429",
+      "TD-06",
+      "TD-09"
+    ],
+    "scope": "Логическая модель; не новый реестр-источник истины. Однозначность применимой версии определяется областью, временем и основанием. Пересчёт ранее установленных сроков только по применимому основанию, без автоматического ослабления требований или сброса сроков.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "contract_deadlines": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "NP-L01",
+        "criterion": "Раздельный учёт юридических и системных дат",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-L02",
+        "criterion": "Контроль наступления условий вступления в силу",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-L03",
+        "criterion": "Обязательная дата окончания срочного договора",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-L04",
+        "criterion": "Отсутствие установленной даты окончания бессрочного договора",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-L05",
+        "criterion": "Проверка условий автоматической пролонгации",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-L06",
+        "criterion": "Учёт подтверждённых отказов от продления",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-L07",
+        "criterion": "Контроль непрерывной замены договорного основания",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-L08",
+        "criterion": "Запрет предоставления доступа задним числом",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-L09",
+        "criterion": "Проверка актуальности основания при автоматическом исполнении",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-L10",
+        "criterion": "Сохранение истории изменения договорных сроков",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "canonical_term_types": [
+      "JT-01",
+      "JT-02",
+      "JT-03"
+    ],
+    "diagram": "../../diagrams/joining-term-types.svg",
+    "source_refs": [
+      "JC-27–JC-28",
+      "JC-35–JC-69",
+      "JC-150",
+      "JC-154",
+      "JC-166–JC-168",
+      "TD-01",
+      "TD-07"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "approval_deadlines": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "NP-C01",
+        "criterion": "Самостоятельный срок разрешения на исполнение",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-C02",
+        "criterion": "Привязка разрешения к версии операции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-C03",
+        "criterion": "Проверка срока перед исполнением",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-C04",
+        "criterion": "Запрет исполнения по просроченному разрешению",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-C05",
+        "criterion": "Повторное подтверждение при существенных изменениях",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-C06",
+        "criterion": "Сохранение результата правомерно завершённой проверки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-C07",
+        "criterion": "Независимая оценка актуальности результата",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-C08",
+        "criterion": "Соблюдение требований C2/C3 и SOD",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-C09",
+        "criterion": "Запрет повторного исполнения при повторной доставке",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-C10",
+        "criterion": "Аудит сроков, подтверждений и исполнения",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "../../diagrams/joining-verification-result-model.svg",
+    "source_refs": [
+      "JC-156–JC-170",
+      "JC-250",
+      "JC-266–JC-267",
+      "CRIT-01–CRIT-19",
+      "SOD-01–SOD-12",
+      "TD-01",
+      "TD-02"
+    ],
+    "scope": "Срок разрешения на конкретную версию операции отделён от актуальности результата завершённой проверки. Истечение неисполненного разрешения требует нового действующего подтверждения; истечение исполненного само по себе не аннулирует результат. Числовые сроки C2/C3 остаются открытыми.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "cache_token_ttl": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "NP-TTL01",
+        "criterion": "Самостоятельный TTL каждого вида кешированных сведений",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-TTL02",
+        "criterion": "Проверка актуальности полномочий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-TTL03",
+        "criterion": "Адресная инвалидация кеша при отзыве",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-TTL04",
+        "criterion": "Запрет использования просроченных сведений как разрешения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-TTL05",
+        "criterion": "Независимость TTL токена и актуальности полномочий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-TTL06",
+        "criterion": "Защита критических операций от устаревших данных",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-TTL07",
+        "criterion": "Запрет автоматического восстановления истёкших полномочий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-TTL08",
+        "criterion": "Разграничение эскалации и завершения отзыва",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-TTL09",
+        "criterion": "Измерение фактических сроков распространения ограничений",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-TTL10",
+        "criterion": "Подтверждение технических гарантий посредством PoC",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "Grant TTL",
+        "value": "≤ 60 сек.",
+        "status": "Draft (Проект)",
+        "source": "TD-04; Авторизация Draft",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "name": "Entitlement TTL",
+        "value": "≤ 60 сек.",
+        "status": "Draft (Проект)",
+        "source": "TD-04; Авторизация Draft",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "name": "Employment TTL",
+        "value": "≤ 60 сек.",
+        "status": "Draft (Проект)",
+        "source": "TD-04; Авторизация Draft",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "name": "TenantState TTL",
+        "value": "≤ 30 сек.",
+        "status": "Draft (Проект)",
+        "source": "TD-04; Авторизация Draft",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "name": "Разовое подтверждение защищённой записи",
+        "value": "5 сек.",
+        "status": "PoC Target (Цель испытаний)",
+        "source": "G; TX-05",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "name": "SLO отзыва доступа на чтение",
+        "value": "≤ 5 мин.",
+        "status": "Исходное требование",
+        "source": "D.7",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "name": "Эскалация неподтверждённого отзыва",
+        "value": "5 мин.",
+        "status": "Исходное требование",
+        "source": "G.4–G.5",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-10-cache-ttl.svg",
+    "source_refs": [
+      "JC-110",
+      "JC-158",
+      "JC-168",
+      "JC-187",
+      "TD-02",
+      "TD-04",
+      "D.7",
+      "G.4–G.5",
+      "TX-05",
+      "TX-17"
+    ],
+    "scope": "Исходные проектные TTL и цель PoC не превращаются в утверждённые эксплуатационные гарантии. SLO чтения не равен SLO полного отзыва. Эскалация не подтверждает завершение. TTL токенов, тайм-ауты авторитетных проверок, окончательные TTL и физические механизмы открыты.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "retry_reconciliation_policy": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "NP-P01",
+        "criterion": "Самостоятельная политика повторов для каждого типа операции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-P02",
+        "criterion": "Ограничение автоматических повторов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-P03",
+        "criterion": "Проверка актуальности основания перед повтором",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-P04",
+        "criterion": "Сохранение идентичности исходной операции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-P05",
+        "criterion": "Разграничение Retry и Reconciliation",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-P06",
+        "criterion": "Запрет неконтролируемого повтора необратимых действий",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-P07",
+        "criterion": "Контроль продолжительности переходных состояний",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-P08",
+        "criterion": "Эскалация незавершённых операций",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-P09",
+        "criterion": "Сохранение защитных ограничений до урегулирования",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-P10",
+        "criterion": "Аудит повторов, сверки и эскалации",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "Retry Interval",
+        "purpose": "Начальный интервал повтора",
+        "status": "Open (Открыто)"
+      },
+      {
+        "name": "Backoff",
+        "purpose": "Изменение интервала повторов",
+        "status": "Open (Открыто)"
+      },
+      {
+        "name": "Max Attempts",
+        "purpose": "Предельное количество попыток",
+        "status": "Open (Открыто)"
+      },
+      {
+        "name": "Max Retry Duration",
+        "purpose": "Предельная продолжительность повторов",
+        "status": "Open (Открыто)"
+      },
+      {
+        "name": "Reconciliation Interval",
+        "purpose": "Периодичность сверки",
+        "status": "Open (Открыто)"
+      },
+      {
+        "name": "Escalation Threshold",
+        "purpose": "Порог эскалации",
+        "status": "По типу процесса"
+      },
+      {
+        "name": "DLQ Retention",
+        "purpose": "Срок хранения необработанных сообщений",
+        "status": "Open (Открыто)"
+      }
+    ],
+    "diagram": "td-10-retry-escalation.svg",
+    "related_diagram": "td-08-retry-dlq-replay.svg",
+    "source_refs": [
+      "JC-312",
+      "JC-341",
+      "JC-407–JC-415",
+      "JC-452",
+      "TD-03",
+      "TD-05",
+      "TD-06",
+      "TD-08",
+      "TX-14–TX-16",
+      "NR-01–NR-07"
+    ],
+    "scope": "Retry, reconciliation и escalation различаются по назначению и могут сочетаться. Неизвестный внешний результат требует сверки; повтор необратимого действия требует самостоятельных применимых разрешений. Установленные сроки эскалации сохраняются, новые числовые параметры не установлены.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "retention_destruction_policy": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "NP-H01",
+        "criterion": "Сохранение исходных нормативов NR-01–16",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-H02",
+        "criterion": "Однозначное определение начала отсчёта",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-H03",
+        "criterion": "Разграничение календарных и рабочих дней",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-H04",
+        "criterion": "Запрет необоснованного сброса сроков",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-H05",
+        "criterion": "Пересчёт при позднем подтверждении доставки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-H06",
+        "criterion": "Независимость сроков хранения разных объектов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-H07",
+        "criterion": "Приоритет обязательных сроков уничтожения ПДн",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-H08",
+        "criterion": "Документированное основание продления хранения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-H09",
+        "criterion": "Запрет автоматического удаления по наступлению срока",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-H10",
+        "criterion": "Подтверждение соблюдения нормативов",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "canonical_norm_refs": [
+      "NR-01",
+      "NR-02",
+      "NR-03",
+      "NR-04",
+      "NR-05",
+      "NR-06",
+      "NR-07",
+      "NR-08",
+      "NR-09",
+      "NR-10",
+      "NR-11",
+      "NR-12",
+      "NR-13",
+      "NR-14",
+      "NR-15",
+      "NR-16"
+    ],
+    "diagram": "../../diagrams/joining-normative-timeline.svg",
+    "source_refs": [
+      "JC-231",
+      "JC-232",
+      "JC-234",
+      "JC-333",
+      "JC-356",
+      "JC-401–JC-430",
+      "TD-06",
+      "TD-09",
+      "H.1–H.3"
+    ],
+    "scope": "Исходные нормативы NR-01–16 сохранены. Наступление срока задачи не разрешает удаление, доставка определяет начало окна запроса, Decommissioned определяет срок полного архива, но не перезапускает срок обработки ПДн. Конфликты обязательных сроков урегулируются без обхода Decommissioning Gate.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "quality_metrics": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "NP-Q01",
+        "criterion": "Однозначное определение измеряемого показателя",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-Q02",
+        "criterion": "Определение начала и окончания измерения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-Q03",
+        "criterion": "Фиксация условий и объёма нагрузки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-Q04",
+        "criterion": "Определение допустимых отклонений",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-Q05",
+        "criterion": "Разграничение SLI, SLO, SLA и целей приёмки",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-Q06",
+        "criterion": "Регистрация фактических результатов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-Q07",
+        "criterion": "Контроль нарушения целевых показателей",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-Q08",
+        "criterion": "Запрет подмены требований безопасности показателями производительности",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-Q09",
+        "criterion": "Подтверждение показателей испытаниями",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "NP-Q10",
+        "criterion": "Самостоятельное согласование эксплуатационных SLA",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "metrics": [
+      {
+        "name": "Отзыв доступа на чтение",
+        "value": "≤ 5 мин.",
+        "category": "SLO",
+        "source": "D.7; TD-04",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "name": "Подтверждение защищённой записи",
+        "value": "5 сек.",
+        "category": "PoC Target (Цель испытаний)",
+        "source": "G; TX-05",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "name": "Выгрузка 50 ГБ",
+        "value": "≤ 1 рабочего дня",
+        "category": "Acceptance Target (Цель приёмки)",
+        "source": "NR-09",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "name": "Выгрузка 150 ГБ",
+        "value": "≤ 2 рабочих дней",
+        "category": "Acceptance Target (Цель приёмки)",
+        "source": "NR-10",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "name": "Открытие архива",
+        "value": "Отдельное измерение",
+        "category": "SLI",
+        "source": "NR-11",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "name": "Извлечение документов",
+        "value": "Отдельное измерение",
+        "category": "SLI",
+        "source": "NR-12",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "name": "Эскалация неподтверждённого отзыва",
+        "value": "5 мин.",
+        "category": "Контрольный срок",
+        "source": "G.4–G.5; TD-04",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-10-quality-metrics.svg",
+    "source_refs": [
+      "JC-403",
+      "JC-420",
+      "JC-421",
+      "JC-430",
+      "NR-09–NR-12",
+      "TD-04",
+      "TD-09",
+      "D.7",
+      "G.4–G.5",
+      "TX-05",
+      "TX-17"
+    ],
+    "scope": "SLI, SLO, цель приёмки и SLA самостоятельны. Цель PoC или подтверждённый результат испытания не создаёт SLA автоматически. Эскалация не подтверждает завершение; производительность не ослабляет требования безопасности.",
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "acceptance": {
+    "status": "Approved (Согласовано)",
+    "groups": [
+      {
+        "scope": "Категории параметров",
+        "criterion_refs": [
+          "NP-K01",
+          "NP-K02",
+          "NP-K03",
+          "NP-K04",
+          "NP-K05",
+          "NP-K06",
+          "NP-K07",
+          "NP-K08",
+          "NP-K09"
+        ]
+      },
+      {
+        "scope": "Инварианты",
+        "criterion_refs": [
+          "NP-I01",
+          "NP-I02",
+          "NP-I03",
+          "NP-I04",
+          "NP-I05",
+          "NP-I06",
+          "NP-I07",
+          "NP-I08",
+          "NP-I09",
+          "NP-I10"
+        ]
+      },
+      {
+        "scope": "Реестр политик",
+        "criterion_refs": [
+          "NP-R01",
+          "NP-R02",
+          "NP-R03",
+          "NP-R04",
+          "NP-R05",
+          "NP-R06",
+          "NP-R07",
+          "NP-R08",
+          "NP-R09",
+          "NP-R10"
+        ]
+      },
+      {
+        "scope": "Договорные сроки",
+        "criterion_refs": [
+          "NP-L01",
+          "NP-L02",
+          "NP-L03",
+          "NP-L04",
+          "NP-L05",
+          "NP-L06",
+          "NP-L07",
+          "NP-L08",
+          "NP-L09",
+          "NP-L10"
+        ]
+      },
+      {
+        "scope": "CRIT/SOD",
+        "criterion_refs": [
+          "NP-C01",
+          "NP-C02",
+          "NP-C03",
+          "NP-C04",
+          "NP-C05",
+          "NP-C06",
+          "NP-C07",
+          "NP-C08",
+          "NP-C09",
+          "NP-C10"
+        ]
+      },
+      {
+        "scope": "TTL",
+        "criterion_refs": [
+          "NP-TTL01",
+          "NP-TTL02",
+          "NP-TTL03",
+          "NP-TTL04",
+          "NP-TTL05",
+          "NP-TTL06",
+          "NP-TTL07",
+          "NP-TTL08",
+          "NP-TTL09",
+          "NP-TTL10"
+        ]
+      },
+      {
+        "scope": "Повторы и урегулирование",
+        "criterion_refs": [
+          "NP-P01",
+          "NP-P02",
+          "NP-P03",
+          "NP-P04",
+          "NP-P05",
+          "NP-P06",
+          "NP-P07",
+          "NP-P08",
+          "NP-P09",
+          "NP-P10"
+        ]
+      },
+      {
+        "scope": "Хранение и уничтожение",
+        "criterion_refs": [
+          "NP-H01",
+          "NP-H02",
+          "NP-H03",
+          "NP-H04",
+          "NP-H05",
+          "NP-H06",
+          "NP-H07",
+          "NP-H08",
+          "NP-H09",
+          "NP-H10"
+        ]
+      },
+      {
+        "scope": "Показатели качества",
+        "criterion_refs": [
+          "NP-Q01",
+          "NP-Q02",
+          "NP-Q03",
+          "NP-Q04",
+          "NP-Q05",
+          "NP-Q06",
+          "NP-Q07",
+          "NP-Q08",
+          "NP-Q09",
+          "NP-Q10"
+        ]
+      },
+      {
+        "scope": "Нормативы",
+        "criterion_refs": [
+          "NR-01",
+          "NR-02",
+          "NR-03",
+          "NR-04",
+          "NR-05",
+          "NR-06",
+          "NR-07",
+          "NR-08",
+          "NR-09",
+          "NR-10",
+          "NR-11",
+          "NR-12",
+          "NR-13",
+          "NR-14",
+          "NR-15",
+          "NR-16"
+        ]
+      },
+      {
+        "scope": "Контрольные сценарии",
+        "criterion_refs": [
+          "NR-P01",
+          "NR-P02",
+          "NR-P03",
+          "NR-P04",
+          "NR-P05",
+          "NR-P06",
+          "NR-P07",
+          "NR-P08",
+          "NR-P09",
+          "NR-P10",
+          "NR-P11",
+          "NR-P12",
+          "NR-P13",
+          "NR-P14",
+          "NR-P15",
+          "NR-P16"
+        ]
+      }
+    ],
+    "reference_count": 121,
+    "additional_checks": [
+      "Семь исходных временных параметров NP-T05",
+      "Десять логических атрибутов политики NP-T02",
+      "Семь параметров политики повторов NP-T06"
+    ],
+    "scope": "121 ссылка, не 121 независимое испытание; существующие TX, PoC и нормативы сохраняются",
+    "verification_status": "Not Run (Не выполнено)",
+    "closure_conditions": [
+      {
+        "criterion": "Согласованы числовые сроки C2/C3, технические TTL, тайм-ауты и политики повторов",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Подтверждены версии политик, календарь и правила применимости/пересчёта сроков",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Определены методы измерения, условия нагрузки, SLI и SLO",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Подтверждены исходные нормативы и результаты технических испытаний",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Эксплуатационные SLA согласованы самостоятельно при необходимости",
+        "status": "Not Confirmed (Не подтверждено)"
+      }
+    ]
+  },
+  "documentation_assessment": {
+    "status": "Ready for Review (Готово к рассмотрению)",
+    "topics_approved": 9,
+    "acceptance_references": 121,
+    "verification_status": "Not Run (Не выполнено)",
+    "ci": "Not Confirmed (Не подтверждено)",
+    "visual_review": "Not Confirmed (Не подтверждено)"
+  }
+}

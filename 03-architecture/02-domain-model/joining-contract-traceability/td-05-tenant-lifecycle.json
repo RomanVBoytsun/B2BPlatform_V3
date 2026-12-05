@@ -1,0 +1,708 @@
+{
+  "id": "TD-05",
+  "status": "Open (Открыто)",
+  "detail_status": "Ready for Review (Готово к рассмотрению)",
+  "topics": [
+    {
+      "id": "TL-T01",
+      "title": "Модель жизненного цикла тенанта",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TL-T02",
+      "title": "Первичное подключение",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TL-T03",
+      "title": "Подготовка ресурсов и миграция БД",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TL-T04",
+      "title": "Назначение первичного администратора",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TL-T05",
+      "title": "Activation Gate — условия активации",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TL-T06",
+      "title": "Reactivation Gate — условия реактивации",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TL-T07",
+      "title": "Отмена и компенсации",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TL-T08",
+      "title": "Повторное исполнение и восстановление после сбоев",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    },
+    {
+      "id": "TL-T09",
+      "title": "Критерии технической приёмки",
+      "status": "Approved (Согласовано)",
+      "verification_status": "Not Run (Не выполнено)"
+    }
+  ],
+  "tenant_lifecycle": {
+    "status": "Approved (Согласовано)",
+    "states": [
+      {
+        "id": "None",
+        "name_ru": "Тенант отсутствует"
+      },
+      {
+        "id": "Provisioning",
+        "name_ru": "Подготовка к эксплуатации"
+      },
+      {
+        "id": "Active",
+        "name_ru": "Активный"
+      },
+      {
+        "id": "Suspended",
+        "name_ru": "Приостановлен"
+      },
+      {
+        "id": "Terminated",
+        "name_ru": "Эксплуатация прекращена"
+      },
+      {
+        "id": "Decommissioned",
+        "name_ru": "Выведен из эксплуатации"
+      }
+    ],
+    "identity_rules": [
+      {
+        "scenario": "Первичное подключение",
+        "tenant_identity": "Новый tenant_id"
+      },
+      {
+        "scenario": "Повтор подготовки ресурсов",
+        "tenant_identity": "Существующий tenant_id, если уже зарегистрирован и не Decommissioned"
+      },
+      {
+        "scenario": "Реактивация Terminated",
+        "tenant_identity": "Существующий tenant_id"
+      },
+      {
+        "scenario": "Подключение после Decommissioned",
+        "tenant_identity": "Новый tenant_id"
+      }
+    ],
+    "rules": [
+      "Жизненные циклы договора, тенанта и процессов независимы.",
+      "До завершения реактивации тенант остаётся Terminated (Эксплуатация прекращена).",
+      "Техническая ошибка не прекращает юридическое действие договора.",
+      "Неудачная реактивация не запускает автоматически удаление БД или создание нового тенанта.",
+      "Рабочий доступ открывается только после обязательных проверок."
+    ],
+    "diagram": "td-05-tenant-lifecycle.svg",
+    "source_refs": [
+      "JC-15–JC-20",
+      "JC-29",
+      "JC-30",
+      "JC-91–JC-120",
+      "JC-191–JC-215",
+      "JC-216–JC-240"
+    ],
+    "scope": "Концептуальная схема; None — отсутствие тенанта, не состояние зарегистрированного экземпляра; Decommissioned не возвращается штатным переходом."
+  },
+  "next_package": "TD-06: хранение данных и контролируемое удаление тенанта",
+  "verification_status": "Not Run (Не выполнено)",
+  "provisioning": {
+    "status": "Approved (Согласовано)",
+    "steps": [
+      "Подтверждённое действующее договорное основание",
+      "Проверка существующих тенантов и истории подключения",
+      "Provisioning Workflow",
+      "Параллельная подготовка БД и назначение либо проверка действующего администратора",
+      "Activation Gate",
+      "Активация при выполнении всех обязательных условий"
+    ],
+    "diagram": "td-05-provisioning-gate.svg",
+    "source_refs": [
+      "JC-19",
+      "JC-20",
+      "JC-29",
+      "JC-30",
+      "JC-93",
+      "JC-373",
+      "JC-374",
+      "TX-06",
+      "TX-07",
+      "TX-13"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "resource_migration": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "TL-M01",
+        "criterion": "Идентификация фактически созданных ресурсов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-M02",
+        "criterion": "Проверка поддерживаемой версии схемы",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-M03",
+        "criterion": "Проверка целостности данных",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-M04",
+        "criterion": "Контролируемое выполнение миграций",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-M05",
+        "criterion": "Защита от повторного создания ресурсов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-M06",
+        "criterion": "Восстановление согласованного состояния после сбоя",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-M07",
+        "criterion": "Изоляция БД при неподтверждённой целостности",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-M08",
+        "criterion": "Запрет активации при отсутствии безопасного пути миграции",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-M09",
+        "criterion": "Сохранение результатов и истории технических операций",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "source_refs": [
+      "JC-98–JC-104",
+      "JC-116",
+      "JC-119",
+      "JC-203–JC-206",
+      "JC-211–JC-215",
+      "JC-223–JC-227",
+      "JC-238",
+      "TX-06",
+      "TX-08"
+    ],
+    "scope": "Логические требования; физические механизмы и миграционные процедуры открыты"
+  },
+  "initial_administrator": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "TL-A01",
+        "criterion": "Назначение в пределах organization_id",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-A02",
+        "criterion": "Независимая проверка кандидатуры и основания",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-A03",
+        "criterion": "Запрет самоназначения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-A04",
+        "criterion": "Принятие приглашения и базовая активация учётной записи при новом назначении; MFA — P2",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-A05",
+        "criterion": "Проверка Account и Employment",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-A06",
+        "criterion": "Защита от конкурентного назначения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-A07",
+        "criterion": "Повторное использование действующего назначения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-A08",
+        "criterion": "Независимость административных и хозяйственных полномочий",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "procedures": [
+      {
+        "condition": "Нет назначения в истории",
+        "procedure": "B.1 для первого назначения Пользователя; B.2–B.3 для первого назначения Клиента"
+      },
+      {
+        "condition": "Действующее назначение",
+        "procedure": "Проверка актуальности и повторное использование"
+      },
+      {
+        "condition": "Назначение утрачено",
+        "procedure": "Восстановление по C"
+      }
+    ],
+    "diagram": "../../diagrams/joining-initial-administrator.svg",
+    "source_refs": [
+      "JC-361–JC-380",
+      "B.1–B.4",
+      "C.1–C.5",
+      "TX-13",
+      "AT-02"
+    ],
+    "open": [
+      "Окончательный класс CRIT: C2 остаётся кандидатом",
+      "Состав подтверждений и возможность совместного подтверждения с CT-001",
+      "Физическая атомарность IAM и параметры приглашения B.1"
+    ]
+  },
+  "activation_gate": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "TL-G01",
+        "criterion": "Действующий подтверждённый договор CT-001",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-G02",
+        "criterion": "Актуальная версия процесса подключения",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-G03",
+        "criterion": "Подтверждённая готовность БД",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-G04",
+        "criterion": "Поддерживаемая версия схемы",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-G05",
+        "criterion": "Подтверждённая целостность данных",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-G06",
+        "criterion": "Действующее административное назначение",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-G07",
+        "criterion": "Отсутствие конфликтующих операций",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-G08",
+        "criterion": "Отсутствие применимых защитных ограничений",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-G09",
+        "criterion": "Выполнение обязательных проверок безопасности",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-G10",
+        "criterion": "Повторная проверка актуальности перед активацией",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-05-provisioning-gate.svg",
+    "source_refs": [
+      "JC-20",
+      "JC-29",
+      "JC-30",
+      "JC-192",
+      "JC-197",
+      "JC-210",
+      "JC-373",
+      "JC-374",
+      "TX-06",
+      "TX-07",
+      "TX-13",
+      "B.1"
+    ],
+    "scope": "Все применимые условия; логическая контрольная модель, не утверждённый физический механизм. Active не заменяет индивидуальную авторизацию."
+  },
+  "reactivation_gate": {
+    "status": "Approved (Согласовано)",
+    "canonical_criteria": [
+      "RA-V01",
+      "RA-V02",
+      "RA-V03",
+      "RA-V04",
+      "RA-V05",
+      "RA-V06",
+      "RA-V07",
+      "RA-V08",
+      "RA-V09",
+      "RA-V10",
+      "RA-V11",
+      "RA-V12"
+    ],
+    "groups": [
+      {
+        "criteria": "RA-V01–02",
+        "scope": "Наличие БД или подтверждённая подготовка БД с прежним tenant_id после отмены первого подключения; принадлежность тенанту"
+      },
+      {
+        "criteria": "RA-V03–07",
+        "scope": "Версия схемы, миграция, целостность и совместимость"
+      },
+      {
+        "criteria": "RA-V08–09",
+        "scope": "Изоляция и полномочия"
+      },
+      {
+        "criteria": "RA-V10–11",
+        "scope": "Договор и администратор"
+      },
+      {
+        "criteria": "RA-V12",
+        "scope": "Отсутствие незавершённых конфликтующих операций удаления"
+      }
+    ],
+    "diagram": "td-05-reactivation-gate.svg",
+    "source_refs": [
+      "JC-91–JC-120",
+      "JC-183",
+      "JC-186",
+      "JC-187",
+      "JC-211",
+      "JC-212",
+      "JC-216–JC-240",
+      "TX-09",
+      "TX-13"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "cancellation_compensation": {
+    "status": "Approved (Согласовано)",
+    "rows": [
+      {
+        "situation": "Утрата договорного основания",
+        "decision": "Немедленный запрет активации"
+      },
+      {
+        "situation": "Непрерывная замена договора",
+        "decision": "Отмена не требуется только по причине замены"
+      },
+      {
+        "situation": "Незавершённая миграция",
+        "decision": "Безопасная остановка, завершение до согласованной границы или контролируемый откат"
+      },
+      {
+        "situation": "Успешная миграция",
+        "decision": "Сохранение результата; нет автоматического отката только из-за утраты основания"
+      },
+      {
+        "situation": "Неподтверждённая целостность",
+        "decision": "Изоляция БД, регистрация проблемы и защитные ограничения"
+      },
+      {
+        "situation": "Неизвестное состояние ресурсов",
+        "decision": "Сверка фактического состояния"
+      },
+      {
+        "situation": "Повтор команды отмены",
+        "decision": "Идемпотентная обработка"
+      },
+      {
+        "situation": "Независимые полномочия",
+        "decision": "Сохранение при актуальных основаниях"
+      },
+      {
+        "situation": "Завершение отмены",
+        "decision": "Только после обязательных проверок"
+      }
+    ],
+    "canonical_criteria": {
+      "provisioning": [
+        "PC-V01",
+        "PC-V02",
+        "PC-V03",
+        "PC-V04",
+        "PC-V05",
+        "PC-V06",
+        "PC-V07",
+        "PC-V08",
+        "PC-V09",
+        "PC-V10",
+        "PC-V11",
+        "PC-V12"
+      ],
+      "reactivation": [
+        "RC-V01",
+        "RC-V02",
+        "RC-V03",
+        "RC-V04",
+        "RC-V05",
+        "RC-V06",
+        "RC-V07",
+        "RC-V08",
+        "RC-V09",
+        "RC-V10",
+        "RC-V11",
+        "RC-V12",
+        "RC-V13",
+        "RC-V14"
+      ]
+    },
+    "rules": [
+      "Отмена реактивации не перезапускает срок хранения БД и не изменяет исходную дату Terminated.",
+      "Cancelled (Отменён) фиксируется только после обязательных проверок; до этого Cancelling (Выполняется отмена).",
+      "Техническая компенсация не разрешает автоматическое удаление рабочей БД и не отменяет юридические факты."
+    ],
+    "source_refs": [
+      "JC-191–JC-240",
+      "TX-07",
+      "TX-08",
+      "TX-09",
+      "LT-01",
+      "LT-02",
+      "LT-04"
+    ],
+    "verification_status": "Not Run (Не выполнено)"
+  },
+  "retry_recovery": {
+    "status": "Approved (Согласовано)",
+    "checks": [
+      {
+        "id": "TL-R01",
+        "criterion": "Идемпотентность повторного запуска",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-R02",
+        "criterion": "Сохранение зарегистрированного tenant_id",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-R03",
+        "criterion": "Проверка фактического состояния ресурсов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-R04",
+        "criterion": "Контроль версии процесса",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-R05",
+        "criterion": "Повторное использование подтверждённых актуальных результатов",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-R06",
+        "criterion": "Новый экземпляр реактивации после Cancelled (Отменён)",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-R07",
+        "criterion": "Сохранение истории предыдущих попыток",
+        "verification_status": "Not Run (Не выполнено)"
+      },
+      {
+        "id": "TL-R08",
+        "criterion": "Запрет автоматического повтора необратимых операций при неизвестном результате",
+        "verification_status": "Not Run (Не выполнено)"
+      }
+    ],
+    "diagram": "td-05-retry-reconciliation.svg",
+    "source_refs": [
+      "JC-19",
+      "JC-30",
+      "JC-101",
+      "JC-211–JC-215",
+      "JC-229",
+      "JC-230",
+      "JC-236–JC-240",
+      "TX-06–TX-09",
+      "TX-12",
+      "LT-01",
+      "LT-04"
+    ]
+  },
+  "acceptance": {
+    "status": "Approved (Согласовано)",
+    "groups": [
+      {
+        "scope": "Ресурсы и миграция",
+        "criterion_refs": [
+          "TL-M01",
+          "TL-M02",
+          "TL-M03",
+          "TL-M04",
+          "TL-M05",
+          "TL-M06",
+          "TL-M07",
+          "TL-M08",
+          "TL-M09"
+        ]
+      },
+      {
+        "scope": "Административное назначение",
+        "criterion_refs": [
+          "TL-A01",
+          "TL-A02",
+          "TL-A03",
+          "TL-A04",
+          "TL-A05",
+          "TL-A06",
+          "TL-A07",
+          "TL-A08"
+        ]
+      },
+      {
+        "scope": "Activation Gate",
+        "criterion_refs": [
+          "TL-G01",
+          "TL-G02",
+          "TL-G03",
+          "TL-G04",
+          "TL-G05",
+          "TL-G06",
+          "TL-G07",
+          "TL-G08",
+          "TL-G09",
+          "TL-G10"
+        ]
+      },
+      {
+        "scope": "Reactivation Gate",
+        "criterion_refs": [
+          "RA-V01",
+          "RA-V02",
+          "RA-V03",
+          "RA-V04",
+          "RA-V05",
+          "RA-V06",
+          "RA-V07",
+          "RA-V08",
+          "RA-V09",
+          "RA-V10",
+          "RA-V11",
+          "RA-V12"
+        ]
+      },
+      {
+        "scope": "Отмена подключения",
+        "criterion_refs": [
+          "PC-V01",
+          "PC-V02",
+          "PC-V03",
+          "PC-V04",
+          "PC-V05",
+          "PC-V06",
+          "PC-V07",
+          "PC-V08",
+          "PC-V09",
+          "PC-V10",
+          "PC-V11",
+          "PC-V12"
+        ]
+      },
+      {
+        "scope": "Отмена реактивации",
+        "criterion_refs": [
+          "RC-V01",
+          "RC-V02",
+          "RC-V03",
+          "RC-V04",
+          "RC-V05",
+          "RC-V06",
+          "RC-V07",
+          "RC-V08",
+          "RC-V09",
+          "RC-V10",
+          "RC-V11",
+          "RC-V12",
+          "RC-V13",
+          "RC-V14"
+        ]
+      },
+      {
+        "scope": "Повторное исполнение",
+        "criterion_refs": [
+          "TL-R01",
+          "TL-R02",
+          "TL-R03",
+          "TL-R04",
+          "TL-R05",
+          "TL-R06",
+          "TL-R07",
+          "TL-R08"
+        ]
+      },
+      {
+        "scope": "Конкурентные транзакции",
+        "criterion_refs": [
+          "TX-06",
+          "TX-07",
+          "TX-08",
+          "TX-09",
+          "TX-13"
+        ]
+      }
+    ],
+    "reference_count": 78,
+    "scope": "78 ссылок, не 78 независимых испытаний; исходные TX и PoC сохраняются",
+    "verification_status": "Not Run (Не выполнено)",
+    "closure_conditions": [
+      {
+        "criterion": "Утверждены физические механизмы подключения, миграции, IAM, активации и реактивации",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Проверены отказ, отмена, повтор, фактическая готовность ресурсов и активация",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Подтверждены конкурентная защита и сохранение данных",
+        "status": "Not Confirmed (Не подтверждено)"
+      },
+      {
+        "criterion": "Зарегистрированы доказательства и результаты испытаний",
+        "status": "Not Confirmed (Не подтверждено)"
+      }
+    ]
+  },
+  "documentation_assessment": {
+    "status": "Ready for Review (Готово к рассмотрению)",
+    "topics_approved": 9,
+    "acceptance_references": 78,
+    "verification_status": "Not Run (Не выполнено)",
+    "ci": "Not Confirmed (Не подтверждено)",
+    "visual_review": "Not Confirmed (Не подтверждено)"
+  }
+}
