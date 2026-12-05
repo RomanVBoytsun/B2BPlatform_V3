@@ -32,8 +32,9 @@ jobs:
         run: |
           mkdir -p c4-output
           chmod a+rwx c4-output
-          docker run --rm -v "$PWD:/usr/local/structurizr" structurizr/structurizr validate -workspace 03-architecture/01-c4/workspace.dsl
-          docker run --rm -v "$PWD:/usr/local/structurizr" structurizr/structurizr export -workspace 03-architecture/01-c4/workspace.dsl -format plantuml -output c4-output
+          docker pull structurizr/structurizr:2026.10.26
+          docker run --rm -v "$PWD:/usr/local/structurizr" structurizr/structurizr:2026.10.26 validate -workspace 03-architecture/01-c4/workspace.dsl
+          docker run --rm -v "$PWD:/usr/local/structurizr" structurizr/structurizr:2026.10.26 export -workspace 03-architecture/01-c4/workspace.dsl -format plantuml -output c4-output
 
       - name: Render SVG and PNG
         run: |
