@@ -2,7 +2,7 @@
 
 **Статус:** Test Design Ready / Not Run. Документ определяет проверки логической, сетевой и полномочной изоляции. Он не утверждает, что физическая топология, прикладные компоненты или политики доступа уже реализованы.
 
-Источники: [матрица владельцев данных CT-001–015](17-data-ownership-source-of-truth.md), [модель владения данными](../../06-data-model/01-data-ownership-draft.md), [ADR Owner Business OB-01–10](../../08-adr/02-owner-business-storage.md), [модель авторизации](../../07-security-model/01-authorization-draft.md), [базовая спецификация VT-36](29-core-vt-test-specifications.md), [VT-35 — маршрутизация и авторизация](37-vt-35-route-authorization-matrix.md), [реестр VT-01–61](24-ddd-verification-register.md), [наборы тестовых данных D-01–D-07](31-vt-test-data-design.md).
+Источники: [согласованная модель изоляции БД и Tenant DB Resolver](../../06-data-model/02-database-isolation-and-tenant-resolution.md), [матрица владельцев данных CT-001–015](17-data-ownership-source-of-truth.md), [модель владения данными](../../06-data-model/01-data-ownership-draft.md), [ADR Owner Business OB-01–10](../../08-adr/02-owner-business-storage.md), [модель авторизации](../../07-security-model/01-authorization-draft.md), [базовая спецификация VT-36](29-core-vt-test-specifications.md), [VT-35 — маршрутизация и авторизация](37-vt-35-route-authorization-matrix.md), [реестр VT-01–61](24-ddd-verification-register.md), [наборы тестовых данных D-01–D-07](31-vt-test-data-design.md).
 
 ## 1. Цель и границы
 
@@ -84,6 +84,9 @@ IAM DB — самостоятельная область хранения; он�
 **Ожидается:** все чужие записи отклонены на уровне СУБД/сетевого периметра; контрольные записи и версии чужого контура не изменены. Отсутствие бизнес-эффекта подтверждается checksum и аудитом, а не только кодом ошибки.
 
 ### VT-36-D — изоляция Tenant A и Tenant B
+
+Дополнительно проверить, что выбор БД выполняется только через Tenant DB Resolver по доверенному серверному контексту и защищённому реестру Tenant Lifecycle. Клиентский tenant_id, database name, hostname, schema и credentials не являются доверенными параметрами маршрутизации.
+
 1. Выполнить разрешённую запись в Tenant A с DB-OWNER-TA.
 2. Попытаться прочитать и изменить эти объекты из Tenant B и наоборот.
 3. Подменить tenant_id, schema/database target и идентификатор ресурса.
