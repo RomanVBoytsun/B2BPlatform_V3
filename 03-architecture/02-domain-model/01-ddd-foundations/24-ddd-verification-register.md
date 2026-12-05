@@ -1,4 +1,4 @@
-# Реестр технических проверок BT-01–09
+# Реестр технических проверок BT-01–09 и VT-01–61
 
 Реестр VT-01–61 определяет план технических испытаний девяти блокеров DDD и профильных транзакционных инвариантов CT-002–013. Все испытания VT-01–61 имеют статус Not Run (Не выполнено); BT-01–09 остаются Open (Открыто). [Сценарии VT-01–38](29-core-vt-test-specifications.md) · [Сценарии VT-39–61](28-profiled-vt-test-specifications.md) · [Тестовые данные D-01–D-07](31-vt-test-data-design.md) · [Шаблон протокола доказательств](30-vt-evidence-record-template.md) · [Сверка правил](23-ddd-blocker-verification.md) · [разрешение блокеров](22-ddd-blocker-resolution.md) · [C4 и Owner Business](../../01-c4/owner-business-delta.md)
 
