@@ -2,9 +2,9 @@
 
 Совместная доменная модель Owner Business для CT-014 и CT-015.
 
-[CT-014](07-it-outsourcing-contract.md) · [CT-015](08-onec-support-contract.md) · [OB-01–10](../../08-adr/02-owner-business-storage.md)
+[CT-014](07-it-outsourcing-contract.md) · [CT-015](08-onec-support-contract.md) · [OB-01–10](../../../08-adr/02-owner-business-storage.md)
 
-![Общие кандидаты](../../diagrams/organization-and-services/owner-business-ct014-ct015.svg)
+![Общие кандидаты](../../../diagrams/organization-and-services/owner-business-ct014-ct015.svg)
 
 | ID | Правило |
 |---|---|
