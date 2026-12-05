@@ -40,7 +40,7 @@
 | TRM-015-01 | CT-015 | Бизнес-модель | A | OB | DP-09/DP-22 | UC-CT015-01 | candidate_mapping | UM-01 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-015-02 | CT-015 | Роли | A | OB | DP-09/DP-02/DP-06/DP-22 | UC-CT015-01, UC-CT015-02, UC-CT015-03, UC-CT015-04 | candidate_mapping | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
 | TRM-015-03 | CT-015 | Юридические факты | A | OB | DP-09/DP-22 | UC-CT015-03 | candidate_mapping | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
-| TRM-015-04 | CT-015 | Жизненный цикл | A | OB | DP-09/DP-22 | — | gap_uc_expected | UM-04 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-015-04 | CT-015 | Жизненный цикл | A | OB | DP-09/DP-22 | UC-CT015-05 | candidate_mapping | UM-04 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-015-05 | CT-015 | Безопасность | A | OB | DP-02/DP-06/DP-09/DP-22/DP-26 | UC-CT015-01 | candidate_mapping | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
 | TRM-015-06 | CT-015 | Обязательства | A | OB | DP-09/DP-10/DP-22 | UC-CT015-01, UC-CT015-03 | candidate_mapping | UM-06 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-015-07 | CT-015 | Исполнение | A | OB | DP-10/DP-22 | UC-CT015-02, UC-CT015-03 | candidate_mapping | UM-07 | — | Partially Mapped (Частично сопоставлено) |
