@@ -1,6 +1,6 @@
 # Транзакции и конкурентные операции CT-001
 
-Источники: [CT-001](../05-joining-contract.md), [приложение G](../../../01-requirements/appendices/g-authority-confirmation-and-write-revocation.md), [CT-V](residual-guarantees.md), [TD](technical-decisions.md), [матрица PoC-1–8](../../../08-development/02-proof-of-concept/poc-audit.md).
+Источники: [CT-001](../05-joining-contract.md), [приложение G](../../../02-functional-requirements/appendices/g-authority-confirmation-and-write-revocation.md), [CT-V](residual-guarantees.md), [TD](technical-decisions.md), [матрица PoC-1–8](../../../08-development/02-proof-of-concept/poc-audit.md).
 
 ## Матрица конфликтов
 
