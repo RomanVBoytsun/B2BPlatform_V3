@@ -2,9 +2,9 @@
 
 Функциональная и доменная модель CT-015. Описание не утверждает состав MVP, физические границы или фактическую реализацию.
 
-[Реестр типов](02-contract-types.md) · [CT-014](07-it-outsourcing-contract.md) · [Owner Business](../../08-adr/02-owner-business-storage.md) · [Комплексный стандарт](../01-ddd-foundations/contract-development-standard.md)
+[Реестр типов](../02-contract-types.md) · [CT-014](07-it-outsourcing-contract.md) · [Owner Business](../../../08-adr/02-owner-business-storage.md) · [Комплексный стандарт](../../01-ddd-foundations/contract-development-standard.md)
 
-![Общая логическая модель Owner Business](../../diagrams/organization-and-services/owner-business-ct014-ct015.svg)
+![Общая логическая модель Owner Business](../../../diagrams/organization-and-services/owner-business-ct014-ct015.svg)
 
 ## Базовая модель
 
