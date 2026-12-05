@@ -2,7 +2,7 @@
 
 Реестр FND содержит выявленные несоответствия и их связь с планом доказательств [EV](37-ev-evidence-plan.md).
 
-![Жизненный цикл FND](../diagrams/fnd-resolution-workflow.svg)
+![Жизненный цикл FND](../diagrams/governance-and-audit/fnd-resolution-workflow.svg)
 
 | ID | Действие |
 |---|---|
