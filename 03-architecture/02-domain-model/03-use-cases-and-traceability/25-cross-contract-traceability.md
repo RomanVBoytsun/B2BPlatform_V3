@@ -59,7 +59,7 @@
 | TRM-002-05 | CT-002 | Безопасность | A | TB | DP-02/06/09 | — | gap_uc_expected | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
 | TRM-002-06 | CT-002 | Обязательства | A | TB | DP-09/10; профиль DP-17 | UC-CT002-01 | candidate_mapping | UM-06 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-002-07 | CT-002 | Исполнение | A | TB | DP-10; профиль DP-17 | UC-CT002-01, UC-CT002-02 | candidate_mapping | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-002-08 | CT-002 | SLA | C | TB | DP-11 | — | gap_uc_expected | UM-08 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-002-08 | CT-002 | SLA | C | TB | DP-11 | — | conditional_uc_if_profiled | UM-08 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-002-09 | CT-002 | Приёмка | A | TB | DP-12 | UC-CT002-03 | candidate_mapping | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
 | TRM-002-10 | CT-002 | Финансы | A | TB | DP-13 | UC-CT002-03 | candidate_mapping | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
 | TRM-002-11 | CT-002 | Агрегаты | S | TB | DP-09–13; профиль DP-17 | — | supporting_artifact_gap | UM-11 | — | Partially Mapped (Частично сопоставлено) |
@@ -134,7 +134,7 @@
 | TRM-006-05 | CT-006 | Безопасность | A | TB | DP-02/06/09 | — | gap_uc_expected | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
 | TRM-006-06 | CT-006 | Обязательства | A | TB | DP-09/10; профиль DP-19 | UC-CT006-01 | candidate_mapping | UM-06 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-006-07 | CT-006 | Исполнение | A | TB | DP-10; профиль DP-19 | UC-CT006-01, UC-CT006-03 | candidate_mapping | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-006-08 | CT-006 | SLA | C | TB | DP-11 | — | gap_uc_expected | UM-08 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-006-08 | CT-006 | SLA | C | TB | DP-11 | — | conditional_uc_if_profiled | UM-08 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-006-09 | CT-006 | Приёмка | A | TB | DP-12 | UC-CT006-03 | candidate_mapping | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
 | TRM-006-10 | CT-006 | Финансы | A | TB | DP-13 | UC-CT006-02 | candidate_mapping | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
 | TRM-006-11 | CT-006 | Агрегаты | S | TB | DP-09–13; профиль DP-19 | — | supporting_artifact_gap | UM-11 | — | Partially Mapped (Частично сопоставлено) |
@@ -149,7 +149,7 @@
 | TRM-007-05 | CT-007 | Безопасность | A | TB | DP-02/06/09 | — | gap_uc_expected | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
 | TRM-007-06 | CT-007 | Обязательства | A | TB | DP-09/10; профиль DP-19 | UC-CT007-01 | candidate_mapping | UM-06 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-007-07 | CT-007 | Исполнение | A | TB | DP-10; профиль DP-19 | UC-CT007-01, UC-CT007-02 | candidate_mapping | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-007-08 | CT-007 | SLA | C | TB | DP-11 | — | gap_uc_expected | UM-08 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-007-08 | CT-007 | SLA | C | TB | DP-11 | — | conditional_uc_if_profiled | UM-08 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-007-09 | CT-007 | Приёмка | A | TB | DP-12 | UC-CT007-03 | candidate_mapping | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
 | TRM-007-10 | CT-007 | Финансы | A | TB | DP-13 | UC-CT007-03 | candidate_mapping | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
 | TRM-007-11 | CT-007 | Агрегаты | S | TB | DP-09–13; профиль DP-19 | — | supporting_artifact_gap | UM-11 | — | Partially Mapped (Частично сопоставлено) |
@@ -164,7 +164,7 @@
 | TRM-013-05 | CT-013 | Безопасность | A | TB | DP-02/06/09 | UC-CT013-01 | candidate_mapping | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
 | TRM-013-06 | CT-013 | Обязательства | A | TB | DP-09/10; профиль DP-19 | UC-CT013-01 | candidate_mapping | UM-06 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-013-07 | CT-013 | Исполнение | A | TB | DP-10; профиль DP-19 | UC-CT013-01, UC-CT013-02 | candidate_mapping | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-013-08 | CT-013 | SLA | C | TB | DP-11 | — | gap_uc_expected | UM-08 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-013-08 | CT-013 | SLA | C | TB | DP-11 | — | conditional_uc_if_profiled | UM-08 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-013-09 | CT-013 | Приёмка | A | TB | DP-12 | UC-CT013-03 | candidate_mapping | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
 | TRM-013-10 | CT-013 | Финансы | A | TB | DP-13 | UC-CT013-03 | candidate_mapping | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
 | TRM-013-11 | CT-013 | Агрегаты | S | TB | DP-09–13; профиль DP-19 | — | supporting_artifact_gap | UM-11 | — | Partially Mapped (Частично сопоставлено) |
@@ -179,7 +179,7 @@
 | TRM-009-05 | CT-009 | Безопасность | A | TB | DP-02/06/09 | UC-CT009-01 | candidate_mapping | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
 | TRM-009-06 | CT-009 | Обязательства | A | TB | DP-09/10; профиль DP-19 | UC-CT009-01 | candidate_mapping | UM-06 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-009-07 | CT-009 | Исполнение | A | TB | DP-10; профиль DP-19 | UC-CT009-02 | candidate_mapping | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-009-08 | CT-009 | SLA | C | TB | DP-11 | — | gap_uc_expected | UM-08 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-009-08 | CT-009 | SLA | C | TB | DP-11 | — | conditional_uc_if_profiled | UM-08 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-009-09 | CT-009 | Приёмка | A | TB | DP-12 | UC-CT009-02 | candidate_mapping | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
 | TRM-009-10 | CT-009 | Финансы | A | TB | DP-13 | UC-CT009-02 | candidate_mapping | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
 | TRM-009-11 | CT-009 | Агрегаты | S | TB | DP-09–13; профиль DP-19 | — | supporting_artifact_gap | UM-11 | — | Partially Mapped (Частично сопоставлено) |
@@ -209,7 +209,7 @@
 | TRM-010-05 | CT-010 | Безопасность | A | TB | DP-02/06/09 | UC-CT010-01 | candidate_mapping | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
 | TRM-010-06 | CT-010 | Обязательства | A | TB | DP-09/10; профиль DP-21 | UC-CT010-01 | candidate_mapping | UM-06 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-010-07 | CT-010 | Исполнение | A | TB | DP-10; профиль DP-21 | UC-CT010-01, UC-CT010-02 | candidate_mapping | UM-07 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-010-08 | CT-010 | SLA | C | TB | DP-11 | — | gap_uc_expected | UM-08 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-010-08 | CT-010 | SLA | C | TB | DP-11 | — | conditional_uc_if_profiled | UM-08 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-010-09 | CT-010 | Приёмка | A | TB | DP-12 | UC-CT010-02 | candidate_mapping | UM-09 | VT-28/29/31 | Partially Mapped (Частично сопоставлено) |
 | TRM-010-10 | CT-010 | Финансы | A | TB | DP-13 | UC-CT010-03 | candidate_mapping | UM-10 | VT-30/32 | Partially Mapped (Частично сопоставлено) |
 | TRM-010-11 | CT-010 | Агрегаты | S | TB | DP-09–13; профиль DP-21 | — | supporting_artifact_gap | UM-11 | — | Partially Mapped (Частично сопоставлено) |
