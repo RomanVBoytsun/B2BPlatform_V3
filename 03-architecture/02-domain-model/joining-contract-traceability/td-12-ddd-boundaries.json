@@ -1208,5 +1208,6 @@
         "status": "Not Confirmed (Не подтверждено)"
       }
     ]
-  }
+  },
+  "detail_status": "Ready for Review (Готово к рассмотрению)"
 }
