@@ -3,7 +3,7 @@
 
 [DDD-паспорт](README.md) · [CT-014](../../07-it-outsourcing-contract.md) · [ARCH-02](../../../service-granularity.md)
 
-![Варианты сервисных границ](../../../diagrams/ct-014-ddd-service-options.svg)
+![Варианты сервисных границ](../../../diagrams/ct-014/ct-014-ddd-service-options.svg)
 
 ## 1. Варианты
 
