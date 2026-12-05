@@ -6,8 +6,14 @@ import subprocess
 import argparse
 
 BASE = Path(__file__).resolve().parent
+DOMAIN = BASE.parent
+USE_CASES = DOMAIN / "03-use-cases-and-traceability"
 def load(name):
-    return json.loads((BASE / name).read_text(encoding="utf-8"))
+    if name in ("34-uc-appendix-audit.json", "33-uc-passport-index.json"):
+        path = USE_CASES / name
+    else:
+        path = BASE / name
+    return json.loads(path.read_text(encoding="utf-8"))
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--report", type=Path, required=True)
@@ -29,7 +35,7 @@ def main():
     seen = []
     mismatches = []
     for name in sorted({r["path"] for r in uc["records"]}):
-        doc = (BASE / name).read_text(encoding="utf-8")
+        doc = (DOMAIN / name).read_text(encoding="utf-8")
         for block in re.split(r"^## (?=UC-)", doc, flags=re.M)[1:]:
             uid = block.splitlines()[0].strip()
             seen.append(uid)
@@ -39,7 +45,7 @@ def main():
             if not rec or rec["path"] != name or len(rows) != 15 or actual != rec["sections"]:
                 mismatches.append(uid)
     checks["UC_MD_JSON_content"] = not mismatches and len(seen) == len(set(seen)) == len(by_id) and set(seen) == set(by_id)
-    report = {"commit": subprocess.check_output(["git","rev-parse","HEAD"],cwd=BASE,text=True).strip(), "checks": checks, "passed": all(checks.values()), "scope":"structural only", "unmapped_AH": [u for u,v in expected.items() if not v]}
+    report = {"commit": subprocess.check_output(["git","rev-parse","HEAD"],cwd=DOMAIN,text=True).strip(), "checks": checks, "passed": all(checks.values()), "scope":"structural only", "unmapped_AH": [u for u,v in expected.items() if not v]}
     args.report.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps(report,ensure_ascii=False))
     return 0 if report["passed"] else 1

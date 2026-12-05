@@ -4,7 +4,7 @@
   "records": [
     {
       "image": "../diagrams/joining-provisioning.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "18aad5cbab7fdd12eb96dfa266d22265cdd81b59",
       "rule_references": [
         "JC-08–20, JC-307"
@@ -53,7 +53,7 @@
     },
     {
       "image": "../diagrams/joining-contract-verification.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "e9f550c2e0dfb1b40e4f405632802d000f084243",
       "rule_references": [
         "JC-21–30; JV-01–12"
@@ -69,7 +69,7 @@
     },
     {
       "image": "../diagrams/joining-signing-evidence.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "37deec6b867b21e91f023acace4b3de2ac0c4bb5",
       "rule_references": [
         "JC-21–30; JV-04–07, JV-12"
@@ -82,7 +82,7 @@
     },
     {
       "image": "../diagrams/joining-contract-dates.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "8eac00e91a4fcc3ce35a987135217703304e9afd",
       "rule_references": [
         "JC-10, JC-150, JC-154"
@@ -95,7 +95,7 @@
     },
     {
       "image": "../diagrams/joining-effective-gate.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "21ac1291e760cbde511fe35f1d84eb98f9ebbf82",
       "rule_references": [
         "JC-10, JC-28, JC-167"
@@ -111,7 +111,7 @@
     },
     {
       "image": "../diagrams/joining-provisioning-gate.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "ceaec9c8efc93b1061a5cf28968bbdeacc929641",
       "rule_references": [
         "JC-14–20, JC-29–30, JC-307"
@@ -142,7 +142,7 @@
     },
     {
       "image": "../diagrams/joining-term-types.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "f6936f1642f0445f15de468793a3dc6ed5c6dbe7",
       "rule_references": [
         "JC-51–56"
@@ -171,7 +171,7 @@
     },
     {
       "image": "../diagrams/joining-term-change.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "7dfe295558a77349a8852d721d911af7d74902eb",
       "rule_references": [
         "JC-57–58"
@@ -184,7 +184,7 @@
     },
     {
       "image": "../diagrams/joining-continuity-options.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "2f4d8f0e76bc54a4a4e78e4ea6a5478de36a2f7a",
       "rule_references": [
         "JC-31–45; JR-01–04"
@@ -197,7 +197,7 @@
     },
     {
       "image": "../diagrams/joining-amendment-versions.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "c539677d2ea38df255a74e2674029bf5372ae151",
       "rule_references": [
         "JC-31–35"
@@ -226,7 +226,7 @@
     },
     {
       "image": "../diagrams/joining-renewal-gate.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "8405f497806cfaa4416ec9926530a5c3a7057f7d",
       "rule_references": [
         "JC-36–39, JC-55"
@@ -251,7 +251,7 @@
     },
     {
       "image": "../diagrams/joining-atomic-replacement.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "097286c6ab6d4bb6968f0c34dda25ce9fd087f7c",
       "rule_references": [
         "JC-40–48, JC-59–60; JR-V01–10"
@@ -288,7 +288,7 @@
     },
     {
       "image": "../diagrams/joining-replacement-scenarios.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "6af7b67351dac51430e57c72045bd93b0bb97e49",
       "rule_references": [
         "JC-40–48"
@@ -301,7 +301,7 @@
     },
     {
       "image": "../diagrams/joining-service-scope-change.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "97395f7e1a951b4ee64b62f891ccf6789cea4d8d",
       "rule_references": [
         "JC-46–48"
@@ -327,7 +327,7 @@
     },
     {
       "image": "../diagrams/joining-termination-boundaries.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "b3a86e02ddd61f1cadb724a9b685b8bc106be4e1",
       "rule_references": [
         "JC-11, JC-72–82"
@@ -355,7 +355,7 @@
     },
     {
       "image": "../diagrams/joining-planned-termination.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "42f1ee769a082db6b6376221c4211a7eae492867",
       "rule_references": [
         "JC-65–69"
@@ -381,7 +381,7 @@
     },
     {
       "image": "../diagrams/joining-termination-process.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "53dae6ccf9dbfd01f2b67d17b3a7af93dce43ec9",
       "rule_references": [
         "JC-61–71, JC-84, JC-153"
@@ -409,7 +409,7 @@
     },
     {
       "image": "../diagrams/joining-termination-replacement-gate.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "94b02469d95e0d3dff8a900a1ea256c076c8032e",
       "rule_references": [
         "JC-70–74, JC-191–215"
@@ -437,7 +437,7 @@
     },
     {
       "image": "../diagrams/joining-termination-organization.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "58b65886f03fa66fdd599600e4f72cb4cfb60a71",
       "rule_references": [
         "JC-72–78, JC-87–90"
@@ -464,7 +464,7 @@
     },
     {
       "image": "../diagrams/joining-client-access-cascade.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "d6c4d01a87aa1115816bdb3c8311d5597cb42f4b",
       "rule_references": [
         "JC-74–75, JC-86–90"
@@ -502,7 +502,7 @@
     },
     {
       "image": "../diagrams/joining-termination-access-revocation.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "02503c2ef2d9d42b1cf974fbd8bd17e137c5d4b3",
       "rule_references": [
         "JC-79–85"
@@ -531,7 +531,7 @@
     },
     {
       "image": "../diagrams/joining-termination-retention.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "3438b984c2323b79d733c7e74d3cf5d4319421c3",
       "rule_references": [
         "JC-81–84, §11, H.2/H.3"
@@ -564,7 +564,7 @@
     },
     {
       "image": "../diagrams/joining-termination-export.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "a62cb75d3e5640333d063d38855988dd8c3ab6ce",
       "rule_references": [
         "JC-81–84, H.2/H.3"
@@ -589,7 +589,7 @@
     },
     {
       "image": "../diagrams/joining-reactivation-scenarios.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "de8951f1bbd59af981daea90c5e842b647bb8f89",
       "rule_references": [
         "JC-91–95, RA-V01"
@@ -621,7 +621,7 @@
     },
     {
       "image": "../diagrams/joining-reactivation-process.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "c2ba8bfd54263b4b74edb0f2471e247cbcd689aa",
       "rule_references": [
         "JC-96–114, JC-307, RA-V01–12"
@@ -655,7 +655,7 @@
     },
     {
       "image": "../diagrams/joining-reactivation-states.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "e2b49325180eae06e358da03905806901bf33639",
       "rule_references": [
         "JC-91–97, JC-307"
@@ -689,7 +689,7 @@
     },
     {
       "image": "../diagrams/joining-reactivation-authorities.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "0fd7cd2cd99b9e328ccbf63516be98e37021cf7a",
       "rule_references": [
         "JC-105–112, RA-V09/11"
@@ -716,7 +716,7 @@
     },
     {
       "image": "../diagrams/joining-reactivation-client-gate.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "ba0e4277f6359c74f3ce38dffe0ae0fc2adb5a1a",
       "rule_references": [
         "JC-108–112"
@@ -752,7 +752,7 @@
     },
     {
       "image": "../diagrams/joining-reactivation-migration.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "0ab24e366599a9ef9a4b69fb2b68c523687e5662",
       "rule_references": [
         "JC-98–104"
@@ -780,7 +780,7 @@
     },
     {
       "image": "../diagrams/joining-reactivation-operation-guard.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "a2a10954fe3b850b075568d43e7461a17b5866d7",
       "rule_references": [
         "JC-113–115, AUD-09"
@@ -808,7 +808,7 @@
     },
     {
       "image": "../diagrams/joining-reonboarding-after-decommission.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "03b114faf473f050c58c999f41be72438a470b20",
       "rule_references": [
         "JC-115–120"
@@ -835,7 +835,7 @@
     },
     {
       "image": "../diagrams/joining-independent-lifecycles.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "ebea5b57f904a9f8848391f9a98eb7968574d6c2",
       "rule_references": [
         "JC-08, JC-139–141, JC-302"
@@ -864,7 +864,7 @@
     },
     {
       "image": "../diagrams/joining-authoritative-view.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "220d02cf1caf60fc727e61eebca84c94dcc3155b",
       "rule_references": [
         "JC-127–131"
@@ -891,7 +891,7 @@
     },
     {
       "image": "../diagrams/joining-correction-vs-amendment.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "dba521cfa55500a69bb1e063136ebbf3cb8ffa5a",
       "rule_references": [
         "JC-133–138, JC-241–270"
@@ -916,7 +916,7 @@
     },
     {
       "image": "../diagrams/joining-contract-transitions.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "ca6c4041ad00fa2df40a5b78b6fd10d5e0af3a1f",
       "rule_references": [
         "JC-T01–JC-T12; JC-121–123"
@@ -958,7 +958,7 @@
     },
     {
       "image": "../diagrams/joining-user-access-gate.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "140be9ac28bd1937a2a79aea8d6e20f4cdce43b5",
       "rule_references": [
         "JC-14, JC-20, JC-141"
@@ -988,7 +988,7 @@
     },
     {
       "image": "../diagrams/joining-business-command-gate.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "164010af87bd687f2251c3d1fa28b0c69da41eec",
       "rule_references": [
         "JC-121–126, JC-142–145"
@@ -1018,7 +1018,7 @@
     },
     {
       "image": "../diagrams/joining-legal-facts-recognition.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "e6d1ae8d3c13524ce21c441998a66692121ea11b",
       "rule_references": [
         "JC-146–155"
@@ -1046,7 +1046,7 @@
     },
     {
       "image": "../diagrams/joining-legal-recognition-timeline.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "ca012be3f94d1f83fa5013c59c22bc68fc38eb86",
       "rule_references": [
         "JC-150, JC-154"
@@ -1062,7 +1062,7 @@
     },
     {
       "image": "../diagrams/joining-legal-recognition-access.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "a959953e97da3010345d6f22d0091d224503b81e",
       "rule_references": [
         "JC-153–155"
@@ -1094,7 +1094,7 @@
     },
     {
       "image": "../diagrams/joining-verification-result-model.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "1627cf5047b83b61110bc976a9fcd48d71f8f8db",
       "rule_references": [
         "JC-156–165, JC-169"
@@ -1120,7 +1120,7 @@
     },
     {
       "image": "../diagrams/joining-verification-actuality.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "3be0309c86a69389daffb8f544f7da0391386d25",
       "rule_references": [
         "JC-160–165, JC-169; VA-01–04"
@@ -1150,7 +1150,7 @@
     },
     {
       "image": "../diagrams/joining-verification-approval-timeline.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "aed906c6a6f93e6579029b58f65478be783428aa",
       "rule_references": [
         "JC-161, JC-166–168"
@@ -1179,7 +1179,7 @@
     },
     {
       "image": "../diagrams/joining-verification-actuality-gate.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "1d4502a6d8e71e0676aae856ddf4a07d717d5068",
       "rule_references": [
         "JC-167–168"
@@ -1206,7 +1206,7 @@
     },
     {
       "image": "../diagrams/joining-late-renewal-timeline.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "835fe34cf8245b64392736af19386a3c6db8fac0",
       "rule_references": [
         "JC-171–179"
@@ -1237,7 +1237,7 @@
     },
     {
       "image": "../diagrams/joining-late-renewal-process.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "942515a7f9d3907d57c6d069611d3f2dea846358",
       "rule_references": [
         "JC-173–174, JC-189–190; LC-V01–12"
@@ -1265,7 +1265,7 @@
     },
     {
       "image": "../diagrams/joining-late-renewal-correction.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "7e40ff2248796e695d6f15115ae6f6708ddea88a",
       "rule_references": [
         "JC-175–180"
@@ -1291,7 +1291,7 @@
     },
     {
       "image": "../diagrams/joining-late-renewal-tenant.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "133cda3980a6ddc13d88b5a8cf3769ba5af22708",
       "rule_references": [
         "JC-181–185"
@@ -1327,7 +1327,7 @@
     },
     {
       "image": "../diagrams/joining-late-renewal-deletion-guard.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "f1c1707e58769fefea9917dbb88ba7761212d6a6",
       "rule_references": [
         "JC-184–185, AUD-09"
@@ -1353,7 +1353,7 @@
     },
     {
       "image": "../diagrams/joining-late-renewal-access.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "83144d658c2c50dd76ba96d143424c9fd44e95c5",
       "rule_references": [
         "JC-183, JC-186–188"
@@ -1380,7 +1380,7 @@
     },
     {
       "image": "../diagrams/joining-provisioning-cancellation-gate.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "6fde731d406cce82da4c55d8855c8660eed17be3",
       "rule_references": [
         "JC-191–215"
@@ -1406,7 +1406,7 @@
     },
     {
       "image": "../diagrams/joining-provisioning-cancellation-states.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "9f7f3ab3fc8740fd6a62f0203eeababd5aeb7b44",
       "rule_references": [
         "JC-195–197; PC-T01–PC-T05"
@@ -1443,7 +1443,7 @@
     },
     {
       "image": "../diagrams/joining-tenant-cancellation-lifecycle.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "761d941888031e24e502d65fc7cd6380d01da881",
       "rule_references": [
         "JC-198, JC-191–215"
@@ -1479,7 +1479,7 @@
     },
     {
       "image": "../diagrams/joining-provisioning-resource-compensation.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "2f2b3d5a02bb873fe6555d9e435e2e511f9bcf20",
       "rule_references": [
         "JC-191–215; PC-V05–11"
@@ -1510,7 +1510,7 @@
     },
     {
       "image": "../diagrams/joining-provisioning-cancellation-access.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "23c6ff401aab7d65d583d137b9c312770873324f",
       "rule_references": [
         "JC-191–215; PC-V09–10"
@@ -1537,7 +1537,7 @@
     },
     {
       "image": "../diagrams/joining-provisioning-cancellation-guard.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "402038774aa709f8ef476d347ac50c39bfa12744",
       "rule_references": [
         "JC-191–215; PC-V01–12"
@@ -1567,7 +1567,7 @@
     },
     {
       "image": "../diagrams/joining-provisioning-restart.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "5a6e9a408fb837d422a2c7e430b965ed4092efe7",
       "rule_references": [
         "JC-191–215; RA-V01"
@@ -1597,7 +1597,7 @@
     },
     {
       "image": "../diagrams/joining-reactivation-cancellation-gate.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "6aa40f9938961e8b751e255d2db3bceca357f73b",
       "rule_references": [
         "JC-216–240"
@@ -1622,7 +1622,7 @@
     },
     {
       "image": "../diagrams/joining-reactivation-cancellation-states.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "2b64549a74200d072401a8142e3ffff320e95bd2",
       "rule_references": [
         "JC-219–220; RC-T01–RC-T09"
@@ -1659,7 +1659,7 @@
     },
     {
       "image": "../diagrams/joining-reactivation-cancellation-timeline.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "0762fa3d991dbad2e7c95eb879ebf0e8dd31f0a5",
       "rule_references": [
         "JC-216–240; RC-T05–09"
@@ -1692,7 +1692,7 @@
     },
     {
       "image": "../diagrams/joining-reactivation-migration-stop.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "a95cbe6aa58b55228877f648bafac4de7a8e469c",
       "rule_references": [
         "JC-216–240"
@@ -1726,7 +1726,7 @@
     },
     {
       "image": "../diagrams/joining-reactivation-cancellation-guard.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "e657d666c27797c929c88eba4bec963be6d6ab89",
       "rule_references": [
         "JC-216–240"
@@ -1754,7 +1754,7 @@
     },
     {
       "image": "../diagrams/joining-reactivation-cancellation-retention.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "a0e2f7f06145dfbaa5a4ca4b06c4d9139ad70dfb",
       "rule_references": [
         "JC-216–240; §11/H.2/H.3"
@@ -1787,7 +1787,7 @@
     },
     {
       "image": "../diagrams/joining-reactivation-cancellation-retry.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "49006aae306ae39d88e41f170f4d97a1607a3dad",
       "rule_references": [
         "JC-216–240"
@@ -1815,7 +1815,7 @@
     },
     {
       "image": "../diagrams/joining-contract-correction-model.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "addd6a69b4f45bc9d02959a5ce74817b8d98d304",
       "rule_references": [
         "JC-241–257, JC-269; CC-V01–18"
@@ -1847,7 +1847,7 @@
     },
     {
       "image": "../diagrams/joining-contract-correction-states.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "bed339a7748768cd98c50aacec7c6dfe2471b2c7",
       "rule_references": [
         "JC-246; CC-T01–CC-T13"
@@ -1944,7 +1944,7 @@
     },
     {
       "image": "../diagrams/joining-contract-correction-impact.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "58fac83724c338bf348ea33446af2db9255dd64a",
       "rule_references": [
         "JC-252–254; IA-V01–14"
@@ -1978,7 +1978,7 @@
     },
     {
       "image": "../diagrams/joining-contract-correction-identity.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "7dc9757259b3fd7eeec6217e71ff9a63cf554bc4",
       "rule_references": [
         "JC-257–260, JC-263"
@@ -2009,7 +2009,7 @@
     },
     {
       "image": "../diagrams/joining-contract-correction-history.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "d590efa63447f5223b0cdd926f4e83e0e4c541f1",
       "rule_references": [
         "JC-247–249, JC-261, JC-268"
@@ -2034,7 +2034,7 @@
     },
     {
       "image": "../diagrams/joining-contract-correction-reconciliation.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "3fabe284d1b44092b34221d016851e29c8c2baf5",
       "rule_references": [
         "JC-262–265, CC-V17–18"
@@ -2065,7 +2065,7 @@
     },
     {
       "image": "../diagrams/joining-contract-correction-guard.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "6c3fe3457c1b81216232435631c6738f3cc5b3a0",
       "rule_references": [
         "JC-254, JC-266–268"
@@ -2093,7 +2093,7 @@
     },
     {
       "image": "../diagrams/joining-reverification-model.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "c679c8be1594586c0837b905e6bb6dd19b4ba7e9",
       "rule_references": [
         "JC-271–278"
@@ -2127,7 +2127,7 @@
     },
     {
       "image": "../diagrams/joining-reverification-access-gate.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "6ddd159b09c6b591e06b6bb67ac7cb01ae1d3435",
       "rule_references": [
         "JC-274–278; RV-M01–03"
@@ -2158,7 +2158,7 @@
     },
     {
       "image": "../diagrams/joining-reverification-states.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "dd93c3cda924962f985c87710cdbcc84e26fde9e",
       "rule_references": [
         "JC-280–282; RV-T01–RV-T09"
@@ -2231,7 +2231,7 @@
     },
     {
       "image": "../diagrams/joining-reverification-outcomes.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "21625a8a28f7c543e8aca7a2d4a5e68b33929547",
       "rule_references": [
         "JC-281–289, JC-297; RV-O01–06"
@@ -2270,7 +2270,7 @@
     },
     {
       "image": "../diagrams/joining-reverification-version-history.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "813a5c38b96444372d62d41dd85d005012bc3f1d",
       "rule_references": [
         "JC-283–286, JC-294"
@@ -2298,7 +2298,7 @@
     },
     {
       "image": "../diagrams/joining-reverification-continuity.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "1fb4a6954b3a061fb563c6b5ec77480a719d6569",
       "rule_references": [
         "JC-273–278, JC-290–291"
@@ -2332,7 +2332,7 @@
     },
     {
       "image": "../diagrams/joining-reverification-client-access.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "a42c16b5cc7ee681918cfbd468f26f21217659a6",
       "rule_references": [
         "JC-275–278, JC-292"
@@ -2357,7 +2357,7 @@
     },
     {
       "image": "../diagrams/joining-reverification-version-guard.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "1e3148d3026eeb259bc33bca1900f424c244f3e2",
       "rule_references": [
         "JC-293–298"
@@ -2384,7 +2384,7 @@
     },
     {
       "image": "../diagrams/joining-state-compatibility-model.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "48dedf098050b49339e13ef8d9304327920cb97c",
       "rule_references": [
         "JC-301–330; JC-307"
@@ -2417,7 +2417,7 @@
     },
     {
       "image": "../diagrams/joining-state-compatibility-matrix.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "f40448d3d7b85619e89881d4f6ad6b3c2ce1227e",
       "rule_references": [
         "JC-301–317; SC-01–SC-03"
@@ -2508,7 +2508,7 @@
     },
     {
       "image": "../diagrams/joining-state-process-matrix.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "edd79bdf5290193110464b6a6991311ae8a86c24",
       "rule_references": [
         "JC-318–321"
@@ -2587,7 +2587,7 @@
     },
     {
       "image": "../diagrams/joining-state-access-gates.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "5b8c3a51db39896af1df06be488f4a392721c187",
       "rule_references": [
         "JC-306–317, JC-319–320, JC-328; G1–G6"
@@ -2619,7 +2619,7 @@
     },
     {
       "image": "../diagrams/joining-state-reconciliation.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "275c85b700355fec93bbed01a9df87260db90797",
       "rule_references": [
         "JC-322–330"
@@ -2647,7 +2647,7 @@
     },
     {
       "image": "../diagrams/joining-decommissioning-barriers.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "95cf49206c079c7a0ee4aee32619a25ef665a1d1",
       "rule_references": [
         "JC-331–339, JC-345–349"
@@ -2679,7 +2679,7 @@
     },
     {
       "image": "../diagrams/joining-decommissioning-states.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "45b5511f431e7178c94060f4b286f0bc6d6ce101",
       "rule_references": [
         "JC-331–332, JC-345–349; DC-T01–DC-T19"
@@ -2812,7 +2812,7 @@
     },
     {
       "image": "../diagrams/joining-decommissioning-gate.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "1501e484bfd57d7160937893e68635e0e5db0f48",
       "rule_references": [
         "JC-334–339, JC-351; DC-V01–20"
@@ -2858,7 +2858,7 @@
     },
     {
       "image": "../diagrams/joining-decommissioning-competition.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "a9af173ab7ae465a138bd1297859d11c035caac4",
       "rule_references": [
         "JC-340–347, JC-350–352"
@@ -2889,7 +2889,7 @@
     },
     {
       "image": "../diagrams/joining-decommissioning-fencing.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "fd2b5b8171f8d395f2c4b96b7107ca1e58f60a89",
       "rule_references": [
         "JC-339, JC-343–344, JC-357–360"
@@ -2914,7 +2914,7 @@
     },
     {
       "image": "../diagrams/joining-decommissioning-reconciliation.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "19a7c5d797ee8d9b6f61982966308c7bd1562cb1",
       "rule_references": [
         "JC-348–352, JC-358"
@@ -2943,7 +2943,7 @@
     },
     {
       "image": "../diagrams/joining-decommissioning-archive.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "33a5bab5029a3482de63c1160ccbad909445b2de",
       "rule_references": [
         "JC-351–355, JC-359; H.2/H.3"
@@ -2975,7 +2975,7 @@
     },
     {
       "image": "../diagrams/joining-initial-administrator.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "dda6ece82c681fe07699ad002d44b8a3f4cfe73c",
       "rule_references": [
         "JC-361–380"
@@ -3005,7 +3005,7 @@
     },
     {
       "image": "../diagrams/joining-document-access-channels.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "d08989525d5ab5121c61174a136ae9d8b4dd6531",
       "rule_references": [
         "JC-381–395"
@@ -3027,7 +3027,7 @@
     },
     {
       "image": "../diagrams/joining-document-access-gate.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "b462b28c66dd826de5337b503104244b7a447090",
       "rule_references": [
         "JC-382–390, JC-399"
@@ -3050,7 +3050,7 @@
     },
     {
       "image": "../diagrams/joining-document-retention.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "bfdf966100630f21bb53ac05e817bd331acd1cb9",
       "rule_references": [
         "JC-391–400; H.1–H.3"
@@ -3079,7 +3079,7 @@
     },
     {
       "image": "../diagrams/joining-normative-policy.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "6c219cfdea2f8cf6fa86675afb049ecf3cc46ce1",
       "rule_references": [
         "JC-401–406, JC-416–421; NR-01–16"
@@ -3102,7 +3102,7 @@
     },
     {
       "image": "../diagrams/joining-normative-timeline.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "0b963c466e1c5ecbbd189e4046ff317f1532b47f",
       "rule_references": [
         "JC-407–419, JC-422–427; NR-01/02/07/08"
@@ -3132,7 +3132,7 @@
     },
     {
       "image": "../diagrams/joining-notification-escalation.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "84e0430314c3b0b5e4036d2276f9eef567f68818",
       "rule_references": [
         "JC-411–415; NR-03–07"
@@ -3156,7 +3156,7 @@
     },
     {
       "image": "../diagrams/joining-event-model.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "41b2963c9a9e0ee0a4e5acef11da2d9f6aa7e5dd",
       "rule_references": [
         "JC-431–435, JC-447–450"
@@ -3193,7 +3193,7 @@
     },
     {
       "image": "../diagrams/joining-event-ownership.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "fe86eddb382203658319c7908e9c8dab46b38787",
       "rule_references": [
         "JC-434, JC-458–459"
@@ -3217,7 +3217,7 @@
     },
     {
       "image": "../diagrams/joining-event-delivery.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "2214cf404972ce8e3430b0c1ecfc224c6d12236d",
       "rule_references": [
         "JC-435–436, JC-443, JC-451"
@@ -3241,7 +3241,7 @@
     },
     {
       "image": "../diagrams/joining-event-reconciliation.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "0deacf0a0378064455f0e1a0d3f8bd09784c5c5e",
       "rule_references": [
         "JC-437–446, JC-452–457"
@@ -3268,7 +3268,7 @@
     },
     {
       "image": "../diagrams/joining-traceability-chain.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "b7615f88e230222d7e87cd7e43a17feaf3b2dc82",
       "rule_references": [
         "JC-461–469, JC-472–473"
@@ -3290,7 +3290,7 @@
     },
     {
       "image": "../diagrams/joining-traceability-status.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "2734a9ab72e40869a507bbd3feb38a08451bb3f2",
       "rule_references": [
         "JC-470–473, JC-480–482, JC-488"
@@ -3334,7 +3334,7 @@
     },
     {
       "image": "../diagrams/joining-traceability-gate.svg",
-      "source": "05-joining-contract.md",
+      "source": "02-contract-model/05-joining-contract.md",
       "blob": "d337f9ededdaf7e014c50526560a34bf0617455b",
       "rule_references": [
         "JC-470–479, JC-488–489"

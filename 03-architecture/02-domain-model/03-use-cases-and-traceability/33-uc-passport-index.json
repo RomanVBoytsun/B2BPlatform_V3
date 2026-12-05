@@ -5,7 +5,7 @@
     {
       "id": "UC-01",
       "kind": "original",
-      "path": "30-uc-passports-original.md",
+      "path": "03-use-cases-and-traceability/30-uc-passports-original.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -29,7 +29,7 @@
     {
       "id": "UC-02",
       "kind": "original",
-      "path": "30-uc-passports-original.md",
+      "path": "03-use-cases-and-traceability/30-uc-passports-original.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -53,7 +53,7 @@
     {
       "id": "UC-03",
       "kind": "original",
-      "path": "30-uc-passports-original.md",
+      "path": "03-use-cases-and-traceability/30-uc-passports-original.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -77,7 +77,7 @@
     {
       "id": "UC-04",
       "kind": "original",
-      "path": "30-uc-passports-original.md",
+      "path": "03-use-cases-and-traceability/30-uc-passports-original.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -101,7 +101,7 @@
     {
       "id": "UC-05",
       "kind": "original",
-      "path": "30-uc-passports-original.md",
+      "path": "03-use-cases-and-traceability/30-uc-passports-original.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -125,7 +125,7 @@
     {
       "id": "UC-06",
       "kind": "original",
-      "path": "30-uc-passports-original.md",
+      "path": "03-use-cases-and-traceability/30-uc-passports-original.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -149,7 +149,7 @@
     {
       "id": "UC-07",
       "kind": "original",
-      "path": "30-uc-passports-original.md",
+      "path": "03-use-cases-and-traceability/30-uc-passports-original.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -173,7 +173,7 @@
     {
       "id": "UC-08",
       "kind": "original",
-      "path": "30-uc-passports-original.md",
+      "path": "03-use-cases-and-traceability/30-uc-passports-original.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -197,7 +197,7 @@
     {
       "id": "UC-09",
       "kind": "original",
-      "path": "30-uc-passports-original.md",
+      "path": "03-use-cases-and-traceability/30-uc-passports-original.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -221,7 +221,7 @@
     {
       "id": "UC-10",
       "kind": "original",
-      "path": "30-uc-passports-original.md",
+      "path": "03-use-cases-and-traceability/30-uc-passports-original.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -245,7 +245,7 @@
     {
       "id": "UC-11",
       "kind": "original",
-      "path": "30-uc-passports-original.md",
+      "path": "03-use-cases-and-traceability/30-uc-passports-original.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -269,7 +269,7 @@
     {
       "id": "UC-12",
       "kind": "original",
-      "path": "30-uc-passports-original.md",
+      "path": "03-use-cases-and-traceability/30-uc-passports-original.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -293,7 +293,7 @@
     {
       "id": "UC-13",
       "kind": "original",
-      "path": "30-uc-passports-original.md",
+      "path": "03-use-cases-and-traceability/30-uc-passports-original.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -317,7 +317,7 @@
     {
       "id": "UC-14",
       "kind": "original",
-      "path": "30-uc-passports-original.md",
+      "path": "03-use-cases-and-traceability/30-uc-passports-original.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -341,7 +341,7 @@
     {
       "id": "UC-15",
       "kind": "original",
-      "path": "30-uc-passports-original.md",
+      "path": "03-use-cases-and-traceability/30-uc-passports-original.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -365,7 +365,7 @@
     {
       "id": "UC-16",
       "kind": "original",
-      "path": "30-uc-passports-original.md",
+      "path": "03-use-cases-and-traceability/30-uc-passports-original.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -389,7 +389,7 @@
     {
       "id": "UC-17",
       "kind": "original",
-      "path": "30-uc-passports-original.md",
+      "path": "03-use-cases-and-traceability/30-uc-passports-original.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -413,7 +413,7 @@
     {
       "id": "UC-18",
       "kind": "original",
-      "path": "30-uc-passports-original.md",
+      "path": "03-use-cases-and-traceability/30-uc-passports-original.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -437,7 +437,7 @@
     {
       "id": "UC-19",
       "kind": "original",
-      "path": "30-uc-passports-original.md",
+      "path": "03-use-cases-and-traceability/30-uc-passports-original.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -461,7 +461,7 @@
     {
       "id": "UC-20",
       "kind": "original",
-      "path": "30-uc-passports-original.md",
+      "path": "03-use-cases-and-traceability/30-uc-passports-original.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -485,7 +485,7 @@
     {
       "id": "UC-21",
       "kind": "original",
-      "path": "30-uc-passports-original.md",
+      "path": "03-use-cases-and-traceability/30-uc-passports-original.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -509,7 +509,7 @@
     {
       "id": "UC-22",
       "kind": "original",
-      "path": "30-uc-passports-original.md",
+      "path": "03-use-cases-and-traceability/30-uc-passports-original.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -533,7 +533,7 @@
     {
       "id": "UC-23",
       "kind": "original",
-      "path": "30-uc-passports-original.md",
+      "path": "03-use-cases-and-traceability/30-uc-passports-original.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -557,7 +557,7 @@
     {
       "id": "UC-CT014-01",
       "kind": "existing",
-      "path": "31-uc-passports-it-outsourcing.md",
+      "path": "03-use-cases-and-traceability/31-uc-passports-it-outsourcing.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -581,7 +581,7 @@
     {
       "id": "UC-CT014-02",
       "kind": "existing",
-      "path": "31-uc-passports-it-outsourcing.md",
+      "path": "03-use-cases-and-traceability/31-uc-passports-it-outsourcing.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -605,7 +605,7 @@
     {
       "id": "UC-CT014-03",
       "kind": "existing",
-      "path": "31-uc-passports-it-outsourcing.md",
+      "path": "03-use-cases-and-traceability/31-uc-passports-it-outsourcing.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -629,7 +629,7 @@
     {
       "id": "UC-CT014-04",
       "kind": "existing",
-      "path": "31-uc-passports-it-outsourcing.md",
+      "path": "03-use-cases-and-traceability/31-uc-passports-it-outsourcing.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -653,7 +653,7 @@
     {
       "id": "UC-CT014-05",
       "kind": "existing",
-      "path": "31-uc-passports-it-outsourcing.md",
+      "path": "03-use-cases-and-traceability/31-uc-passports-it-outsourcing.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -677,7 +677,7 @@
     {
       "id": "UC-CT014-06",
       "kind": "existing",
-      "path": "31-uc-passports-it-outsourcing.md",
+      "path": "03-use-cases-and-traceability/31-uc-passports-it-outsourcing.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -701,7 +701,7 @@
     {
       "id": "UC-CT014-07",
       "kind": "existing",
-      "path": "31-uc-passports-it-outsourcing.md",
+      "path": "03-use-cases-and-traceability/31-uc-passports-it-outsourcing.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -725,7 +725,7 @@
     {
       "id": "UC-CT014-08",
       "kind": "existing",
-      "path": "31-uc-passports-it-outsourcing.md",
+      "path": "03-use-cases-and-traceability/31-uc-passports-it-outsourcing.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -749,7 +749,7 @@
     {
       "id": "UC-CT014-09",
       "kind": "existing",
-      "path": "31-uc-passports-it-outsourcing.md",
+      "path": "03-use-cases-and-traceability/31-uc-passports-it-outsourcing.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -773,7 +773,7 @@
     {
       "id": "UC-CT014-10",
       "kind": "existing",
-      "path": "31-uc-passports-it-outsourcing.md",
+      "path": "03-use-cases-and-traceability/31-uc-passports-it-outsourcing.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -797,7 +797,7 @@
     {
       "id": "UC-CT014-11",
       "kind": "existing",
-      "path": "31-uc-passports-it-outsourcing.md",
+      "path": "03-use-cases-and-traceability/31-uc-passports-it-outsourcing.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -821,7 +821,7 @@
     {
       "id": "UC-CT014-12",
       "kind": "existing",
-      "path": "31-uc-passports-it-outsourcing.md",
+      "path": "03-use-cases-and-traceability/31-uc-passports-it-outsourcing.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -845,7 +845,7 @@
     {
       "id": "UC-CT002-01",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -869,7 +869,7 @@
     {
       "id": "UC-CT002-02",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -893,7 +893,7 @@
     {
       "id": "UC-CT002-03",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -917,7 +917,7 @@
     {
       "id": "UC-CT003-01",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -941,7 +941,7 @@
     {
       "id": "UC-CT003-02",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -965,7 +965,7 @@
     {
       "id": "UC-CT003-03",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -989,7 +989,7 @@
     {
       "id": "UC-CT004-01",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1013,7 +1013,7 @@
     {
       "id": "UC-CT004-02",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1037,7 +1037,7 @@
     {
       "id": "UC-CT004-03",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1061,7 +1061,7 @@
     {
       "id": "UC-CT004-04",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1085,7 +1085,7 @@
     {
       "id": "UC-CT005-01",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1109,7 +1109,7 @@
     {
       "id": "UC-CT005-02",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1133,7 +1133,7 @@
     {
       "id": "UC-CT005-03",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1157,7 +1157,7 @@
     {
       "id": "UC-CT006-01",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1181,7 +1181,7 @@
     {
       "id": "UC-CT006-02",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1205,7 +1205,7 @@
     {
       "id": "UC-CT006-03",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1229,7 +1229,7 @@
     {
       "id": "UC-CT007-01",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1253,7 +1253,7 @@
     {
       "id": "UC-CT007-02",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1277,7 +1277,7 @@
     {
       "id": "UC-CT007-03",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1301,7 +1301,7 @@
     {
       "id": "UC-CT008-01",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1325,7 +1325,7 @@
     {
       "id": "UC-CT008-02",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1349,7 +1349,7 @@
     {
       "id": "UC-CT008-03",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1373,7 +1373,7 @@
     {
       "id": "UC-CT009-01",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1397,7 +1397,7 @@
     {
       "id": "UC-CT009-02",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1421,7 +1421,7 @@
     {
       "id": "UC-CT009-03",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1445,7 +1445,7 @@
     {
       "id": "UC-CT010-01",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1469,7 +1469,7 @@
     {
       "id": "UC-CT010-02",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1493,7 +1493,7 @@
     {
       "id": "UC-CT010-03",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1517,7 +1517,7 @@
     {
       "id": "UC-CT011-01",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1541,7 +1541,7 @@
     {
       "id": "UC-CT011-02",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1565,7 +1565,7 @@
     {
       "id": "UC-CT011-03",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1589,7 +1589,7 @@
     {
       "id": "UC-CT012-01",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1613,7 +1613,7 @@
     {
       "id": "UC-CT012-02",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1637,7 +1637,7 @@
     {
       "id": "UC-CT012-03",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1661,7 +1661,7 @@
     {
       "id": "UC-CT013-01",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1685,7 +1685,7 @@
     {
       "id": "UC-CT013-02",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1709,7 +1709,7 @@
     {
       "id": "UC-CT013-03",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1733,7 +1733,7 @@
     {
       "id": "UC-CT015-01",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1757,7 +1757,7 @@
     {
       "id": "UC-CT015-02",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1781,7 +1781,7 @@
     {
       "id": "UC-CT015-03",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {
@@ -1805,7 +1805,7 @@
     {
       "id": "UC-CT015-04",
       "kind": "profile",
-      "path": "32-uc-passports-specialized.md",
+      "path": "03-use-cases-and-traceability/32-uc-passports-specialized.md",
       "section_count": 15,
       "status": "Accepted (Согласовано) — концептуальный паспорт",
       "sections": {

@@ -55,7 +55,7 @@ jobs:
 
       - name: Validate EV structure
         if: always()
-        run: python 03-architecture/02-domain-model/verify_ev_structure.py --report ev-structure.json
+        run: python 03-architecture/02-domain-model/04-verification-and-evidence/verify_ev_structure.py --report ev-structure.json
 
       - name: Detect traceability rendering changes
         id: render_changes
