@@ -33,9 +33,9 @@
 
 [Каноническая C4-модель](01-c4/workspace.dsl) отражает Owner Business API и Owner Business DB как элементы Draft-модели. Иллюстративные схемы ниже могут предшествовать текущей редакции DSL и не заменяют его.
 
-![Предварительная схема сервисов B2BPlatform_V2](diagrams/service-target-concept.svg)
+![Предварительная схема сервисов B2BPlatform_V2](diagrams/organization-and-services/service-target-concept.svg)
 
-Дополнительная детализация: [предварительная декомпозиция](diagrams/service-decomposition.svg).
+Дополнительная детализация: [предварительная декомпозиция](diagrams/organization-and-services/service-decomposition.svg).
 
 ## 4. Эволюция
 
@@ -43,7 +43,7 @@
 - **MVP:** выделение самостоятельных сервисов только при подтверждённой потребности и готовности обеспечить эксплуатационные требования.
 - **Production:** дальнейшая декомпозиция по доменным границам, независимому масштабированию, владению данными и отказовым доменам.
 
-![Эволюция сервисной архитектуры](diagrams/service-evolution.svg)
+![Эволюция сервисной архитектуры](diagrams/organization-and-services/service-evolution.svg)
 
 Схема иллюстрирует возможный путь и не фиксирует обязательное количество сервисов на каждом этапе.
 
