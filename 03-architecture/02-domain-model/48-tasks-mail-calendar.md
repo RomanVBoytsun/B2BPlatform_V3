@@ -1,5 +1,5 @@
 # Документ перенесён
 
-Актуальная версия находится в разделе **02. Функциональные требования**: [48-tasks-mail-calendar.md](../../01-requirements/functional-model/48-tasks-mail-calendar.md).
+Актуальная версия находится в разделе **02. Функциональные требования**: [48-tasks-mail-calendar.md](../../02-functional-requirements/functional-model/48-tasks-mail-calendar.md).
 
 Этот файл сохранён как ссылка для совместимости с существующими ссылками проекта.
