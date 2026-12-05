@@ -15,7 +15,7 @@
 
 CORE-06 отвечает за:
 - регистрацию заявки и намерения организации присоединиться;
-- создание и ведение авторитетной карточки договора присоединения ([CT-001 — Договор присоединения](../../../../../../02-architecture/02-domain-model/05-joining-contract.md)) в Central Owner DB;
+- создание и ведение авторитетной карточки договора присоединения ([CT-001 — Договор присоединения](../../../../../../03-architecture/02-domain-model/05-joining-contract.md)) в Central Owner DB;
 - регистрацию факта внешнего бумажного подписания и подтверждающих материалов;
 - в P1 фиксируется только основание/ссылка на проведённую внешнюю юридическую проверку в карточке CT-001; структурированная регистрация результата проверки выполняется в P2;
 - признание договорного основания действующим на основании положительного результата внешней проверки, выполненной вне платформы, и внесённого в карточку основания/ссылки;
@@ -179,10 +179,10 @@ CORE-06 получает подтверждённый organization_id из CORE-
 ## 13. Связанные документы
 
 - [Единый шаблон функционального блока](../../00-functional-block-template.md).
-- [Бизнес-модель и идентичность организаций](../../../../../../01-requirements/01-business-model-and-organization-identity.md).
-- [CT-001 — договор присоединения, JC-01–JC-510](../../../../../../02-architecture/02-domain-model/05-joining-contract.md).
-- [Организационная модель OM-01–OM-09](../../../../../../02-architecture/02-domain-model/03-organizational-model.md).
-- [Authority Bootstrap BOOT-01–BOOT-12](../../../../../../02-architecture/07-security-model/04-authority-bootstrap.md).
-- [Root Authority ROOT-01–ROOT-21](../../../../../../02-architecture/07-security-model/03-root-authority.md).
-- [Модульная функциональная архитектура](../../../../../../01-requirements/functional-model/52-modular-functional-architecture.md).
-- [Функциональный состав прототипа P1](../../../../../../01-requirements/functional-model/54-prototype-functional-scope.md).
+- [Бизнес-модель и идентичность организаций](../../../../../../02-functional-requirements/01-business-model-and-organization-identity.md).
+- [CT-001 — договор присоединения, JC-01–JC-510](../../../../../../03-architecture/02-domain-model/05-joining-contract.md).
+- [Организационная модель OM-01–OM-09](../../../../../../03-architecture/02-domain-model/03-organizational-model.md).
+- [Authority Bootstrap BOOT-01–BOOT-12](../../../../../../03-architecture/07-security-model/04-authority-bootstrap.md).
+- [Root Authority ROOT-01–ROOT-21](../../../../../../03-architecture/07-security-model/03-root-authority.md).
+- [Модульная функциональная архитектура](../../../../../../02-functional-requirements/functional-model/52-modular-functional-architecture.md).
+- [Функциональный состав прототипа P1](../../../../../../02-functional-requirements/functional-model/54-prototype-functional-scope.md).
