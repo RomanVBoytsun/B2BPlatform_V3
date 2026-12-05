@@ -4,7 +4,7 @@
 
 [Регламент DDD](00-ddd-design-standard.md) · [DM](18-ddd-context-decomposition.md) · [Шаблон](context-template.md) · [DS](17-data-ownership-source-of-truth.md)
 
-![Карта паспортов](../diagrams/domains-and-contracts/ddd-passport-scope.svg)
+![Карта паспортов](../../diagrams/domains-and-contracts/ddd-passport-scope.svg)
 
 ## Реестр
 
@@ -40,7 +40,7 @@
 
 ## DP-01 — Identity & Employment
 
-[Основание](03-organizational-model.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../02-contract-model/03-organizational-model.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -61,7 +61,7 @@
 
 ## DP-02 — Authority & Access
 
-[Основание](../07-security-model/02-authority-delegation.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../../07-security-model/02-authority-delegation.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -82,7 +82,7 @@
 
 ## DP-03 — Organization Registry
 
-[Основание](03-organizational-model.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../02-contract-model/03-organizational-model.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -103,7 +103,7 @@
 
 ## DP-04 — Joining Contracts
 
-[Основание](contexts/joining-contracts/README.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../contexts/joining-contracts/README.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -124,7 +124,7 @@
 
 ## DP-05 — Tenant Lifecycle
 
-[Основание](05-joining-contract.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../02-contract-model/05-joining-contract.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -166,7 +166,7 @@
 
 ## DP-07 — Cross-Tenant Access
 
-[Основание](../03-business-processes/02-client-onboarding.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../../03-business-processes/02-client-onboarding.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -187,7 +187,7 @@
 
 ## DP-08 — Contractor Directory
 
-[Основание](03-organizational-model.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../02-contract-model/03-organizational-model.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -208,7 +208,7 @@
 
 ## DP-09 — Contract Management
 
-[Основание](14-unified-contract-model.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../02-contract-model/14-unified-contract-model.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -229,7 +229,7 @@
 
 ## DP-10 — Service Fulfilment
 
-[Основание](contexts/it-outsourcing/README.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../contexts/it-outsourcing/README.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -250,7 +250,7 @@
 
 ## DP-11 — SLA Management
 
-[Основание](07-it-outsourcing-contract.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../02-contract-model/07-it-outsourcing-contract.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -271,7 +271,7 @@
 
 ## DP-12 — Service Acceptance
 
-[Основание](contexts/it-outsourcing/transactions.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../contexts/it-outsourcing/transactions.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -292,7 +292,7 @@
 
 ## DP-13 — Financial Settlement
 
-[Основание](09-owner-business-common-model.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../02-contract-model/09-owner-business-common-model.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -334,7 +334,7 @@
 
 ## DP-15 — Asset Rights
 
-[Основание](12-wagon-fleet-contract-group.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../02-contract-model/12-wagon-fleet-contract-group.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -355,7 +355,7 @@
 
 ## DP-16 — Wagon Availability
 
-[Основание](11-wagon-maintenance-contract-group.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../02-contract-model/11-wagon-maintenance-contract-group.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -376,7 +376,7 @@
 
 ## DP-17 — Transport Operations
 
-[Основание](10-transport-contract-group.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../02-contract-model/10-transport-contract-group.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -397,7 +397,7 @@
 
 ## DP-18 — Wagon Maintenance
 
-[Основание](11-wagon-maintenance-contract-group.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../02-contract-model/11-wagon-maintenance-contract-group.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -418,7 +418,7 @@
 
 ## DP-19 — Fleet Transactions
 
-[Основание](12-wagon-fleet-contract-group.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../02-contract-model/12-wagon-fleet-contract-group.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -439,7 +439,7 @@
 
 ## DP-20 — Yard Operations
 
-[Основание](13-wagon-storage-disposal-contract-group.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../02-contract-model/13-wagon-storage-disposal-contract-group.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -460,7 +460,7 @@
 
 ## DP-21 — Scrap & Disposal
 
-[Основание](13-wagon-storage-disposal-contract-group.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../02-contract-model/13-wagon-storage-disposal-contract-group.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -481,7 +481,7 @@
 
 ## DP-22 — 1C Support Specialization
 
-[Основание](08-onec-support-contract.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../02-contract-model/08-onec-support-contract.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -502,7 +502,7 @@
 
 ## DP-23 — Document Signing
 
-[Основание](06-contract-signing.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../02-contract-model/06-contract-signing.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -523,7 +523,7 @@
 
 ## DP-24 — Approval Workflow
 
-[Основание](../07-security-model/02-authority-delegation.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../../07-security-model/02-authority-delegation.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -544,7 +544,7 @@
 
 ## DP-25 — Critical Operations Management
 
-[Основание](../07-security-model/06-critical-operations.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../../07-security-model/06-critical-operations.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -565,7 +565,7 @@
 
 ## DP-26 — Independent Audit
 
-[Основание](../07-security-model/12-independent-audit.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../../07-security-model/12-independent-audit.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
