@@ -2,7 +2,7 @@
 
 Режим MD/JSON: детализированное представление; машинный реестр — в связанном JSON.
 
-Статус Open (Открыто). Детализация содержит концептуальные критерии; физические решения и доказательства открыты. [Реестр TD](technical-decisions.md) · [Канонический CT-001](../05-joining-contract.md) · [DDD-паспорт Joining Contracts](../contexts/joining-contracts/README.md) · [Регламент DDD](../00-ddd-design-standard.md) · [JSON](td-12-ddd-boundaries.json).
+Статус Open (Открыто). Детализация Ready for Review (Готово к рассмотрению); физические решения и доказательства открыты. [Реестр TD](technical-decisions.md) · [Канонический CT-001](../05-joining-contract.md) · [DDD-паспорт Joining Contracts](../contexts/joining-contracts/README.md) · [Регламент DDD](../00-ddd-design-standard.md) · [JSON](td-12-ddd-boundaries.json).
 
 ## Структура детализации
 
