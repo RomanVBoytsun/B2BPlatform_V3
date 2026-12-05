@@ -2,7 +2,7 @@
 
 Логическая декомпозиция доменных областей по типам договоров. Identity & Employment и Authority & Access имеют статус отдельных Bounded Context; остальные области остаются кандидатами до проверки границ.
 
-![Логические области ответственности](../diagrams/ddd-contract-domain-candidates.svg)
+![Логические области ответственности](../diagrams/domains-and-contracts/ddd-contract-domain-candidates.svg)
 
 ## 1. Предложения по всем разделам
 
