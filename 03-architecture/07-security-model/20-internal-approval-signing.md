@@ -2,7 +2,7 @@
 
 Модель WF-01–WF-30 описывает настраиваемые маршруты внутреннего согласования и подписания; это не универсальная BPM-платформа. Состав P1 и техническая реализация определяются функциональным составом прототипа и профильными спецификациями.
 
-![Функциональная архитектура](../diagrams/wf-functional-model.svg)
+![Функциональная архитектура](../diagrams/documents-and-operations/wf-functional-model.svg)
 
 Business Document, Approval & Signing Workflow (выбор маршрута, участников, этапов, условий, фиксация решений и контроль завершения), Authority & Access, Document Signing, Independent Audit — функциональные области, не утверждённые отдельные сервисы.
 
@@ -19,13 +19,13 @@ Business Document, Approval & Signing Workflow (выбор маршрута, у�
 | DA-07 | Ознакомление | Acknowledgement | Факт ознакомления |
 | DA-08 | Публикация | Publication | Доступ разрешённых получателей |
 
-![Пример маршрута документа](../diagrams/wf-document-actions.svg)
+![Пример маршрута документа](../diagrams/documents-and-operations/wf-document-actions.svg)
 
 Действия самостоятельны. Согласование не обязательно означает утверждение, утверждение не обязательно означает подписание. Внутренние действия не заменяют юридически необходимой подписи. Не все этапы обязательны для каждого документа.
 
 ## Маршруты и правила завершения
 
-![Типы маршрутов](../diagrams/wf-route-types.svg)
+![Типы маршрутов](../diagrams/documents-and-operations/wf-route-types.svg)
 
 Последовательные этапы, параллельные задания, условный выбор этапов и комбинированные маршруты. Условия структурированы, включая финансовые; произвольные программируемые сценарии не предусмотрены на данном этапе.
 
@@ -36,13 +36,13 @@ Business Document, Approval & Signing Workflow (выбор маршрута, у�
 | NOfM | Необходимое количество решений |
 | SpecificSet | Конкретный обязательный состав |
 
-![Правила завершения](../diagrams/wf-completion-rules.svg)
+![Правила завершения](../diagrams/documents-and-operations/wf-completion-rules.svg)
 
 Кворум допустим только при соответствующих юридических и организационных основаниях; не отменяет Joint, SOD или CRIT. Учитываются положительные решения и предусмотренная семантика отрицательных результатов; точные правила конфликтов и отказов требуют детализации.
 
 ## Определение участников
 
-![Определение допустимых участников](../diagrams/wf-participant-resolution.svg)
+![Определение допустимых участников](../diagrams/documents-and-operations/wf-participant-resolution.svg)
 
 | ID | Способ |
 |---|---|
@@ -73,7 +73,7 @@ Business Document, Approval & Signing Workflow (выбор маршрута, у�
 
 ## Фиксация решений и электронные подписи
 
-![Способы фиксации](../diagrams/wf-decision-methods.svg)
+![Способы фиксации](../diagrams/documents-and-operations/wf-decision-methods.svg)
 
 AM-01 System Confirmation — аутентифицированное действие и аудит, не автоматически ЭП; AM-02 Simple Electronic Signature (ПЭП) — при подтверждённом правовом основании; AM-03 Qualified Electronic Signature (УКЭП).
 
@@ -91,7 +91,7 @@ ES-01–ES-15 сохраняются; CT-001 только бумага или Д
 
 ## Независимые маршруты сторон
 
-![Внутренние маршруты сторон](../diagrams/wf-contract-parties.svg)
+![Внутренние маршруты сторон](../diagrams/documents-and-operations/wf-contract-parties.svg)
 
 Каждая организация самостоятельно определяет внутренние процедуры в допустимых пределах. Контрагент не получает автоматически доступ к внутренним замечаниям, лимитам и истории другой стороны. Двустороннее подписание требует достаточного комплекта подписей зафиксированной версии согласно REP, POA и ES; внутренняя готовность не заменяет подписание.
 
@@ -99,7 +99,7 @@ ES-01–ES-15 сохраняются; CT-001 только бумага или Д
 
 Workflow Definition, Workflow Version, Workflow Instance, Workflow Stage, Approval Task, Participant Rule, Completion Rule, Routing Condition, Decision Record, Document Version Reference, Authority Reference, Signature Reference, Workflow Audit. Не физические таблицы или утверждённые агрегаты.
 
-![Версионность решений](../diagrams/wf-decision-versioning.svg)
+![Версионность решений](../diagrams/documents-and-operations/wf-decision-versioning.svg)
 
 Решение связано с конкретной версией документа, маршрута и фактически использованного основания полномочий, лицом, временем и доказательствами. Изменение шаблона не переписывает запущенный экземпляр или историю.
 
@@ -128,7 +128,7 @@ Workflow Definition, Workflow Version, Workflow Instance, Workflow Stage, Approv
 | Expired | Истёк срок задания, не автоматическое согласие |
 | Cancelled | Задание прекращено |
 
-![Жизненный цикл маршрута](../diagrams/wf-lifecycle.svg)
+![Жизненный цикл маршрута](../diagrams/documents-and-operations/wf-lifecycle.svg)
 
 Draft → Active → PendingDecision → Approved → Completed; альтернативы RevisionRequired, Rejected, Cancelled. Возврат к работе после доработки требует новой версии документа и повторной оценки маршрута. Точные переходы открыты. Жизненный цикл маршрута независим от юридического состояния документа; завершение внутреннего согласования не означает вступления договора в силу.
 
@@ -138,7 +138,7 @@ Draft → Active → PendingDecision → Approved → Completed; альтерн�
 
 ## Хозяйственное и критическое подтверждение
 
-![Два контура контроля](../diagrams/wf-business-critical-approval.svg)
+![Два контура контроля](../diagrams/documents-and-operations/wf-business-critical-approval.svg)
 
 Business Approval — внутреннее решение, IAD, политика и лимиты. Critical Approval — независимый контроль CRIT, C2/C3, SOD и версия операции. Если нужны оба, выполняются оба. Единое пользовательское действие допустимо только если правомерно удовлетворяет обеим процедурам, не нарушает независимость и отдельно фиксируются доказательства каждого требования.
 
