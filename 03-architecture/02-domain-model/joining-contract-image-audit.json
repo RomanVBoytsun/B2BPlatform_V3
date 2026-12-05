@@ -3456,7 +3456,7 @@
     },
     {
       "image": "../diagrams/status-formatting-standard.svg",
-      "source": "joining-contract-statuses.md",
+      "source": "02-contract-model/joining-contract-statuses.md",
       "blob": "0df065e5dae35893d947678e7eab60110e47c670",
       "rule_references": [
         "AUD-16; FMT-P03, FMT-P06–07"
