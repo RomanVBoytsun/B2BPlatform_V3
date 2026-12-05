@@ -334,9 +334,9 @@ CORE-07 получает от CORE-06 команду на подключение
 ## 10. Связанные документы
 
 - [Единый шаблон функционального блока](../../00-functional-block-template.md).
-- [Полномочия и жизненный цикл тенанта](../../../../../../01-requirements/02-authority-and-tenant-lifecycle.md).
-- [Договор присоединения CT-001](../../../../../../02-architecture/02-domain-model/05-joining-contract.md).
-- [Организационная модель OM-01–OM-09](../../../../../../02-architecture/02-domain-model/03-organizational-model.md).
-- [Модель безопасности](../../../../../../02-architecture/07-security-model/README.md).
-- [Модульная функциональная архитектура](../../../../../../01-requirements/functional-model/52-modular-functional-architecture.md).
-- [Функциональный состав прототипа P1](../../../../../../01-requirements/functional-model/54-prototype-functional-scope.md).
+- [Полномочия и жизненный цикл тенанта](../../../../../../02-functional-requirements/02-authority-and-tenant-lifecycle.md).
+- [Договор присоединения CT-001](../../../../../../03-architecture/02-domain-model/05-joining-contract.md).
+- [Организационная модель OM-01–OM-09](../../../../../../03-architecture/02-domain-model/03-organizational-model.md).
+- [Модель безопасности](../../../../../../03-architecture/07-security-model/README.md).
+- [Модульная функциональная архитектура](../../../../../../02-functional-requirements/functional-model/52-modular-functional-architecture.md).
+- [Функциональный состав прототипа P1](../../../../../../02-functional-requirements/functional-model/54-prototype-functional-scope.md).
