@@ -32,6 +32,7 @@
 - [23-ddd-blocker-verification.md](23-ddd-blocker-verification.md)
 - [24-ddd-verification-register.md](24-ddd-verification-register.md)
 - [25-profile-artifact-review.md](25-profile-artifact-review.md) — аудит 15 профильных DDD-артефактов CT-002–013.
+- [26-conditional-sla-profile-review.md](26-conditional-sla-profile-review.md) — проверка шести условных SLA-профилей CT-002–013.
 - [strategic-ddd.md](strategic-ddd.md)
 - [context-template.md](context-template.md)
 - [contract-development-standard.md](contract-development-standard.md)
