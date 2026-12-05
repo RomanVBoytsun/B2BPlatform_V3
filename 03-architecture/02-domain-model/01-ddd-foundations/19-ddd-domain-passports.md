@@ -223,7 +223,7 @@
 
 ## DP-14 — Wagon Identity
 
-[Основание](18-ddd-context-decomposition.md) · [DM](18-ddd-context-decomposition.md)
+[Основание](../02-contract-model/10-transport-contract-group.md) · [Ремонт и обслуживание](../02-contract-model/11-wagon-maintenance-contract-group.md) · [Управление парком](../02-contract-model/12-wagon-fleet-contract-group.md) · [Отстой и выбытие](../02-contract-model/13-wagon-storage-disposal-contract-group.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -244,7 +244,7 @@
 
 ## DP-15 — Asset Rights
 
-[Основание](../02-contract-model/12-wagon-fleet-contract-group.md) · [DM](18-ddd-context-decomposition.md)
+[Управление парком](../02-contract-model/12-wagon-fleet-contract-group.md) · [Отстой и выбытие](../02-contract-model/13-wagon-storage-disposal-contract-group.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
@@ -265,7 +265,7 @@
 
 ## DP-16 — Wagon Availability
 
-[Основание](../02-contract-model/11-wagon-maintenance-contract-group.md) · [DM](18-ddd-context-decomposition.md)
+[Перевозки и предоставление](../02-contract-model/10-transport-contract-group.md) · [Ремонт и обслуживание](../02-contract-model/11-wagon-maintenance-contract-group.md) · [Управление парком](../02-contract-model/12-wagon-fleet-contract-group.md) · [Отстой и выбытие](../02-contract-model/13-wagon-storage-disposal-contract-group.md) · [DM](18-ddd-context-decomposition.md)
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
