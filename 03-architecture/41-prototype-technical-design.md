@@ -1,7 +1,7 @@
 # Technical Design — технический проект прототипа
 
 Документ задаёт технический проект прототипа P1 для декомпозиции разработки. Он не подтверждает фактическую реализацию компонентов и не заменяет проверку технических решений и критериев приёмки.
-Основание: [границы прототипа](02-domain-model/40-prototype-scope.md), [каноническая модель C4](01-c4/workspace.dsl), [технические требования](../01-requirements/03-technical-requirements.md), [критерии приёмки](../01-requirements/04-design-validation-and-acceptance.md), ARCH-02. Исходные требования не изменяются.
+Основание: [границы прототипа](02-domain-model/40-prototype-scope.md), [каноническая модель C4](01-c4/workspace.dsl), [технические требования](../02-functional-requirements/03-technical-requirements.md), [критерии приёмки](../02-functional-requirements/04-design-validation-and-acceptance.md), ARCH-02. Исходные требования не изменяются.
 
 ![Обзор технического проекта прототипа](diagrams/prototype-technical-design.svg)
 
