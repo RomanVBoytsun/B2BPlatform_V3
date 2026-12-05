@@ -58,9 +58,10 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
-        "UC-01/02"
+        "UC-01",
+        "02"
       ],
-      "uc_source": "joining-contract-traceability/traceability.json",
+      "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
@@ -122,10 +123,11 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
-        "UC-01/02",
+        "UC-01",
+        "02",
         "UC-03"
       ],
-      "uc_source": "joining-contract-traceability/traceability.json",
+      "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
@@ -203,9 +205,10 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
-        "UC-01/02"
+        "UC-01",
+        "02"
       ],
-      "uc_source": "joining-contract-traceability/traceability.json",
+      "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
@@ -287,11 +290,12 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
-        "UC-01/02",
+        "UC-01",
+        "02",
         "UC-17",
         "UC-18"
       ],
-      "uc_source": "joining-contract-traceability/traceability.json",
+      "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
@@ -394,13 +398,15 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
-        "UC-01/02",
+        "UC-01",
+        "02",
         "UC-17",
         "UC-18",
-        "UC-07/08",
+        "UC-07",
+        "08",
         "UC-10"
       ],
-      "uc_source": "joining-contract-traceability/traceability.json",
+      "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
@@ -463,10 +469,11 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
-        "UC-01/02",
+        "UC-01",
+        "02",
         "UC-18"
       ],
-      "uc_source": "joining-contract-traceability/traceability.json",
+      "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
@@ -546,10 +553,11 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
-        "UC-01/02",
+        "UC-01",
+        "02",
         "UC-18"
       ],
-      "uc_source": "joining-contract-traceability/traceability.json",
+      "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
@@ -578,7 +586,7 @@
       "rule_verified_at": "1f83867dff81fb1260da1ab29a87560881b1980e",
       "applicability_basis": "SV-08",
       "uc_candidates": [],
-      "uc_source": "joining-contract-traceability/traceability.json",
+      "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Not applicable (Не применяется)",
       "owner_review_status": "Not applicable (Не применяется)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -612,7 +620,7 @@
       "rule_verified_at": "1f83867dff81fb1260da1ab29a87560881b1980e",
       "applicability_basis": "SV-09",
       "uc_candidates": [],
-      "uc_source": "joining-contract-traceability/traceability.json",
+      "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Not applicable (Не применяется)",
       "owner_review_status": "Not applicable (Не применяется)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -633,7 +641,7 @@
       "references": [],
       "applicability_basis": "SV-10",
       "uc_candidates": [],
-      "uc_source": "joining-contract-traceability/traceability.json",
+      "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Not applicable (Не применяется)",
       "owner_review_status": "Not applicable (Не применяется)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -695,10 +703,11 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
-        "UC-01/02",
+        "UC-01",
+        "02",
         "UC-13"
       ],
-      "uc_source": "joining-contract-traceability/traceability.json",
+      "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
@@ -768,12 +777,13 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
-        "UC-01/02",
+        "UC-01",
+        "02",
         "UC-18",
         "UC-19",
         "UC-20"
       ],
-      "uc_source": "joining-contract-traceability/traceability.json",
+      "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
@@ -854,11 +864,12 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
-        "UC-01/02",
+        "UC-01",
+        "02",
         "UC-13",
         "UC-18"
       ],
-      "uc_source": "joining-contract-traceability/traceability.json",
+      "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
@@ -887,7 +898,7 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [],
-      "uc_source": "joining-contract-traceability/traceability.json",
+      "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
@@ -952,10 +963,11 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [
-        "UC-01/02",
+        "UC-01",
+        "02",
         "UC-18"
       ],
-      "uc_source": "joining-contract-traceability/traceability.json",
+      "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
@@ -1009,7 +1021,7 @@
         "UC-CT014-01",
         "UC-CT014-02"
       ],
-      "uc_source": "contexts/it-outsourcing/use-cases.md",
+      "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -1063,7 +1075,7 @@
         "UC-CT014-03",
         "UC-CT014-04"
       ],
-      "uc_source": "contexts/it-outsourcing/use-cases.md",
+      "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -1141,7 +1153,7 @@
         "UC-CT014-01",
         "UC-CT014-02"
       ],
-      "uc_source": "contexts/it-outsourcing/use-cases.md",
+      "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -1207,7 +1219,7 @@
         "UC-CT014-02",
         "UC-CT014-11"
       ],
-      "uc_source": "contexts/it-outsourcing/use-cases.md",
+      "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -1286,7 +1298,7 @@
         "UC-CT014-04",
         "UC-CT014-11"
       ],
-      "uc_source": "contexts/it-outsourcing/use-cases.md",
+      "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -1345,7 +1357,7 @@
         "UC-CT014-05",
         "UC-CT014-06"
       ],
-      "uc_source": "contexts/it-outsourcing/use-cases.md",
+      "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -1418,7 +1430,7 @@
         "UC-CT014-07",
         "UC-CT014-12"
       ],
-      "uc_source": "contexts/it-outsourcing/use-cases.md",
+      "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -1483,7 +1495,7 @@
       "uc_candidates": [
         "UC-CT014-08"
       ],
-      "uc_source": "contexts/it-outsourcing/use-cases.md",
+      "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -1542,7 +1554,7 @@
         "UC-CT014-07",
         "UC-CT014-09"
       ],
-      "uc_source": "contexts/it-outsourcing/use-cases.md",
+      "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -1613,7 +1625,7 @@
         "UC-CT014-09",
         "UC-CT014-10"
       ],
-      "uc_source": "contexts/it-outsourcing/use-cases.md",
+      "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -1680,7 +1692,7 @@
         "UC-CT014-07",
         "UC-CT014-11"
       ],
-      "uc_source": "contexts/it-outsourcing/use-cases.md",
+      "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -1750,7 +1762,7 @@
         "UC-CT014-10",
         "UC-CT014-12"
       ],
-      "uc_source": "contexts/it-outsourcing/use-cases.md",
+      "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -1820,7 +1832,7 @@
         "UC-CT014-10",
         "UC-CT014-12"
       ],
-      "uc_source": "contexts/it-outsourcing/use-cases.md",
+      "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -1885,7 +1897,7 @@
       "uc_candidates": [
         "UC-CT014-12"
       ],
-      "uc_source": "contexts/it-outsourcing/use-cases.md",
+      "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -1940,7 +1952,7 @@
         "UC-CT014-11",
         "UC-CT014-12"
       ],
-      "uc_source": "contexts/it-outsourcing/use-cases.md",
+      "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -1980,7 +1992,7 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -2020,7 +2032,7 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -2062,7 +2074,7 @@
       "uc_candidates": [
         "UC-CT015-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -2102,7 +2114,7 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -2144,7 +2156,7 @@
       "uc_candidates": [
         "UC-CT015-01"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -2187,7 +2199,7 @@
         "UC-CT015-01",
         "UC-CT015-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -2230,7 +2242,7 @@
         "UC-CT015-02",
         "UC-CT015-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -2272,7 +2284,7 @@
       "uc_candidates": [
         "UC-CT015-04"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -2314,7 +2326,7 @@
       "uc_candidates": [
         "UC-CT015-04"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -2356,7 +2368,7 @@
       "uc_candidates": [
         "UC-CT015-04"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -2398,7 +2410,7 @@
       "uc_candidates": [
         "UC-CT015-01"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -2440,7 +2452,7 @@
       "uc_candidates": [
         "UC-CT015-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -2482,7 +2494,7 @@
       "uc_candidates": [
         "UC-CT015-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -2522,7 +2534,7 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -2562,7 +2574,7 @@
       "source_review": "Open (Открыто)",
       "verification_status": "Not Run (Не выполнено)",
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -2593,7 +2605,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -2624,7 +2636,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -2655,7 +2667,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -2686,7 +2698,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -2717,7 +2729,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -2750,7 +2762,7 @@
       "uc_candidates": [
         "UC-CT002-01"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -2784,7 +2796,7 @@
         "UC-CT002-01",
         "UC-CT002-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -2815,7 +2827,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -2848,7 +2860,7 @@
       "uc_candidates": [
         "UC-CT002-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -2881,7 +2893,7 @@
       "uc_candidates": [
         "UC-CT002-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -2912,7 +2924,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -2945,7 +2957,7 @@
       "uc_candidates": [
         "UC-CT002-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -2978,7 +2990,7 @@
       "uc_candidates": [
         "UC-CT002-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -3009,7 +3021,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -3040,7 +3052,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -3071,7 +3083,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -3102,7 +3114,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -3133,7 +3145,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -3164,7 +3176,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -3195,7 +3207,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -3228,7 +3240,7 @@
       "uc_candidates": [
         "UC-CT003-01"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -3262,7 +3274,7 @@
         "UC-CT003-01",
         "UC-CT003-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -3295,7 +3307,7 @@
       "uc_candidates": [
         "UC-CT003-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -3328,7 +3340,7 @@
       "uc_candidates": [
         "UC-CT003-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -3361,7 +3373,7 @@
       "uc_candidates": [
         "UC-CT003-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -3392,7 +3404,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -3425,7 +3437,7 @@
       "uc_candidates": [
         "UC-CT003-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -3458,7 +3470,7 @@
       "uc_candidates": [
         "UC-CT003-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -3489,7 +3501,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -3520,7 +3532,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -3551,7 +3563,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -3582,7 +3594,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -3613,7 +3625,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -3644,7 +3656,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -3675,7 +3687,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -3708,7 +3720,7 @@
       "uc_candidates": [
         "UC-CT012-01"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -3742,7 +3754,7 @@
         "UC-CT012-01",
         "UC-CT012-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -3775,7 +3787,7 @@
       "uc_candidates": [
         "UC-CT012-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -3808,7 +3820,7 @@
       "uc_candidates": [
         "UC-CT012-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -3841,7 +3853,7 @@
       "uc_candidates": [
         "UC-CT012-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -3872,7 +3884,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -3905,7 +3917,7 @@
       "uc_candidates": [
         "UC-CT012-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -3938,7 +3950,7 @@
       "uc_candidates": [
         "UC-CT012-01"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -3969,7 +3981,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -4000,7 +4012,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -4031,7 +4043,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -4062,7 +4074,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -4093,7 +4105,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -4124,7 +4136,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -4155,7 +4167,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -4189,7 +4201,7 @@
         "UC-CT004-01",
         "UC-CT004-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -4224,7 +4236,7 @@
         "UC-CT004-02",
         "UC-CT004-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -4257,7 +4269,7 @@
       "uc_candidates": [
         "UC-CT004-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -4291,7 +4303,7 @@
         "UC-CT004-03",
         "UC-CT004-04"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -4324,7 +4336,7 @@
       "uc_candidates": [
         "UC-CT004-04"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -4355,7 +4367,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -4388,7 +4400,7 @@
       "uc_candidates": [
         "UC-CT004-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -4421,7 +4433,7 @@
       "uc_candidates": [
         "UC-CT004-04"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -4452,7 +4464,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -4483,7 +4495,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -4514,7 +4526,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -4545,7 +4557,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -4576,7 +4588,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -4607,7 +4619,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -4638,7 +4650,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -4671,7 +4683,7 @@
       "uc_candidates": [
         "UC-CT008-01"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -4705,7 +4717,7 @@
         "UC-CT008-01",
         "UC-CT008-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -4738,7 +4750,7 @@
       "uc_candidates": [
         "UC-CT008-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -4771,7 +4783,7 @@
       "uc_candidates": [
         "UC-CT008-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -4804,7 +4816,7 @@
       "uc_candidates": [
         "UC-CT008-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -4835,7 +4847,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -4868,7 +4880,7 @@
       "uc_candidates": [
         "UC-CT008-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -4901,7 +4913,7 @@
       "uc_candidates": [
         "UC-CT008-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -4932,7 +4944,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -4963,7 +4975,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -4994,7 +5006,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -5025,7 +5037,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -5058,7 +5070,7 @@
       "uc_candidates": [
         "UC-CT006-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -5091,7 +5103,7 @@
       "uc_candidates": [
         "UC-CT006-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -5122,7 +5134,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -5155,7 +5167,7 @@
       "uc_candidates": [
         "UC-CT006-01"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -5189,7 +5201,7 @@
         "UC-CT006-01",
         "UC-CT006-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -5220,7 +5232,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -5253,7 +5265,7 @@
       "uc_candidates": [
         "UC-CT006-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -5286,7 +5298,7 @@
       "uc_candidates": [
         "UC-CT006-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -5317,7 +5329,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -5348,7 +5360,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -5381,7 +5393,7 @@
       "uc_candidates": [
         "UC-CT006-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -5412,7 +5424,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -5443,7 +5455,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -5474,7 +5486,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -5505,7 +5517,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -5536,7 +5548,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -5569,7 +5581,7 @@
       "uc_candidates": [
         "UC-CT007-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -5600,7 +5612,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -5633,7 +5645,7 @@
       "uc_candidates": [
         "UC-CT007-01"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -5667,7 +5679,7 @@
         "UC-CT007-01",
         "UC-CT007-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -5698,7 +5710,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -5731,7 +5743,7 @@
       "uc_candidates": [
         "UC-CT007-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -5764,7 +5776,7 @@
       "uc_candidates": [
         "UC-CT007-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -5795,7 +5807,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -5826,7 +5838,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -5859,7 +5871,7 @@
       "uc_candidates": [
         "UC-CT007-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -5890,7 +5902,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -5921,7 +5933,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -5952,7 +5964,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -5983,7 +5995,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -6014,7 +6026,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -6047,7 +6059,7 @@
       "uc_candidates": [
         "UC-CT013-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -6080,7 +6092,7 @@
       "uc_candidates": [
         "UC-CT013-01"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -6113,7 +6125,7 @@
       "uc_candidates": [
         "UC-CT013-01"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -6147,7 +6159,7 @@
         "UC-CT013-01",
         "UC-CT013-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -6178,7 +6190,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -6211,7 +6223,7 @@
       "uc_candidates": [
         "UC-CT013-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -6244,7 +6256,7 @@
       "uc_candidates": [
         "UC-CT013-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -6275,7 +6287,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -6306,7 +6318,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -6339,7 +6351,7 @@
       "uc_candidates": [
         "UC-CT013-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -6370,7 +6382,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -6401,7 +6413,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -6432,7 +6444,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -6463,7 +6475,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -6496,7 +6508,7 @@
       "uc_candidates": [
         "UC-CT009-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -6529,7 +6541,7 @@
       "uc_candidates": [
         "UC-CT009-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -6562,7 +6574,7 @@
       "uc_candidates": [
         "UC-CT009-01"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -6595,7 +6607,7 @@
       "uc_candidates": [
         "UC-CT009-01"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -6628,7 +6640,7 @@
       "uc_candidates": [
         "UC-CT009-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -6659,7 +6671,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -6692,7 +6704,7 @@
       "uc_candidates": [
         "UC-CT009-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -6725,7 +6737,7 @@
       "uc_candidates": [
         "UC-CT009-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -6756,7 +6768,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -6789,7 +6801,7 @@
       "uc_candidates": [
         "UC-CT009-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -6822,7 +6834,7 @@
       "uc_candidates": [
         "UC-CT009-01"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -6853,7 +6865,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -6884,7 +6896,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -6915,7 +6927,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -6946,7 +6958,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -6977,7 +6989,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -7008,7 +7020,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -7039,7 +7051,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -7072,7 +7084,7 @@
       "uc_candidates": [
         "UC-CT005-01"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -7106,7 +7118,7 @@
         "UC-CT005-01",
         "UC-CT005-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -7139,7 +7151,7 @@
       "uc_candidates": [
         "UC-CT005-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -7172,7 +7184,7 @@
       "uc_candidates": [
         "UC-CT005-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -7205,7 +7217,7 @@
       "uc_candidates": [
         "UC-CT005-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -7236,7 +7248,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -7269,7 +7281,7 @@
       "uc_candidates": [
         "UC-CT005-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -7302,7 +7314,7 @@
       "uc_candidates": [
         "UC-CT005-01"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -7333,7 +7345,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -7364,7 +7376,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -7395,7 +7407,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -7426,7 +7438,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -7459,7 +7471,7 @@
       "uc_candidates": [
         "UC-CT010-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -7490,7 +7502,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -7523,7 +7535,7 @@
       "uc_candidates": [
         "UC-CT010-01"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -7556,7 +7568,7 @@
       "uc_candidates": [
         "UC-CT010-01"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -7590,7 +7602,7 @@
         "UC-CT010-01",
         "UC-CT010-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -7621,7 +7633,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -7654,7 +7666,7 @@
       "uc_candidates": [
         "UC-CT010-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -7687,7 +7699,7 @@
       "uc_candidates": [
         "UC-CT010-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -7718,7 +7730,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -7751,7 +7763,7 @@
       "uc_candidates": [
         "UC-CT010-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -7784,7 +7796,7 @@
       "uc_candidates": [
         "UC-CT010-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -7815,7 +7827,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -7846,7 +7858,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -7877,7 +7889,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -7908,7 +7920,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -7939,7 +7951,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -7970,7 +7982,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -8003,7 +8015,7 @@
       "uc_candidates": [
         "UC-CT011-01"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -8036,7 +8048,7 @@
       "uc_candidates": [
         "UC-CT011-01"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -8069,7 +8081,7 @@
       "uc_candidates": [
         "UC-CT011-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -8102,7 +8114,7 @@
       "uc_candidates": [
         "UC-CT011-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -8135,7 +8147,7 @@
       "uc_candidates": [
         "UC-CT011-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -8168,7 +8180,7 @@
       "uc_candidates": [
         "UC-CT011-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
@@ -8199,7 +8211,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -8232,7 +8244,7 @@
       "uc_candidates": [
         "UC-CT011-03"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -8265,7 +8277,7 @@
       "uc_candidates": [
         "UC-CT011-02"
       ],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -8296,7 +8308,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
@@ -8327,7 +8339,7 @@
         }
       ],
       "uc_candidates": [],
-      "uc_source": "29-uc-registry-review.json",
+      "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
