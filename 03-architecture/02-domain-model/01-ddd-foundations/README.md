@@ -34,6 +34,7 @@
 - [25-profile-artifact-review.md](25-profile-artifact-review.md) — аудит 15 профильных DDD-артефактов CT-002–013.
 - [26-conditional-sla-profile-review.md](26-conditional-sla-profile-review.md) — проверка шести условных SLA-профилей CT-002–013.
 - [27-invariant-concurrency-evidence-review.md](27-invariant-concurrency-evidence-review.md) — аудит покрытия инвариантов и конкурентных операций.
+- [28-profiled-vt-test-specifications.md](28-profiled-vt-test-specifications.md) — проект исполнимых сценариев VT-39–61 и минимальных тестовых данных.
 - [strategic-ddd.md](strategic-ddd.md)
 - [context-template.md](context-template.md)
 - [contract-development-standard.md](contract-development-standard.md)
