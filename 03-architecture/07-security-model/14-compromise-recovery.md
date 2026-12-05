@@ -24,23 +24,23 @@
 | CP-14 | Инфраструктура и гипервизор |
 | CP-15 | Технический корень доверия |
 
-![Области компрометации](../diagrams/compromise-scope.svg)
+![Области компрометации](../diagrams/general/compromise-scope.svg)
 
 CL-1 — локальный объект; CL-2 — функциональная область и зависимости; CL-3 — организационная область (тенант или Owner Business); CL-4 — общеплатформенные компоненты; CL-5 — технический корень доверия. Это масштаб, не класс CRIT, вероятность или количественная метрика риска. Распространение между тенантами проверяется, не предполагается автоматически.
 
-![Анализ зависимостей](../diagrams/compromise-dependencies.svg)
+![Анализ зависимостей](../diagrams/general/compromise-dependencies.svg)
 
 Анализ учитывает фактически предоставленные права, действовавшие политики, период компрометации и историю использования. Связь с объектом не означает доказанную компрометацию зависимого ресурса.
 
 ## Процесс
 
-![Процесс восстановления доверия](../diagrams/compromise-recovery-process.svg)
+![Процесс восстановления доверия](../diagrams/general/compromise-recovery-process.svg)
 
 Detection → Containment (CE) → Impact Assessment → Recovery Planning → Trust Restoration → Independent Verification → Controlled Reopening → Post-Incident Review. При неподтверждённой доверенности затронутая область не возобновляет эксплуатацию. Доказательства сохраняются согласно AUD и Legal Hold; защитные CE не задерживаются.
 
 ## Доверенность и техническое состояние
 
-![Два измерения состояния](../diagrams/recovery-trust-state.svg)
+![Два измерения состояния](../diagrams/security-and-authority/recovery-trust-state.svg)
 
 Концептуальные состояния доверенности: Trusted, Suspected, Compromised, Quarantined, Recovering, PendingVerification, Restored, Retired. Техническое состояние (Running, Stopped, Failed, Starting) независимо. Это не требование отдельного поля в каждой доменной таблице и не утверждённая таблица переходов. Running + Compromised не означает доверенность.
 
@@ -64,19 +64,19 @@ Detection → Containment (CE) → Impact Assessment → Recovery Planning → T
 
 Действия выбираются утверждённым планом, не автоматически применяются ко всем ресурсам.
 
-![Последствия компрометации ключей](../diagrams/recovery-key-compromise.svg)
+![Последствия компрометации ключей](../diagrams/security-and-authority/recovery-key-compromise.svg)
 
 Ключи шифрования: возможное раскрытие данных; ключи подписи: возможность недоверенных подписей; корневые ключи: затронутая иерархия. Ротация не устраняет прежнее раскрытие. Компрометация ключа подписи сама по себе не означает недействительность всех прежних подписей; проверяются доказательства и обстоятельства подписания.
 
 ## Trusted Recovery Point
 
-![Доверенная точка восстановления](../diagrams/trusted-recovery-point.svg)
+![Доверенная точка восстановления](../diagrams/platform-and-deployment/trusted-recovery-point.svg)
 
 Копия до обнаружения инцидента не обязательно предшествует началу компрометации. Выбор требует подтверждения происхождения, целостности, оценки периода компрометации, доступности ключей, совместимости с доверенной версией приложения, оценки потери данных и независимого подтверждения по CRIT. Даже более ранняя копия требует проверки.
 
 ## Восстановление корня доверия
 
-![Восстановление технического корня доверия](../diagrams/root-of-trust-recovery.svg)
+![Восстановление технического корня доверия](../diagrams/security-and-authority/root-of-trust-recovery.svg)
 
 При сохранении независимого доверенного основания — контролируемое восстановление. Иначе — пересоздание доверенной среды на внешнем организационном основании с независимой проверкой. Это отдельная процедура, не повторный штатный Authority Bootstrap; требования BOOT, SOD, CRIT и AUD сохраняются. Технический механизм открыт.
 
@@ -84,7 +84,7 @@ Detection → Containment (CE) → Impact Assessment → Recovery Planning → T
 
 Концептуальные атрибуты плана: Recovery ID, Incident ID, Compromise Scope, Affected Resources, Dependency References, Containment Status, Trusted Recovery Point, Recovery Actions, Approval References, Verification Criteria, Verification Results, Residual Risks, Reopening Decision, Audit References. Не физическая схема.
 
-![Recovery Gate](../diagrams/recovery-gate.svg)
+![Recovery Gate](../diagrams/security-and-authority/recovery-gate.svg)
 
 Применимые обязательные проверки: область определена либо консервативно ограничена; скомпрометированные полномочия отозваны; секреты и ключи восстановлены по политике; артефакты проверены; целостность данных подтверждена; авторизация работоспособна; доверенный аудит восстановлен; независимые подтверждения получены; остаточные риски оценены. Неподтверждённые обязательные условия сохраняют изоляцию. Принятие остаточного риска не отменяет обязательных запретов.
 
