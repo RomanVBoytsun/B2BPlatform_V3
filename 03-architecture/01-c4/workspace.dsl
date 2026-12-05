@@ -1,9 +1,10 @@
 // DP/BC/RC logical boundary review: see ../02-domain-model/01-ddd-foundations/33-domain-boundary-contract-audit.md and 34-c4-logical-boundary-review.md.
-workspace "B2BPlatform_V2" "Logical architecture model for Prototype and Production; C4 L1-L2 remain draft pending DDD and validation" {
+workspace "B2BPlatform_V2" "Logical architecture model for Prototype and Production; C4 L1-L2 remain draft pending full visual review and acceptance" {
     model {
         owner = person "Сотрудник Владельца" "Управление платформой, СТП, аудит; собственные ИТ-услуги по отдельным полномочиям"
         user = person "Сотрудник Пользователя" "Работа в собственном тенанте"
         client = person "Сотрудник Клиента" "Доступ к разрешенным договорам, включая ИТ-услуги Владельца при наличии основания"
+        guest = person "Гость" "Временный доступ к ограниченным ресурсам по отдельному основанию"
         registry = softwareSystem "Юридические реестры" "Ручная проверка в MVP; автоматизация не утверждена" {
             tags "External"
         }
@@ -51,12 +52,14 @@ workspace "B2BPlatform_V2" "Logical architecture model for Prototype and Product
         owner -> platform "Управляет платформой"
         user -> platform "Выполняет хозяйственные операции"
         client -> platform "Просматривает разрешенные договоры"
+        guest -> platform "Временный доступ по приглашению"
         platform -> registry "Реквизиты (вручную в MVP)"
         platform -> channels "Уведомления"
         platform -> edo "Будущая интеграция ЭДО"
         owner -> edge "HTTPS"
         user -> edge "HTTPS"
         client -> edge "HTTPS"
+        guest -> edge "HTTPS"
         edge -> spa "Доставляет интерфейс"
         edge -> gateway "Маршрутизация API"
         edge -> iam "Вход"
