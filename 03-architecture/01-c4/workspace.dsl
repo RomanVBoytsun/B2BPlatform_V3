@@ -1,3 +1,4 @@
+// DP/BC/RC logical boundary review: see ../02-domain-model/01-ddd-foundations/33-domain-boundary-contract-audit.md and 34-c4-logical-boundary-review.md.
 workspace "B2BPlatform_V2" "Logical architecture model for Prototype and Production; C4 L1-L2 remain draft pending DDD and validation" {
     model {
         owner = person "Сотрудник Владельца" "Управление платформой, СТП, аудит; собственные ИТ-услуги по отдельным полномочиям"
