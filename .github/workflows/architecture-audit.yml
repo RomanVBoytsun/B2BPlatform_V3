@@ -42,6 +42,9 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Reject links to other GitHub repositories
+        run: python 03-architecture/verify_repository_links.py
+
       - name: Validate architecture artifacts and repository links
         run: python 03-architecture/verify_architecture.py --report architecture-audit.json
 
