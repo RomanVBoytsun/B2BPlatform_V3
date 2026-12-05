@@ -41,7 +41,7 @@
 | P3-S15 | JC-367 | TD-02, TD-04 | ADR-015 | Процедура восстановления по C; детализация вне CT-001. |
 | P3-S16 | JC-367 | TD-02, TD-04 | ADR-015 | Восстановление назначения по C; не весь жизненный цикл CT-001. |
 
-[Матрица PoC](poc-audit.md) · [JSON](poc-audit.json) · [CT-001](../../02-architecture/02-domain-model/05-joining-contract.md)
+[Матрица PoC](poc-audit.md) · [JSON](poc-audit.json) · [CT-001](../../03-architecture/02-domain-model/05-joining-contract.md)
 
 ## Группа 2 — P3-S17–22, PoC-4/5, P6-S01–10
 
