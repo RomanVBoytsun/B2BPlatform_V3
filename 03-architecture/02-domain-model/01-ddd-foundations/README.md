@@ -44,6 +44,7 @@
 - [34-c4-logical-boundary-review.md](34-c4-logical-boundary-review.md) — сопоставление DP/BC с контейнерами C4 L2 и проверка логических потоков.
 - [35-vt-33-c4-dsl-validation-result.md](35-vt-33-c4-dsl-validation-result.md) — протокол Passed для VT-33.
 - [36-vt-34-c4-visual-consistency-result.md](36-vt-34-c4-visual-consistency-result.md) — протокол Passed для VT-34.
+- [37-vt-35-route-authorization-matrix.md](37-vt-35-route-authorization-matrix.md) — подробная матрица маршрутов и полномочий для VT-35.
 - [strategic-ddd.md](strategic-ddd.md)
 - [context-template.md](context-template.md)
 - [contract-development-standard.md](contract-development-standard.md)
