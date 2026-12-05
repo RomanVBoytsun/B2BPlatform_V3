@@ -10,6 +10,5 @@
 - [compromise-recovery-process.svg](compromise-recovery-process.svg)
 - [compromise-scope.svg](compromise-scope.svg)
 - [outbox.svg](outbox.svg)
-- [status-formatting-standard.svg](status-formatting-standard.svg)
 
 [К общему каталогу схем](../README.md)
