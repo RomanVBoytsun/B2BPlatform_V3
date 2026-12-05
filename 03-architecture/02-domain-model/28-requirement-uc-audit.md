@@ -2,7 +2,7 @@
 
 **Статус:** Accepted (Согласовано), RA-01–15 и стандарт паспорта UC. SV-01–15 Accepted (Согласовано). База проверки: c10c5a2a09f99331bc3e9a3a524099e9b04692e4. Индекс наследует частичные связи, не подтверждает полноту семантики. Исходные требования не изменены.
 
-[Исходные UC/PoC/ADR](../../01-requirements/04-design-validation-and-acceptance.md) · [TRM JSON](25-cross-contract-traceability.json) · [Обратный индекс JSON](28-requirement-uc-index.json)
+[Исходные UC/PoC/ADR](../../02-functional-requirements/04-design-validation-and-acceptance.md) · [TRM JSON](25-cross-contract-traceability.json) · [Обратный индекс JSON](28-requirement-uc-index.json)
 
 ## 1. Фактический результат
 
