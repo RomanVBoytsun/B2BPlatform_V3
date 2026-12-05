@@ -35,6 +35,8 @@
 - [26-conditional-sla-profile-review.md](26-conditional-sla-profile-review.md) — проверка шести условных SLA-профилей CT-002–013.
 - [27-invariant-concurrency-evidence-review.md](27-invariant-concurrency-evidence-review.md) — аудит покрытия инвариантов и конкурентных операций.
 - [28-profiled-vt-test-specifications.md](28-profiled-vt-test-specifications.md) — проект исполнимых сценариев VT-39–61 и минимальных тестовых данных.
+- [29-core-vt-test-specifications.md](29-core-vt-test-specifications.md) — проект исполнимых сценариев VT-01–38.
+- [30-vt-evidence-record-template.md](30-vt-evidence-record-template.md) — шаблон регистрации фактических результатов и доказательств VT.
 - [strategic-ddd.md](strategic-ddd.md)
 - [context-template.md](context-template.md)
 - [contract-development-standard.md](contract-development-standard.md)
