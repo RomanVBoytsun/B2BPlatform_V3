@@ -27,7 +27,7 @@
 | CC-07 | Joining Contracts → Independent Audit | Юридические и административные факты |
 | CC-08 | Critical Operations Management → Joining Contracts | Независимые подтверждения |
 
-![Логические взаимодействия](../../joining-contract-traceability/ddd-audit-context-map.svg)
+![Логические взаимодействия](../../joining-contract-traceability/audits/ddd/ddd-audit-context-map.svg)
 
 | Механизм | Принцип |
 |---|---|
