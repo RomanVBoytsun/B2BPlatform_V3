@@ -88,13 +88,13 @@
 6. Для блоков 17–20 сохранить раздельность жизненного цикла документа, хранения бинарного содержимого, согласования, юридического подписания и выдачи доступа.
 7. Для блока 22 отделить пользовательскую задачу от доменных WorkItem/WorkResult и от состояния BPM-процесса блока 32.
 8. Для составных блоков 39–48 подтвердить, что идентичность, права, доступность, размещение, транзакции, исполнение, приёмка и расчёты принадлежат соответствующим владельцам фактов.
-9. Закрыть BT-01–BT-09 по критериям и доказательствам из [реестра архитектурных блокеров](../../02-architecture/02-domain-model/24-ddd-verification-register.md). Наличие описанного правила не означает, что техническая гарантия испытана.
+9. Закрыть BT-01–BT-09 по критериям и доказательствам из [реестра архитектурных блокеров](../../03-architecture/02-domain-model/24-ddd-verification-register.md). Наличие описанного правила не означает, что техническая гарантия испытана.
 
 ## 5. Связанные документы
 
 - [Модульная функциональная архитектура](52-modular-functional-architecture.md).
 - [Матрица приоритетов](53-functional-priorities.md).
-- [DDD Context Map — Draft](../../02-architecture/02-domain-model/01-context-map-draft.md).
-- [Концептуальные паспорта доменных областей DP-01–27](../../02-architecture/02-domain-model/19-ddd-domain-passports.md).
-- [Оценка границ BC и блокеры BT-01–09](../../02-architecture/02-domain-model/21-ddd-boundary-assessment.md).
+- [DDD Context Map — Draft](../../03-architecture/02-domain-model/01-context-map-draft.md).
+- [Концептуальные паспорта доменных областей DP-01–27](../../03-architecture/02-domain-model/19-ddd-domain-passports.md).
+- [Оценка границ BC и блокеры BT-01–09](../../03-architecture/02-domain-model/21-ddd-boundary-assessment.md).
 - [Дорожная карта AUD-01–AUD-10](55-prototype-development-roadmap.md).
