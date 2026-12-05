@@ -210,13 +210,13 @@ CORE-04 должен подтвердить:
 ## 12. Связанные документы
 
 - [Единый шаблон функционального блока](../../00-functional-block-template.md).
-- [Требования: полномочия и жизненный цикл тенанта](../../../../../../01-requirements/02-authority-and-tenant-lifecycle.md).
-- [Организационная модель](../../../../../../02-architecture/02-domain-model/03-organizational-model.md).
-- [Модель безопасности](../../../../../../02-architecture/07-security-model/README.md).
-- [Корневые полномочия ROOT-01–ROOT-21](../../../../../../02-architecture/07-security-model/03-root-authority.md).
-- [Authority Bootstrap BOOT-01–BOOT-12](../../../../../../02-architecture/07-security-model/04-authority-bootstrap.md).
-- [Separation of Duties SOD-01–SOD-12](../../../../../../02-architecture/07-security-model/05-separation-of-duties.md).
-- [Critical Operations CRIT-01–CRIT-19](../../../../../../02-architecture/07-security-model/06-critical-operations.md).
-- [Independent Audit AUD-01–AUD-25](../../../../../../02-architecture/07-security-model/12-independent-audit.md).
-- [Модульная функциональная архитектура](../../../../../../01-requirements/functional-model/52-modular-functional-architecture.md).
-- [Функциональный состав прототипа P1](../../../../../../01-requirements/functional-model/54-prototype-functional-scope.md).
+- [Требования: полномочия и жизненный цикл тенанта](../../../../../../02-functional-requirements/02-authority-and-tenant-lifecycle.md).
+- [Организационная модель](../../../../../../03-architecture/02-domain-model/03-organizational-model.md).
+- [Модель безопасности](../../../../../../03-architecture/07-security-model/README.md).
+- [Корневые полномочия ROOT-01–ROOT-21](../../../../../../03-architecture/07-security-model/03-root-authority.md).
+- [Authority Bootstrap BOOT-01–BOOT-12](../../../../../../03-architecture/07-security-model/04-authority-bootstrap.md).
+- [Separation of Duties SOD-01–SOD-12](../../../../../../03-architecture/07-security-model/05-separation-of-duties.md).
+- [Critical Operations CRIT-01–CRIT-19](../../../../../../03-architecture/07-security-model/06-critical-operations.md).
+- [Independent Audit AUD-01–AUD-25](../../../../../../03-architecture/07-security-model/12-independent-audit.md).
+- [Модульная функциональная архитектура](../../../../../../02-functional-requirements/functional-model/52-modular-functional-architecture.md).
+- [Функциональный состав прототипа P1](../../../../../../02-functional-requirements/functional-model/54-prototype-functional-scope.md).
