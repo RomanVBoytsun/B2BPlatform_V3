@@ -2,7 +2,7 @@
 
 **Статус:** Test Design Ready / Not Run. Документ определяет проверки логической, сетевой и полномочной изоляции. Он не утверждает, что физическая топология, прикладные компоненты или политики доступа уже реализованы.
 
-Источники: [согласованная модель изоляции БД и Tenant DB Resolver](../../06-data-model/02-database-isolation-and-tenant-resolution.md), [матрица владельцев данных CT-001–015](17-data-ownership-source-of-truth.md), [модель владения данными](../../06-data-model/01-data-ownership-draft.md), [ADR Owner Business OB-01–10](../../08-adr/02-owner-business-storage.md), [модель авторизации](../../07-security-model/01-authorization-draft.md), [базовая спецификация VT-36](29-core-vt-test-specifications.md), [VT-35 — маршрутизация и авторизация](37-vt-35-route-authorization-matrix.md), [реестр VT-01–61](24-ddd-verification-register.md), [наборы тестовых данных D-01–D-07](31-vt-test-data-design.md).
+Источники: [согласованная модель изоляции БД и Tenant DB Resolver](../../06-data-model/02-database-isolation-and-tenant-resolution.md), [матрица service identities и DB roles](../../06-data-model/03-service-identities-and-postgresql-roles.md), [матрица владельцев данных CT-001–015](17-data-ownership-source-of-truth.md), [модель владения данными](../../06-data-model/01-data-ownership-draft.md), [ADR Owner Business OB-01–10](../../08-adr/02-owner-business-storage.md), [модель авторизации](../../07-security-model/01-authorization-draft.md), [базовая спецификация VT-36](29-core-vt-test-specifications.md), [VT-35 — маршрутизация и авторизация](37-vt-35-route-authorization-matrix.md), [реестр VT-01–61](24-ddd-verification-register.md), [наборы тестовых данных D-01–D-07](31-vt-test-data-design.md).
 
 ## 1. Цель и границы
 
@@ -85,7 +85,7 @@ IAM DB — самостоятельная область хранения; он�
 
 ### VT-36-D — изоляция Tenant A и Tenant B
 
-Дополнительно проверить, что выбор БД выполняется только через Tenant DB Resolver по доверенному серверному контексту и защищённому реестру Tenant Lifecycle. Клиентский tenant_id, database name, hostname, schema и credentials не являются доверенными параметрами маршрутизации.
+Дополнительно проверить, что выбор БД выполняется только через Tenant DB Resolver по доверенному серверному контексту и защищённому реестру Tenant Lifecycle. Клиентский tenant_id, database name, hostname, schema и credentials не являются доверенными параметрами маршрутизации. Проверить, что credential выдаётся только после tenant-bound проверки, а общий Tenant Business API не может получить список credentials всех тенантов.
 
 1. Выполнить разрешённую запись в Tenant A с DB-OWNER-TA.
 2. Попытаться прочитать и изменить эти объекты из Tenant B и наоборот.
@@ -104,6 +104,12 @@ IAM DB — самостоятельная область хранения; он�
 
 ### VT-36-F — секреты, ротация и отзыв credentials
 1. Проверить, что компоненты получают только собственные credentials через утверждённый механизм секретов.
+2. Проверить, что выдача tenant credential привязана к подтверждённому серверному tenant scope, service identity, environment и DB target, а не только к произвольному tenant_id.
+3. Проверить, что общий сервис не может перечислить или напрямую запросить credentials всех tenant DB.
+4. Проверить, что компрометация tenant-bound запроса/контекста не позволяет использовать credential для другого tenant.
+5. Выполнить проверку отказа при недоступности или неоднозначности tenant placement.
+
+Дальнейшие пункты сценария сохраняют нумерацию требований к получению собственных credentials, ротации и отзыву; фактическая реализация механизма tenant-bound issuance остаётся предметом выбора и PoC.
 2. Попытаться получить чужие credentials через переменные окружения, файлы, конфигурацию, логи, диагностические endpoints и service identity.
 3. Выполнить ротацию собственного credential и отзыв старого секрета.
 4. Повторить подключение с прежним секретом и проверить действующие соединения по принятой процедуре отзыва.
