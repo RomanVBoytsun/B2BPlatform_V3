@@ -47,6 +47,7 @@
 - [36-vt-34-c4-visual-consistency-result.md](36-vt-34-c4-visual-consistency-result.md) — протокол Passed для VT-34.
 - [37-vt-35-route-authorization-matrix.md](37-vt-35-route-authorization-matrix.md) — подробная матрица маршрутов и полномочий для VT-35.
 - [38-vt-36-database-isolation-matrix.md](38-vt-36-database-isolation-matrix.md) — подробная спецификация изоляции БД, сетевых ограничений и запрета прямой записи в чужие контуры для VT-36.
+- [39-vt-36-execution-readiness.md](39-vt-36-execution-readiness.md) — документальная оценка готовности стенда к VT-36; допуск Blocked, сама проверка Not Run.
 - [strategic-ddd.md](strategic-ddd.md)
 - [context-template.md](context-template.md)
 - [contract-development-standard.md](contract-development-standard.md)
