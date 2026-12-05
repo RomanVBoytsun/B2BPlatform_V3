@@ -27,6 +27,7 @@
 - [14-unified-contract-model.md](14-unified-contract-model.md)
 - [15-unified-model-applicability.md](15-unified-model-applicability.md)
 - [16-cross-contract-domain-matrix.md](16-cross-contract-domain-matrix.md)
+- [17-contract-model-integrity-register.md](17-contract-model-integrity-register.md)
 - [joining-contract-statuses.md](joining-contract-statuses.md)
 
 [К доменной модели](../README.md)
