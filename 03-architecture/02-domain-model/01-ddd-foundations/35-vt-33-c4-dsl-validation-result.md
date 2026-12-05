@@ -10,7 +10,7 @@
 | BT | BT-09 — сервисные границы |
 | Проверяемый критерий | DSL проходит Structurizr validation; в модели присутствуют Owner Business API и Owner Business DB |
 | Дата/время | 2026-12-05 22:16 UTC |
-| Git commit | ab9f47961361a2764cb5c281c37ff919943327e6 |
+| Git commit | ffd017e8548f8786c308e5417b4e6e1002ee072c |
 | Исходный workspace DSL | 03-architecture/01-c4/workspace.dsl |
 | Среда | GitHub Actions, Ubuntu 26.04 |
 | Исполнитель | GitHub Actions workflow C4 validation and export, run #6 |
@@ -18,7 +18,7 @@
 ## 2. Версии
 
 - Structurizr: Docker image `structurizr/structurizr:2026.10.26`
-- PlantUML: 1.2026.10, commit a00edda
+- PlantUML: Docker image `plantuml/plantuml:1.2026.10`
 - Graphviz: 14.1.2
 - Java: OpenJDK 21 (runner runtime)
 
@@ -40,13 +40,13 @@
 
 | Артефакт | Идентификатор |
 |---|---|
-| GitHub Actions run | 47575923885 |
-| Artifact ID | 15956008734 |
-| Artifact SHA-256 | d601990e992730276b637df284fbcbe855d74c3808cb493929d64eb86d79ea09 |
-| PlantUML version log | 1.2026.10 / a00edda |
-| Source commit in artifact | ab9f47961361a2764cb5c281c37ff919943327e6 |
+| GitHub Actions run | 47576361372 (C4 validation run #8) |
+| Artifact ID | 15955964681 |
+| Artifact SHA-256 | 05ec3a0c53e6ff5ae43af111e18af323998c74564590298f16660942d44af9e3 |
+| PlantUML image | plantuml/plantuml:1.2026.10 |
+| Source commit in artifact | ffd017e8548f8786c308e5417b4e6e1002ee072c |
 
-[Артефакт C4 export](https://github.com/RomanVBoytsun/B2BPlatform_V3/actions/runs/47575923885/artifacts/15956008734) содержит Structurizr-L1/L2 .puml, .svg и .png, а также ключи представлений и source-commit.txt.
+[Артефакт C4 export](https://github.com/RomanVBoytsun/B2BPlatform_V3/actions/runs/47576361372/artifacts/15955964681) содержит Structurizr-L1/L2 .puml, .svg и .png, а также ключи представлений и source-commit.txt.
 
 ## 5. Ограничения результата
 
