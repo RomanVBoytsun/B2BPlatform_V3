@@ -4,7 +4,7 @@
 **Область:** Prototype; принципы обязательны для дальнейшей детализации MVP и Production.  
 **Граница утверждения:** документ фиксирует логическую архитектуру, правила доступа и маршрутизации. Он не утверждает физическую топологию Production, конкретный продукт управления секретами, сетевые адреса, имена ролей и фактическую реализацию.
 
-Нормативные связи: [владение данными и источники истины](01-data-ownership-draft.md), [матрица CT-001–015](../02-domain-model/01-ddd-foundations/17-data-ownership-source-of-truth.md), [ADR Owner Business OB-01–10](../08-adr/02-owner-business-storage.md), [управление секретами SEC-01–20](../07-security-model/08-secrets-management.md), [служебные идентичности SI-01–20](../07-security-model/10-service-identity.md), [VT-36 — изоляция БД](../02-domain-model/01-ddd-foundations/38-vt-36-database-isolation-matrix.md).
+Нормативные связи: [матрица служебных идентичностей и ролей PostgreSQL](03-service-identities-and-postgresql-roles.md), [владение данными и источники истины](01-data-ownership-draft.md), [матрица CT-001–015](../02-domain-model/01-ddd-foundations/17-data-ownership-source-of-truth.md), [ADR Owner Business OB-01–10](../08-adr/02-owner-business-storage.md), [управление секретами SEC-01–20](../07-security-model/08-secrets-management.md), [служебные идентичности SI-01–20](../07-security-model/10-service-identity.md), [VT-36 — изоляция БД](../02-domain-model/01-ddd-foundations/38-vt-36-database-isolation-matrix.md).
 
 ## 1. Согласованная модель размещения данных
 
@@ -50,7 +50,7 @@
 | Migration identity | Только своя БД/схема и только на время миграции | Аналогично | Аналогично | Только назначенная БД/схема конкретного тенанта |
 | DBA / операционная роль | Отдельное привилегированное администрирование по SOD/CRIT и аудиту; не runtime identity | Аналогично | Аналогично | Аналогично |
 
-Матрица задаёт архитектурный принцип, а не готовые SQL grants. Точные операции и права каждой роли уточняются по компонентам, миграциям и инвариантам. Универсальная прикладная учётная запись с записью во все БД запрещена.
+Детальная матрица DB role классов, runtime/migration/backup/restore/monitoring identities, правил grants и tenant-bound credential issuance закреплена в [матрице служебных идентичностей и ролей PostgreSQL](03-service-identities-and-postgresql-roles.md). Настоящая таблица задаёт верхнеуровневые границы доступа, а не готовые SQL grants.
 
 ## 3. Tenant DB Resolver — механизм определения БД тенанта
 
