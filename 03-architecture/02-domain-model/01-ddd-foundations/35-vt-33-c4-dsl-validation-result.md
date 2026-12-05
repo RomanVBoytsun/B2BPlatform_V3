@@ -1,6 +1,6 @@
 # Протокол VT-33 — Structurizr DSL validation и экспорт C4
 
-<badge>Passed</badge>
+**Статус: Passed**
 
 ## 1. Идентификация
 
@@ -46,7 +46,7 @@
 | PlantUML version log | 1.2026.10 / a00edda |
 | Source commit in artifact | ab9f47961361a2764cb5c281c37ff919943327e6 |
 
-Артефакт содержит Structurizr-L1/L2 .puml, .svg и .png, а также ключи представлений и source-commit.txt.
+[Артефакт C4 export](https://github.com/RomanVBoytsun/B2BPlatform_V3/actions/runs/47575923885/artifacts/15956008734) содержит Structurizr-L1/L2 .puml, .svg и .png, а также ключи представлений и source-commit.txt.
 
 ## 5. Ограничения результата
 
