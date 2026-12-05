@@ -2,7 +2,7 @@
 
 **Статус решения:** Accepted (Согласовано).
 
-![Логические области и БД](../diagrams/owner-business-boundaries.svg)
+![Логические области и БД](../diagrams/organization-and-services/owner-business-boundaries.svg)
 
 ## Контекст и выбор
 
