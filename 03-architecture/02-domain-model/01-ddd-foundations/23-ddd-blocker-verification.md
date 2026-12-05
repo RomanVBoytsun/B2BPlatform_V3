@@ -2,9 +2,9 @@
 
 Документальная сверка BV-01–09 оценивает согласованность правил разрешения блокеров с указанными источниками. Она не является юридическим заключением, техническим испытанием или полной трассировкой. Технические проверки BT остаются открытыми.
 
-[Часть I](../../02-functional-requirements/01-business-model-and-organization-identity.md) · [Часть II](../../02-functional-requirements/02-authority-and-tenant-lifecycle.md) · [D](../../02-functional-requirements/appendices/d-client-authorization.md) · [E](../../02-functional-requirements/appendices/e-contracts-and-documents.md) · [G](../../02-functional-requirements/appendices/g-authority-confirmation-and-write-revocation.md) · [SM/ES](06-contract-signing.md) · [CC](contexts/joining-contracts/context-contracts.md) · [TX](contexts/it-outsourcing/transactions.md) · [ARCH-02](../service-granularity.md) · [C4 L2](../01-c4/02-containers/README.md) · [DSL](../01-c4/workspace.dsl)
+[Часть I](../../../02-functional-requirements/01-business-model-and-organization-identity.md) · [Часть II](../../../02-functional-requirements/02-authority-and-tenant-lifecycle.md) · [D](../../../02-functional-requirements/appendices/d-client-authorization.md) · [E](../../../02-functional-requirements/appendices/e-contracts-and-documents.md) · [G](../../../02-functional-requirements/appendices/g-authority-confirmation-and-write-revocation.md) · [SM/ES](../02-contract-model/06-contract-signing.md) · [CC](../contexts/joining-contracts/context-contracts.md) · [TX](../contexts/it-outsourcing/transactions.md) · [ARCH-02](../../service-granularity.md) · [C4 L2](../../01-c4/02-containers/README.md) · [DSL](../../01-c4/workspace.dsl)
 
-![Сверка блокеров](../diagrams/domains-and-contracts/ddd-blocker-verification.svg)
+![Сверка блокеров](../../diagrams/domains-and-contracts/ddd-blocker-verification.svg)
 
 | Блокер | Раздел | Основание | Результат сверки | Предложение | Критерий проверки |
 |---|---|---|---|---|---|
@@ -22,4 +22,4 @@
 
 Все девять BT остаются Open (Открыто), испытания Not Run (Не выполнено). BV уточняют правила и план доказательств, не закрывают BT. Для BT-01/02/07/09 выявлены конкретные ограничения или разрывы, для BT-03–06 отсутствуют подтверждённые внешние источники/границы, для BT-08 открыта техническая реализация. Предлагаемые роли из BG сохраняются, фактические исполнители не назначены. Следующий пакет: проект C4 delta и реестр проверок по BV, с отдельной трассировкой 225 ячеек. Исходные 00/01 и канонический DSL не изменены.
 
-[Реестр VT](24-ddd-verification-register.md) · [Проект C4 delta](../01-c4/owner-business-delta.md). BT-01–09 остаются открытыми до выполнения проверок.
+[Реестр VT](24-ddd-verification-register.md) · [Проект C4 delta](../../01-c4/owner-business-delta.md). BT-01–09 остаются открытыми до выполнения проверок.
