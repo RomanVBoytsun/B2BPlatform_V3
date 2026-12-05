@@ -195,6 +195,13 @@ def main():
             print("Traceability SVG registry error:",error)
     if "links" in report:
         print("Local links:",report["links"]["local_links"],"errors:",len(report["links"]["errors"]),"warnings:",len(report["links"]["warnings"]))
+        for item in report["links"]["errors"][:50]:
+            print("Broken local link:", json.dumps(item, ensure_ascii=False))
+        for item in report["links"]["warnings"][:20]:
+            print("Link warning:", json.dumps(item, ensure_ascii=False))
+    if "md_json" in report:
+        for item in report["md_json"]["errors"][:100]:
+            print("MD/JSON error:", item)
     if "navigation" in report:
         nav=report["navigation"]
         print("Navigation:",json.dumps({k:v for k,v in nav.items() if k != "graph"},ensure_ascii=False))
