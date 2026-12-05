@@ -42,6 +42,16 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Prepare repository snapshot for link normalization
+        run: git archive --format=zip HEAD -o repository-snapshot.zip
+
+      - name: Upload repository snapshot
+        uses: actions/upload-artifact@v4
+        with:
+          name: repository-snapshot
+          path: repository-snapshot.zip
+          retention-days: 1
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
