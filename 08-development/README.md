@@ -7,8 +7,9 @@
 1. [Организация разработки](01-development-guidelines/README.md).
 2. [Архитектурные проверки PoC](02-proof-of-concept/README.md).
 3. [Исходный код](03-source-code/README.md).
-4. [Сборка и поставка](05-build-and-delivery/README.md).
-5. [Среда разработки](06-development-environment/README.md).
+4. [Тесты разработки](04-tests/README.md).
+5. [Сборка и поставка](05-build-and-delivery/README.md).
+6. [Среда разработки](06-development-environment/README.md).
 
 Фактические испытания, регистрация дефектов, повторные проверки и приёмка ведутся в [разделе 09 «Тестирование и приёмка»](../09-testing-and-acceptance/README.md). Методика и критерии готовятся в [разделе 07](../07-testing-methodology/README.md).
 
