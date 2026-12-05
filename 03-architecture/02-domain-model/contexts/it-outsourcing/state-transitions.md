@@ -4,7 +4,7 @@
 
 [CT-014](../../07-it-outsourcing-contract.md) · [Команды и события](commands-events.md)
 
-![Допустимые базовые переходы](../../../diagrams/ct-014-ddd-state-transitions.svg)
+![Допустимые базовые переходы](../../../diagrams/ct-014/ct-014-ddd-state-transitions.svg)
 
 ## 1. Договор, Work Item, Task
 
