@@ -41,4 +41,4 @@ DocumentTemplate — шаблон документа; TemplateVersion — вер
 ## Технические ограничения
 DOCX — основной редактируемый формат; PDF — формат просмотра/выдачи. Конкретная библиотека генерации, лицензии, точность совместимости Word и PDF, шрифты и серверный рендеринг проверяются до реализации. Нельзя полагаться на клиентское формирование для юридически значимых документов.
 
-Связи: [договорная функциональность](43-contract-management-coverage.md), [нумераторы](44-numbering-management.md), [технический проект](../../02-architecture/41-prototype-technical-design.md), [границы прототипа](40-prototype-scope.md).
+Связи: [договорная функциональность](43-contract-management-coverage.md), [нумераторы](44-numbering-management.md), [технический проект](../../03-architecture/41-prototype-technical-design.md), [границы прототипа](40-prototype-scope.md).
