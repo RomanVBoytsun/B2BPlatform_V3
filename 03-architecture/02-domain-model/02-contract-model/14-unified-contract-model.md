@@ -2,9 +2,9 @@
 
 Общая модель договоров CT-001–015. Она не задаёт единую юридическую форму, единый агрегат, Bounded Context или микросервис.
 
-[Стандарт](contract-development-standard.md) · [Реестр типов](02-contract-types.md) · [Context Map](01-context-map-draft.md) · [Owner Business](09-owner-business-common-model.md)
+[Стандарт](../contract-development-standard.md) · [Реестр типов](../02-contract-types.md) · [Context Map](../01-context-map-draft.md) · [Owner Business](../09-owner-business-common-model.md)
 
-![Общая модель договоров](../diagrams/domains-and-contracts/unified-contract-model.svg)
+![Общая модель договоров](../../diagrams/domains-and-contracts/unified-contract-model.svg)
 
 ## 1. Назначение и бизнес-модель
 
