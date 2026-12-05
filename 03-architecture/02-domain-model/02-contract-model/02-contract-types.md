@@ -37,7 +37,7 @@ CT-007 — организация, в контексте которой ведё
 
 ## Архитектурные границы
 
-CT-001 относится к Control Plane (Joining Contracts). CT-014 и CT-015 относятся к Owner Business; остальные 12 типов — к Tenant Business (рабочий контекст Service Contracts). Обе хозяйственные области отделены от Control Plane. Функциональная группа или тип договора сами по себе не определяют Bounded Context или самостоятельный микросервис. Общая модель договора и специализированные расширения, управление договором и исполнение обязательств, связи договоров и окончательное распределение ответственности подлежат DDD-проработке по [регламенту](../../01-ddd-foundations/00-ddd-design-standard.md).
+CT-001 относится к Control Plane (Joining Contracts). CT-014 и CT-015 относятся к Owner Business; остальные 12 типов — к Tenant Business (рабочий контекст Service Contracts). Обе хозяйственные области отделены от Control Plane. Функциональная группа или тип договора сами по себе не определяют Bounded Context или самостоятельный микросервис. Общая модель договора и специализированные расширения, управление договором и исполнение обязательств, связи договоров и окончательное распределение ответственности подлежат DDD-проработке по [регламенту](../01-ddd-foundations/00-ddd-design-standard.md).
 
 ## Распределение по ролям организаций и владению данными
 
@@ -61,11 +61,11 @@ CT-001 относится к Control Plane (Joining Contracts). CT-014 и CT-015
 | CT-010 | Недоступен в роли Владельца | Ведение в Tenant DB по полномочиям |
 | CT-011 | Недоступен в роли Владельца | Ведение в Tenant DB по полномочиям |
 
-![Разделение договорных областей](../../../diagrams/organization-and-services/owner-business-boundaries.svg)
+![Разделение договорных областей](../../diagrams/organization-and-services/owner-business-boundaries.svg)
 
 Хозяйственные типы Владельца недоступны Пользователю для ведения в качестве Исполнителя. Пользователь может выступать Клиентом Владельца по CT-014/015 и работать с разрешёнными данными конкретного договора; это не разрешение вести данный тип в Tenant Business. Хозяйственные типы Пользователей недоступны в роли Владельца. Договор присоединения и ИТ-договоры самостоятельны; ни присоединение, ни ИТ-договор не предоставляют автоматических хозяйственных прав или доступа к чужому тенанту. Проверки выполняются на сервере.
 
-Owner Business размещается в отдельной логической Owner Business DB по [варианту Б](../../../08-adr/02-owner-business-storage.md), не в обычном тенанте Пользователя. Согласно [OM-01–OM-09](03-organizational-model.md), Владелец не может быть Пользователем или Клиентом и не имеет обычного пользовательского тенанта.
+Owner Business размещается в отдельной логической Owner Business DB по [варианту Б](../../08-adr/02-owner-business-storage.md), не в обычном тенанте Пользователя. Согласно [OM-01–OM-09](03-organizational-model.md), Владелец не может быть Пользователем или Клиентом и не имеет обычного пользовательского тенанта.
 
 ## Согласованная терминология и CT-001
 
@@ -80,15 +80,15 @@ Owner Business размещается в отдельной логической
 
 Исходные [требования §3](../../../02-functional-requirements/01-business-model-and-organization-identity.md) сохранены без изменений согласно [ADID](../../../project-management/00-project-methodology.md). Этот документ фиксирует согласованную классификацию и распределение по ролям оператора и Пользователя, а не утверждение всех последствий для договорной модели.
 
-[К доменной модели](../../README.md) · [Context Map](../../01-ddd-foundations/01-context-map-draft.md)
+[К доменной модели](../../README.md) · [Context Map](../01-ddd-foundations/01-context-map-draft.md)
 
 [Способы подписания договоров](06-contract-signing.md) — согласованная матрица применимости SM-01–SM-03.
 
-[CT-014 — договор ИТ-аутсорсинга](07-it-outsourcing-contract.md) — IT-01–84 и IT-DDD-01–60 Accepted (Согласовано) на концептуальном уровне; [комплексный аудит](../../contexts/it-outsourcing/audit.md) начат.
+[CT-014 — договор ИТ-аутсорсинга](07-it-outsourcing-contract.md) — IT-01–84 и IT-DDD-01–60 Accepted (Согласовано) на концептуальном уровне; [комплексный аудит](../contexts/it-outsourcing/audit.md) начат.
 
 [CT-015 — договор сопровождения продуктов на платформе 1С](08-onec-support-contract.md) — 1C-01–16 и 45 правил детализации Accepted (Согласовано); аудит открыт.
 
-[Последовательность проработки типов](../../01-ddd-foundations/contract-development-standard.md) — Accepted (Согласовано).
+[Последовательность проработки типов](../01-ddd-foundations/contract-development-standard.md) — Accepted (Согласовано).
 
 [CT-002, CT-003, CT-012 — комплексная проработка](10-transport-contract-group.md) — Accepted (Согласовано), TR/FF/WP-01–15; аудит открыт.
 
@@ -109,6 +109,6 @@ Owner Business размещается в отдельной логической
 
 
 
-[Общая модель UM](14-unified-contract-model.md) · [Применимость AM](15-unified-model-applicability.md) · [Матрица CM](16-cross-contract-domain-matrix.md) · [Владение DS](../../01-ddd-foundations/17-data-ownership-source-of-truth.md) — Accepted (Согласовано); доказательства открыты.
+[Общая модель UM](14-unified-contract-model.md) · [Применимость AM](15-unified-model-applicability.md) · [Матрица CM](16-cross-contract-domain-matrix.md) · [Владение DS](../01-ddd-foundations/17-data-ownership-source-of-truth.md) — Accepted (Согласовано); доказательства открыты.
 
-[DDD-декомпозиция DM-01–15](../../01-ddd-foundations/18-ddd-context-decomposition.md) — Draft (Черновик).
+[DDD-декомпозиция DM-01–15](../01-ddd-foundations/18-ddd-context-decomposition.md) — Draft (Черновик).
