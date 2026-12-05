@@ -1,5 +1,5 @@
 # Документ перенесён
 
-Актуальная версия находится в разделе **02. Функциональные требования**: [43-contract-management-coverage.md](../../../02-functional-requirements/functional-model/43-contract-management-coverage.md).
+Актуальная версия находится в разделе **02. Функциональные требования**: [43-contract-management-coverage.md](../../02-functional-requirements/functional-model/43-contract-management-coverage.md).
 
 Этот файл сохранён как локальный указатель для совместимости с существующей навигацией. Источник истины находится в разделе 02.
