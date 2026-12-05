@@ -19,7 +19,7 @@ P1 — прототип, не предназначенный для реальн
 
 Для биллинга и уведомлений определить события и точки интеграции, включая подтверждение отправки и доставки в сценариях B.3 и H.2. Для логистики определить границы контекста, для интерфейса подготовить карту экранов, для мобильного клиента определить этап развития. Детализировать полномочия в пределах сценариев MVP.
 
-Пилотная конфигурация для проверки ядра приведена в [границах прототипа](functional-model/40-prototype-scope.md) и [топологии CORE-02](../05-technical-specification/02-functional-specifications/functional-management/03-functional-blocks/core/02-organization-management/pilot-topology.md).
+Пилотная конфигурация для проверки ядра приведена в [границах прототипа](functional-model/40-prototype-scope.md) и [топологии CORE-02](../06-technical-specification/02-functional-specifications/functional-management/03-functional-blocks/core/02-organization-management/pilot-topology.md).
 
 
 
