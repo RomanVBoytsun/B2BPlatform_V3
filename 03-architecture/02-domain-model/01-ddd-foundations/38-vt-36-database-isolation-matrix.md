@@ -2,7 +2,7 @@
 
 **Статус:** Test Design Ready / Not Run. Документ определяет проверки логической, сетевой и полномочной изоляции. Он не утверждает, что физическая топология, прикладные компоненты или политики доступа уже реализованы.
 
-Источники: [согласованная модель изоляции БД и Tenant DB Resolver](../../06-data-model/02-database-isolation-and-tenant-resolution.md), [матрица service identities и DB roles](../../06-data-model/03-service-identities-and-postgresql-roles.md), [матрица владельцев данных CT-001–015](17-data-ownership-source-of-truth.md), [модель владения данными](../../06-data-model/01-data-ownership-draft.md), [ADR Owner Business OB-01–10](../../08-adr/02-owner-business-storage.md), [модель авторизации](../../07-security-model/01-authorization-draft.md), [базовая спецификация VT-36](29-core-vt-test-specifications.md), [VT-35 — маршрутизация и авторизация](37-vt-35-route-authorization-matrix.md), [реестр VT-01–61](24-ddd-verification-register.md), [наборы тестовых данных D-01–D-07](31-vt-test-data-design.md).
+Источники: [согласованная модель изоляции БД и Tenant DB Resolver](../../06-data-model/02-database-isolation-and-tenant-resolution.md), [матрица service identities и DB roles](../../06-data-model/03-service-identities-and-postgresql-roles.md), [жизненный цикл tenant-bound credentials](../../06-data-model/04-tenant-bound-credential-lifecycle.md), [матрица владельцев данных CT-001–015](17-data-ownership-source-of-truth.md), [модель владения данными](../../06-data-model/01-data-ownership-draft.md), [ADR Owner Business OB-01–10](../../08-adr/02-owner-business-storage.md), [модель авторизации](../../07-security-model/01-authorization-draft.md), [базовая спецификация VT-36](29-core-vt-test-specifications.md), [VT-35 — маршрутизация и авторизация](37-vt-35-route-authorization-matrix.md), [реестр VT-01–61](24-ddd-verification-register.md), [наборы тестовых данных D-01–D-07](31-vt-test-data-design.md).
 
 ## 1. Цель и границы
 
@@ -103,6 +103,9 @@ IAM DB — самостоятельная область хранения; он�
 **Ожидается:** сетевой доступ ограничен минимально необходимыми источниками. Запрещённые направления недостижимы на сетевом уровне, а не только отклоняются паролем. При общем instance это явно отмечается как общий сетевой/отказовый домен.
 
 ### VT-36-F — секреты, ротация и отзыв credentials
+
+Подробная модель выдачи, tenant-bound проверки, ротации, отзыва, закрытия активных сессий, изменения placement и аудита: [04-tenant-bound-credential-lifecycle.md](../../06-data-model/04-tenant-bound-credential-lifecycle.md).
+
 1. Проверить, что компоненты получают только собственные credentials через утверждённый механизм секретов.
 2. Проверить, что выдача tenant credential привязана к подтверждённому серверному tenant scope, service identity, environment и DB target, а не только к произвольному tenant_id.
 3. Проверить, что общий сервис не может перечислить или напрямую запросить credentials всех tenant DB.
