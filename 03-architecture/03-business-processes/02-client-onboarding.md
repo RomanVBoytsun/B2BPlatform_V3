@@ -2,7 +2,7 @@
 
 Модель определяет распределение ответственности при подключении Клиента. Детальный процесс и переходы состояний требуют разработки.
 
-![Распределение ответственности](../diagrams/client-onboarding-responsibility.svg)
+![Распределение ответственности](../diagrams/organization-and-services/client-onboarding-responsibility.svg)
 
 ## Согласованное изменение
 
