@@ -1,6 +1,6 @@
 # Авторизация — Draft v0.1
 
-![Проверки доступа](../diagrams/authorization.svg)
+![Проверки доступа](../diagrams/security-and-authority/authorization.svg)
 
 Authentication, Organizational Identity и Business Authorization разделены. Клиентская проверка: действующий JWT/Account/сессия → активный Employment → доверенный tenant_id и TenantState → фактическая принадлежность ресурса договору и Клиенту, открытая карточка/текущая публикация → признак Клиент, Entitlement → EmployeeGrant (employment_id, generation, ресурс, действие) → фильтрация непосредственно в БД. Любое неподтверждённое обязательное условие — Deny. Отдельные политики для сотрудников Исполнителя и гостей.
 
