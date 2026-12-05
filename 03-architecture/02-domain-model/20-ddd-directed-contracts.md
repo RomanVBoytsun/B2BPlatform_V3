@@ -2,7 +2,7 @@
 
 Документ определяет правила направления и проектирования межконтекстных контрактов. DR-01–15 — правила моделирования; RC-01–35 — кандидаты логических контрактов. Формальные типы DDD-отношений остаются кандидатными до подтверждения границ. CS = Customer–Supplier, PL = Published Language, OHS = Open Host Service, ACL = Anti-Corruption Layer. RC не утверждают обязательные API.
 
-![Карта направлений](../diagrams/ddd-directed-contracts.svg)
+![Карта направлений](../diagrams/domains-and-contracts/ddd-directed-contracts.svg)
 
 ## 1. Правила по всем разделам
 
