@@ -2,7 +2,7 @@
 
 Матрица описывает авторитетное владение бизнес-фактами и источники истины для CT-001–015. Она не утверждает физические БД, схемы таблиц или микросервисы.
 
-[Общая модель](14-unified-contract-model.md) · [Матрица применимости](15-unified-model-applicability.md) · [Сквозная матрица](16-cross-contract-domain-matrix.md) · [Context Map](01-context-map-draft.md)
+[Общая модель](../02-contract-model/14-unified-contract-model.md) · [Матрица применимости](../02-contract-model/15-unified-model-applicability.md) · [Сквозная матрица](../02-contract-model/16-cross-contract-domain-matrix.md) · [Context Map](01-context-map-draft.md)
 
 ## 1. Контур и договор
 
