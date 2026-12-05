@@ -3,7 +3,7 @@
 
 [DDD-паспорт](README.md) · [CT-014, IT-21–36](../../07-it-outsourcing-contract.md) · [Транзакции](transactions.md)
 
-![Границы доступа CT-014](../../../diagrams/ct-014-ddd-security.svg)
+![Границы доступа CT-014](../../../diagrams/ct-014/ct-014-ddd-security.svg)
 
 ## 1. Матрица полномочий
 
