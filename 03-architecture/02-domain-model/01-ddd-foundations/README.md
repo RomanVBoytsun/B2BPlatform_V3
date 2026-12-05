@@ -17,6 +17,7 @@
 | 23-ddd-blocker-verification.md | Документальная сверка правил и источников; не техническое испытание |
 | 24-ddd-verification-register.md | Реестр VT-01–61 и требования к техническим доказательствам |
 | 25–32 | Аудит профильных артефактов и SLA, покрытие инвариантов, сценарии VT, тестовые данные, шаблон доказательств и Gate допуска |
+| 33–38 | Аудит доменных границ и C4, протоколы VT-33/34, спецификация VT-35 и подробная спецификация VT-36 |
 
 Профильные контекстные паспорта и договорные спецификации являются источниками содержания в своих областях. Реестры и сводные документы ссылаются на них и не должны копировать их нормативные правила или детальные модели.
 
@@ -45,6 +46,7 @@
 - [35-vt-33-c4-dsl-validation-result.md](35-vt-33-c4-dsl-validation-result.md) — протокол Passed для VT-33.
 - [36-vt-34-c4-visual-consistency-result.md](36-vt-34-c4-visual-consistency-result.md) — протокол Passed для VT-34.
 - [37-vt-35-route-authorization-matrix.md](37-vt-35-route-authorization-matrix.md) — подробная матрица маршрутов и полномочий для VT-35.
+- [38-vt-36-database-isolation-matrix.md](38-vt-36-database-isolation-matrix.md) — подробная спецификация изоляции БД, сетевых ограничений и запрета прямой записи в чужие контуры для VT-36.
 - [strategic-ddd.md](strategic-ddd.md)
 - [context-template.md](context-template.md)
 - [contract-development-standard.md](contract-development-standard.md)
