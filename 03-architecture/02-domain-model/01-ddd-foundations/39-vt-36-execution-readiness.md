@@ -25,9 +25,10 @@
 
 Согласованы и зафиксированы:
 - [изоляция БД и Tenant DB Resolver](../../06-data-model/02-database-isolation-and-tenant-resolution.md);
-- [матрица service identities и PostgreSQL roles](../../06-data-model/03-service-identities-and-postgresql-roles.md): классы DB roles, соответствие текущим контейнерам C4 L2, границы runtime/migration/backup/restore/monitoring/DBA, минимальные grants и tenant-bound выдача credentials.
+- [матрица service identities и PostgreSQL roles](../../06-data-model/03-service-identities-and-postgresql-roles.md): классы DB roles, соответствие текущим контейнерам C4 L2, границы runtime/migration/backup/restore/monitoring/DBA, минимальные grants и tenant-bound выдача credentials;
+- [жизненный цикл tenant-bound credentials](../../06-data-model/04-tenant-bound-credential-lifecycle.md): условия выдачи, tenant-bound проверка, ротация, отзыв, завершение активных соединений и изменение placement.
 
-Эта детализация закрывает часть архитектурных вопросов на логическом уровне текущего C4 L2. Окончательное соответствие identities реальным deployable workloads уточняется после фиксации структуры исполняемых приложений. Документ не подтверждает реализацию DB roles, credential broker, Tenant DB Resolver, connection pools или сетевых ACL.
+Эта детализация закрывает часть архитектурных вопросов на логическом уровне текущего C4 L2. Окончательное соответствие identities реальным deployable workloads уточняется после фиксации структуры исполняемых приложений. Документы не подтверждают реализацию DB roles, credential issuer, Tenant DB Resolver, connection pools или сетевых ACL.
 
 ## 3. Значение для VT-36
 
@@ -67,5 +68,6 @@
 - [PoC-1–8: матрица и статусы](../../../08-development/02-proof-of-concept/poc-audit.md)
 - [Спецификация VT-36](38-vt-36-database-isolation-matrix.md)
 - [Матрица служебных идентичностей и ролей PostgreSQL](../../06-data-model/03-service-identities-and-postgresql-roles.md)
+- [Жизненный цикл tenant-bound credentials](../../06-data-model/04-tenant-bound-credential-lifecycle.md)
 
 **Итог:** документальная подготовка VT-36 завершена; фактическое испытание ожидает готовности и подтверждения тестового стенда.
