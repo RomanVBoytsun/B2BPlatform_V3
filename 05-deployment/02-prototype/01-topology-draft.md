@@ -1,12 +1,12 @@
 # Prototype — топология Draft v0.1
 
-![Prototype](../../03-architecture/diagrams/prototype.svg)
+![Prototype](../../03-architecture/diagrams/platform-and-deployment/prototype.svg)
 
 [Согласованный профиль](README.md): Ubuntu 24.04 LTS, 4 vCPU, 16 GiB, SSD 40 GB + отдельный SSD от 150 GB, /srv/b2bplatform/docker, UTC, SSH из административной сети/VPN. Предлагается Docker Engine + Compose, один физический сервер, один кластер PostgreSQL как вариант. Edge, SPA, Gateway, BFF, IAM, Management, Business API, Workers, RabbitMQ, PostgreSQL, аудит, наблюдаемость, документы. Внешний backup вне отказового домена — предложение.
 
 ## Расчётная гипотеза RAM
 
-![Бюджет памяти](../../03-architecture/diagrams/ram-budget.svg)
+![Бюджет памяти](../../03-architecture/diagrams/platform-and-deployment/ram-budget.svg)
 
 | Компонент | GiB |
 |---|---:|
