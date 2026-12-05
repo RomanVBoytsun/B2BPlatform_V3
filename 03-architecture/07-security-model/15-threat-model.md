@@ -6,7 +6,7 @@ STRIDE + риск-ориентированный анализ, защищаем�
 
 ## STRIDE
 
-![STRIDE](../diagrams/threat-stride.svg)
+![STRIDE](../diagrams/security-and-authority/threat-stride.svg)
 
 | Код | Категория | Описание |
 |---|---|---|
@@ -39,7 +39,7 @@ STRIDE + риск-ориентированный анализ, защищаем�
 
 ## Логические границы доверия
 
-![Карта границ доверия](../diagrams/threat-trust-boundaries.svg)
+![Карта границ доверия](../diagrams/security-and-authority/threat-trust-boundaries.svg)
 
 | ID | Граница |
 |---|---|
@@ -141,7 +141,7 @@ STRIDE + риск-ориентированный анализ, защищаем�
 
 ## Оценка рисков
 
-![Матрица оценки рисков](../diagrams/threat-risk-matrix.svg)
+![Матрица оценки рисков](../diagrams/security-and-authority/threat-risk-matrix.svg)
 
 Risk = Likelihood × Impact. Качественная шкала, не статистическая вероятность.
 
@@ -157,7 +157,7 @@ Risk = Likelihood × Impact. Качественная шкала, не стат�
 
 ## Управление риском и статус контролей
 
-![Жизненный цикл управления риском](../diagrams/threat-risk-lifecycle.svg)
+![Жизненный цикл управления риском](../diagrams/security-and-authority/threat-risk-lifecycle.svg)
 
 Identified → Assessed → TreatmentPlanned → ControlsImplemented → Verified → ResidualRiskAssessed → Monitored. Концептуальный процесс, возможны повторные оценки.
 
@@ -187,7 +187,7 @@ Designed — предусмотрен архитектурой; Implemented — 
 
 Конкретные входные условия, отрицательные сценарии, измеримые критерии и SLO определяются в программе PoC. Результаты не заявлены.
 
-![Ограничения Prototype](../diagrams/threat-prototype-limits.svg)
+![Ограничения Prototype](../diagrams/security-and-authority/threat-prototype-limits.svg)
 
 Общая VM позволяет проверять логическую изоляцию, авторизацию, служебные идентичности, ротацию и отзыв, доверенное развёртывание, доставку аудита и восстановление. Она не подтверждает независимость от гипервизора, физическую изоляцию контуров, защиту от полного административного захвата, отказоустойчивость Production и независимость всех средств восстановления.
 
