@@ -4,7 +4,7 @@
 
 [Стандарт](contract-development-standard.md) · [Реестр типов](02-contract-types.md) · [Context Map](01-context-map-draft.md) · [Owner Business](09-owner-business-common-model.md)
 
-![Общая модель договоров](../diagrams/unified-contract-model.svg)
+![Общая модель договоров](../diagrams/domains-and-contracts/unified-contract-model.svg)
 
 ## 1. Назначение и бизнес-модель
 
