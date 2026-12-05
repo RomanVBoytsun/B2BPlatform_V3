@@ -6,7 +6,7 @@
 
 ## 1. Базовая модель
 
-Исполнитель и ответственный за ведение — Владелец. Заказчик — организация в роли Клиента по соответствующему договору. Авторитетная карточка находится в Owner Business / Owner Business DB. CT-014 не создаёт тенант; права оператора не предоставляют хозяйственный доступ. Договор присоединения и ИТ-договор имеют самостоятельные жизненные циклы. Применяются OB-01–10 и согласованная терминология. Источники: [исходная бизнес-модель](../../01-requirements/01-business-model-and-organization-identity.md), [способы подписания](06-contract-signing.md).
+Исполнитель и ответственный за ведение — Владелец. Заказчик — организация в роли Клиента по соответствующему договору. Авторитетная карточка находится в Owner Business / Owner Business DB. CT-014 не создаёт тенант; права оператора не предоставляют хозяйственный доступ. Договор присоединения и ИТ-договор имеют самостоятельные жизненные циклы. Применяются OB-01–10 и согласованная терминология. Источники: [исходная бизнес-модель](../../02-functional-requirements/01-business-model-and-organization-identity.md), [способы подписания](06-contract-signing.md).
 
 ![Согласованные границы Owner Business](../diagrams/owner-business-boundaries.svg)
 
@@ -74,7 +74,7 @@
 
 ## 6. Полномочия и договорный доступ
 
-Применяются [подключение Клиента — вариант Б](../03-business-processes/02-client-onboarding.md), [авторизация](../07-security-model/01-authorization-draft.md), [полномочия](../07-security-model/02-authority-delegation.md) и [исходное приложение D](../../01-requirements/appendices/d-client-authorization.md). Уточняется применимость к Owner Business; общие механизмы не заменяются.
+Применяются [подключение Клиента — вариант Б](../03-business-processes/02-client-onboarding.md), [авторизация](../07-security-model/01-authorization-draft.md), [полномочия](../07-security-model/02-authority-delegation.md) и [исходное приложение D](../../02-functional-requirements/appendices/d-client-authorization.md). Уточняется применимость к Owner Business; общие механизмы не заменяются.
 
 ![Договорный доступ CT-014](../diagrams/ct-014-contract-access.svg)
 
@@ -471,4 +471,4 @@ Financial Settlement принимает только подтверждённы�
 - [Полномочия и безопасность](contexts/it-outsourcing/security.md).
 - [Оценка сервисных границ](contexts/it-outsourcing/service-boundary-assessment.md).
 - [Трассировка требований](contexts/it-outsourcing/traceability.md).
-- [Открытые вопросы проекта](../../07-project-management/05-open-questions/README.md).
+- [Открытые вопросы проекта](../../project-management/05-open-questions/README.md).
