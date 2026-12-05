@@ -1,6 +1,6 @@
 # Матрица допуска прототипа к реализации
 
-Источник: [§23](../../01-requirements/04-design-validation-and-acceptance.md). Статус допуска: Not Confirmed (Не подтверждено). 
+Источник: [§23](../../02-functional-requirements/04-design-validation-and-acceptance.md). Статус допуска: Not Confirmed (Не подтверждено). 
 
 ## Приёмка проектирования
 
