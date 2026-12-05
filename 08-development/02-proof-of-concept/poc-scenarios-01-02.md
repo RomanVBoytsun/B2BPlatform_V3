@@ -1,6 +1,6 @@
 # PoC-1 и PoC-2 — сценарии испытаний
 
-Статус: Draft (Черновик). Все сценарии Not Run (Не выполнено). Источники: [§19–23](../../01-requirements/04-design-validation-and-acceptance.md), [§12–17](../../01-requirements/03-technical-requirements.md), [B.1/B.4](../../01-requirements/appendices/b-onboarding-and-initial-assignment.md), [CT-001](../../02-architecture/02-domain-model/05-joining-contract.md). Основные сценарии проверяют исходные требования; дополнительные уточняют технические риски и не изменяют критерии §19. Окружение и профиль нагрузки согласуются до прогона; использовать синтетические данные и непромышленный стенд.
+Статус: Draft (Черновик). Все сценарии Not Run (Не выполнено). Источники: [§19–23](../../02-functional-requirements/04-design-validation-and-acceptance.md), [§12–17](../../02-functional-requirements/03-technical-requirements.md), [B.1/B.4](../../02-functional-requirements/appendices/b-onboarding-and-initial-assignment.md), [CT-001](../../03-architecture/02-domain-model/05-joining-contract.md). Основные сценарии проверяют исходные требования; дополнительные уточняют технические риски и не изменяют критерии §19. Окружение и профиль нагрузки согласуются до прогона; использовать синтетические данные и непромышленный стенд.
 
 ## PoC-1
 
