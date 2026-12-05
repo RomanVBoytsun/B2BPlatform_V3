@@ -21,7 +21,7 @@
 | TRM-001-12 | CT-001 | Команды и события | A | CP | DP-04/DP-05/DP-26 | UC-01, UC-02, UC-18, UC-19, UC-20 | candidate_mapping | UM-12 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-001-13 | CT-001 | Транзакции | A | CP | DP-04/DP-05/DP-02 | UC-01, UC-02, UC-13, UC-18 | candidate_mapping | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
 | TRM-001-14 | CT-001 | Сервисные границы | S | CP | DP-04/DP-05 | — | architecture_or_evidence_artifact | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
-| TRM-001-15 | CT-001 | Аудит | A | CP | DP-26/DP-04 | UC-01, UC-02, UC-18 | candidate_mapping | UM-15 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-001-15 | CT-001 | Аудит | A | CP | DP-26/DP-04 | UC-01, UC-02, UC-18 | architecture_or_evidence_artifact | UM-15 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-014-01 | CT-014 | Бизнес-модель | A | OB | DP-09 | UC-CT014-01, UC-CT014-02 | candidate_mapping | UM-01 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-014-02 | CT-014 | Роли | A | OB | DP-09/DP-02/DP-06 | UC-CT014-03, UC-CT014-04 | candidate_mapping | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
 | TRM-014-03 | CT-014 | Юридические факты | A | OB | DP-09 | UC-CT014-01, UC-CT014-02 | candidate_mapping | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
@@ -35,10 +35,10 @@
 | TRM-014-11 | CT-014 | Агрегаты | A | OB | DP-09/DP-10/DP-11/DP-12/DP-13 | UC-CT014-05, UC-CT014-07, UC-CT014-11 | candidate_mapping | UM-11 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-014-12 | CT-014 | Команды и события | A | OB | DP-09/DP-10/DP-11/DP-12/DP-13 | UC-CT014-05, UC-CT014-06, UC-CT014-07, UC-CT014-08, UC-CT014-10, UC-CT014-12 | candidate_mapping | UM-12 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-014-13 | CT-014 | Транзакции | A | OB | DP-09/DP-10/DP-12/DP-13 | UC-CT014-05, UC-CT014-06, UC-CT014-07, UC-CT014-09, UC-CT014-10, UC-CT014-12 | candidate_mapping | UM-13 | VT-28–32 | Partially Mapped (Частично сопоставлено) |
-| TRM-014-14 | CT-014 | Сервисные границы | A | OB | DP-09/DP-10/DP-11/DP-12/DP-13 | UC-CT014-12 | candidate_mapping | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
-| TRM-014-15 | CT-014 | Аудит | A | OB | DP-26/DP-09/DP-10/DP-12/DP-13 | UC-CT014-04, UC-CT014-11, UC-CT014-12 | candidate_mapping | UM-15 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-015-01 | CT-015 | Бизнес-модель | A | OB | DP-09/DP-22 | — | candidate_mapping | UM-01 | — | Partially Mapped (Частично сопоставлено) |
-| TRM-015-02 | CT-015 | Роли | A | OB | DP-09/DP-02/DP-06/DP-22 | — | candidate_mapping | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
+| TRM-014-14 | CT-014 | Сервисные границы | A | OB | DP-09/DP-10/DP-11/DP-12/DP-13 | — | architecture_or_evidence_artifact | UM-14 | VT-33–38 | Partially Mapped (Частично сопоставлено) |
+| TRM-014-15 | CT-014 | Аудит | A | OB | DP-26/DP-09/DP-10/DP-12/DP-13 | UC-CT014-04, UC-CT014-11, UC-CT014-12 | architecture_or_evidence_artifact | UM-15 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-015-01 | CT-015 | Бизнес-модель | A | OB | DP-09/DP-22 | UC-CT015-01 | candidate_mapping | UM-01 | — | Partially Mapped (Частично сопоставлено) |
+| TRM-015-02 | CT-015 | Роли | A | OB | DP-09/DP-02/DP-06/DP-22 | UC-CT015-01, UC-CT015-02, UC-CT015-03, UC-CT015-04 | candidate_mapping | UM-02 | VT-03/04 | Partially Mapped (Частично сопоставлено) |
 | TRM-015-03 | CT-015 | Юридические факты | A | OB | DP-09/DP-22 | UC-CT015-03 | candidate_mapping | UM-03 | VT-05–08 | Partially Mapped (Частично сопоставлено) |
 | TRM-015-04 | CT-015 | Жизненный цикл | A | OB | DP-09/DP-22 | — | gap_uc_expected | UM-04 | — | Partially Mapped (Частично сопоставлено) |
 | TRM-015-05 | CT-015 | Безопасность | A | OB | DP-02/DP-06/DP-09/DP-22/DP-26 | UC-CT015-01 | candidate_mapping | UM-05 | VT-01–08 | Partially Mapped (Частично сопоставлено) |
