@@ -3407,7 +3407,7 @@
       "common": "UM-01",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Организация перевозки по заказу; не приравнивать к договору перевозки или предоставлению вагонов.",
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -3420,13 +3420,15 @@
           "text": "Организация перевозки по заказу; не приравнивать к договору перевозки или предоставлению вагонов."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -3452,7 +3454,7 @@
       "common": "UM-02",
       "test": "VT-03/04",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Пользователь ведёт договор в своём Tenant Business; организатор, заказчик, перевозчик и соисполнитель — договорные роли, не автоматические пользователи.",
       "rule_section": "Участники и роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -3465,13 +3467,15 @@
           "text": "Пользователь ведёт договор в своём Tenant Business; организатор, заказчик, перевозчик и соисполнитель — договорные роли, не автоматические пользователи."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -3502,7 +3506,7 @@
       "common": "UM-03",
       "test": "VT-05–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Общее договорное ядро, юридические версии, маршруты и условия оплаты; договор не заменяет перевозочный документ.",
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -3515,13 +3519,15 @@
           "text": "Общее договорное ядро, юридические версии, маршруты и условия оплаты; договор не заменяет перевозочный документ."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -3542,7 +3548,7 @@
       "common": "UM-04",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Общий юридический цикл — кандидат; заказ и фактическая перевозка имеют самостоятельные состояния.",
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -3555,13 +3561,15 @@
           "text": "Общий юридический цикл — кандидат; заказ и фактическая перевозка имеют самостоятельные состояния."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -3587,7 +3595,7 @@
       "common": "UM-05",
       "test": "VT-01–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Договорный доступ по Entitlement/Grant и публикации; Владелец не получает хозяйственный доступ; чужие копии не дают права записи.",
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -3600,13 +3608,15 @@
           "text": "Договорный доступ по Entitlement/Grant и публикации; Владелец не получает хозяйственный доступ; чужие копии не дают права записи."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-02",
@@ -4165,7 +4175,7 @@
       "common": "UM-01",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Экспедиторское обслуживание согласованных иностранных участков; не равнозначно перевозке.",
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -4178,13 +4188,15 @@
           "text": "Экспедиторское обслуживание согласованных иностранных участков; не равнозначно перевозке."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -4210,7 +4222,7 @@
       "common": "UM-02",
       "test": "VT-03/04",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Пользователь ведёт договор в своём тенанте; возможен входящий заказ услуг иностранного экспедитора. Направление обязательств явно; контрагент не обязан быть Клиентом.",
       "rule_section": "Участники и роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -4223,13 +4235,15 @@
           "text": "Пользователь ведёт договор в своём тенанте; возможен входящий заказ услуг иностранного экспедитора. Направление обязательств явно; контрагент не обязан быть Клиентом."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -4260,7 +4274,7 @@
       "common": "UM-03",
       "test": "VT-05–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Стороны, юридические версии, территория/участок, валюта, расчёт; юридические и перевозочные документы раздельны.",
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -4273,13 +4287,15 @@
           "text": "Стороны, юридические версии, территория/участок, валюта, расчёт; юридические и перевозочные документы раздельны."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -4300,7 +4316,7 @@
       "common": "UM-04",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Общий юридический цикл — кандидат; поручение, исполнение и расчёт имеют независимые состояния.",
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -4313,13 +4329,15 @@
           "text": "Общий юридический цикл — кандидат; поручение, исполнение и расчёт имеют независимые состояния."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -4345,7 +4363,7 @@
       "common": "UM-05",
       "test": "VT-01–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Доступ по полномочиям; внешнему контрагенту — только при самостоятельном основании подключения и Grant.",
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -4358,13 +4376,15 @@
           "text": "Доступ по полномочиям; внешнему контрагенту — только при самостоятельном основании подключения и Grant."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-02",
@@ -4925,7 +4945,7 @@
       "common": "UM-01",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Услуга предоставления подвижного состава; не приравнивать к аренде, лизингу или организации перевозки.",
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -4938,13 +4958,15 @@
           "text": "Услуга предоставления подвижного состава; не приравнивать к аренде, лизингу или организации перевозки."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -4970,7 +4992,7 @@
       "common": "UM-02",
       "test": "VT-03/04",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Пользователь ведёт договор в Tenant Business; предоставляющая и получающая стороны по договору; собственник может отличаться, право распоряжения требует основания.",
       "rule_section": "Участники и роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -4983,13 +5005,15 @@
           "text": "Пользователь ведёт договор в Tenant Business; предоставляющая и получающая стороны по договору; собственник может отличаться, право распоряжения требует основания."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -5020,7 +5044,7 @@
       "common": "UM-03",
       "test": "VT-05–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Предмет, объём, сроки, типы вагонов, условия использования, тарифы, версии; номер вагона при назначении, если допустим заказ по типу.",
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -5033,13 +5057,15 @@
           "text": "Предмет, объём, сроки, типы вагонов, условия использования, тарифы, версии; номер вагона при назначении, если допустим заказ по типу."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -5065,7 +5091,7 @@
       "common": "UM-04",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Общий юридический цикл — кандидат; заявка, назначение, предоставление, использование и освобождение самостоятельны.",
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -5078,13 +5104,15 @@
           "text": "Общий юридический цикл — кандидат; заявка, назначение, предоставление, использование и освобождение самостоятельны."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -5110,7 +5138,7 @@
       "common": "UM-05",
       "test": "VT-01–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Номер вагона не даёт доступа к чужому парку; договорные права только на разрешённые объекты.",
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -5123,13 +5151,15 @@
           "text": "Номер вагона не даёт доступа к чужому парку; договорные права только на разрешённые объекты."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-02",
@@ -5730,7 +5760,7 @@
       "common": "UM-01",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Услуги ремонта вагонов по договорному основанию; плановые и внеплановые работы различаются. CT-004 не заменяет технический учёт ремонта, управление парком или договор утилизации.",
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -5743,13 +5773,15 @@
           "text": "Услуги ремонта вагонов по договорному основанию; плановые и внеплановые работы различаются. CT-004 не заменяет технический учёт ремонта, управление парком или договор утилизации."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -5775,7 +5807,7 @@
       "common": "UM-02",
       "test": "VT-03/04",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Пользователь ведёт договор в своём Tenant Business; заказчик, ремонтное предприятие, собственник/владелец вагона и привлечённый исполнитель — самостоятельные роли. Направление обязательств фиксируется явно; контрагент не обязан быть Клиентом.",
       "rule_section": "Участники и договорные роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -5788,13 +5820,15 @@
           "text": "Пользователь ведёт договор в своём Tenant Business; заказчик, ремонтное предприятие, собственник/владелец вагона и привлечённый исполнитель — самостоятельные роли. Направление обязательств фиксируется явно; контрагент не обязан быть Клиентом."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -5825,7 +5859,7 @@
       "common": "UM-03",
       "test": "VT-05–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Общее договорное ядро, версии, виды ремонта, перечень работ, места исполнения, требования к качеству, стоимость и порядок расчёта; технические документы ремонта не заменяют договор.",
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -5838,13 +5872,15 @@
           "text": "Общее договорное ядро, версии, виды ремонта, перечень работ, места исполнения, требования к качеству, стоимость и порядок расчёта; технические документы ремонта не заменяют договор."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -5865,7 +5901,7 @@
       "common": "UM-04",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Юридический жизненный цикл — кандидат общего ядра. Заявка, направление в ремонт, фактическое нахождение в ремонте, завершение, приёмка и расчёт — независимые объекты/факты; прекращение договора не удаляет историю и остаточные обязательства.",
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -5878,13 +5914,15 @@
           "text": "Юридический жизненный цикл — кандидат общего ядра. Заявка, направление в ремонт, фактическое нахождение в ремонте, завершение, приёмка и расчёт — независимые объекты/факты; прекращение договора не удаляет историю и остаточные обязательства."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -5910,7 +5948,7 @@
       "common": "UM-05",
       "test": "VT-01–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Доступ по действующим основаниям, Entitlement/Grant и разрешённым публикациям; номер вагона не даёт доступа к чужому парку. Владелец платформы не получает хозяйственный доступ. Технические полномочия и подписание проверяются отдельно.",
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -5923,13 +5961,15 @@
           "text": "Доступ по действующим основаниям, Entitlement/Grant и разрешённым публикациям; номер вагона не даёт доступа к чужому парку. Владелец платформы не получает хозяйственный доступ. Технические полномочия и подписание проверяются отдельно."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-02",
@@ -6513,7 +6553,7 @@
       "common": "UM-01",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Услуги очистки и промывки вагонов по договору; различать виды обработки и требуемый результат. CT-008 не приравнивается к ремонту, перевозке или утилизации.",
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -6526,13 +6566,15 @@
           "text": "Услуги очистки и промывки вагонов по договору; различать виды обработки и требуемый результат. CT-008 не приравнивается к ремонту, перевозке или утилизации."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -6558,7 +6600,7 @@
       "common": "UM-02",
       "test": "VT-03/04",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Пользователь ведёт договор в Tenant Business; заказчик, предприятие очистки/промывки, собственник/владелец вагона и привлечённый исполнитель — отдельные роли. Допуск к работам и направление обязательств определяются основанием.",
       "rule_section": "Участники и договорные роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -6571,13 +6613,15 @@
           "text": "Пользователь ведёт договор в Tenant Business; заказчик, предприятие очистки/промывки, собственник/владелец вагона и привлечённый исполнитель — отдельные роли. Допуск к работам и направление обязательств определяются основанием."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -6608,7 +6652,7 @@
       "common": "UM-03",
       "test": "VT-05–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Общее договорное ядро, стороны, версии, перечень операций, места обработки, требования к состоянию вагона до/после обработки, документы и расчёт; юридические и технологические документы различаются.",
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -6621,13 +6665,15 @@
           "text": "Общее договорное ядро, стороны, версии, перечень операций, места обработки, требования к состоянию вагона до/после обработки, документы и расчёт; юридические и технологические документы различаются."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -6648,7 +6694,7 @@
       "common": "UM-04",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Юридический цикл — кандидат общего ядра; заказ, принятие вагона на обработку, выполнение, контроль результата, освобождение, приёмка и расчёт самостоятельны. Повторная обработка сохраняет связь с первоначальной.",
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -6661,13 +6707,15 @@
           "text": "Юридический цикл — кандидат общего ядра; заказ, принятие вагона на обработку, выполнение, контроль результата, освобождение, приёмка и расчёт самостоятельны. Повторная обработка сохраняет связь с первоначальной."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -6693,7 +6741,7 @@
       "common": "UM-05",
       "test": "VT-01–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Договорный доступ к разрешённым объектам и документам; номер вагона не даёт права на чужой парк. Технологические и опасные операции выполняются уполномоченными лицами по применимым требованиям; платформа не заменяет разрешительные процедуры.",
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -6706,13 +6754,15 @@
           "text": "Договорный доступ к разрешённым объектам и документам; номер вагона не даёт права на чужой парк. Технологические и опасные операции выполняются уполномоченными лицами по применимым требованиям; платформа не заменяет разрешительные процедуры."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-02",
@@ -7293,7 +7343,7 @@
       "common": "UM-01",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Получение вагонов в лизинг для деятельности Пользователя; отличать от аренды и услуги предоставления вагонов.",
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -7306,13 +7356,15 @@
           "text": "Получение вагонов в лизинг для деятельности Пользователя; отличать от аренды и услуги предоставления вагонов."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -7338,7 +7390,7 @@
       "common": "UM-02",
       "test": "VT-03/04",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Лизингополучатель — Пользователь; лизингодатель — контрагент. Собственник, продавец, агент, поручитель и выгодоприобретатель — отдельные роли по договору.",
       "rule_section": "Участники и договорные роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -7351,13 +7403,15 @@
           "text": "Лизингополучатель — Пользователь; лизингодатель — контрагент. Собственник, продавец, агент, поручитель и выгодоприобретатель — отдельные роли по договору."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -7388,7 +7442,7 @@
       "common": "UM-03",
       "test": "VT-05–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Стороны, предмет/состав вагонов, срок, график платежей, выкупная стоимость или опцион при применимости, страхование, обслуживание, ответственность и версии условий.",
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -7402,7 +7456,8 @@
         }
       ],
       "uc_candidates": [
-        "UC-CT006-02"
+        "UC-CT006-02",
+        "UC-TB-01"
       ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
@@ -7435,7 +7490,7 @@
       "common": "UM-04",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Юридический цикл отдельно от передачи предмета, учёта пользования, начислений, изменения состава, выкупа/возврата и прекращения. Титул меняется только по юридическому факту.",
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -7449,7 +7504,8 @@
         }
       ],
       "uc_candidates": [
-        "UC-CT006-02"
+        "UC-CT006-02",
+        "UC-TB-01"
       ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
@@ -7482,7 +7538,7 @@
       "common": "UM-05",
       "test": "VT-01–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Доступ Пользователя к своим договорам и разрешённым объектам; Владелец не ведёт договор как хозяйственный участник. Данные собственника доступны только по основанию.",
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -7495,13 +7551,15 @@
           "text": "Доступ Пользователя к своим договорам и разрешённым объектам; Владелец не ведёт договор как хозяйственный участник. Данные собственника доступны только по основанию."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-02",
@@ -8098,7 +8156,7 @@
       "common": "UM-01",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Получение вагонов во временное владение/пользование за плату; отличать от лизинга и услуги CT-012.",
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -8111,13 +8169,15 @@
           "text": "Получение вагонов во временное владение/пользование за плату; отличать от лизинга и услуги CT-012."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -8143,7 +8203,7 @@
       "common": "UM-02",
       "test": "VT-03/04",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Арендатор — Пользователь, арендодатель — контрагент; собственник может отличаться при подтверждённом праве сдачи. Направление платежей относительно стороны Tenant Business фиксируется.",
       "rule_section": "Участники и договорные роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -8156,13 +8216,15 @@
           "text": "Арендатор — Пользователь, арендодатель — контрагент; собственник может отличаться при подтверждённом праве сдачи. Направление платежей относительно стороны Tenant Business фиксируется."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -8193,7 +8255,7 @@
       "common": "UM-03",
       "test": "VT-05–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Стороны, вагоны/группа, срок, ставка и единица расчёта, место передачи/возврата, ограничения, ремонт, страхование, ответственность и обеспечение при применимости.",
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -8206,13 +8268,15 @@
           "text": "Стороны, вагоны/группа, срок, ставка и единица расчёта, место передачи/возврата, ограничения, ремонт, страхование, ответственность и обеспечение при применимости."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -8238,7 +8302,7 @@
       "common": "UM-04",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Договор, заявка, фактическая передача, использование, продление, возврат и прекращение — самостоятельные состояния и даты.",
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -8252,7 +8316,8 @@
         }
       ],
       "uc_candidates": [
-        "UC-CT007-02"
+        "UC-CT007-02",
+        "UC-TB-01"
       ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
@@ -8285,7 +8350,7 @@
       "common": "UM-05",
       "test": "VT-01–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Доступ только к своим договорам и разрешённым вагонам; проверка полномочий сдающей стороны и права распоряжения; Владелец не хозяйственный участник.",
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -8298,13 +8363,15 @@
           "text": "Доступ только к своим договорам и разрешённым вагонам; проверка полномочий сдающей стороны и права распоряжения; Владелец не хозяйственный участник."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-02",
@@ -8901,7 +8968,7 @@
       "common": "UM-01",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Передача вагонов во временное владение/пользование арендатору за плату; противоположное направление CT-007 относительно стороны договора.",
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -8914,13 +8981,15 @@
           "text": "Передача вагонов во временное владение/пользование арендатору за плату; противоположное направление CT-007 относительно стороны договора."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -8946,7 +9015,7 @@
       "common": "UM-02",
       "test": "VT-03/04",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Арендодатель — Пользователь, арендатор — контрагент; собственник может отличаться при подтверждённом праве сдачи. Арендатор не становится Пользователем платформы автоматически.",
       "rule_section": "Участники и договорные роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -8959,13 +9028,15 @@
           "text": "Арендодатель — Пользователь, арендатор — контрагент; собственник может отличаться при подтверждённом праве сдачи. Арендатор не становится Пользователем платформы автоматически."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -8996,7 +9067,7 @@
       "common": "UM-03",
       "test": "VT-05–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Стороны, вагоны/группа, период, ставка, платежи, передача/возврат, ограничения, обслуживание, страхование, ответственность и обеспечение.",
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -9009,13 +9080,15 @@
           "text": "Стороны, вагоны/группа, период, ставка, платежи, передача/возврат, ограничения, обслуживание, страхование, ответственность и обеспечение."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -9041,7 +9114,7 @@
       "common": "UM-04",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Юридический договор отдельно от резервирования, передачи, использования, продления, возврата, претензий и прекращения; изменение титула отдельно.",
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -9055,7 +9128,8 @@
         }
       ],
       "uc_candidates": [
-        "UC-CT013-02"
+        "UC-CT013-02",
+        "UC-TB-01"
       ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
@@ -9088,7 +9162,7 @@
       "common": "UM-05",
       "test": "VT-01–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Владелец платформы не ведёт хозяйственный договор; Пользователь управляет своими данными. Внешнему арендатору публикации только по отдельному основанию.",
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -9102,7 +9176,8 @@
         }
       ],
       "uc_candidates": [
-        "UC-CT013-01"
+        "UC-CT013-01",
+        "UC-TB-01"
       ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
@@ -9706,7 +9781,7 @@
       "common": "UM-01",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Отчуждение/приобретение вагонов; отличать от аренды, лизинга, предоставления и продажи лома.",
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -9719,13 +9794,15 @@
           "text": "Отчуждение/приобретение вагонов; отличать от аренды, лизинга, предоставления и продажи лома."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -9751,7 +9828,7 @@
       "common": "UM-02",
       "test": "VT-03/04",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Продавец и покупатель — стороны; Пользователь ведёт свою сторону. Собственник, представитель, агент и залогодержатель — отдельные роли при наличии основания.",
       "rule_section": "Участники и договорные роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -9764,13 +9841,15 @@
           "text": "Продавец и покупатель — стороны; Пользователь ведёт свою сторону. Собственник, представитель, агент и залогодержатель — отдельные роли при наличии основания."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -9801,7 +9880,7 @@
       "common": "UM-03",
       "test": "VT-05–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Предмет и ID вагонов, цена, валюта, оплата, передача, документы, гарантии, обременения, переход риска и титула по юридическому основанию.",
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -9815,7 +9894,8 @@
         }
       ],
       "uc_candidates": [
-        "UC-CT009-03"
+        "UC-CT009-03",
+        "UC-TB-01"
       ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
@@ -9848,7 +9928,7 @@
       "common": "UM-04",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Заключение, готовность, оплата, передача, переход титула, регистрация, претензии и расторжение — разные юридические/фактические состояния.",
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -9862,7 +9942,8 @@
         }
       ],
       "uc_candidates": [
-        "UC-CT009-03"
+        "UC-CT009-03",
+        "UC-TB-01"
       ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
@@ -9895,7 +9976,7 @@
       "common": "UM-05",
       "test": "VT-01–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Проверка полномочий и прав на отчуждение, обременений и публикаций; сведения о чужих вагонах/контрагентах изолированы.",
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -9909,7 +9990,8 @@
         }
       ],
       "uc_candidates": [
-        "UC-CT009-01"
+        "UC-CT009-01",
+        "UC-TB-01"
       ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
@@ -10494,7 +10576,7 @@
       "common": "UM-01",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Оказание услуг по размещению/отстою вагонов на согласованной инфраструктуре и период; отличать от аренды вагонов, хранения груза, ремонта и предоставления вагонов.",
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -10507,13 +10589,15 @@
           "text": "Оказание услуг по размещению/отстою вагонов на согласованной инфраструктуре и период; отличать от аренды вагонов, хранения груза, ремонта и предоставления вагонов."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -10539,7 +10623,7 @@
       "common": "UM-02",
       "test": "VT-03/04",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Заказчик, оператор инфраструктуры/места отстоя, собственник/владелец вагона, эксплуатант и соисполнитель — самостоятельные роли; Пользователь ведёт свою сторону договора. Право допуска определяется отдельно.",
       "rule_section": "Участники и договорные роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -10552,13 +10636,15 @@
           "text": "Заказчик, оператор инфраструктуры/места отстоя, собственник/владелец вагона, эксплуатант и соисполнитель — самостоятельные роли; Пользователь ведёт свою сторону договора. Право допуска определяется отдельно."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -10589,7 +10675,7 @@
       "common": "UM-03",
       "test": "VT-05–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Стороны, место/площадка, инфраструктура, вместимость, типы вагонов, период, ставка, режим доступа, ответственность и юридические версии.",
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -10602,13 +10688,15 @@
           "text": "Стороны, место/площадка, инфраструктура, вместимость, типы вагонов, период, ставка, режим доступа, ответственность и юридические версии."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -10629,7 +10717,7 @@
       "common": "UM-04",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Юридический договор отдельно от заказа места, подтверждения прибытия, размещения, перемещения, освобождения места, приёмки и расчёта.",
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -10642,13 +10730,15 @@
           "text": "Юридический договор отдельно от заказа места, подтверждения прибытия, размещения, перемещения, освобождения места, приёмки и расчёта."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -10674,7 +10764,7 @@
       "common": "UM-05",
       "test": "VT-01–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Договорный доступ к своим договорам и опубликованным сведениям; номер вагона не даёт права на чужой парк. Допуск на площадку/инфраструктуру требует отдельного разрешения и соблюдения процедур.",
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -10687,13 +10777,15 @@
           "text": "Договорный доступ к своим договорам и опубликованным сведениям; номер вагона не даёт права на чужой парк. Допуск на площадку/инфраструктуру требует отдельного разрешения и соблюдения процедур."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-02",
@@ -11274,7 +11366,7 @@
       "common": "UM-01",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Продажа лома, образовавшегося или принятого на законном основании; отличать от продажи вагонов целиком и договора подряда на утилизацию/разделку CT-011.",
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -11287,13 +11379,15 @@
           "text": "Продажа лома, образовавшегося или принятого на законном основании; отличать от продажи вагонов целиком и договора подряда на утилизацию/разделку CT-011."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -11319,7 +11413,7 @@
       "common": "UM-02",
       "test": "VT-03/04",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Продавец и покупатель — стороны; Пользователь ведёт свою сторону. Собственник лома, образователя, хранитель, перевозчик, представитель и лицензированный переработчик — отдельные роли по основаниям.",
       "rule_section": "Участники и договорные роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -11332,13 +11426,15 @@
           "text": "Продавец и покупатель — стороны; Пользователь ведёт свою сторону. Собственник лома, образователя, хранитель, перевозчик, представитель и лицензированный переработчик — отдельные роли по основаниям."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -11369,7 +11465,7 @@
       "common": "UM-03",
       "test": "VT-05–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Стороны, происхождение и право собственности на лом, категория/вид, количество, качество, место хранения/передачи, цена, валюта, взвешивание, документы и юридические версии.",
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -11383,7 +11479,8 @@
         }
       ],
       "uc_candidates": [
-        "UC-CT010-03"
+        "UC-CT010-03",
+        "UC-TB-01"
       ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
@@ -11421,7 +11518,7 @@
       "common": "UM-04",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Договор отдельно от образования/учёта лома, партии, сортировки, взвешивания, передачи, перехода права, оплаты и закрывающих документов.",
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -11434,13 +11531,15 @@
           "text": "Договор отдельно от образования/учёта лома, партии, сортировки, взвешивания, передачи, перехода права, оплаты и закрывающих документов."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -11466,7 +11565,7 @@
       "common": "UM-05",
       "test": "VT-01–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Проверка полномочий продавца и права распоряжения, законного происхождения и разрешённых документов; доступ к сведениям о чужих активах и источниках ограничен.",
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -11480,7 +11579,8 @@
         }
       ],
       "uc_candidates": [
-        "UC-CT010-01"
+        "UC-CT010-01",
+        "UC-TB-01"
       ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
@@ -12066,7 +12166,7 @@
       "common": "UM-01",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Выполнение подрядчиком работ по утилизации/разделке подвижного состава; отличать от купли-продажи вагона и продажи лома CT-010. Предмет — работы и результат, не автоматически отчуждение металла.",
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -12079,13 +12179,15 @@
           "text": "Выполнение подрядчиком работ по утилизации/разделке подвижного состава; отличать от купли-продажи вагона и продажи лома CT-010. Предмет — работы и результат, не автоматически отчуждение металла."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -12111,7 +12213,7 @@
       "common": "UM-02",
       "test": "VT-03/04",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Заказчик работ, подрядчик, собственник/владелец подвижного состава, площадка, перевозчик, переработчик и получатель отходов — отдельные роли. Пользователь ведёт свою сторону; полномочие на разделку подтверждается.",
       "rule_section": "Участники и договорные роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -12124,13 +12226,15 @@
           "text": "Заказчик работ, подрядчик, собственник/владелец подвижного состава, площадка, перевозчик, переработчик и получатель отходов — отдельные роли. Пользователь ведёт свою сторону; полномочие на разделку подтверждается."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -12161,7 +12265,7 @@
       "common": "UM-03",
       "test": "VT-05–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Стороны, перечень объектов, право распоряжения/согласия, площадка, объём и этапы работ, сроки, требования безопасности, документы, результат и условия обращения с ломом/отходами.",
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -12174,13 +12278,15 @@
           "text": "Стороны, перечень объектов, право распоряжения/согласия, площадка, объём и этапы работ, сроки, требования безопасности, документы, результат и условия обращения с ломом/отходами."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -12211,7 +12317,7 @@
       "common": "UM-04",
       "test": "—",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Договор отдельно от разрешения на разделку, передачи объекта, приёмки площадкой, факта выполнения работ, образования лома, передачи отходов и перехода права на извлечённые материалы.",
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -12224,13 +12330,15 @@
           "text": "Договор отдельно от разрешения на разделку, передачи объекта, приёмки площадкой, факта выполнения работ, образования лома, передачи отходов и перехода права на извлечённые материалы."
         }
       ],
-      "uc_candidates": [],
+      "uc_candidates": [
+        "UC-TB-01"
+      ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
-      "uc_mapping_status": "Gap — UC expected (Пробел — требуется UC)",
+      "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
       "owner_review_note": "Кандидатное распределение разделяет владельца авторитетного факта и поставщиков оснований/доказательств. Для aggregate/commands/transactions/service boundary это карта логических областей, не утверждение одного владельца или BC; требует семантической проверки.",
       "uc_expectation": "required",
-      "uc_mapping_class": "gap_uc_expected",
+      "uc_mapping_class": "candidate_mapping",
       "owner_candidates": [
         {
           "domain": "DP-09",
@@ -12256,7 +12364,7 @@
       "common": "UM-05",
       "test": "VT-01–08",
       "status": "Partially Mapped (Частично сопоставлено)",
-      "gap": "Проверить точный первичный источник, UC, инвариант, TD/PoC, критерий и доказательство.",
+      "gap": "UC-TB-01 добавлен как общий сценарный шаблон; применимость и типоспецифичные правила требуют семантической проверки.",
       "rule_text": "Проверка полномочий, разрешительных оснований, допуска к площадке и исполнителей; доступ к объектам и технической документации по минимальным правам. Платформа не заменяет лицензирование и надзор.",
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
@@ -12270,7 +12378,8 @@
         }
       ],
       "uc_candidates": [
-        "UC-CT011-01"
+        "UC-CT011-01",
+        "UC-TB-01"
       ],
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
