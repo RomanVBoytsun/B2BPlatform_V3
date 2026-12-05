@@ -37,6 +37,7 @@
 - [28-profiled-vt-test-specifications.md](28-profiled-vt-test-specifications.md) — проект исполнимых сценариев VT-39–61 и минимальных тестовых данных.
 - [29-core-vt-test-specifications.md](29-core-vt-test-specifications.md) — проект исполнимых сценариев VT-01–38.
 - [30-vt-evidence-record-template.md](30-vt-evidence-record-template.md) — шаблон регистрации фактических результатов и доказательств VT.
+- [31-vt-test-data-design.md](31-vt-test-data-design.md) — проект семи синтетических наборов тестовых данных D-01–D-07 для VT-01–61.
 - [strategic-ddd.md](strategic-ddd.md)
 - [context-template.md](context-template.md)
 - [contract-development-standard.md](contract-development-standard.md)
