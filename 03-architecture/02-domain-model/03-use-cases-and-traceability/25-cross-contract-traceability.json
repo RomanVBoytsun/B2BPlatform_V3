@@ -8,7 +8,7 @@
       "section": "Бизнес-модель",
       "app": "A",
       "scope": "CP",
-      "owner": "DP-04/05/06 (уточнить)",
+      "owner": "DP-04/DP-03",
       "source": "05-joining-contract.md",
       "rule": "JC-02, JC-29",
       "common": "UM-01",
@@ -64,7 +64,19 @@
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-04",
+          "responsibility": "Владелец юридической модели и основания присоединения",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-03",
+          "responsibility": "Предоставляет идентичность организации",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-001-02",
@@ -72,7 +84,7 @@
       "section": "Роли",
       "app": "A",
       "scope": "CP",
-      "owner": "DP-04/05/06 (уточнить)",
+      "owner": "DP-04/DP-01/DP-02",
       "source": "05-joining-contract.md",
       "rule": "JC-23, JC-24",
       "common": "UM-02",
@@ -130,7 +142,24 @@
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-04",
+          "responsibility": "Определяет договорные роли сторон",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-01",
+          "responsibility": "Подтверждает лицо и Employment",
+          "role": "supporting"
+        },
+        {
+          "domain": "DP-02",
+          "responsibility": "Проверяет полномочия представителя",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-001-03",
@@ -138,7 +167,7 @@
       "section": "Юридические факты",
       "app": "A",
       "scope": "CP",
-      "owner": "DP-04/05/06 (уточнить)",
+      "owner": "DP-04/DP-26",
       "source": "05-joining-contract.md",
       "rule": "JC-21, JC-25, JC-35",
       "common": "UM-03",
@@ -211,7 +240,19 @@
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-04",
+          "responsibility": "Владелец юридических фактов CT-001 и их версий",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-26",
+          "responsibility": "Независимое хранение аудиторских доказательств",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-001-04",
@@ -219,7 +260,7 @@
       "section": "Жизненный цикл",
       "app": "A",
       "scope": "CP",
-      "owner": "DP-04/05/06 (уточнить)",
+      "owner": "DP-04/DP-05",
       "source": "05-joining-contract.md",
       "rule": "JC-08, JC-09, JC-10",
       "common": "UM-04",
@@ -298,7 +339,19 @@
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-04",
+          "responsibility": "Жизненный цикл договора присоединения",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-05",
+          "responsibility": "Жизненный цикл тенанта после юридического основания",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-001-05",
@@ -306,7 +359,7 @@
       "section": "Безопасность",
       "app": "A",
       "scope": "CP",
-      "owner": "DP-04/05/06 (уточнить)",
+      "owner": "DP-02/DP-06/DP-04/DP-07",
       "source": "05-joining-contract.md",
       "rule": "JC-14, JC-74, JC-75, JC-80",
       "common": "UM-05",
@@ -409,7 +462,29 @@
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-02",
+          "responsibility": "Авторитетная проверка полномочий",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-06",
+          "responsibility": "Выдача и отзыв индивидуальных Grant",
+          "role": "supporting"
+        },
+        {
+          "domain": "DP-04",
+          "responsibility": "Предоставляет договорное основание",
+          "role": "supporting"
+        },
+        {
+          "domain": "DP-07",
+          "responsibility": "Межтенантный доступ при применимости",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-001-06",
@@ -417,7 +492,7 @@
       "section": "Обязательства",
       "app": "A",
       "scope": "CP",
-      "owner": "DP-04/05/06 (уточнить)",
+      "owner": "DP-04/DP-05",
       "source": "05-joining-contract.md",
       "rule": "JC-29, JC-30",
       "common": "UM-06",
@@ -476,7 +551,19 @@
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-04",
+          "responsibility": "Владелец договорного основания и обязательств присоединения",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-05",
+          "responsibility": "Владелец операций provision, не юридического основания",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-001-07",
@@ -484,7 +571,7 @@
       "section": "Исполнение",
       "app": "C",
       "scope": "CP",
-      "owner": "DP-04/05/06 (уточнить)",
+      "owner": "DP-05/DP-04",
       "source": "05-joining-contract.md",
       "rule": "JC-15, JC-16, JC-18",
       "common": "UM-07",
@@ -560,7 +647,19 @@
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-05",
+          "responsibility": "Provision, создание/миграция/деактивация тенанта",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-04",
+          "responsibility": "Предоставляет подтверждённый договорный факт",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-001-08",
@@ -652,7 +751,7 @@
       "section": "Агрегаты",
       "app": "S",
       "scope": "CP",
-      "owner": "DP-04/05/06 (уточнить)",
+      "owner": "DP-04/DP-05",
       "source": "05-joining-contract.md",
       "rule": "JC-02, JC-07",
       "common": "UM-11",
@@ -710,7 +809,19 @@
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-04",
+          "responsibility": "Агрегаты договора и основания присоединения — кандидаты",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-05",
+          "responsibility": "Отдельные агрегаты операций жизненного цикла тенанта",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-001-12",
@@ -718,7 +829,7 @@
       "section": "Команды и события",
       "app": "A",
       "scope": "CP",
-      "owner": "DP-04/05/06 (уточнить)",
+      "owner": "DP-04/DP-05/DP-26",
       "source": "05-joining-contract.md",
       "rule": "JC-431, JC-432",
       "common": "UM-12",
@@ -786,7 +897,24 @@
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-04",
+          "responsibility": "Команды и события юридического договора",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-05",
+          "responsibility": "Команды и события provision/lifecycle",
+          "role": "supporting"
+        },
+        {
+          "domain": "DP-26",
+          "responsibility": "Независимый аудит значимых фактов",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-001-13",
@@ -794,7 +922,7 @@
       "section": "Транзакции",
       "app": "A",
       "scope": "CP",
-      "owner": "DP-04/05/06 (уточнить)",
+      "owner": "DP-04/DP-05/DP-02",
       "source": "05-joining-contract.md",
       "rule": "JC-07, JC-43, JC-80",
       "common": "UM-13",
@@ -872,7 +1000,24 @@
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-04",
+          "responsibility": "Согласованность юридического основания",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-05",
+          "responsibility": "Согласованность операций жизненного цикла тенанта",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-02",
+          "responsibility": "Актуальность полномочий в критической точке",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-001-14",
@@ -880,7 +1025,7 @@
       "section": "Сервисные границы",
       "app": "S",
       "scope": "CP",
-      "owner": "DP-04/05/06 (уточнить)",
+      "owner": "DP-04/DP-05",
       "source": "contexts/joining-contracts/service-boundary-assessment.md",
       "rule": "S1/S2",
       "common": "UM-14",
@@ -901,7 +1046,19 @@
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-04",
+          "responsibility": "Логическая граница Joining Contracts в Control Plane",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-05",
+          "responsibility": "Смежная ответственность Tenant Lifecycle; не тот же домен",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-001-15",
@@ -909,7 +1066,7 @@
       "section": "Аудит",
       "app": "A",
       "scope": "CP",
-      "owner": "DP-04/05/06 (уточнить)",
+      "owner": "DP-26/DP-04",
       "source": "05-joining-contract.md",
       "rule": "JC-50, JC-85",
       "common": "UM-15",
@@ -970,7 +1127,19 @@
       "uc_source": "03-architecture/02-domain-model/joining-contract-traceability/traceability.json",
       "uc_mapping_status": "Inherited partial (Унаследовано частично)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить факты между профильными областями CP; подтвердить владельца каждого юридического и операционного факта."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-26",
+          "responsibility": "Владелец независимых аудиторских доказательств",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-04",
+          "responsibility": "Источник юридических событий и оснований для аудита",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-014-01",
@@ -1024,7 +1193,14 @@
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-09",
+          "responsibility": "Договорная бизнес-модель и позиции CT-014",
+          "role": "primary"
+        }
+      ]
     },
     {
       "id": "TRM-014-02",
@@ -1032,7 +1208,7 @@
       "section": "Роли",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-09",
+      "owner": "DP-09/DP-02/DP-06",
       "source": "07-it-outsourcing-contract.md",
       "rule": "IT-08, IT-21",
       "common": "UM-02",
@@ -1078,7 +1254,24 @@
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-09",
+          "responsibility": "Договорные роли и условия участия",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-02",
+          "responsibility": "Проверка полномочий представителей",
+          "role": "supporting"
+        },
+        {
+          "domain": "DP-06",
+          "responsibility": "Индивидуальные Grant на доступ",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-014-03",
@@ -1156,7 +1349,14 @@
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-09",
+          "responsibility": "Юридические факты, условия и версии договора",
+          "role": "primary"
+        }
+      ]
     },
     {
       "id": "TRM-014-04",
@@ -1164,7 +1364,7 @@
       "section": "Жизненный цикл",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-09",
+      "owner": "DP-09/DP-10",
       "source": "07-it-outsourcing-contract.md",
       "rule": "IT-15, IT-19, IT-20",
       "common": "UM-04",
@@ -1222,7 +1422,19 @@
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-09",
+          "responsibility": "Жизненный цикл договора",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-10",
+          "responsibility": "Жизненный цикл исполнения и остаточных работ",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-014-05",
@@ -1230,7 +1442,7 @@
       "section": "Безопасность",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-02/06/09",
+      "owner": "DP-02/DP-06/DP-09/DP-26",
       "source": "07-it-outsourcing-contract.md",
       "rule": "IT-25, IT-27, IT-34, IT-35",
       "common": "UM-05",
@@ -1301,7 +1513,29 @@
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-02",
+          "responsibility": "Проверка полномочий",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-06",
+          "responsibility": "Grant и отзыв доступа",
+          "role": "supporting"
+        },
+        {
+          "domain": "DP-09",
+          "responsibility": "Договорный Entitlement и основание доступа",
+          "role": "supporting"
+        },
+        {
+          "domain": "DP-26",
+          "responsibility": "Независимый аудит",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-014-06",
@@ -1309,7 +1543,7 @@
       "section": "Обязательства",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-09/10",
+      "owner": "DP-09/DP-10",
       "source": "07-it-outsourcing-contract.md",
       "rule": "IT-37, IT-38, TX-02",
       "common": "UM-06",
@@ -1360,7 +1594,19 @@
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-09",
+          "responsibility": "Договорные позиции и основания обязательств",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-10",
+          "responsibility": "Обязательства исполнения и WorkItem",
+          "role": "primary"
+        }
+      ]
     },
     {
       "id": "TRM-014-07",
@@ -1433,7 +1679,14 @@
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-10",
+          "responsibility": "Заявки, работы, задачи и WorkResult",
+          "role": "primary"
+        }
+      ]
     },
     {
       "id": "TRM-014-08",
@@ -1441,7 +1694,7 @@
       "section": "SLA",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-11",
+      "owner": "DP-11/DP-09/DP-10",
       "source": "07-it-outsourcing-contract.md",
       "rule": "IT-62, IT-63, IT-64",
       "common": "UM-08",
@@ -1498,7 +1751,24 @@
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-11",
+          "responsibility": "Измерения SLA и воспроизводимость расчёта",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-09",
+          "responsibility": "Поставляет договорные параметры SLA",
+          "role": "supporting"
+        },
+        {
+          "domain": "DP-10",
+          "responsibility": "Поставляет факты исполнения",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-014-09",
@@ -1506,7 +1776,7 @@
       "section": "Приёмка",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-12",
+      "owner": "DP-12/DP-10",
       "source": "07-it-outsourcing-contract.md",
       "rule": "IT-66, IT-67, TX-06",
       "common": "UM-09",
@@ -1557,7 +1827,19 @@
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-12",
+          "responsibility": "Решения и факты приёмки",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-10",
+          "responsibility": "Предоставляет результат и доказательства",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-014-10",
@@ -1565,7 +1847,7 @@
       "section": "Финансы",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-13",
+      "owner": "DP-13/DP-12/DP-09",
       "source": "07-it-outsourcing-contract.md",
       "rule": "IT-68, IT-69, IT-71, TX-08",
       "common": "UM-10",
@@ -1628,7 +1910,24 @@
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-13",
+          "responsibility": "Расчёты, финансовые документы и оплаты",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-12",
+          "responsibility": "Предоставляет подтверждённый объём приёмки",
+          "role": "supporting"
+        },
+        {
+          "domain": "DP-09",
+          "responsibility": "Поставляет применимые договорные условия",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-014-11",
@@ -1636,7 +1935,7 @@
       "section": "Агрегаты",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-09–13",
+      "owner": "DP-09/DP-10/DP-11/DP-12/DP-13",
       "source": "contexts/it-outsourcing/README.md",
       "rule": "IT-DDD-01, IT-DDD-04, IT-DDD-06",
       "common": "UM-11",
@@ -1695,7 +1994,34 @@
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-09",
+          "responsibility": "Агрегаты договора и позиций",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-10",
+          "responsibility": "Агрегаты исполнения и результата",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-11",
+          "responsibility": "Агрегат SLA",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-12",
+          "responsibility": "Агрегат приёмки",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-13",
+          "responsibility": "Агрегаты расчёта и документов",
+          "role": "primary"
+        }
+      ]
     },
     {
       "id": "TRM-014-12",
@@ -1703,7 +2029,7 @@
       "section": "Команды и события",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-09–13",
+      "owner": "DP-09/DP-10/DP-11/DP-12/DP-13",
       "source": "contexts/it-outsourcing/commands-events.md",
       "rule": "IT-DDD-11, IT-DDD-13, IT-DDD-16",
       "common": "UM-12",
@@ -1765,7 +2091,34 @@
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-09",
+          "responsibility": "Команды и события договора",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-10",
+          "responsibility": "Команды и события исполнения",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-11",
+          "responsibility": "Команды и события SLA",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-12",
+          "responsibility": "Команды и события приёмки",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-13",
+          "responsibility": "Команды и события расчётов",
+          "role": "primary"
+        }
+      ]
     },
     {
       "id": "TRM-014-13",
@@ -1773,7 +2126,7 @@
       "section": "Транзакции",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-09–13",
+      "owner": "DP-09/DP-10/DP-12/DP-13",
       "source": "contexts/it-outsourcing/transactions.md",
       "rule": "IT-DDD-31, IT-DDD-34, IT-DDD-39",
       "common": "UM-13",
@@ -1835,7 +2188,29 @@
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-09",
+          "responsibility": "Проверка версии и договорного основания",
+          "role": "supporting"
+        },
+        {
+          "domain": "DP-10",
+          "responsibility": "Атомарность обязательств и работ",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-12",
+          "responsibility": "Конкурентная приёмка и остаток объёма",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-13",
+          "responsibility": "Идемпотентность начислений и документов",
+          "role": "primary"
+        }
+      ]
     },
     {
       "id": "TRM-014-14",
@@ -1843,7 +2218,7 @@
       "section": "Сервисные границы",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-09–13",
+      "owner": "DP-09/DP-10/DP-11/DP-12/DP-13",
       "source": "contexts/it-outsourcing/service-boundary-assessment.md",
       "rule": "IT-DDD-51, IT-DDD-52, IT-DDD-60",
       "common": "UM-14",
@@ -1900,7 +2275,34 @@
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-09",
+          "responsibility": "Логическая область Contract Management",
+          "role": "candidate"
+        },
+        {
+          "domain": "DP-10",
+          "responsibility": "Логическая область Service Fulfilment",
+          "role": "candidate"
+        },
+        {
+          "domain": "DP-11",
+          "responsibility": "Логическая область SLA Management",
+          "role": "candidate"
+        },
+        {
+          "domain": "DP-12",
+          "responsibility": "Логическая область Service Acceptance",
+          "role": "candidate"
+        },
+        {
+          "domain": "DP-13",
+          "responsibility": "Логическая область Financial Settlement",
+          "role": "candidate"
+        }
+      ]
     },
     {
       "id": "TRM-014-15",
@@ -1908,7 +2310,7 @@
       "section": "Аудит",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-26",
+      "owner": "DP-26/DP-09/DP-10/DP-12/DP-13",
       "source": "contexts/it-outsourcing/transactions.md",
       "rule": "IT-DDD-40, IT-36",
       "common": "UM-15",
@@ -1955,7 +2357,34 @@
       "uc_source": "03-architecture/02-domain-model/contexts/it-outsourcing/use-cases.md",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-26",
+          "responsibility": "Владелец независимых аудиторских доказательств",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-09",
+          "responsibility": "Источник договорных фактов",
+          "role": "supporting"
+        },
+        {
+          "domain": "DP-10",
+          "responsibility": "Источник фактов исполнения",
+          "role": "supporting"
+        },
+        {
+          "domain": "DP-12",
+          "responsibility": "Источник решений приёмки",
+          "role": "supporting"
+        },
+        {
+          "domain": "DP-13",
+          "responsibility": "Источник финансовых фактов",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-015-01",
@@ -1963,7 +2392,7 @@
       "section": "Бизнес-модель",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-09",
+      "owner": "DP-09/DP-22",
       "source": "08-onec-support-contract.md",
       "rule": "1C-D01-01, 1C-D01-02, 1C-D01-03",
       "common": "UM-01",
@@ -1995,7 +2424,19 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-09",
+          "responsibility": "Общая договорная модель CT-015, только применимые общие условия",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-22",
+          "responsibility": "Специализированная модель сопровождения 1С",
+          "role": "primary"
+        }
+      ]
     },
     {
       "id": "TRM-015-02",
@@ -2003,7 +2444,7 @@
       "section": "Роли",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-09",
+      "owner": "DP-09/DP-02/DP-06/DP-22",
       "source": "08-onec-support-contract.md",
       "rule": "1C-D02-01, 1C-D02-02, 1C-D02-03",
       "common": "UM-02",
@@ -2035,7 +2476,29 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-09",
+          "responsibility": "Договорные роли CT-015",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-02",
+          "responsibility": "Проверка полномочий представителей",
+          "role": "supporting"
+        },
+        {
+          "domain": "DP-06",
+          "responsibility": "Grant на разрешённые ресурсы",
+          "role": "supporting"
+        },
+        {
+          "domain": "DP-22",
+          "responsibility": "Специализированные роли сопровождения 1С — если определены CT-015",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-015-03",
@@ -2043,7 +2506,7 @@
       "section": "Юридические факты",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-09",
+      "owner": "DP-09/DP-22",
       "source": "08-onec-support-contract.md",
       "rule": "1C-D03-01, 1C-D03-02, 1C-D03-03",
       "common": "UM-03",
@@ -2077,7 +2540,19 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-09",
+          "responsibility": "Юридические факты и версии договора",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-22",
+          "responsibility": "Факты лицензий/подписок и объектов сопровождения в пределах подтверждённой модели",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-015-04",
@@ -2085,7 +2560,7 @@
       "section": "Жизненный цикл",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-09",
+      "owner": "DP-09/DP-22",
       "source": "08-onec-support-contract.md",
       "rule": "1C-D04-01, 1C-D04-02, 1C-D04-03",
       "common": "UM-04",
@@ -2117,7 +2592,19 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-09",
+          "responsibility": "Юридический жизненный цикл CT-015",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-22",
+          "responsibility": "Независимые жизненные циклы лицензий, подписок, ИБ и обновлений",
+          "role": "primary"
+        }
+      ]
     },
     {
       "id": "TRM-015-05",
@@ -2125,7 +2612,7 @@
       "section": "Безопасность",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-02/06/09",
+      "owner": "DP-02/DP-06/DP-09/DP-22/DP-26",
       "source": "08-onec-support-contract.md",
       "rule": "1C-D05-01, 1C-D05-02, 1C-D05-03",
       "common": "UM-05",
@@ -2159,7 +2646,34 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-02",
+          "responsibility": "Проверка полномочий",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-06",
+          "responsibility": "Grant и отзыв доступа",
+          "role": "supporting"
+        },
+        {
+          "domain": "DP-09",
+          "responsibility": "Договорное основание и Entitlement",
+          "role": "supporting"
+        },
+        {
+          "domain": "DP-22",
+          "responsibility": "Scope сопровождения и технические объекты",
+          "role": "supporting"
+        },
+        {
+          "domain": "DP-26",
+          "responsibility": "Независимый аудит",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-015-06",
@@ -2167,7 +2681,7 @@
       "section": "Обязательства",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-09/10; профиль DP-22",
+      "owner": "DP-09/DP-10/DP-22",
       "source": "08-onec-support-contract.md",
       "rule": "1C-D06-01, 1C-D06-02, 1C-D06-03",
       "common": "UM-06",
@@ -2202,7 +2716,24 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-09",
+          "responsibility": "Договорные позиции и основания обязательств",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-10",
+          "responsibility": "Общие обязательства исполнения, если совпадают инварианты",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-22",
+          "responsibility": "Специализированный Support Scope и обязательства по объектам 1С",
+          "role": "primary"
+        }
+      ]
     },
     {
       "id": "TRM-015-07",
@@ -2210,7 +2741,7 @@
       "section": "Исполнение",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-10; профиль DP-22",
+      "owner": "DP-10/DP-22",
       "source": "08-onec-support-contract.md",
       "rule": "1C-D07-01, 1C-D07-02, 1C-D07-03",
       "common": "UM-07",
@@ -2245,7 +2776,19 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-10",
+          "responsibility": "Общие заявки/работы/результаты при совпадении семантики",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-22",
+          "responsibility": "Специализированные операции сопровождения и обновлений 1С",
+          "role": "primary"
+        }
+      ]
     },
     {
       "id": "TRM-015-08",
@@ -2253,7 +2796,7 @@
       "section": "SLA",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-11",
+      "owner": "DP-11/DP-09/DP-22",
       "source": "08-onec-support-contract.md",
       "rule": "1C-D08-01, 1C-D08-02, 1C-D08-03",
       "common": "UM-08",
@@ -2287,7 +2830,24 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-11",
+          "responsibility": "SLA измерения, если применим общий механизм",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-09",
+          "responsibility": "Договорные параметры SLA",
+          "role": "supporting"
+        },
+        {
+          "domain": "DP-22",
+          "responsibility": "Специализированные окна/условия сопровождения — если предусмотрены CT-015",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-015-09",
@@ -2295,7 +2855,7 @@
       "section": "Приёмка",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-12",
+      "owner": "DP-12/DP-10/DP-22",
       "source": "08-onec-support-contract.md",
       "rule": "1C-D09-01, 1C-D09-02, 1C-D09-03",
       "common": "UM-09",
@@ -2329,7 +2889,24 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-12",
+          "responsibility": "Решения о приёмке по CT-015",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-10",
+          "responsibility": "Предоставляет результат и доказательства",
+          "role": "supporting"
+        },
+        {
+          "domain": "DP-22",
+          "responsibility": "Поставляет доказательства обновлений и проверок 1С",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-015-10",
@@ -2337,7 +2914,7 @@
       "section": "Финансы",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-13",
+      "owner": "DP-13/DP-09/DP-22",
       "source": "08-onec-support-contract.md",
       "rule": "1C-D10-01, 1C-D10-02, 1C-D10-03",
       "common": "UM-10",
@@ -2371,7 +2948,24 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-13",
+          "responsibility": "Расчёты и финансовые документы CT-015",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-09",
+          "responsibility": "Поставляет применимые условия и цены",
+          "role": "supporting"
+        },
+        {
+          "domain": "DP-22",
+          "responsibility": "Поставляет специализированные основания лицензий/подписок/работ",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-015-11",
@@ -2379,7 +2973,7 @@
       "section": "Агрегаты",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-09–13; профиль DP-22",
+      "owner": "DP-09/DP-10/DP-11/DP-12/DP-13/DP-22",
       "source": "08-onec-support-contract.md",
       "rule": "1C-D11-01, 1C-D11-02, 1C-D11-03",
       "common": "UM-11",
@@ -2413,7 +3007,39 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-09",
+          "responsibility": "Агрегаты договора и позиций",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-10",
+          "responsibility": "Агрегаты исполнения при совпадении инвариантов",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-11",
+          "responsibility": "Агрегаты SLA при применимости",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-12",
+          "responsibility": "Агрегаты приёмки при применимости",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-13",
+          "responsibility": "Финансовые агрегаты при применимости",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-22",
+          "responsibility": "Специализированные агрегаты сопровождения 1С — кандидаты",
+          "role": "primary"
+        }
+      ]
     },
     {
       "id": "TRM-015-12",
@@ -2421,7 +3047,7 @@
       "section": "Команды и события",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-09–13; профиль DP-22",
+      "owner": "DP-09/DP-10/DP-22",
       "source": "08-onec-support-contract.md",
       "rule": "1C-D12-01, 1C-D12-02, 1C-D12-03",
       "common": "UM-12",
@@ -2455,7 +3081,24 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-09",
+          "responsibility": "Команды/события договора",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-10",
+          "responsibility": "Команды/события исполнения",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-22",
+          "responsibility": "Команды/события 1С-специализации",
+          "role": "primary"
+        }
+      ]
     },
     {
       "id": "TRM-015-13",
@@ -2463,7 +3106,7 @@
       "section": "Транзакции",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-09–13; профиль DP-22",
+      "owner": "DP-09/DP-10/DP-12/DP-13/DP-22",
       "source": "08-onec-support-contract.md",
       "rule": "1C-D13-01, 1C-D13-02, 1C-D13-03",
       "common": "UM-13",
@@ -2497,7 +3140,34 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Candidate mapping (Кандидат сопоставления)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-09",
+          "responsibility": "Проверка применимой версии договора",
+          "role": "supporting"
+        },
+        {
+          "domain": "DP-10",
+          "responsibility": "Гарантии работ и WorkResult",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-12",
+          "responsibility": "Гарантии совокупной приёмки",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-13",
+          "responsibility": "Идемпотентность расчётов",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-22",
+          "responsibility": "Специализированные транзакции обновлений и лицензий — требуют проверки",
+          "role": "candidate"
+        }
+      ]
     },
     {
       "id": "TRM-015-14",
@@ -2505,7 +3175,7 @@
       "section": "Сервисные границы",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-09–13; профиль DP-22",
+      "owner": "DP-09/DP-10/DP-11/DP-12/DP-13/DP-22",
       "source": "08-onec-support-contract.md",
       "rule": "1C-D14-01, 1C-D14-02, 1C-D14-03",
       "common": "UM-14",
@@ -2537,7 +3207,39 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Разделить ответственность по фактам: договорные условия, исполнение, SLA, приёмка, расчёт; DP-09–13 — не единый владелец и не один BC."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-09",
+          "responsibility": "Contract Management — логическая область",
+          "role": "candidate"
+        },
+        {
+          "domain": "DP-10",
+          "responsibility": "Service Fulfilment — логическая область",
+          "role": "candidate"
+        },
+        {
+          "domain": "DP-11",
+          "responsibility": "SLA — логическая область",
+          "role": "candidate"
+        },
+        {
+          "domain": "DP-12",
+          "responsibility": "Acceptance — логическая область",
+          "role": "candidate"
+        },
+        {
+          "domain": "DP-13",
+          "responsibility": "Financial Settlement — логическая область",
+          "role": "candidate"
+        },
+        {
+          "domain": "DP-22",
+          "responsibility": "1C Support Specialization — логическая область",
+          "role": "candidate"
+        }
+      ]
     },
     {
       "id": "TRM-015-15",
@@ -2545,7 +3247,7 @@
       "section": "Аудит",
       "app": "A",
       "scope": "OB",
-      "owner": "DP-26",
+      "owner": "DP-26/DP-22/DP-09",
       "source": "08-onec-support-contract.md",
       "rule": "1C-D15-01, 1C-D15-02, 1C-D15-03",
       "common": "UM-15",
@@ -2577,7 +3279,24 @@
       "uc_source": "03-architecture/02-domain-model/03-use-cases-and-traceability/29-uc-registry-review.json",
       "uc_mapping_status": "Gap (Нет связи с UC)",
       "owner_review_status": "Candidate — requires semantic confirmation (Кандидат — требует семантического подтверждения)",
-      "owner_review_note": "Подтвердить владельца именно авторитетного бизнес-факта; участие в процессе или предоставление данных не означает владение."
+      "owner_review_note": "Кандидатное распределение по авторитетным фактам и участвующим областям; требует подтверждения против исходных требований, инвариантов и источников истины. Supporting не означает владение.",
+      "owner_candidates": [
+        {
+          "domain": "DP-26",
+          "responsibility": "Владелец независимых аудиторских доказательств",
+          "role": "primary"
+        },
+        {
+          "domain": "DP-22",
+          "responsibility": "Источник специализированных фактов сопровождения",
+          "role": "supporting"
+        },
+        {
+          "domain": "DP-09",
+          "responsibility": "Источник договорных фактов",
+          "role": "supporting"
+        }
+      ]
     },
     {
       "id": "TRM-002-01",
