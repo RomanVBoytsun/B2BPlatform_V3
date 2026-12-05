@@ -1,6 +1,6 @@
 # PoC-3 — сценарии IAM, авторизации и BFF
 
-Статус: Draft (Черновик). Все сценарии Not Run (Не выполнено). Источники: [§19–23](../../01-requirements/04-design-validation-and-acceptance.md), [D](../../01-requirements/appendices/d-client-authorization.md), [E](../../01-requirements/appendices/e-contracts-and-documents.md), [C](../../01-requirements/appendices/c-administrator-recovery.md), [G](../../01-requirements/appendices/g-authority-confirmation-and-write-revocation.md). Исходные критерии не изменяются. Тестовый стенд, код и ответственные открыты.
+Статус: Draft (Черновик). Все сценарии Not Run (Не выполнено). Источники: [§19–23](../../02-functional-requirements/04-design-validation-and-acceptance.md), [D](../../02-functional-requirements/appendices/d-client-authorization.md), [E](../../02-functional-requirements/appendices/e-contracts-and-documents.md), [C](../../02-functional-requirements/appendices/c-administrator-recovery.md), [G](../../02-functional-requirements/appendices/g-authority-confirmation-and-write-revocation.md). Исходные критерии не изменяются. Тестовый стенд, код и ответственные открыты.
 
 | ID | Проверка | Предусловия | Действие | Ожидаемый результат | Источник |
 |---|---|---|---|---|---|
