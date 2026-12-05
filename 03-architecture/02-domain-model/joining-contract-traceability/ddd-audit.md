@@ -1,5 +1,7 @@
 # DDD-модель, владение данными и межконтекстные контракты CT-001
 
+Режим MD/JSON: сводное представление; машинные записи и связи — в связанном JSON.
+
 [CT-001](../05-joining-contract.md) · [DDD-паспорт](../contexts/joining-contracts/README.md) · [Регламент DDD](../00-ddd-design-standard.md) · [JSON](ddd-audit.json).
 
 | ID | Направление | CT-V |
