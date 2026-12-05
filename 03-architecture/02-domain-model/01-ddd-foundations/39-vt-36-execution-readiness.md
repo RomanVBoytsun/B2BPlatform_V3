@@ -21,7 +21,15 @@
 | Реальные БД, тестовые роли и фикстуры | В репозитории нет подтверждённых результатов создания стенда; PoC-1–8 и VT-01–61 зарегистрированы как Not Run | Not Confirmed |
 | CI/CD проверки | Для commit с VT-36 документацией не обнаружены workflow runs и commit status checks | CI result: No checks reported |
 
-## 2. Значение для VT-36
+## 2. Дополнительная архитектурная детализация
+
+Согласованы и зафиксированы:
+- [изоляция БД и Tenant DB Resolver](../../06-data-model/02-database-isolation-and-tenant-resolution.md);
+- [матрица service identities и PostgreSQL roles](../../06-data-model/03-service-identities-and-postgresql-roles.md): классы DB roles, границы runtime/migration/backup/restore/monitoring/DBA, минимальные grants и tenant-bound выдача credentials.
+
+Эта детализация закрывает часть архитектурных вопросов, но не подтверждает реализацию DB roles, credential broker, Tenant DB Resolver, connection pools или сетевых ACL.
+
+## 3. Значение для VT-36
 
 Согласование логической архитектуры изоляции БД и Tenant DB Resolver является проектным результатом, но не меняет статус реализации или технического испытания. Фактические DB roles/grants, пулы, сетевые ACL и механизмы секретов по-прежнему не подтверждены.
 
@@ -37,7 +45,7 @@
 - Failed не присваивается: негативное испытание не проводилось;
 - Passed не присваивается: фактических доказательств изоляции нет.
 
-## 3. Что требуется для снятия блокировки
+## 4. Что требуется для снятия блокировки
 
 1. Подтвердить доступный тестовый Prototype и его фактическую топологию.
 2. Предоставить безопасный перечень логических БД, DB endpoints, ролей и служебных identities без раскрытия секретов.
@@ -48,7 +56,7 @@
 
 После выполнения предусловий VT-36 запускается по сценариям A–I из [спецификации VT-36](38-vt-36-database-isolation-matrix.md). Частичный прогон фиксируется по каждому сценарию и не позволяет присвоить Passed всей проверке до покрытия всех применимых сценариев.
 
-## 4. Источники
+## 5. Источники
 
 - [ADR Owner Business OB-01–10](../../08-adr/02-owner-business-storage.md)
 - [Модель владения данными](../../06-data-model/01-data-ownership-draft.md)
@@ -58,5 +66,6 @@
 - [Исходный код](../../../08-development/03-source-code/README.md)
 - [PoC-1–8: матрица и статусы](../../../08-development/02-proof-of-concept/poc-audit.md)
 - [Спецификация VT-36](38-vt-36-database-isolation-matrix.md)
+- [Матрица служебных идентичностей и ролей PostgreSQL](../../06-data-model/03-service-identities-and-postgresql-roles.md)
 
 **Итог:** документальная подготовка VT-36 завершена; фактическое испытание ожидает готовности и подтверждения тестового стенда.
