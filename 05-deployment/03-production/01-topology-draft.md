@@ -1,6 +1,6 @@
 # Production — топология Draft v0.1
 
-![Production](../../03-architecture/diagrams/production.svg)
+![Production](../../03-architecture/diagrams/platform-and-deployment/production.svg)
 
 ARCH-09: единая логическая архитектура. Предложения: балансировка Edge; независимое масштабирование Gateway/BFF, Platform API, Tenant API; распределение БД по кластерам; выделение нагруженных модулей; отказоустойчивые IAM/брокер; отдельное документное/архивное хранилище; внешняя конфигурация и автоматизация. Kubernetes — исторический кандидат, не утверждён для V2. Количество узлов, экземпляров, кластеров и механизм оркестрации открыты.
 
