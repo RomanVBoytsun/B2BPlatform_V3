@@ -265,7 +265,7 @@ ST-R03–05 остаются открытыми. ROOT и BOOT разгранич
 
 ## ST-R03/04 — дополнение H.1–H.3
 
-[H.1–H.3](../../../01-requirements/appendices/h-audit-export-and-archive.md) задаёт обязательные нормативы; открытые общие параметры [Independent Audit](../../07-security-model/12-independent-audit.md) не ослабляют их. Юридическая применимость и специальные сроки остаются предметом проверки.
+[H.1–H.3](../../../02-functional-requirements/appendices/h-audit-export-and-archive.md) задаёт обязательные нормативы; открытые общие параметры [Independent Audit](../../07-security-model/12-independent-audit.md) не ослабляют их. Юридическая применимость и специальные сроки остаются предметом проверки.
 
 | ID | Сценарий | Ожидаемый результат | Правила |
 |---|---|---|---|
