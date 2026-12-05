@@ -67,4 +67,4 @@ BusinessCalendar, CalendarVersion, CalendarDay, CalendarException, WorkingHoursR
 ## 5. Объём прототипа
 My Tasks — базовая полноценная рабочая очередь; Mail Client — базовый встроенный клиент существующей почты, без собственного почтового сервера; Business Calendar — государственные и организационные календари и расчёт рабочих дней; календари подразделений в P1 не ведутся. Видео/голос, сложное планирование ресурсов, собственный почтовый сервер, расширенная аналитика и сложная автоматизация — вне прототипа.
 
-Связи: [уведомления и чаты](47-notifications-and-chat.md), [договорная функциональность](43-contract-management-coverage.md), [технический проект](../../02-architecture/41-prototype-technical-design.md), [границы прототипа](40-prototype-scope.md), [пользователи и права](46-users-roles-permissions.md).
+Связи: [уведомления и чаты](47-notifications-and-chat.md), [договорная функциональность](43-contract-management-coverage.md), [технический проект](../../03-architecture/41-prototype-technical-design.md), [границы прототипа](40-prototype-scope.md), [пользователи и права](46-users-roles-permissions.md).
