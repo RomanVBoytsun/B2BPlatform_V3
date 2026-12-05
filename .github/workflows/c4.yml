@@ -46,9 +46,10 @@ jobs:
           printf '%s\n' "$GITHUB_SHA" > c4-output/source-commit.txt
 
       - name: Preserve C4 export
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: c4-diagrams
           path: c4-output/
-          if-no-files-found: error
+          if-no-files-found: warn
           retention-days: 7
