@@ -48,11 +48,11 @@
 
 - [ADR Owner Business OB-01–10](../../08-adr/02-owner-business-storage.md)
 - [Модель владения данными](../../06-data-model/01-data-ownership-draft.md)
-- [Топология Prototype](../../../../05-deployment/02-prototype/01-topology-draft.md)
-- [Сеть и конфигурация](../../../../05-deployment/04-network-and-configuration/README.md)
-- [Эксплуатация данных](../../../../05-deployment/05-data-operations/README.md)
-- [Исходный код](../../../../08-development/03-source-code/README.md)
-- [PoC-1–8: матрица и статусы](../../../../08-development/02-proof-of-concept/poc-audit.md)
+- [Топология Prototype](../../../05-deployment/02-prototype/01-topology-draft.md)
+- [Сеть и конфигурация](../../../05-deployment/04-network-and-configuration/README.md)
+- [Эксплуатация данных](../../../05-deployment/05-data-operations/README.md)
+- [Исходный код](../../../08-development/03-source-code/README.md)
+- [PoC-1–8: матрица и статусы](../../../08-development/02-proof-of-concept/poc-audit.md)
 - [Спецификация VT-36](38-vt-36-database-isolation-matrix.md)
 
 **Итог:** документальная подготовка VT-36 завершена; фактическое испытание ожидает готовности и подтверждения тестового стенда.
