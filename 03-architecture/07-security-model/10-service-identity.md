@@ -4,11 +4,11 @@
 
 Централизованная логическая модель служебных идентичностей с возможностью развития до динамической Workload Identity. Service Identity Management — функциональная область, не обязательный самостоятельный микросервис.
 
-![Идентичности человека и компонента](../diagrams/service-human-identity.svg)
+![Идентичности человека и компонента](../diagrams/organization-and-services/service-human-identity.svg)
 
 Идентичность физического лица (Person, Account, Employment) отличается от идентичности компонента. Permission, МЧД и IAD относятся к проверке полномочий человека, а не к юридическим полномочиям программного компонента.
 
-![Логическое управление служебными идентичностями](../diagrams/service-identity-management.svg)
+![Логическое управление служебными идентичностями](../diagrams/organization-and-services/service-identity-management.svg)
 
 Управление включает регистрацию, аутентификацию, политики, выдачу учётных данных, ротацию, отзыв и аудит; взаимодействует с Secrets Management, Key Management и Independent Audit.
 
@@ -23,19 +23,19 @@
 | Resource Scope | Область допустимых ресурсов |
 | Environment Scope | Среда развёртывания |
 
-![Логическая служба и экземпляры](../diagrams/service-workload-identity.svg)
+![Логическая служба и экземпляры](../diagrams/organization-and-services/service-workload-identity.svg)
 
 Реплики принадлежат одной логической службе; архитектура допускает индивидуальную идентификацию и отзыв экземпляра. Ротация учётных данных не создаёт новую логическую идентичность. Это концептуальная модель, не утверждённые поля API или БД.
 
 ## Идентичность и бизнес-контекст
 
-![Независимые проверки контекста](../diagrams/service-business-context.svg)
+![Независимые проверки контекста](../diagrams/organization-and-services/service-business-context.svg)
 
 Служебный контекст: service_id, instance_id, environment, audience, служебные разрешения. Пользовательский бизнес-контекст: person_id, employment_id, organization_id, tenant_id, ресурс и действие. Состав приведён концептуально, не как обязательные JWT claims. При пользовательской операции целевой компонент независимо проверяет служебные и бизнес-полномочия, актуальность основания и доверенный ресурс; полномочия сервиса не переносятся на пользователя автоматически. Для чисто служебной операции не требуется фиктивная идентичность человека.
 
 ## Сценарии взаимодействия
 
-![Сценарии взаимодействия](../diagrams/service-interaction-scenarios.svg)
+![Сценарии взаимодействия](../diagrams/organization-and-services/service-interaction-scenarios.svg)
 
 | Код | Сценарий | Основание и проверки |
 |---|---|---|
@@ -49,11 +49,11 @@ OBO/Token Exchange — поддерживаемая архитектурная �
 
 Control Plane, Owner Business, Tenant Data Plane, Shared Infrastructure, Security Infrastructure и Deployment Infrastructure — области служебных полномочий; принадлежность к одной области не даёт автоматически прав в другой.
 
-![Служебный доступ к тенантам](../diagrams/service-tenant-scope.svg)
+![Служебный доступ к тенантам](../diagrams/organization-and-services/service-tenant-scope.svg)
 
 Один компонент может обслуживать много тенантов; отдельная копия каждого компонента на тенант не обязательна. Сервер проверяет доверенный tenant_id, Tenant State, маршрутизацию, ресурс и разрешение; используются отдельные учётные данные БД тенантов. Проверки SEC и KEY сохраняются. Схема не фиксирует физическую топологию.
 
-![Изоляция сред](../diagrams/service-environment-isolation.svg)
+![Изоляция сред](../diagrams/organization-and-services/service-environment-isolation.svg)
 
 Учётные данные непроизводственных сред не дают доступа к Production. MVP — этап продукта, а не обязательно отдельная среда; карта сред открыта.
 
@@ -72,7 +72,7 @@ Control Plane, Owner Business, Tenant Data Plane, Shared Infrastructure, Securit
 
 ## Жизненный цикл
 
-![Жизненный цикл служебной идентичности](../diagrams/service-identity-lifecycle.svg)
+![Жизненный цикл служебной идентичности](../diagrams/organization-and-services/service-identity-lifecycle.svg)
 
 Registered, PendingActivation, Active, Suspended, Revoked, Decommissioned — концептуальные состояния; не окончательная таблица переходов. Приостановление не является обязательным этапом перед отзывом. Отзыв учётных данных и логической идентичности различаются; прекращение уже выданных полномочий и сессий должно учитывать SEC, KEY и G.
 
