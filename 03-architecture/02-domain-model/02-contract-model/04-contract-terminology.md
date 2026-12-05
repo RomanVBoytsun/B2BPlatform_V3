@@ -32,4 +32,4 @@
 | CT-014, CT-015 | Владелец | Owner Business / Owner Business DB |
 | 12 хозяйственных типов Пользователей | Определяется отдельно по типу | Соответствующая Tenant DB |
 
-[Реестр](02-contract-types.md) · [CT-001](05-joining-contract.md) · [К доменной модели](README.md)
+[Реестр](02-contract-types.md) · [CT-001](05-joining-contract.md) · [К доменной модели](../README.md)
