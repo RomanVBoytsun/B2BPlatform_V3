@@ -430,11 +430,11 @@ CORE-01 формирует события и содержание системн
 ## 17. Связанные документы
 
 - [Единый шаблон функционального блока](../../00-functional-block-template.md).
-- [Модульная функциональная архитектура](../../../../../../01-requirements/functional-model/52-modular-functional-architecture.md).
-- [Приоритеты P1–P4](../../../../../../01-requirements/functional-model/53-functional-priorities.md).
-- [Функциональный состав прототипа](../../../../../../01-requirements/functional-model/54-prototype-functional-scope.md).
-- [Архитектурные принципы](../../../../../../02-architecture/00-architecture-principles.md).
-- [Обзор архитектуры](../../../../../../02-architecture/01-architecture-overview.md).
-- [Корневые полномочия](../../../../../../02-architecture/07-security-model/03-root-authority.md).
-- [Критические операции](../../../../../../02-architecture/07-security-model/06-critical-operations.md).
-- [Независимый аудит](../../../../../../02-architecture/07-security-model/12-independent-audit.md).
+- [Модульная функциональная архитектура](../../../../../../02-functional-requirements/functional-model/52-modular-functional-architecture.md).
+- [Приоритеты P1–P4](../../../../../../02-functional-requirements/functional-model/53-functional-priorities.md).
+- [Функциональный состав прототипа](../../../../../../02-functional-requirements/functional-model/54-prototype-functional-scope.md).
+- [Архитектурные принципы](../../../../../../03-architecture/00-architecture-principles.md).
+- [Обзор архитектуры](../../../../../../03-architecture/01-architecture-overview.md).
+- [Корневые полномочия](../../../../../../03-architecture/07-security-model/03-root-authority.md).
+- [Критические операции](../../../../../../03-architecture/07-security-model/06-critical-operations.md).
+- [Независимый аудит](../../../../../../03-architecture/07-security-model/12-independent-audit.md).
