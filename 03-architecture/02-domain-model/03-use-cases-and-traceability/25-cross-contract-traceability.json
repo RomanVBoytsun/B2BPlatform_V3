@@ -2244,7 +2244,14 @@
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "TR-01",
+          "path": "10-transport-contract-group.md",
+          "text": "Организация перевозки по заказу; не приравнивать к договору перевозки или предоставлению вагонов."
+        }
+      ]
     },
     {
       "id": "TRM-002-02",
@@ -2263,7 +2270,14 @@
       "rule_section": "Участники и роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "TR-02",
+          "path": "10-transport-contract-group.md",
+          "text": "Пользователь ведёт договор в своём Tenant Business; организатор, заказчик, перевозчик и соисполнитель — договорные роли, не автоматические пользователи."
+        }
+      ]
     },
     {
       "id": "TRM-002-03",
@@ -2282,7 +2296,14 @@
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "TR-03",
+          "path": "10-transport-contract-group.md",
+          "text": "Общее договорное ядро, юридические версии, маршруты и условия оплаты; договор не заменяет перевозочный документ."
+        }
+      ]
     },
     {
       "id": "TRM-002-04",
@@ -2301,7 +2322,14 @@
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "TR-04",
+          "path": "10-transport-contract-group.md",
+          "text": "Общий юридический цикл — кандидат; заказ и фактическая перевозка имеют самостоятельные состояния."
+        }
+      ]
     },
     {
       "id": "TRM-002-05",
@@ -2320,7 +2348,14 @@
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "TR-05",
+          "path": "10-transport-contract-group.md",
+          "text": "Договорный доступ по Entitlement/Grant и публикации; Владелец не получает хозяйственный доступ; чужие копии не дают права записи."
+        }
+      ]
     },
     {
       "id": "TRM-002-06",
@@ -2339,7 +2374,14 @@
       "rule_section": "Предмет и обязательства",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "TR-06",
+          "path": "10-transport-contract-group.md",
+          "text": "Позиции определяют вид услуги, груз, маршрут, период, объём и требования к вагонам; обязательность зависит от услуги."
+        }
+      ]
     },
     {
       "id": "TRM-002-07",
@@ -2358,7 +2400,14 @@
       "rule_section": "Исполнение",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "TR-07",
+          "path": "10-transport-contract-group.md",
+          "text": "Заказ → проверка основания → организация → подтверждённые факты отправления, следования, прибытия → результат; источники и интеграции уточняются."
+        }
+      ]
     },
     {
       "id": "TRM-002-08",
@@ -2377,7 +2426,14 @@
       "rule_section": "Сроки и SLA",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "TR-08",
+          "path": "10-transport-contract-group.md",
+          "text": "Договорные сроки подачи, отправления, доставки и реакции; норматив и факт раздельны."
+        }
+      ]
     },
     {
       "id": "TRM-002-09",
@@ -2396,7 +2452,14 @@
       "rule_section": "Приёмка",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "TR-09",
+          "path": "10-transport-contract-group.md",
+          "text": "Приёмка по доказательствам, объёму и периоду; прибытие не равно юридической приёмке."
+        }
+      ]
     },
     {
       "id": "TRM-002-10",
@@ -2415,7 +2478,14 @@
       "rule_section": "Финансовые расчёты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "TR-10",
+          "path": "10-transport-contract-group.md",
+          "text": "Расчёт по принятой услуге, тарифу, маршруту, объёму/периоду; дополнительные расходы по отдельным основаниям."
+        }
+      ]
     },
     {
       "id": "TRM-002-11",
@@ -2434,7 +2504,14 @@
       "rule_section": "DDD и агрегаты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "TR-11",
+          "path": "10-transport-contract-group.md",
+          "text": "Кандидаты TransportationOrder, ShipmentReference, TransportMilestone, ServiceResult; юридические и операционные факты разделены."
+        }
+      ]
     },
     {
       "id": "TRM-002-12",
@@ -2453,7 +2530,14 @@
       "rule_section": "Команды, события и контракты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "TR-12",
+          "path": "10-transport-contract-group.md",
+          "text": "RegisterTransportationOrder/TransportationOrderRegistered; RecordTransportMilestone/TransportMilestoneRecorded; SubmitTransportResult/TransportResultSubmitted — кандидаты."
+        }
+      ]
     },
     {
       "id": "TRM-002-13",
@@ -2472,7 +2556,14 @@
       "rule_section": "Транзакции",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "TR-13",
+          "path": "10-transport-contract-group.md",
+          "text": "Уникальность заказа, повтор внешнего сообщения без двойного результата, защита конкурентного изменения маршрута и основания; сверка."
+        }
+      ]
     },
     {
       "id": "TRM-002-14",
@@ -2491,7 +2582,14 @@
       "rule_section": "Сервисные границы",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "TR-14",
+          "path": "10-transport-contract-group.md",
+          "text": "Общие договорные и финансовые модули Tenant Business — кандидаты; транспортное исполнение выделять по ARCH-02."
+        }
+      ]
     },
     {
       "id": "TRM-002-15",
@@ -2510,7 +2608,14 @@
       "rule_section": "Трассируемость и аудит",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "TR-15",
+          "path": "10-transport-contract-group.md",
+          "text": "UC: заказ, изменение, отправление/прибытие, приёмка, расчёт, отзыв, повтор; источники §3/§8 и D/E, расширения отдельно; PoC открыты."
+        }
+      ]
     },
     {
       "id": "TRM-003-01",
@@ -2529,7 +2634,14 @@
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "FF-01",
+          "path": "10-transport-contract-group.md",
+          "text": "Экспедиторское обслуживание согласованных иностранных участков; не равнозначно перевозке."
+        }
+      ]
     },
     {
       "id": "TRM-003-02",
@@ -2548,7 +2660,14 @@
       "rule_section": "Участники и роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "FF-02",
+          "path": "10-transport-contract-group.md",
+          "text": "Пользователь ведёт договор в своём тенанте; возможен входящий заказ услуг иностранного экспедитора. Направление обязательств явно; контрагент не обязан быть Клиентом."
+        }
+      ]
     },
     {
       "id": "TRM-003-03",
@@ -2567,7 +2686,14 @@
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "FF-03",
+          "path": "10-transport-contract-group.md",
+          "text": "Стороны, юридические версии, территория/участок, валюта, расчёт; юридические и перевозочные документы раздельны."
+        }
+      ]
     },
     {
       "id": "TRM-003-04",
@@ -2586,7 +2712,14 @@
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "FF-04",
+          "path": "10-transport-contract-group.md",
+          "text": "Общий юридический цикл — кандидат; поручение, исполнение и расчёт имеют независимые состояния."
+        }
+      ]
     },
     {
       "id": "TRM-003-05",
@@ -2605,7 +2738,14 @@
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "FF-05",
+          "path": "10-transport-contract-group.md",
+          "text": "Доступ по полномочиям; внешнему контрагенту — только при самостоятельном основании подключения и Grant."
+        }
+      ]
     },
     {
       "id": "TRM-003-06",
@@ -2624,7 +2764,14 @@
       "rule_section": "Предмет и обязательства",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "FF-06",
+          "path": "10-transport-contract-group.md",
+          "text": "Позиции и поручения задают участок, маршрут, груз, вагон/отправку, срок, объём, исключения, дополнительные расходы."
+        }
+      ]
     },
     {
       "id": "TRM-003-07",
@@ -2643,7 +2790,14 @@
       "rule_section": "Исполнение",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "FF-07",
+          "path": "10-transport-contract-group.md",
+          "text": "Поручение → проверка условий → передача экспедитору → подтверждение событий участка → документы и результат; источники и форматы уточняются."
+        }
+      ]
     },
     {
       "id": "TRM-003-08",
@@ -2662,7 +2816,14 @@
       "rule_section": "Сроки и SLA",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "FF-08",
+          "path": "10-transport-contract-group.md",
+          "text": "Сроки по участкам и календарям, часовые пояса, доказательства задержек; SLA CT-014 не переносится автоматически."
+        }
+      ]
     },
     {
       "id": "TRM-003-09",
@@ -2681,7 +2842,14 @@
       "rule_section": "Приёмка",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "FF-09",
+          "path": "10-transport-contract-group.md",
+          "text": "Подтверждение услуги участка по документам и объёму; отсутствие документа не заменять фиктивной приёмкой."
+        }
+      ]
     },
     {
       "id": "TRM-003-10",
@@ -2700,7 +2868,14 @@
       "rule_section": "Финансовые расчёты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "FF-10",
+          "path": "10-transport-contract-group.md",
+          "text": "Направление денежных обязательств по договору; валюта, курс, налоги, дополнительные расходы по договору и учёту."
+        }
+      ]
     },
     {
       "id": "TRM-003-11",
@@ -2719,7 +2894,14 @@
       "rule_section": "DDD и агрегаты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "FF-11",
+          "path": "10-transport-contract-group.md",
+          "text": "Кандидаты ForwardingInstruction, ForeignLeg, ForwardingEvidence, ServiceResult; локальные факты не подменяют авторитетные внешние данные."
+        }
+      ]
     },
     {
       "id": "TRM-003-12",
@@ -2738,7 +2920,14 @@
       "rule_section": "Команды, события и контракты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "FF-12",
+          "path": "10-transport-contract-group.md",
+          "text": "RegisterForwardingInstruction/ForwardingInstructionRegistered; RecordForeignLegEvent/ForeignLegEventRecorded; SubmitForwardingResult/ForwardingResultSubmitted — кандидаты."
+        }
+      ]
     },
     {
       "id": "TRM-003-13",
@@ -2757,7 +2946,14 @@
       "rule_section": "Транзакции",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "FF-13",
+          "path": "10-transport-contract-group.md",
+          "text": "Повторы внешних сообщений и документов, конкурентная корректировка участка, защита от двойного расчёта; неопределённость сначала сверяется."
+        }
+      ]
     },
     {
       "id": "TRM-003-14",
@@ -2776,7 +2972,14 @@
       "rule_section": "Сервисные границы",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "FF-14",
+          "path": "10-transport-contract-group.md",
+          "text": "Общие транспортные возможности CT-002 при совпадении семантики; адаптеры только при необходимости, протоколы открыты."
+        }
+      ]
     },
     {
       "id": "TRM-003-15",
@@ -2795,7 +2998,14 @@
       "rule_section": "Трассируемость и аудит",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "FF-15",
+          "path": "10-transport-contract-group.md",
+          "text": "UC: поручение, участок, внешние доказательства, валютный расчёт, спор, отзыв, повтор; новые расширения и исходные требования различать."
+        }
+      ]
     },
     {
       "id": "TRM-012-01",
@@ -2814,7 +3024,14 @@
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WP-01",
+          "path": "10-transport-contract-group.md",
+          "text": "Услуга предоставления подвижного состава; не приравнивать к аренде, лизингу или организации перевозки."
+        }
+      ]
     },
     {
       "id": "TRM-012-02",
@@ -2833,7 +3050,14 @@
       "rule_section": "Участники и роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WP-02",
+          "path": "10-transport-contract-group.md",
+          "text": "Пользователь ведёт договор в Tenant Business; предоставляющая и получающая стороны по договору; собственник может отличаться, право распоряжения требует основания."
+        }
+      ]
     },
     {
       "id": "TRM-012-03",
@@ -2852,7 +3076,14 @@
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WP-03",
+          "path": "10-transport-contract-group.md",
+          "text": "Предмет, объём, сроки, типы вагонов, условия использования, тарифы, версии; номер вагона при назначении, если допустим заказ по типу."
+        }
+      ]
     },
     {
       "id": "TRM-012-04",
@@ -2871,7 +3102,14 @@
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WP-04",
+          "path": "10-transport-contract-group.md",
+          "text": "Общий юридический цикл — кандидат; заявка, назначение, предоставление, использование и освобождение самостоятельны."
+        }
+      ]
     },
     {
       "id": "TRM-012-05",
@@ -2890,7 +3128,14 @@
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WP-05",
+          "path": "10-transport-contract-group.md",
+          "text": "Номер вагона не даёт доступа к чужому парку; договорные права только на разрешённые объекты."
+        }
+      ]
     },
     {
       "id": "TRM-012-06",
@@ -2909,7 +3154,14 @@
       "rule_section": "Предмет и обязательства",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WP-06",
+          "path": "10-transport-contract-group.md",
+          "text": "Позиции задают тип, количество, характеристики, место и срок предоставления, условия использования, единицу расчёта."
+        }
+      ]
     },
     {
       "id": "TRM-012-07",
@@ -2928,7 +3180,14 @@
       "rule_section": "Исполнение",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WP-07",
+          "path": "10-transport-contract-group.md",
+          "text": "Заказ предоставления → проверка права распоряжения (DP-15) и совместимости/резервирование (DP-16) → назначение и факт предоставления/передачи → использование → освобождение (DP-19); замена сохраняет историю."
+        }
+      ]
     },
     {
       "id": "TRM-012-08",
@@ -2947,7 +3206,14 @@
       "rule_section": "Сроки и SLA",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WP-08",
+          "path": "10-transport-contract-group.md",
+          "text": "Контроль сроков предоставления и освобождения; исключения и доказательства по договору; не любой простой — нарушение."
+        }
+      ]
     },
     {
       "id": "TRM-012-09",
@@ -2966,7 +3232,14 @@
       "rule_section": "Приёмка",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WP-09",
+          "path": "10-transport-contract-group.md",
+          "text": "Приёмка по подтверждённым фактам и согласованному объёму; освобождение вагона не заменяет решение приёмки."
+        }
+      ]
     },
     {
       "id": "TRM-012-10",
@@ -2985,7 +3258,14 @@
       "rule_section": "Финансовые расчёты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WP-10",
+          "path": "10-transport-contract-group.md",
+          "text": "Тариф по вагону, периоду, рейсу или иному основанию; дополнительные начисления и корректировки с доказательствами."
+        }
+      ]
     },
     {
       "id": "TRM-012-11",
@@ -3004,7 +3284,14 @@
       "rule_section": "DDD и агрегаты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WP-11",
+          "path": "10-transport-contract-group.md",
+          "text": "ProvisionOrder, ProvisionFact и ReleaseRecord — DP-19 Fleet Transactions; WagonAllocation/Reservation и проверка совместимости интервалов — DP-16 Wagon Availability; право распоряжения — DP-15 Asset Rights."
+        }
+      ]
     },
     {
       "id": "TRM-012-12",
@@ -3023,7 +3310,14 @@
       "rule_section": "Команды, события и контракты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WP-12",
+          "path": "10-transport-contract-group.md",
+          "text": "RegisterProvisionOrder/ProvisionOrderRegistered; ReserveWagon/WagonReserved; ConfirmProvision/WagonProvisionConfirmed; RecordRelease/WagonReleased — кандидаты с разделением владельцев DP-16 и DP-19."
+        }
+      ]
     },
     {
       "id": "TRM-012-13",
@@ -3042,7 +3336,14 @@
       "rule_section": "Транзакции",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WP-13",
+          "path": "10-transport-contract-group.md",
+          "text": "Защита от несовместимых назначений одного вагона в пересекающиеся периоды; замена и повторы не создают двойной объём."
+        }
+      ]
     },
     {
       "id": "TRM-012-14",
@@ -3061,7 +3362,14 @@
       "rule_section": "Сервисные границы",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WP-14",
+          "path": "10-transport-contract-group.md",
+          "text": "Общие договорные и транспортные модули; управление парком оценить с CT-006/007/013/009; сервис не фиксировать."
+        }
+      ]
     },
     {
       "id": "TRM-012-15",
@@ -3080,7 +3388,14 @@
       "rule_section": "Трассируемость и аудит",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WP-15",
+          "path": "10-transport-contract-group.md",
+          "text": "UC: заказ, назначение, конфликт доступности, замена, предоставление, освобождение, приёмка, расчёт; проверки прав и конкуренции открыты."
+        }
+      ]
     },
     {
       "id": "TRM-004-01",
@@ -3099,7 +3414,14 @@
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WR-01",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Услуги ремонта вагонов по договорному основанию; плановые и внеплановые работы различаются. CT-004 не заменяет технический учёт ремонта, управление парком или договор утилизации."
+        }
+      ]
     },
     {
       "id": "TRM-004-02",
@@ -3118,7 +3440,14 @@
       "rule_section": "Участники и договорные роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WR-02",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Пользователь ведёт договор в своём Tenant Business; заказчик, ремонтное предприятие, собственник/владелец вагона и привлечённый исполнитель — самостоятельные роли. Направление обязательств фиксируется явно; контрагент не обязан быть Клиентом."
+        }
+      ]
     },
     {
       "id": "TRM-004-03",
@@ -3137,7 +3466,14 @@
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WR-03",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Общее договорное ядро, версии, виды ремонта, перечень работ, места исполнения, требования к качеству, стоимость и порядок расчёта; технические документы ремонта не заменяют договор."
+        }
+      ]
     },
     {
       "id": "TRM-004-04",
@@ -3156,7 +3492,14 @@
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WR-04",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Юридический жизненный цикл — кандидат общего ядра. Заявка, направление в ремонт, фактическое нахождение в ремонте, завершение, приёмка и расчёт — независимые объекты/факты; прекращение договора не удаляет историю и остаточные обязательства."
+        }
+      ]
     },
     {
       "id": "TRM-004-05",
@@ -3175,7 +3518,14 @@
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WR-05",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Доступ по действующим основаниям, Entitlement/Grant и разрешённым публикациям; номер вагона не даёт доступа к чужому парку. Владелец платформы не получает хозяйственный доступ. Технические полномочия и подписание проверяются отдельно."
+        }
+      ]
     },
     {
       "id": "TRM-004-06",
@@ -3194,7 +3544,14 @@
       "rule_section": "Предмет и договорные обязательства",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WR-06",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Договорная позиция определяет допустимый вид ремонта, вагон или категорию, состав работ, правила дополнительных работ, материалы и детали, ответственность сторон, сроки, гарантии и расчётные единицы. Конкретные ремонтные нормы и классификаторы уточняются отдельно."
+        }
+      ]
     },
     {
       "id": "TRM-004-07",
@@ -3213,7 +3570,14 @@
       "rule_section": "Исполнение обязательств",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WR-07",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Заявка/плановое основание → проверка применимости → направление и подтверждённое принятие вагона → дефектация при применимости → согласование дополнительных работ → выполнение → подтверждённый выпуск и документы → результат. Факты железнодорожных систем и ремонтного предприятия имеют происхождение, время и историю; интеграции и авторитет источников уточняются."
+        }
+      ]
     },
     {
       "id": "TRM-004-08",
@@ -3232,7 +3596,14 @@
       "rule_section": "Контроль сроков и SLA",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WR-08",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Различать плановую дату, фактическое начало/завершение, нормативную длительность, договорный срок и причины отклонения. Ожидание материалов или согласования не исключается из срока автоматически. Конкретные нормативы не устанавливаются данным договорным пакетом."
+        }
+      ]
     },
     {
       "id": "TRM-004-09",
@@ -3251,7 +3622,14 @@
       "rule_section": "Приёмка результатов",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WR-09",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Приёмка по конкретному вагону, выполненным работам, объёму и доказательствам; технический выпуск из ремонта не является автоматической договорной приёмкой. Замечания, гарантийные обращения и корректировки прослеживаемы; частичная и молчаливая приёмка только по договорному основанию."
+        }
+      ]
     },
     {
       "id": "TRM-004-10",
@@ -3270,7 +3648,14 @@
       "rule_section": "Финансовые расчёты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WR-10",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Расчёт по согласованной договорной цене/тарифам, принятому объёму, деталям и материалам в применимой части. Дополнительные работы, гарантийные обязательства, возвраты и компенсации требуют отдельного основания; исключить двойной учёт стоимости материалов/работ. Документы и оплата независимы."
+        }
+      ]
     },
     {
       "id": "TRM-004-11",
@@ -3289,7 +3674,14 @@
       "rule_section": "DDD и агрегаты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WR-11",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Кандидаты RepairOrder, RepairVisit, DefectReport, RepairWorkLine, MaterialUsage, RepairResult, WarrantyClaim. Договорное ядро владеет юридическими условиями; ремонтная область — фактами работ; реестр вагонов — идентичностью и применимыми правами; приёмка/финансы — собственными фактами. Окончательные агрегаты открыты."
+        }
+      ]
     },
     {
       "id": "TRM-004-12",
@@ -3308,7 +3700,14 @@
       "rule_section": "Команды, события и контракты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WR-12",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Кандидаты RegisterRepairOrder/RepairOrderRegistered, ConfirmRepairIntake/RepairIntakeConfirmed, RecordDefectReport/DefectReportRecorded, ApproveAdditionalRepairScope/AdditionalRepairScopeApproved, RecordRepairCompletion/RepairCompletionRecorded, SubmitRepairResult/RepairResultSubmitted. Передавать ID вагона, заказа, ремонтного посещения, версии условий и источника факта."
+        }
+      ]
     },
     {
       "id": "TRM-004-13",
@@ -3327,7 +3726,14 @@
       "rule_section": "Транзакционные гарантии",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WR-13",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Защитить от повторного создания одного заказа и несовместимых активных ремонтных посещений по авторитетному основанию. Повтор внешнего сообщения не создаёт повторный выпуск/результат/начисление; конкурентное изменение состава работ защищено версиями; дополнительный объём только по основанию. Несогласованные факты направляются на сверку."
+        }
+      ]
     },
     {
       "id": "TRM-004-14",
@@ -3346,7 +3752,14 @@
       "rule_section": "Сервисные границы",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WR-14",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Общие договорные, приёмочные и финансовые возможности Tenant Business — кандидаты; специализированное управление ремонтами оценивается по ARCH-02 вместе с CT-008 и парком. Не утверждать отдельный микросервис по номеру договора, физические БД или интеграции."
+        }
+      ]
     },
     {
       "id": "TRM-004-15",
@@ -3365,7 +3778,14 @@
       "rule_section": "Трассируемость и аудит",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WR-15",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "UC: заказ, направление, принятие, дефектация, дополнительная работа, выпуск, приёмка, гарантия, расчёт, отзыв и повтор. Связать требования с исходными §3/§8 и D/E в применимой части, расширения отдельно. TD/PoC, индивидуальная трассировка, изображения и CI открыты."
+        }
+      ]
     },
     {
       "id": "TRM-008-01",
@@ -3384,7 +3804,14 @@
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WC-01",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Услуги очистки и промывки вагонов по договору; различать виды обработки и требуемый результат. CT-008 не приравнивается к ремонту, перевозке или утилизации."
+        }
+      ]
     },
     {
       "id": "TRM-008-02",
@@ -3403,7 +3830,14 @@
       "rule_section": "Участники и договорные роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WC-02",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Пользователь ведёт договор в Tenant Business; заказчик, предприятие очистки/промывки, собственник/владелец вагона и привлечённый исполнитель — отдельные роли. Допуск к работам и направление обязательств определяются основанием."
+        }
+      ]
     },
     {
       "id": "TRM-008-03",
@@ -3422,7 +3856,14 @@
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WC-03",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Общее договорное ядро, стороны, версии, перечень операций, места обработки, требования к состоянию вагона до/после обработки, документы и расчёт; юридические и технологические документы различаются."
+        }
+      ]
     },
     {
       "id": "TRM-008-04",
@@ -3441,7 +3882,14 @@
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WC-04",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Юридический цикл — кандидат общего ядра; заказ, принятие вагона на обработку, выполнение, контроль результата, освобождение, приёмка и расчёт самостоятельны. Повторная обработка сохраняет связь с первоначальной."
+        }
+      ]
     },
     {
       "id": "TRM-008-05",
@@ -3460,7 +3908,14 @@
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WC-05",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Договорный доступ к разрешённым объектам и документам; номер вагона не даёт права на чужой парк. Технологические и опасные операции выполняются уполномоченными лицами по применимым требованиям; платформа не заменяет разрешительные процедуры."
+        }
+      ]
     },
     {
       "id": "TRM-008-06",
@@ -3479,7 +3934,14 @@
       "rule_section": "Предмет и договорные обязательства",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WC-06",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Договорная позиция определяет вид обработки, тип вагона, место, объём, требования к результату, применимые сведения о предыдущем грузе, ограничения и порядок обращения с остатками/отходами при наличии. Специализированные нормативы и классификаторы не утверждаются автоматически."
+        }
+      ]
     },
     {
       "id": "TRM-008-07",
@@ -3498,7 +3960,14 @@
       "rule_section": "Исполнение обязательств",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WC-07",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Заказ → проверка основания и технологической допустимости → принятие вагона → обработка → контроль результата → подтверждённое освобождение и документы → результат. При несоответствии — мотивированное решение и прослеживаемая повторная обработка при основании; фактические сведения имеют источник и историю."
+        }
+      ]
     },
     {
       "id": "TRM-008-08",
@@ -3517,7 +3986,14 @@
       "rule_section": "Контроль сроков и SLA",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WC-08",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Раздельно учитывать сроки ожидания, начала, выполнения и освобождения, договорные ограничения и причины задержки; нормативы по виду обработки и месту определяются применимыми условиями, не универсальным SLA."
+        }
+      ]
     },
     {
       "id": "TRM-008-09",
@@ -3536,7 +4012,14 @@
       "rule_section": "Приёмка результатов",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WC-09",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Приёмка по вагону, виду выполненной обработки, согласованным критериям и доказательствам. Документ о технологическом результате не заменяет юридическую приёмку; несоответствие, повторная обработка и корректировки фиксируются отдельно."
+        }
+      ]
     },
     {
       "id": "TRM-008-10",
@@ -3555,7 +4038,14 @@
       "rule_section": "Финансовые расчёты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WC-10",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Расчёт по принятому объёму и применимой версии тарифа, виду обработки, дополнительным операциям и иным согласованным основаниям. Повторная обработка не создаёт автоматического нового начисления; отдельно определить платные и гарантийные случаи, затраты на остатки/отходы по договору."
+        }
+      ]
     },
     {
       "id": "TRM-008-11",
@@ -3574,7 +4064,14 @@
       "rule_section": "DDD и агрегаты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WC-11",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Кандидаты CleaningOrder, CleaningVisit, TreatmentOperation, QualityCheck, CleaningResult, ResidueHandlingReference. Общий реестр вагонов и договорные области сохраняют владение; технологические факты и результат — область обработки; внешние документы не переписываются. Агрегаты открыты."
+        }
+      ]
     },
     {
       "id": "TRM-008-12",
@@ -3593,7 +4090,14 @@
       "rule_section": "Команды, события и контракты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WC-12",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Кандидаты RegisterCleaningOrder/CleaningOrderRegistered, ConfirmCleaningIntake/CleaningIntakeConfirmed, RecordTreatment/TreatmentRecorded, RecordQualityCheck/QualityCheckRecorded, RecordCleaningRelease/CleaningReleaseRecorded, SubmitCleaningResult/CleaningResultSubmitted. События только после фиксации факта."
+        }
+      ]
     },
     {
       "id": "TRM-008-13",
@@ -3612,7 +4116,14 @@
       "rule_section": "Транзакционные гарантии",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WC-13",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Защита от несовместимых одновременных операций ремонта/очистки/использования при наличии авторитетной информации о занятости. Повторы заказа, факта обработки, освобождения и результата идемпотентны; конфликт источников и неопределённый внешний результат требуют сверки, не слепого повторения."
+        }
+      ]
     },
     {
       "id": "TRM-008-14",
@@ -3631,7 +4142,14 @@
       "rule_section": "Сервисные границы",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WC-14",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "Переиспользовать договорное ядро, общие процессы заказа/приёмки/расчёта и реестр вагонов при совпадении семантики. Специализированную обработку не объединять с ремонтом автоматически; сервисные границы после анализа нагрузки и ответственности."
+        }
+      ]
     },
     {
       "id": "TRM-008-15",
@@ -3650,7 +4168,14 @@
       "rule_section": "Трассируемость и аудит",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "WC-15",
+          "path": "11-wagon-maintenance-contract-group.md",
+          "text": "UC: заказ, технологическая допустимость, принятие, обработка, контроль качества, несоответствие/повтор, освобождение, приёмка, расчёт, отзыв и конфликт занятости. Трассировка, TD/PoC, CI и визуальные проверки открыты."
+        }
+      ]
     },
     {
       "id": "TRM-006-01",
@@ -3669,7 +4194,14 @@
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "LS-01",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Получение вагонов в лизинг для деятельности Пользователя; отличать от аренды и услуги предоставления вагонов."
+        }
+      ]
     },
     {
       "id": "TRM-006-02",
@@ -3688,7 +4220,14 @@
       "rule_section": "Участники и договорные роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "LS-02",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Лизингополучатель — Пользователь; лизингодатель — контрагент. Собственник, продавец, агент, поручитель и выгодоприобретатель — отдельные роли по договору."
+        }
+      ]
     },
     {
       "id": "TRM-006-03",
@@ -3707,7 +4246,14 @@
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "LS-03",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Стороны, предмет/состав вагонов, срок, график платежей, выкупная стоимость или опцион при применимости, страхование, обслуживание, ответственность и версии условий."
+        }
+      ]
     },
     {
       "id": "TRM-006-04",
@@ -3726,7 +4272,14 @@
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "LS-04",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Юридический цикл отдельно от передачи предмета, учёта пользования, начислений, изменения состава, выкупа/возврата и прекращения. Титул меняется только по юридическому факту."
+        }
+      ]
     },
     {
       "id": "TRM-006-05",
@@ -3745,7 +4298,14 @@
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "LS-05",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Доступ Пользователя к своим договорам и разрешённым объектам; Владелец не ведёт договор как хозяйственный участник. Данные собственника доступны только по основанию."
+        }
+      ]
     },
     {
       "id": "TRM-006-06",
@@ -3764,7 +4324,14 @@
       "rule_section": "Предмет и договорные обязательства",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "LS-06",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Индивидуально определённые вагоны или группа с последующей идентификацией; характеристики, стоимость, ограничения, территория, страхование и обслуживание."
+        }
+      ]
     },
     {
       "id": "TRM-006-07",
@@ -3783,7 +4350,14 @@
       "rule_section": "Исполнение обязательств",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "LS-07",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Проверка предмета и прав → передача/приёмка → учёт владения/пользования → платежи и обслуживание → выкуп, возврат или завершение. Передача не равна переходу собственности."
+        }
+      ]
     },
     {
       "id": "TRM-006-08",
@@ -3802,7 +4376,14 @@
       "rule_section": "Контроль сроков и SLA",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "LS-08",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Срок договора, график платежей, сроки передачи, обслуживания, страхования и уведомлений; просрочка по договору, не универсальному SLA."
+        }
+      ]
     },
     {
       "id": "TRM-006-09",
@@ -3821,7 +4402,14 @@
       "rule_section": "Приёмка результатов",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "LS-09",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Приёмка предмета при передаче фиксирует комплектность, состояние, идентификаторы и документы; не означает перехода титула или приёмки периодической услуги."
+        }
+      ]
     },
     {
       "id": "TRM-006-10",
@@ -3840,7 +4428,14 @@
       "rule_section": "Финансовые расчёты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "LS-10",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "График платежей, аванс, выкупная стоимость, индексация, налоги, валюта, штрафы и корректировки по договору; начисления не выводятся только из факта передачи."
+        }
+      ]
     },
     {
       "id": "TRM-006-11",
@@ -3859,7 +4454,14 @@
       "rule_section": "DDD и агрегаты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "LS-11",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Кандидаты LeasingContract, LeasedAsset, LeaseSchedule, AssetHandover, OwnershipTransferFact, LeaseSettlement; правовой титул и доступность различаются."
+        }
+      ]
     },
     {
       "id": "TRM-006-12",
@@ -3878,7 +4480,14 @@
       "rule_section": "Команды, события и контракты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "LS-12",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "RegisterLeaseContract/LeaseContractRegistered; RecordAssetHandover/AssetHandoverRecorded; AmendLeaseSchedule/LeaseScheduleAmended; RecordOwnershipTransfer/OwnershipTransferRecorded; RecordAssetReturn/AssetReturned — кандидаты."
+        }
+      ]
     },
     {
       "id": "TRM-006-13",
@@ -3897,7 +4506,14 @@
       "rule_section": "Транзакционные гарантии",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "LS-13",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Защита от повторной передачи вагона по пересекающимся основаниям, повторного начисления периода, конкурентного изменения графика и смены титула; авторитетный реестр уточняется."
+        }
+      ]
     },
     {
       "id": "TRM-006-14",
@@ -3916,7 +4532,14 @@
       "rule_section": "Сервисные границы",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "LS-14",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Общие договорные, доступовые и финансовые модули Tenant Business; парк/титул — кандидат совместной области с CT-007/013/009."
+        }
+      ]
     },
     {
       "id": "TRM-006-15",
@@ -3935,7 +4558,14 @@
       "rule_section": "Трассируемость и комплексный аудит",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "LS-15",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "UC: заключение, предмет, передача, график, изменение, страхование/обслуживание, выкуп, возврат, спор и прекращение; правовые и технические проверки открыты."
+        }
+      ]
     },
     {
       "id": "TRM-007-01",
@@ -3954,7 +4584,14 @@
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RI-01",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Получение вагонов во временное владение/пользование за плату; отличать от лизинга и услуги CT-012."
+        }
+      ]
     },
     {
       "id": "TRM-007-02",
@@ -3973,7 +4610,14 @@
       "rule_section": "Участники и договорные роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RI-02",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Арендатор — Пользователь, арендодатель — контрагент; собственник может отличаться при подтверждённом праве сдачи. Направление платежей относительно стороны Tenant Business фиксируется."
+        }
+      ]
     },
     {
       "id": "TRM-007-03",
@@ -3992,7 +4636,14 @@
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RI-03",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Стороны, вагоны/группа, срок, ставка и единица расчёта, место передачи/возврата, ограничения, ремонт, страхование, ответственность и обеспечение при применимости."
+        }
+      ]
     },
     {
       "id": "TRM-007-04",
@@ -4011,7 +4662,14 @@
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RI-04",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Договор, заявка, фактическая передача, использование, продление, возврат и прекращение — самостоятельные состояния и даты."
+        }
+      ]
     },
     {
       "id": "TRM-007-05",
@@ -4030,7 +4688,14 @@
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RI-05",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Доступ только к своим договорам и разрешённым вагонам; проверка полномочий сдающей стороны и права распоряжения; Владелец не хозяйственный участник."
+        }
+      ]
     },
     {
       "id": "TRM-007-06",
@@ -4049,7 +4714,14 @@
       "rule_section": "Предмет и договорные обязательства",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RI-06",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Индивидуальные вагоны или согласованная группа; характеристики, состояние, срок, тариф, условия использования и допустимость замены."
+        }
+      ]
     },
     {
       "id": "TRM-007-07",
@@ -4068,7 +4740,14 @@
       "rule_section": "Исполнение обязательств",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RI-07",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Проверка права арендодателя → состав → передача → использование → изменение/замена → возврат и сверка состояния. Передача не меняет собственника."
+        }
+      ]
     },
     {
       "id": "TRM-007-08",
@@ -4087,7 +4766,14 @@
       "rule_section": "Контроль сроков и SLA",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RI-08",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Срок аренды, даты передачи/возврата, продление, уведомления, простой и просрочка; расчёт времени по договору."
+        }
+      ]
     },
     {
       "id": "TRM-007-09",
@@ -4106,7 +4792,14 @@
       "rule_section": "Приёмка результатов",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RI-09",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Приёмка при передаче/возврате фиксирует состояние и замечания; не подменяет юридическую приёмку услуги."
+        }
+      ]
     },
     {
       "id": "TRM-007-10",
@@ -4125,7 +4818,14 @@
       "rule_section": "Финансовые расчёты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RI-10",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Арендная плата по периоду/вагону/ставке, неполный период, простой, повреждения и доплаты по договору; продление и замена не дублируют начисления."
+        }
+      ]
     },
     {
       "id": "TRM-007-11",
@@ -4144,7 +4844,14 @@
       "rule_section": "DDD и агрегаты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RI-11",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Кандидаты WagonRentInContract, RentAsset, RentPeriod, HandoverRecord, ReturnRecord, RentCharge; связь с реестром вагонов и историей состояния."
+        }
+      ]
     },
     {
       "id": "TRM-007-12",
@@ -4163,7 +4870,14 @@
       "rule_section": "Команды, события и контракты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RI-12",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "RegisterRentInContract/RentInContractRegistered; RecordRentHandover/RentHandoverRecorded; ExtendRentPeriod/RentPeriodExtended; RecordRentReturn/RentReturnRecorded; ReplaceRentAsset/RentAssetReplaced — кандидаты."
+        }
+      ]
     },
     {
       "id": "TRM-007-13",
@@ -4182,7 +4896,14 @@
       "rule_section": "Транзакционные гарантии",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RI-13",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Запрет пересекающихся несовместимых периодов одного вагона; защита от повторной передачи/возврата и начисления; продление проверяет доступность и версию условий."
+        }
+      ]
     },
     {
       "id": "TRM-007-14",
@@ -4201,7 +4922,14 @@
       "rule_section": "Сервисные границы",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RI-14",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Общие договорные и финансовые возможности; доступность и права распоряжения оцениваются с CT-006/013/009/012."
+        }
+      ]
     },
     {
       "id": "TRM-007-15",
@@ -4220,7 +4948,14 @@
       "rule_section": "Трассируемость и комплексный аудит",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RI-15",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "UC: договор, право сдачи, передача, продление, замена, возврат, повреждение, начисление, спор и прекращение; трассировка и тесты открыты."
+        }
+      ]
     },
     {
       "id": "TRM-013-01",
@@ -4239,7 +4974,14 @@
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RO-01",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Передача вагонов во временное владение/пользование арендатору за плату; противоположное направление CT-007 относительно стороны договора."
+        }
+      ]
     },
     {
       "id": "TRM-013-02",
@@ -4258,7 +5000,14 @@
       "rule_section": "Участники и договорные роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RO-02",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Арендодатель — Пользователь, арендатор — контрагент; собственник может отличаться при подтверждённом праве сдачи. Арендатор не становится Пользователем платформы автоматически."
+        }
+      ]
     },
     {
       "id": "TRM-013-03",
@@ -4277,7 +5026,14 @@
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RO-03",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Стороны, вагоны/группа, период, ставка, платежи, передача/возврат, ограничения, обслуживание, страхование, ответственность и обеспечение."
+        }
+      ]
     },
     {
       "id": "TRM-013-04",
@@ -4296,7 +5052,14 @@
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RO-04",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Юридический договор отдельно от резервирования, передачи, использования, продления, возврата, претензий и прекращения; изменение титула отдельно."
+        }
+      ]
     },
     {
       "id": "TRM-013-05",
@@ -4315,7 +5078,14 @@
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RO-05",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Владелец платформы не ведёт хозяйственный договор; Пользователь управляет своими данными. Внешнему арендатору публикации только по отдельному основанию."
+        }
+      ]
     },
     {
       "id": "TRM-013-06",
@@ -4334,7 +5104,14 @@
       "rule_section": "Предмет и договорные обязательства",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RO-06",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Объект аренды, индивидуальные вагоны/группа, период, тариф, состояние, место, разрешённое использование и ограничения."
+        }
+      ]
     },
     {
       "id": "TRM-013-07",
@@ -4353,7 +5130,14 @@
       "rule_section": "Исполнение обязательств",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RO-07",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Проверка права арендодателя → резервирование → подтверждение передачи → контроль событий → возврат/сверка → расчёты."
+        }
+      ]
     },
     {
       "id": "TRM-013-08",
@@ -4372,7 +5156,14 @@
       "rule_section": "Контроль сроков и SLA",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RO-08",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Сроки передачи, возврата, уведомления и оплаты; продление только по подтверждённому договорному основанию."
+        }
+      ]
     },
     {
       "id": "TRM-013-09",
@@ -4391,7 +5182,14 @@
       "rule_section": "Приёмка результатов",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RO-09",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Приёмка передачи/возврата и состояния; повреждения и претензии самостоятельны, не создают штраф автоматически."
+        }
+      ]
     },
     {
       "id": "TRM-013-10",
@@ -4410,7 +5208,14 @@
       "rule_section": "Финансовые расчёты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RO-10",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Арендная плата, периоды, доплаты, повреждения и корректировки по договору; исходные начисления сохраняются."
+        }
+      ]
     },
     {
       "id": "TRM-013-11",
@@ -4429,7 +5234,14 @@
       "rule_section": "DDD и агрегаты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RO-11",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Кандидаты WagonRentOutContract, RentOutAsset, AvailabilityReservation, HandoverRecord, ReturnRecord, RentReceivable; семантика согласуется с CT-007."
+        }
+      ]
     },
     {
       "id": "TRM-013-12",
@@ -4448,7 +5260,14 @@
       "rule_section": "Команды, события и контракты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RO-12",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "RegisterRentOutContract/RentOutContractRegistered; ReserveRentAsset/RentAssetReserved; ConfirmRentHandover/RentHandoverConfirmed; RecordRentReturn/RentReturnRecorded; RegisterRentReceivable/RentReceivableRegistered — кандидаты."
+        }
+      ]
     },
     {
       "id": "TRM-013-13",
@@ -4467,7 +5286,14 @@
       "rule_section": "Транзакционные гарантии",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RO-13",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Защита резервирования и выдачи одного вагона; запрет несовместимых периодов; повтор подтверждения не создаёт повторную передачу/дебиторское начисление."
+        }
+      ]
     },
     {
       "id": "TRM-013-14",
@@ -4486,7 +5312,14 @@
       "rule_section": "Сервисные границы",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RO-14",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Общие договорные, финансовые и доступовые модули; единая логическая модель аренды — кандидат, направления обязательств различаются."
+        }
+      ]
     },
     {
       "id": "TRM-013-15",
@@ -4505,7 +5338,14 @@
       "rule_section": "Трассируемость и комплексный аудит",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "RO-15",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "UC: договор, резерв, передача, продление, возврат, повреждение, дебиторская задолженность, претензия и прекращение; зеркальность CT-007 проверяется."
+        }
+      ]
     },
     {
       "id": "TRM-009-01",
@@ -4524,7 +5364,14 @@
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SA-01",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Отчуждение/приобретение вагонов; отличать от аренды, лизинга, предоставления и продажи лома."
+        }
+      ]
     },
     {
       "id": "TRM-009-02",
@@ -4543,7 +5390,14 @@
       "rule_section": "Участники и договорные роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SA-02",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Продавец и покупатель — стороны; Пользователь ведёт свою сторону. Собственник, представитель, агент и залогодержатель — отдельные роли при наличии основания."
+        }
+      ]
     },
     {
       "id": "TRM-009-03",
@@ -4562,7 +5416,14 @@
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SA-03",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Предмет и ID вагонов, цена, валюта, оплата, передача, документы, гарантии, обременения, переход риска и титула по юридическому основанию."
+        }
+      ]
     },
     {
       "id": "TRM-009-04",
@@ -4581,7 +5442,14 @@
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SA-04",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Заключение, готовность, оплата, передача, переход титула, регистрация, претензии и расторжение — разные юридические/фактические состояния."
+        }
+      ]
     },
     {
       "id": "TRM-009-05",
@@ -4600,7 +5468,14 @@
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SA-05",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Проверка полномочий и прав на отчуждение, обременений и публикаций; сведения о чужих вагонах/контрагентах изолированы."
+        }
+      ]
     },
     {
       "id": "TRM-009-06",
@@ -4619,7 +5494,14 @@
       "rule_section": "Предмет и договорные обязательства",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SA-06",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Индивидуально определённые вагоны или определимая партия; цена, состояние, документы, осмотр, риск, передача и переход права."
+        }
+      ]
     },
     {
       "id": "TRM-009-07",
@@ -4638,7 +5520,14 @@
       "rule_section": "Исполнение обязательств",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SA-07",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Проверка титула/ограничений → согласование → платёжные условия → передача → подтверждённый переход права/регистрация при применимости → закрытие. Передача не доказывает переход титула автоматически."
+        }
+      ]
     },
     {
       "id": "TRM-009-08",
@@ -4657,7 +5546,14 @@
       "rule_section": "Контроль сроков и SLA",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SA-08",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Сроки оплаты, передачи документов и вагона, регистрационные действия; просрочка/отсрочка по договору."
+        }
+      ]
     },
     {
       "id": "TRM-009-09",
@@ -4676,7 +5572,14 @@
       "rule_section": "Приёмка результатов",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SA-09",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Приёмка фиксирует идентичность, состояние, комплектность и замечания; акт передачи не равен переходу собственности, если закон/договор устанавливает иной факт."
+        }
+      ]
     },
     {
       "id": "TRM-009-10",
@@ -4695,7 +5598,14 @@
       "rule_section": "Финансовые расчёты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SA-10",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Цена, аванс, остаток, налоги, валюта, удержания, возврат и корректировки по договору; платёж не подтверждает переход титула."
+        }
+      ]
     },
     {
       "id": "TRM-009-11",
@@ -4714,7 +5624,14 @@
       "rule_section": "DDD и агрегаты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SA-11",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Кандидаты WagonSaleContract, SaleLot, AssetTitleEvidence, SalePaymentMilestone, HandoverRecord, OwnershipTransferFact; авторитетный источник титула уточнить."
+        }
+      ]
     },
     {
       "id": "TRM-009-12",
@@ -4733,7 +5650,14 @@
       "rule_section": "Команды, события и контракты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SA-12",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "RegisterWagonSaleContract/WagonSaleContractRegistered; VerifyDispositionRight/DispositionRightVerified; RecordSaleHandover/SaleHandoverRecorded; RecordOwnershipTransfer/OwnershipTransferRecorded; RegisterSalePayment/SalePaymentRegistered — кандидаты."
+        }
+      ]
     },
     {
       "id": "TRM-009-13",
@@ -4752,7 +5676,14 @@
       "rule_section": "Транзакционные гарантии",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SA-13",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Запрет двойного отчуждения/конкурирующих сделок; контроль версии титула и обременений, идемпотентность передачи/регистрации/платежа; конфликт — блокировка и сверка."
+        }
+      ]
     },
     {
       "id": "TRM-009-14",
@@ -4771,7 +5702,14 @@
       "rule_section": "Сервисные границы",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SA-14",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "Общие договорные и финансовые возможности; управление титулом/реестром активов — кандидат общей области с лизингом/арендой."
+        }
+      ]
     },
     {
       "id": "TRM-009-15",
@@ -4790,7 +5728,14 @@
       "rule_section": "Трассируемость и комплексный аудит",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SA-15",
+          "path": "12-wagon-fleet-contract-group.md",
+          "text": "UC: договор, проверка титула, оплата, передача, переход права, регистрация, претензия, возврат/расторжение; правовые основания и внешние источники требуют проверки."
+        }
+      ]
     },
     {
       "id": "TRM-005-01",
@@ -4809,7 +5754,14 @@
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "ST-01",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Оказание услуг по размещению/отстою вагонов на согласованной инфраструктуре и период; отличать от аренды вагонов, хранения груза, ремонта и предоставления вагонов."
+        }
+      ]
     },
     {
       "id": "TRM-005-02",
@@ -4828,7 +5780,14 @@
       "rule_section": "Участники и договорные роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "ST-02",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Заказчик, оператор инфраструктуры/места отстоя, собственник/владелец вагона, эксплуатант и соисполнитель — самостоятельные роли; Пользователь ведёт свою сторону договора. Право допуска определяется отдельно."
+        }
+      ]
     },
     {
       "id": "TRM-005-03",
@@ -4847,7 +5806,14 @@
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "ST-03",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Стороны, место/площадка, инфраструктура, вместимость, типы вагонов, период, ставка, режим доступа, ответственность и юридические версии."
+        }
+      ]
     },
     {
       "id": "TRM-005-04",
@@ -4866,7 +5832,14 @@
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "ST-04",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Юридический договор отдельно от заказа места, подтверждения прибытия, размещения, перемещения, освобождения места, приёмки и расчёта."
+        }
+      ]
     },
     {
       "id": "TRM-005-05",
@@ -4885,7 +5858,14 @@
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "ST-05",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Договорный доступ к своим договорам и опубликованным сведениям; номер вагона не даёт права на чужой парк. Допуск на площадку/инфраструктуру требует отдельного разрешения и соблюдения процедур."
+        }
+      ]
     },
     {
       "id": "TRM-005-06",
@@ -4904,7 +5884,14 @@
       "rule_section": "Предмет и договорные обязательства",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "ST-06",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Позиции задают площадку/зону, количество/тип вагонов, период, условия размещения, ограничения по состоянию/опасным грузам при применимости, операции перемещения и расчётную единицу."
+        }
+      ]
     },
     {
       "id": "TRM-005-07",
@@ -4923,7 +5910,14 @@
       "rule_section": "Исполнение обязательств",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "ST-07",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Заказ → проверка вместимости и допуска → подтверждение прибытия → размещение/перемещение → контроль периода → освобождение места → результат. Факты въезда/выезда и учёта площадки имеют источник и историю."
+        }
+      ]
     },
     {
       "id": "TRM-005-08",
@@ -4942,7 +5936,14 @@
       "rule_section": "Контроль сроков и SLA",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "ST-08",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Различать плановый период, фактическое время въезда/выезда, занятость места, ожидание и договорные сроки; простой и задержка не означают автоматического нарушения."
+        }
+      ]
     },
     {
       "id": "TRM-005-09",
@@ -4961,7 +5962,14 @@
       "rule_section": "Приёмка результатов",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "ST-09",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Приёмка по подтверждённому периоду/объёму услуги, месту и доказательствам. Факт нахождения вагона не заменяет решение приёмки; претензии по инфраструктуре фиксируются отдельно."
+        }
+      ]
     },
     {
       "id": "TRM-005-10",
@@ -4980,7 +5988,14 @@
       "rule_section": "Финансовые расчёты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "ST-10",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Тариф за вагон/сутки, место, операцию или период — по договору; неполные периоды, перемещение, дополнительные услуги и штрафы по отдельным основаниям; не дублировать начисления при смене места."
+        }
+      ]
     },
     {
       "id": "TRM-005-11",
@@ -4999,7 +6014,14 @@
       "rule_section": "DDD и агрегаты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "ST-11",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Кандидаты WagonStorageContract, StorageOrder, StoragePlacement, YardOccupancyFact, PlacementMove, ReleaseFact, StorageCharge; авторитет вместимости/занятости площадки требует отдельного владельца."
+        }
+      ]
     },
     {
       "id": "TRM-005-12",
@@ -5018,7 +6040,14 @@
       "rule_section": "Команды, события и контракты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "ST-12",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "RegisterStorageOrder/StorageOrderRegistered, ConfirmYardEntry/YardEntryConfirmed, RecordPlacement/PlacementRecorded, RecordPlacementMove/PlacementMoved, ConfirmYardExit/YardExitConfirmed, SubmitStorageResult/StorageResultSubmitted — кандидаты."
+        }
+      ]
     },
     {
       "id": "TRM-005-13",
@@ -5037,7 +6066,14 @@
       "rule_section": "Транзакционные гарантии",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "ST-13",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Защита от двойного резервирования места/вместимости и несовместимых периодов; повтор въезда/выезда не создаёт повторный факт или начисление; смена площадки и коррекция времени версионны."
+        }
+      ]
     },
     {
       "id": "TRM-005-14",
@@ -5056,7 +6092,14 @@
       "rule_section": "Сервисные границы",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "ST-14",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Общие договорные, приёмочные и финансовые модули; управление инфраструктурой/вместимостью — специализированная область, не микросервис автоматически."
+        }
+      ]
     },
     {
       "id": "TRM-005-15",
@@ -5075,7 +6118,14 @@
       "rule_section": "Трассируемость и комплексный аудит",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "ST-15",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "UC: заказ места, проверка вместимости, въезд, размещение, перемещение, продление, выезд, спор, приёмка и расчёт; источники фактов и PoC открыты."
+        }
+      ]
     },
     {
       "id": "TRM-010-01",
@@ -5094,7 +6144,14 @@
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SC-01",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Продажа лома, образовавшегося или принятого на законном основании; отличать от продажи вагонов целиком и договора подряда на утилизацию/разделку CT-011."
+        }
+      ]
     },
     {
       "id": "TRM-010-02",
@@ -5113,7 +6170,14 @@
       "rule_section": "Участники и договорные роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SC-02",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Продавец и покупатель — стороны; Пользователь ведёт свою сторону. Собственник лома, образователя, хранитель, перевозчик, представитель и лицензированный переработчик — отдельные роли по основаниям."
+        }
+      ]
     },
     {
       "id": "TRM-010-03",
@@ -5132,7 +6196,14 @@
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SC-03",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Стороны, происхождение и право собственности на лом, категория/вид, количество, качество, место хранения/передачи, цена, валюта, взвешивание, документы и юридические версии."
+        }
+      ]
     },
     {
       "id": "TRM-010-04",
@@ -5151,7 +6222,14 @@
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SC-04",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Договор отдельно от образования/учёта лома, партии, сортировки, взвешивания, передачи, перехода права, оплаты и закрывающих документов."
+        }
+      ]
     },
     {
       "id": "TRM-010-05",
@@ -5170,7 +6248,14 @@
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SC-05",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Проверка полномочий продавца и права распоряжения, законного происхождения и разрешённых документов; доступ к сведениям о чужих активах и источниках ограничен."
+        }
+      ]
     },
     {
       "id": "TRM-010-06",
@@ -5189,7 +6274,14 @@
       "rule_section": "Предмет и договорные обязательства",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SC-06",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Позиции задают вид/категорию лома, стандарт качества, партию, массу/единицу, допустимые примеси, метод взвешивания, место и условия передачи."
+        }
+      ]
     },
     {
       "id": "TRM-010-07",
@@ -5208,7 +6300,14 @@
       "rule_section": "Исполнение обязательств",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SC-07",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Формирование партии → подтверждение происхождения и права → классификация/взвешивание → согласование количества и качества → передача → подтверждение результата и расчёт. Показания весов и документы сохраняют источник."
+        }
+      ]
     },
     {
       "id": "TRM-010-08",
@@ -5227,7 +6326,14 @@
       "rule_section": "Контроль сроков и SLA",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SC-08",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Сроки подготовки партии, осмотра, взвешивания, вывоза, оплаты и передачи документов; допуски/расхождения массы — по договору."
+        }
+      ]
     },
     {
       "id": "TRM-010-09",
@@ -5246,7 +6352,14 @@
       "rule_section": "Приёмка результатов",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SC-09",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Приёмка партии по согласованному методу измерения, качеству, количеству и документам; разногласие по массе/качеству создаёт отдельную претензию/перепроверку, не перезаписывает исходный факт."
+        }
+      ]
     },
     {
       "id": "TRM-010-10",
@@ -5265,7 +6378,14 @@
       "rule_section": "Финансовые расчёты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SC-10",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Цена за единицу массы/категорию, фактическая принятая масса, качество, примеси, транспортные/дополнительные расходы и корректировки по договору; не начислять повторно по дублирующей квитанции весов."
+        }
+      ]
     },
     {
       "id": "TRM-010-11",
@@ -5284,7 +6404,14 @@
       "rule_section": "DDD и агрегаты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SC-11",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Кандидаты ScrapSaleContract, ScrapBatch, ScrapCategory, WeighingRecord, QualityAssessment, ScrapHandover, ScrapOwnershipTransfer, ScrapSettlement; происхождение и титул обязательны."
+        }
+      ]
     },
     {
       "id": "TRM-010-12",
@@ -5303,7 +6430,14 @@
       "rule_section": "Команды, события и контракты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SC-12",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "RegisterScrapBatch/ScrapBatchRegistered, VerifyScrapOrigin/ScrapOriginVerified, RecordWeighing/WeighingRecorded, RecordScrapQuality/ScrapQualityRecorded, ConfirmScrapHandover/ScrapHandoverConfirmed, RecordScrapTitleTransfer/ScrapTitleTransferred — кандидаты."
+        }
+      ]
     },
     {
       "id": "TRM-010-13",
@@ -5322,7 +6456,14 @@
       "rule_section": "Транзакционные гарантии",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SC-13",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Уникальность партии и события взвешивания по авторитетному источнику/бизнес-основанию; повтор квитанции не дублирует массу/начисление; конкурентная корректировка требует версии и аудита."
+        }
+      ]
     },
     {
       "id": "TRM-010-14",
@@ -5341,7 +6482,14 @@
       "rule_section": "Сервисные границы",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SC-14",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Общие договорные, приёмочные и финансовые модули; классификация/взвешивание и реестр происхождения могут быть специализированными возможностями, границы по ARCH-02."
+        }
+      ]
     },
     {
       "id": "TRM-010-15",
@@ -5360,7 +6508,14 @@
       "rule_section": "Трассируемость и комплексный аудит",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "SC-15",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "UC: образование/происхождение, партия, классификация, взвешивание, качество, передача, титул, оплата, спор и корректировка; правовые требования и метрологические источники проверить."
+        }
+      ]
     },
     {
       "id": "TRM-011-01",
@@ -5379,7 +6534,14 @@
       "rule_section": "Назначение и бизнес-модель",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "DS-01",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Выполнение подрядчиком работ по утилизации/разделке подвижного состава; отличать от купли-продажи вагона и продажи лома CT-010. Предмет — работы и результат, не автоматически отчуждение металла."
+        }
+      ]
     },
     {
       "id": "TRM-011-02",
@@ -5398,7 +6560,14 @@
       "rule_section": "Участники и договорные роли",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "DS-02",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Заказчик работ, подрядчик, собственник/владелец подвижного состава, площадка, перевозчик, переработчик и получатель отходов — отдельные роли. Пользователь ведёт свою сторону; полномочие на разделку подтверждается."
+        }
+      ]
     },
     {
       "id": "TRM-011-03",
@@ -5417,7 +6586,14 @@
       "rule_section": "Реквизиты и юридические факты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "DS-03",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Стороны, перечень объектов, право распоряжения/согласия, площадка, объём и этапы работ, сроки, требования безопасности, документы, результат и условия обращения с ломом/отходами."
+        }
+      ]
     },
     {
       "id": "TRM-011-04",
@@ -5436,7 +6612,14 @@
       "rule_section": "Жизненный цикл",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "DS-04",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Договор отдельно от разрешения на разделку, передачи объекта, приёмки площадкой, факта выполнения работ, образования лома, передачи отходов и перехода права на извлечённые материалы."
+        }
+      ]
     },
     {
       "id": "TRM-011-05",
@@ -5455,7 +6638,14 @@
       "rule_section": "Полномочия и безопасность",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "DS-05",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Проверка полномочий, разрешительных оснований, допуска к площадке и исполнителей; доступ к объектам и технической документации по минимальным правам. Платформа не заменяет лицензирование и надзор."
+        }
+      ]
     },
     {
       "id": "TRM-011-06",
@@ -5474,7 +6664,14 @@
       "rule_section": "Предмет и договорные обязательства",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "DS-06",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Позиции задают конкретный объект/вагон или партию, этапы разделки, состав работ, требования к безопасности, извлекаемые материалы, отходы, критерии завершения и документы."
+        }
+      ]
     },
     {
       "id": "TRM-011-07",
@@ -5493,7 +6690,14 @@
       "rule_section": "Исполнение обязательств",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "DS-07",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Проверка прав и разрешений → передача объекта → подготовка и выполнение работ → контроль этапов → подтверждение завершения → учёт извлечённых материалов/отходов → передача результатов и закрытие."
+        }
+      ]
     },
     {
       "id": "TRM-011-08",
@@ -5512,7 +6716,14 @@
       "rule_section": "Контроль сроков и SLA",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "DS-08",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Сроки допуска, начала, этапов, завершения, вывоза материалов и передачи документов; остановки по безопасности/разрешению имеют основание и историю, не приостанавливаются автоматически."
+        }
+      ]
     },
     {
       "id": "TRM-011-09",
@@ -5531,7 +6742,14 @@
       "rule_section": "Приёмка результатов",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "DS-09",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Приёмка результата работ по объектам, этапам, доказательствам, документам и критериям договора; физическое уничтожение/разделка не означает автоматически приёмку или переход права на лом."
+        }
+      ]
     },
     {
       "id": "TRM-011-10",
@@ -5550,7 +6768,14 @@
       "rule_section": "Финансовые расчёты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "DS-10",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Оплата за этап/объект/объём работ, удержания, дополнительные работы, стоимость вывоза/обращения с отходами и возможная стоимость извлечённых материалов — раздельные договорные основания; не смешивать цену работ и цену лома."
+        }
+      ]
     },
     {
       "id": "TRM-011-11",
@@ -5569,7 +6794,14 @@
       "rule_section": "DDD и агрегаты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "DS-11",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Кандидаты DisposalWorksContract, DisposalOrder, RollingStockItem, DisposalPermitReference, DisposalStage, RecoveredMaterialBatch, WasteTransferRecord, DisposalResult; авторитетность разрешений/титула и материалов разграничить."
+        }
+      ]
     },
     {
       "id": "TRM-011-12",
@@ -5588,7 +6820,14 @@
       "rule_section": "Команды, события и контракты",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "DS-12",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "RegisterDisposalOrder/DisposalOrderRegistered, VerifyDisposalAuthority/DisposalAuthorityVerified, RecordDisposalStage/DisposalStageRecorded, ConfirmDisposalCompletion/DisposalCompletionConfirmed, RecordRecoveredMaterial/RecoveredMaterialRecorded, RecordWasteTransfer/WasteTransferRecorded — кандидаты."
+        }
+      ]
     },
     {
       "id": "TRM-011-13",
@@ -5607,7 +6846,14 @@
       "rule_section": "Транзакционные гарантии",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "DS-13",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Не допускать повторной разделки одного объекта/этапа; повтор разрешения/сообщения не создаёт повторного результата; разделить факт работ, образование лома и передачу права на лом; критические операции требуют актуального основания."
+        }
+      ]
     },
     {
       "id": "TRM-011-14",
@@ -5626,7 +6872,14 @@
       "rule_section": "Сервисные границы",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "DS-14",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "Общие договорные, приёмочные и финансовые возможности; специализированные процессы площадки, безопасности и учёта материалов оцениваются вместе с CT-010 и вагонным парком."
+        }
+      ]
     },
     {
       "id": "TRM-011-15",
@@ -5645,7 +6898,14 @@
       "rule_section": "Трассируемость и комплексный аудит",
       "rule_verified_at": "a2e2ae786e0cb824c1427f4e484e2a394da22c47",
       "source_review": "Open (Открыто)",
-      "verification_status": "Not Run (Не выполнено)"
+      "verification_status": "Not Run (Не выполнено)",
+      "references": [
+        {
+          "id": "DS-15",
+          "path": "13-wagon-storage-disposal-contract-group.md",
+          "text": "UC: проверка полномочий, разрешение, передача объекта, этапы работ, безопасность, завершение, лом/отходы, приёмка, расчёт и спор; правовые и технические PoC обязательны до реализации."
+        }
+      ]
     }
   ]
 }
