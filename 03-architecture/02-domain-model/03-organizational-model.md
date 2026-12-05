@@ -2,7 +2,7 @@
 
 **Статус: Accepted.**
 
-![Организационные роли](../diagrams/organization-roles.svg)
+![Организационные роли](../diagrams/organization-and-services/organization-roles.svg)
 
 ## Правила OM-01–OM-09
 
