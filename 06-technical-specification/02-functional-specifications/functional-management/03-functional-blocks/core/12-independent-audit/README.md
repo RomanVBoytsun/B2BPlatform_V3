@@ -252,11 +252,11 @@ CORE-12 должен обеспечить раздельную фиксацию 
 ## 10. Связанные документы
 
 - [Единый шаблон функционального блока](../../00-functional-block-template.md).
-- [Independent Audit — AUD-01–AUD-25](../../../../../../02-architecture/07-security-model/12-independent-audit.md).
-- [Critical Operations — CRIT-01–CRIT-19](../../../../../../02-architecture/07-security-model/06-critical-operations.md).
-- [Compromise Recovery — REC-01–REC-20](../../../../../../02-architecture/07-security-model/14-compromise-recovery.md).
-- [Root Authority — ROOT-01–ROOT-21](../../../../../../02-architecture/07-security-model/03-root-authority.md).
-- [Модель безопасности](../../../../../../02-architecture/07-security-model/README.md).
-- [Модульная функциональная архитектура](../../../../../../01-requirements/functional-model/52-modular-functional-architecture.md).
-- [Матрица приоритетов P1–P4](../../../../../../01-requirements/functional-model/53-functional-priorities.md).
-- [Функциональный состав прототипа P1](../../../../../../01-requirements/functional-model/54-prototype-functional-scope.md).
+- [Independent Audit — AUD-01–AUD-25](../../../../../../03-architecture/07-security-model/12-independent-audit.md).
+- [Critical Operations — CRIT-01–CRIT-19](../../../../../../03-architecture/07-security-model/06-critical-operations.md).
+- [Compromise Recovery — REC-01–REC-20](../../../../../../03-architecture/07-security-model/14-compromise-recovery.md).
+- [Root Authority — ROOT-01–ROOT-21](../../../../../../03-architecture/07-security-model/03-root-authority.md).
+- [Модель безопасности](../../../../../../03-architecture/07-security-model/README.md).
+- [Модульная функциональная архитектура](../../../../../../02-functional-requirements/functional-model/52-modular-functional-architecture.md).
+- [Матрица приоритетов P1–P4](../../../../../../02-functional-requirements/functional-model/53-functional-priorities.md).
+- [Функциональный состав прототипа P1](../../../../../../02-functional-requirements/functional-model/54-prototype-functional-scope.md).
