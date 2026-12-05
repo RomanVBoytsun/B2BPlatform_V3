@@ -1,8 +1,8 @@
 # Перевозочные договоры — CT-002 / CT-003 / CT-012
 
-**Статус:** Accepted (Согласовано), TR-01–15, FF-01–15, WP-01–15. [Стандарт](contract-development-standard.md) · [Реестр](02-contract-types.md)
+**Статус:** Accepted (Согласовано), TR-01–15, FF-01–15, WP-01–15. [Стандарт](../01-ddd-foundations/contract-development-standard.md) · [Реестр](02-contract-types.md)
 
-![Разделение перевозочных договоров](../diagrams/domains-and-contracts/transport-contract-group.svg)
+![Разделение перевозочных договоров](../../diagrams/domains-and-contracts/transport-contract-group.svg)
 
 ## CT-002 — Организация перевозок
 
