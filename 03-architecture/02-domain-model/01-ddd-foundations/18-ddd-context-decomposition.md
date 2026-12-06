@@ -9,14 +9,14 @@
 | ID | Раздел | Правило |
 |---|---|---|
 | DM-01 | Назначение | Сохранить три контура Control Plane, Owner Business и Tenant Business. Identity & Employment и Authority & Access — существующие Bounded Context; остальные границы оценивать отдельно. |
-| DM-02 | Границы | Control Plane: Joining Contracts, Organization Registry, Tenant Lifecycle, Contract Access, Cross-Tenant Access, кандидаты согласно действующим паспортам. Не переносить хозяйственные данные в центральный контур. |
+| DM-02 | Границы | Control Plane: Joining Contracts, Organization Registry, Tenant Lifecycle, Contract Access (DP-06) и Cross-Tenant Access (DP-07) как отдельные логические кандидаты с разными агрегатами/инвариантами. Не переносить хозяйственные данные в центральный контур. |
 | DM-03 | Сущности | Организация, лицо, Account, Employment и договорные роли имеют независимые идентификаторы; локальные карточки контрагентов — не центральные master-записи. |
 | DM-04 | Агрегаты | Contract/ContractVersion/ContractPosition — кандидаты общего юридического ядра; не утверждать один большой агрегат. Обязательство, WorkItem, WorkResult, Acceptance, Settlement — отдельные кандидаты по инвариантам. |
 | DM-05 | Владение данными | Owner Business: пять согласованных логических областей CT-014/015. Tenant Business: аналогичные возможности только по применимости; отдельные экземпляры данных и полномочий. |
 | DM-06 | Команды | Команда направляется владельцу инварианта: регистрация договора, создание обязательства, назначение вагона, подтверждение результата, принятие, расчёт. Не разрешать запись в чужую область. |
 | DM-07 | События | Доменные события фиксируются после подтверждения факта. Различать юридическое событие, факт внешней системы и локальное решение; версия, источник, корреляция и идемпотентность обязательны по применимости. |
 | DM-08 | Контракты | Кандидаты Published Language: Contract Terms, Obligation Basis, Execution Evidence, Accepted Basis, Settlement Reference, Asset Identity/Authority. ACL для несовпадающей семантики и внешних источников; схемы и владельцы уточняются. |
-| DM-09 | Зависимости | Identity & Employment и Authority & Access предоставляют необходимые подтверждения хозяйственным областям; Joining Contracts взаимодействует с Tenant Lifecycle и Contract Access по действующим CC. Направление передачи данных не утверждает формальный тип DDD-отношения. |
+| DM-09 | Зависимости | DP-02 предоставляет Authority Decision; Contract Management — Entitlement; CORE-04 — Permission; DP-01 — Employment; DP-06 оценивает/владеет EmployeeGrant; DP-07 владеет гостевым запросом/согласием и передаёт Decision Reference в DP-06 при необходимости. Target Tenant API выполняет финальную авторизацию. Направления не утверждают формальный тип DDD-отношения. |
 | DM-10 | Транзакции | Защищать устойчивую идентичность обязательств, совокупную приёмку, начисление и конкурентные действия; титул и занятость требуют отдельной авторитетной границы. Внешний эффект подтверждается сверкой. |
 | DM-11 | Безопасность | Серверная авторизация, изоляция тенантов, отдельный технический допуск, CRIT/SOD, отзыв и защита критической записи. Межконтурная публикация не даёт права произвольного чтения; аудит не является телеметрией. |
 | DM-12 | Сервисная граница | Prototype: оценка крупных модульных приложений; Owner Business API — согласованная гипотеза. Tenant Business и центральные области оценивать по ARCH-02 и существующему C4; не утверждать новый набор контейнеров. |
@@ -43,7 +43,7 @@
 |---|---|---|---|
 | Cross-Tenant Access | Contract Access / Target Tenant Business API | Guest Access Decision Reference | DP-07 владеет гостевой заявкой/согласием; DP-06 независимо решает вопрос EmployeeGrant; Target API проверяет все Gate |
 | Joining Contracts | Tenant Lifecycle | Версионированный Applicable Contract Basis по CC-04 | Effective не активирует tenant автоматически; непрерывная замена и termination оцениваются Tenant Lifecycle по авторитетным версиям |
-| Authority & Access / Contract Access | Control Plane / Owner / Tenant Business | Authority Decision и индивидуальный Grant | DP-02 предоставляет Authority Decision; DP-06 владеет Grant; Contract Management владеет Entitlement; CORE-04 владеет системным Permission; API владельца ресурса выполняет финальную авторизацию |
+| Authority & Access / Contract Access | DP-02 → DP-06 → API владельца ресурса | Authority Decision и индивидуальный Grant | DP-02 владеет Authority Decision; DP-06 независимо оценивает и владеет Grant; Contract Management владеет Entitlement; CORE-04 — Permission; Employment принадлежит DP-01; Target API выполняет финальную авторизацию |
 | Contract Management | Service Fulfilment | Условия, позиция, основание обязательства | IC-01 как ориентир; проверка применимости |
 | Contract Management | SLA / Acceptance / Finance | Версии соответствующих условий | IC-02/05/07 как ориентир |
 | Service Fulfilment | SLA / Acceptance | Факты исполнения и доказательства результата | IC-03/04 как ориентир |
@@ -57,7 +57,7 @@
 ## 4. Открытые вопросы и критерии
 
 - Авторитетные источники титула, права распоряжения, занятости, вместимости и двустороннего сопоставления записей не назначены; межтенантная глобальная доступность не доказана.
-- Contract Access, Cross-Tenant Access, Document Signing, Approval Workflow, Critical Operations Management и Independent Audit сохраняют действующие решения; новые BC не утверждаются.
+- Contract Access (DP-06) и Cross-Tenant Access (DP-07) сохраняются как отдельные логические кандидаты с независимыми агрегатами Grant и GuestAccessRequest/Decision; их физическое выделение в сервисы не утверждено. Document Signing, Approval Workflow, Critical Operations Management и Independent Audit сохраняют действующие функциональные решения; новые физические сервисы не утверждаются.
 - Logistics Post-MVP не переводится в MVP этим пакетом; специализированные операции — целевая модель.
 - Формальные upstream/downstream, Published Language/ACL, границы агрегатов, полные паспорта, C4 L2, CI и PoC открыты. Не изменять исходные 00/01.
 - Согласование DM-01–15 разрешает дальнейшую детализацию, но не является Architecture Accepted или Implementation Verified.
