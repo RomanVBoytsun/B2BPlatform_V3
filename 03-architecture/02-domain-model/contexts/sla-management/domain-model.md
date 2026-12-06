@@ -61,6 +61,41 @@ DP-11 не редактирует юридический календарь. О�
 
 Источник праздничных дней и владелец его обновления; допустимость ретроспективных календарных исправлений в каждом типе CT; требования к горизонту снимка и хранению tz database/compiler; договорные правила округления и календарной арифметики для каждого SLA Metric.
 
+## SLA Metric — показатели и контрольные события
+
+Каждый показатель — самостоятельная спецификация в SLA Profile Revision. Один Incident/ServiceRequest может иметь несколько независимых SLA Measurement. Метрика содержит metric_code/type, subject_type/id, договорные start trigger и stop event, predicates/qualifiers, calendar mode/revision, target/threshold, pause policy, reopen/merge policy, priority applicability, precision/rounding, effective interval и версию правил.
+
+| Метрика | Типовой стартовый факт | Типовой завершающий факт | Смысл |
+|---|---|---|---|
+| Reaction Time | ServiceRequestRegistered или IncidentRegistered | ServiceRequestAcknowledged или IncidentAcknowledged | Время до подтверждения получения/реакции, не до принятия обязательства |
+| Work Start Time | Договорно заданный trigger: регистрация/принятие обращения либо иной milestone | WorkItemStarted | Время до фактического начала квалифицируемой работы; назначение исполнителя не завершает метрику |
+| Restoration Time | IncidentRegistered либо иной договорный trigger | ServiceRestored | Время до подтверждённого восстановления согласованной функции услуги |
+| Workaround Time | IncidentRegistered либо иной договорный trigger | WorkaroundProvided | Время до предоставления временного обходного решения; само по себе не доказывает восстановление услуги |
+| Resolution Time | IncidentRegistered либо иной договорный trigger | IncidentResolutionVerified | Время до окончательного устранения и подтверждения результата; не тождественно IncidentResolved как workflow-статусу |
+
+Таблица задаёт типовую семантику, а не обязательный универсальный mapping. Для каждой договорной позиции/метрики DP-09 явно утверждает допустимые start/stop event types и условия квалификации. Если договор не содержит метрику, она не создаётся. Числовые нормативы и обязательность отдельных метрик не выводятся из этой таблицы.
+
+### Независимость измерений и корреляция
+
+1. Measurement identity: contract_id + contract_version/position_id + sla_profile_revision + metric_code + subject_type/id + cycle_no.
+2. Каждая метрика имеет собственные start event, stop event, calendar snapshot, target и calculation history.
+3. Один исходный event может завершить несколько Measurement только если это явно разрешено metric mappings в применимом SLA Profile Revision. По умолчанию автоматического массового закрытия нет.
+4. Event matching требует точного owner_scope/tenant_id, subject correlation, source event ID/revision, типа события и допустимых predicates. Нельзя связывать события только по тексту, совпавшему номеру или близости времени.
+5. ServiceRequestAccepted, WorkItemAssigned и WorkItemCompleted не заменяют соответственно реакцию, начало работ и окончательное устранение.
+6. WorkItemStarted является фактом начала работы только для того WorkItem, который связан с subject/обязательством измерения и удовлетворяет договорному qualifier. Старт дочерней Task не закрывает Work Start Time автоматически.
+7. WorkaroundProvided останавливает только Workaround Time, если так определено договором. Restoration Time останавливается только при событии ServiceRestored с подтверждением требуемой функции/уровня сервиса.
+8. IncidentResolved как общее событие workflow не завершает Resolution Time без IncidentResolutionVerified либо явно установленного договором эквивалентного подтверждения.
+9. Все факты хранят occurred_at (предметное время) и recorded_at (время приёма). SLA elapsed/business time рассчитывается от occurred_at авторитетного события; recorded_at сохраняется для аудита и поздней доставки.
+10. Если событие приходит поздно, создаётся новая calculation revision; source facts и прежние результаты не переписываются.
+
+### Повторное открытие, объединение и приоритет
+
+- Reopen после закрытия не запускает старый таймер повторно. Новый cycle_no/Measurement создаётся только если договорное правило определяет новый период ответственности; иначе событие попадает в dispute/reconciliation.
+- Повторное открытие до окончательного закрытия обрабатывается по versioned metric rule: продолжение, новая фаза или новая Measurement — не универсальное поведение.
+- При объединении Incident исходные subject IDs и история сохраняются. Перенос/слияние Measurement допускается только по явному contract rule и сохраняет связь с исходными Incident; автоматическая дедупликация SLA-истории запрещена.
+- Изменение приоритета не перезапускает часы. Новая цель/редакция правила применяется только если договор это разрешает; прежние расчёты сохраняются.
+- Изменение или исправление WorkResult не завершает SLA автоматически: завершение определяется соответствующим авторитетным event type и договорным qualifier.
+
 ## Кандидаты агрегатов
 
 | Кандидат | Ключевой инвариант |

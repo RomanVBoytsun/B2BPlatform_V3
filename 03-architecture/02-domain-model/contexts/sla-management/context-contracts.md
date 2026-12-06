@@ -2,7 +2,7 @@
 
 | ID | Источник → получатель | Контракт | Правила |
 |---|---|---|---|
-| SLA-01 | DP-09 → DP-11 | Applicable SLA Terms | ContractVersion/Position, обязанная сторона, метрики, цели, effective interval, Calendar Revision (режим 24x7/Business Hours, IANA timezone, недельное расписание, holiday/exception overrides, source/version, DST resolution policy), паузы/исключения, последствия и спор; юридический источник DP-09 |
+| SLA-01 | DP-09 → DP-11 | Applicable SLA Terms | ContractVersion/Position, обязанная сторона, метрики с отдельными start/stop event types и qualifiers, цели, effective interval, Calendar Revision (режим 24x7/Business Hours, IANA timezone, недельное расписание, holiday/exception overrides, source/version, DST resolution policy), паузы/исключения, последствия и спор; юридический источник DP-09 |
 | SLA-02 | DP-10 / профильный домен → DP-11 | Authoritative Execution Facts | Source event ID/revision, occurred_at, recorded_at, объект/этап, scope и evidence; источник сохраняет авторитетность |
 | SLA-03 | DP-11 → DP-12 | SLA Assessment Reference | Measurement, profile/calculation revision, показатель, период, результат, breach status, доказательства и статус спора; DP-12 самостоятельно решает приёмку |
 | SLA-04 | DP-11 → DP-13 | SLA Consequence Evidence | Breach/credit eligibility, договорное основание и версия, период, параметры формулы и evidence; DP-13 независимо определяет сумму и финансовый документ |

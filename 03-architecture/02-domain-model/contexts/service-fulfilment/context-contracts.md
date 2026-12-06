@@ -3,7 +3,7 @@
 | ID | Источник → получатель | Контракт | Правила |
 |---|---|---|---|
 | SF-01 | Contract Management / DP-09 → Service Fulfilment | Contract Terms / Obligation Basis | Версия договора/позиции, период/триггер, объём, условия возникновения обязательства и evidence; проверка актуальности для критической записи |
-| SF-02 | Service Fulfilment → SLA Management | Execution Facts / Milestone Events | Исходные факты и время события; SLA Management самостоятельно рассчитывает метрики |
+| SF-02 | Service Fulfilment → SLA Management | Execution Facts / Milestone Events | ServiceRequestRegistered, IncidentRegistered, WorkItemStarted и типизированные события acknowledgement/workaround/restoration/verified resolution; source revision, occurred_at, recorded_at, subject correlation, scope и evidence. DP-10 остаётся источником фактов; DP-11 применяет только явно разрешённый metric mapping |
 | SF-03 | Service Fulfilment → Service Acceptance | WorkResult / Execution Evidence | Конкретная версия результата, объём, единица, период, основание и доказательства |
 | SF-04 | Service Fulfilment → Contract Management | Fulfilment Status Reference | Информационный статус исполнения; не изменяет юридические условия и версии договора |
 | SF-05 | Service Fulfilment → Independent Audit | Work Lifecycle Evidence | Инициатор, основание, назначения, переходы, версии, коррекция и ссылки на доказательства |

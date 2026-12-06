@@ -29,6 +29,7 @@
 - SLAEventRecorded
 - SLAPauseApplied / SLAMeasurementResumed
 - SLAExceptionApplied
+- SLAMetricMeasurementStarted / SLAMetricMeasurementStopped
 - SLACalculationCompleted / SLACalculationSuperseded
 - SLABreachDetected / SLABreachClearedByRecalculation
 - SLADisputeRegistered / SLADisputeResolved
