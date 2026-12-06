@@ -138,14 +138,14 @@
 - [ .NET Support Policy](https://dotnet.microsoft.com/en-us/platform/support/policy).
 - [React Blog / React Versions](https://react.dev/versions).
 - [Ant Design Changelog](https://ant.design/changelog/).
-- [Node.js Release Schedule](https://github.com/nodejs/Release).
+- [Node.js Release Schedule](https://nodejs.org/en/about/previous-releases).
 - [TypeScript Release Blog](https://devblogs.microsoft.com/typescript/).
 - [PostgreSQL Versioning Policy](https://www.postgresql.org/support/versioning/).
 - [RabbitMQ Release Information](https://www.rabbitmq.com/release-information).
 - [Keycloak Release Notes](https://www.keycloak.org/docs/latest/release_notes/).
-- [YARP Releases](https://github.com/dotnet/yarp/releases).
-- [Temporal Server Releases](https://github.com/temporalio/temporal/releases).
-- [Temporal .NET SDK Releases](https://github.com/temporalio/sdk-dotnet/releases).
+- [YARP Releases](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/yarp?view=aspnetcore-10.0).
+- [Temporal Server Releases](https://docs.temporal.io/self-hosted).
+- [Temporal .NET SDK Releases](https://docs.temporal.io/develop/dotnet).
 - [OpenBao Release Notes](https://openbao.org/docs/release-notes/2-7-0/).
 - [Zabbix Release Policy](https://www.zabbix.com/life_cycle_and_release_policy).
 - [Jaeger Downloads](https://www.jaegertracing.io/download/).
