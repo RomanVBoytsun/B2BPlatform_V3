@@ -20,7 +20,7 @@ workspace "B2BPlatform_V3" "Logical architecture model for Prototype and Product
             gateway = container "API Gateway" "JWT, маршрутизация и технические политики" "HTTP API"
             bff = container "BFF" "Агрегация разрешенных данных" "HTTP API"
             iam = container "IAM" "Внешняя аутентификация; технические credentials и сессии" "Keycloak (кандидат)"
-            management = container "Platform Management API" "CORE-04 Person/Account, CORE-03 Employment, Registry, Joining Contracts, Tenant Lifecycle incl. Tenant Placement Registry, CORE-09 Feature Management, CORE-10 Platform User & Usage, Contract Access" "Модульное приложение"
+            management = container "Platform Management API" "CORE-02 Organization Registry, CORE-04 Person/Account, CORE-03 Employment, Joining Contracts, Tenant Lifecycle incl. Tenant Placement Registry, CORE-09 Feature Management, CORE-10 Platform User & Usage, Contract Access" "Модульное приложение"
             business = container "Tenant Business API" "Directory, Contracts, Documents, Field Access, Tenant DB Resolver" "Модульное приложение"
             ownerBusiness = container "Owner Business API" "CT-014/015: ИТ-услуги; Block 51: коммерческие тарифы, подписки и расчеты платформы; кандидат" "Модульное приложение"
             workers = container "Workflow Workers" "Saga, provisioning, migrations, revocation" "Background workers"
