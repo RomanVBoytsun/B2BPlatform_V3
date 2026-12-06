@@ -2,7 +2,7 @@
 
 **Статус:** Accepted — логическая доменная область и границы ответственности. Самостоятельный Bounded Context (ограниченный контекст) и физический сервис не утверждены. Подробная модель ниже сначала профилирует CT-014; распространение на CT-002–013/015 допускается только после проверки семантики и договорных инвариантов.
 
-[Сводный паспорт DP-01–27](../../01-ddd-foundations/19-ddd-domain-passports.md) · [Context Map](../../01-ddd-foundations/01-context-map-draft.md) · [Нормативная спецификация CT-014](../../02-domain-model/02-contract-model/07-it-outsourcing-contract.md) · [DDD-паспорт CT-014](../it-outsourcing/README.md)
+[Сводный паспорт DP-01–27](../../01-ddd-foundations/19-ddd-domain-passports.md) · [Context Map](../../01-ddd-foundations/01-context-map-draft.md) · [Нормативная спецификация CT-014](../../02-contract-model/07-it-outsourcing-contract.md) · [DDD-паспорт CT-014](../it-outsourcing/README.md)
 
 ## Назначение
 
