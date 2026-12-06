@@ -20,8 +20,8 @@
 |---|---|---|---|
 | BC-01 | DP-01 | Identity & Employment | Сохранить существующий BC; CORE-03/04 имеют раздельное владение фактами внутри него |
 | BC-02 | DP-02 | Authority & Access | Сохранить существующий BC для Root Authority, МЧД, IAD и Authority Decision; системные Role/Permission принадлежат CORE-04, договорные Entitlement — Contract Management, индивидуальные Grant — DP-06; DP-02 потребляет эти основания, но не владеет ими |
-| BC-03 | DP-03 | Organization Registry | Самостоятельная модель-кандидат; CORE-02 в Platform Management API владеет organization_id и IdentityMatch; локальные карточки принадлежат Contractor Directory в OB/TB; не смешивать с CT-001/tenant membership |
-| BC-04 | DP-04 | Joining Contracts | Самостоятельная модель-кандидат; профиль CT-001 и CC-01–08 сохраняются |
+| BC-03 | DP-03 | Organization Registry | Самостоятельная модель-кандидат; CORE-02 в Platform Management API владеет organization_id, IdentityMatch и отдельным PlatformUserStatus; локальные карточки принадлежат Contractor Directory в OB/TB; CT-001 и Tenant Lifecycle state не принадлежат DP-03 |
+| BC-04 | DP-04 | Joining Contracts | Самостоятельная модель-кандидат; владеет CT-001, юридическими фактами, версиями и применимостью Contract Basis; не владеет PlatformUserStatus (DP-03/CORE-02) и Tenant Lifecycle state/provision (DP-05); межконтекстные CC-01–09 |
 | BC-05 | DP-05 | Tenant Lifecycle | Самостоятельная модель-кандидат; provision и lifecycle не становятся частью юридического договора |
 | BC-06 | DP-06/07 | Contract Access + Cross-Tenant Access | Пока одна модель-кандидат с двумя модулями; решение о двух BC зависит от AUTH/ROOT, независимых инвариантов и владельцев назначений |
 | BC-07 | DP-08 | Contractor Directory | Локальный модуль в Owner Business и каждом Tenant Business; глобальная идентичность остаётся DP-03 |
