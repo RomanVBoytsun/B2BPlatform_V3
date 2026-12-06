@@ -234,6 +234,49 @@ Owner Business DB — отдельный хозяйственный контур
 14. Нумератор уникален в пределах scope + document type + numbering series; выдача номера сериализуется транзакционно.
 15. Критические уникальные и временные инварианты проверяются владельцем агрегата в транзакции; проверки UI/API до транзакции недостаточно.
 
+### 8.3. Логические связи и кардинальности
+
+Кардинальности ниже задают логическую модель. Внутренние связи одной БД реализуются FK после утверждения DDL; ссылки между БД остаются reference ID и проверяются контрактом.
+
+| Родитель | Дочерняя сущность | Кардинальность | Ограничение |
+|---|---|---|---|
+| organization | organization_identifier | 1 : 0..N | Идентификатор принадлежит одной организации и одному source namespace |
+| organization | employment | 1 : 0..N | Занятость всегда относится к одной организации |
+| person | employment | 1 : 0..N | Employment связывает Person с Organization на период |
+| person | account | 1 : 0..N | Account имеет одного владельца Person; допустимое число активных Account уточняется политикой CORE-04 |
+| organization | position | 1 : 0..N | Должность принадлежит организации, не глобальному каталогу |
+| employment | employment_position_history | 1 : 1..N | История назначений относится к одной занятости; интервалы не конфликтуют по правилам CORE-03 |
+| role_definition | role_permission | 1 : 0..N | Состав роли версионируется |
+| permission_definition | role_permission | 1 : 0..N | Связь Role–Permission реализует many-to-many через таблицу состава |
+| joining_contract | joining_contract_version | 1 : 1..N | Версии принадлежат одному договору и не перезаписывают друг друга |
+| organization | joining_contract | 1 : 0..N | История договоров сохраняется; одновременно применимое основание ограничено отдельным инвариантом |
+| organization | organization_contract_basis | 1 : 0..1 current | Для organization_id не более одного текущего действующего основания |
+| organization | tenant | 1 : 0..N historical | Исторические/decommissioned tenants сохраняются; одновременно активный tenant регулируется CT-001 |
+| tenant | tenant_placement_history | 1 : 1..N | История версий размещения; ровно одна текущая запись |
+| tenant | tenant_lifecycle_operation | 1 : 0..N | Конфликтующие операции сериализуются Operation Guard |
+| tenant | tenant_feature_assignment | 1 : 0..N | Не более одной текущей версии назначения feature на заданный scope |
+| employment | employee_grant | 1 : 0..N | Каждый Grant относится к одному employment_id и имеет собственный generation |
+| guest_access_request | employee_grant | 0..1 : 0..1 reference | Guest Decision может быть основанием для отдельной проверки DP-06, но не создаёт Grant автоматически |
+| contractor_card | contractor_contact | 1 : 0..N | Контакты локальны для карточки и контура |
+| contract | contract_version | 1 : 1..N | Карточка имеет историю редакций |
+| contract_version | contract_position | 1 : 0..N | Позиции принадлежат конкретной версии и типу CT |
+| price_list | price_list_version | 1 : 1..N | Версии прайс-листа не перезаписывают историю |
+| price_list_version | price_item | 1 : 0..N | Тарифные позиции принадлежат версии |
+| document | document_version | 1 : 1..N | Версия бинарного содержимого и метаданных неизменяема |
+| document | document_relation | 1 : 0..N | Связи типизированы; удаление документа не должно разрушать юридическую историю |
+| approval_case | approval_step / approval_decision | 1 : 0..N | Решение привязано к версии целевого объекта |
+| process_definition | process_instance | 1 : 0..N | Экземпляр фиксирует версию определения при запуске |
+| conversation | conversation_message | 1 : 0..N | Сообщения принадлежат одному conversation scope |
+| usage_period | usage_counter / usage_snapshot | 1 : 0..N | Измерения дедуплицируются по источнику и событию |
+
+**Межконтурные ссылки:** Owner/Tenant Contract ссылается на organization_id и при необходимости на central grant/authority references; Tenant Business получает DB target только через Tenant Placement API; Document/Signing references связывают бизнес-версию с Document Storage; Audit references связывают действие с Independent Audit. Для этих связей физические FK через границу БД не создаются.
+
+### 8.4. Физическая организация схем PostgreSQL
+
+Для Prototype фиксируется физическая организация на уровне отдельных database. Внутри каждой database допускаются отдельные PostgreSQL schemas как namespace модулей (например, identity, organization, joining, tenant, access, platform для Central Owner; directory, contracts, documents, workflow, workspace, reference, integration для Owner/Tenant Business). Конкретные имена schemas утверждаются миграционным проектом.
+
+Schema namespace — средство организации объектов, а не самостоятельная граница безопасности. В P1 права DB назначаются исполняемому приложению и его служебной identity согласно матрице PostgreSQL roles; фиктивное разделение ролей по модулю без независимой границы исполнения не вводится. DB_OWNER roles — NOLOGIN, runtime identities не владеют таблицами и не выполняют DDL.
+
 ## 9. Индексация и производительность — логические требования
 
 Физические индексы создаются после DDL, планов запросов и нагрузочного профиля. Кандидаты индексации:
