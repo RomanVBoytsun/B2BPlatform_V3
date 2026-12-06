@@ -59,6 +59,8 @@ Control Plane, Owner Business, Tenant Data Plane, Shared Infrastructure, Securit
 
 Учётные данные непроизводственных сред не дают доступа к Production. MVP — этап продукта, а не обязательно отдельная среда; карта сред открыта.
 
+Подробная согласованная модель Workload Identity, bootstrap, mTLS, OAuth 2.0 Client Credentials, audience/scope, tenant-bound выдачи и отзыва экземпляров закреплена в [модели Workload Identity и аутентификации служебных компонентов](21-workload-identity-and-service-authentication.md). Для внутренних workloads базовый профиль — mTLS с отдельным краткоживущим сертификатом экземпляра; OAuth 2.0 token применяется для ограниченной API-авторизации и связывается с mTLS identity. Private Key JWT — альтернативный механизм по политике; долгоживущий Client Secret не является базовым.
+
 ## Механизмы аутентификации — кандидаты
 
 | Механизм | Назначение |
@@ -105,6 +107,6 @@ Registered, PendingActivation, Active, Suspended, Revoked, Decommissioned — к
 
 ## Открытые вопросы
 
-Протоколы конкретных связей, формат токенов, TTL и SLO отзыва, физическая топология IAM, обязательность mTLS, первоначальная аутентификация нагрузки, индивидуальный отзыв экземпляров, карта сред, PoC. [Trusted Deployment — TD-01–TD-20](11-trusted-deployment.md) согласован; следующий вопрос — Independent Audit.
+Продукт/PKI, инфраструктурное подтверждение workload, формат и TTL сертификатов/токенов, SLO отзыва, физическая топология IAM, карта сред и PoC. Логический базовый профиль аутентификации закреплён в [21-workload-identity-and-service-authentication.md](21-workload-identity-and-service-authentication.md). [Trusted Deployment — TD-01–TD-20](11-trusted-deployment.md) согласован; следующий вопрос — Independent Audit.
 
 [Technical Root of Trust](07-technical-root-of-trust.md) · [Secrets Management](08-secrets-management.md) · [Key Management](09-key-management.md) · [Авторизация](01-authorization-draft.md) · [Модель безопасности](README.md)
