@@ -10,18 +10,19 @@
 | Acceptance Basis | Договор, ContractVersion, Position, применимые условия и идентификатор основания предъявления | DP-09 + ссылка DP-10 |
 | Acceptance Case | Дело приёмки конкретного основания/версии результата | DP-12 |
 | Acceptance Decision | Неизменяемое решение: принято, частично принято, отклонено или возвращено на доработку | DP-12 |
-| Accepted Quantity | Количество, принятое решением и доступное для финансовой передачи | DP-12 |
-| Outstanding Quantity | Предъявленный допустимый объём, по которому ещё нет окончательного решения | DP-12, производное значение |
+| Accepted Measure/Scope | Принятая договорная мера или состав scope, доступные для финансовой передачи | DP-12 |
+| Outstanding Measure/Scope | Допустимая мера/часть scope, по которой ещё нет окончательного решения | DP-12, производное значение |
 | Acceptance Evidence | Ссылка на доказательство проверки/решения с версией, владельцем и ACL | Владелец доказательства; DP-12 хранит ссылки |
 | Acceptance Document | Акт или иной документ, если предусмотрен договором | Документная способность/владелец юридического документа; DP-12 связывает с решением |
 | Accepted Volume Handoff | Версионированная передача принятого объёма DP-13 | DP-12 публикует, DP-13 подтверждает приём |
 
 ## 2. Кандидат агрегата
 
-**Acceptance Case** — рекомендуемый кандидат корневого агрегата DP-12. Он представляет приёмку конкретного устойчивого acceptance_basis_id и закреплённой версии WorkResult, а не универсальное состояние всей заявки или договора.
+**Acceptance Case** — рекомендуемый кандидат корневого агрегата DP-12. Он представляет приёмку конкретного устойчивого acceptance_basis_id и закреплённой версии WorkResult, а не универсальное состояние всей заявки или договора. Транзакционная граница, ключи уникальности, compare-and-swap и Outbox определены в [TX-06 consistency boundary](transaction-boundary.md).
 
 Кандидат содержит:
 - acceptance_case_id и acceptance_basis_id;
+- stable work_result_lineage_id и acceptance_scope_ref (идентификатор предъявляемого scope bundle);
 - contract_id, contract_version, service_position_id и owner_scope/tenant_id;
 - work_result_id и work_result_revision;
 - submitted_quantity, unit_of_measure и период;
