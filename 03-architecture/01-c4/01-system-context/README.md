@@ -1,6 +1,6 @@
 # C4 L1 — System Context
 
-**Статус:** Accepted — логическая базовая модель P1. VT-34-R4 Passed для редакции этапа 10; редакция этапа 11 добавляет Temporal Server/Temporal Persistence DB и ожидает C4 validation/VT-34-R5. Физическая топология не утверждается этим уровнем.
+**Статус:** Accepted — логическая базовая модель P1. C4 workflow #26 — Success; VT-34-R5 — Passed для актуальной редакции P1 с Temporal runtime. Физическая топология не утверждается этим уровнем.
 
 ## Диаграмма
 
