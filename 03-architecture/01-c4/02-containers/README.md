@@ -13,7 +13,7 @@
 - L2-Owner-Business — хозяйственный контур Владельца;
 - L2-Tenant-Business — хозяйственные контуры Пользователей.
 
-Все четыре L2-представления и L1 прошли Structurizr validation/export и рендеринг в C4 workflow #13 для DSL commit `201275ffbd1580ce46c6a596e64ed970d266aed4`. [Артефакт SVG/PNG](https://github.com/RomanVBoytsun/B2BPlatform_V3/actions/runs/47629858867/artifacts/15979098777). VT-34-R1 — Passed для предыдущей редакции; после уточнения подписей IAM и Platform Management C4 workflow #14 — Success и VT-34-R2 — Passed для DSL commit `b28d383ed3efb18f6dd3886cc63abb5082e24af0` ([протокол](../../02-domain-model/01-ddd-foundations/38-vt-34-r2-c4-visual-consistency-result.md)). Формальное согласование C4 L2 владельцем остаётся открытым.
+Все четыре L2-представления и L1 прошли Structurizr validation/export и рендеринг в C4 workflow #13 для DSL commit `201275ffbd1580ce46c6a596e64ed970d266aed4`. [Артефакт SVG/PNG](https://github.com/RomanVBoytsun/B2BPlatform_V3/actions/runs/47629858867/artifacts/15979098777). VT-34-R1 — Passed для предыдущей редакции; после уточнения IAM/Platform Management C4 workflow #14 и VT-34-R2 — Passed для DSL commit `b28d383ed3efb18f6dd3886cc63abb5082e24af0`; после включения CORE-02 Organization Registry C4 workflow #15 и VT-34-R3 — Passed для DSL commit `f505096e91517928e54738cfa553b04ffd8ecfdd` ([протокол](../../02-domain-model/01-ddd-foundations/39-vt-34-r3-c4-visual-consistency-result.md)). Формальное согласование C4 L2 владельцем остаётся открытым.
 
 ## Описание контейнеров-кандидатов
 
