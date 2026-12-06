@@ -34,6 +34,8 @@
 
 - [Technology Stack P1](../10-p1-technology-baseline.md)
 - [PoC-WI-01 — Workload Identity](../../08-development/02-proof-of-concept/poc-workload-identity.md)
+- [PoC-BPM-01 — Temporal BPM runtime](../../08-development/02-proof-of-concept/poc-bpm-temporal.md)
+- [PoC-AUDIT-WORM-01 — WORM Object Storage](../../08-development/02-proof-of-concept/poc-audit-worm.md)
 - [PoC-3 — IAM/Authorization/BFF](../../08-development/02-proof-of-concept/poc-scenarios-03.md)
 - [PoC-HA-01 — PostgreSQL HA/DR](../../08-development/02-proof-of-concept/poc-postgresql-ha.md)
 - [Integration Architecture P1](../45-integration-architecture-p1-baseline.md)
