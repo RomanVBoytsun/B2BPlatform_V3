@@ -25,7 +25,7 @@
 
 Результаты подэтапа 5 зафиксированы в [модели PostgreSQL HA и отказовых доменов](../../03-architecture/06-data-model/09-postgresql-ha-and-failure-domains.md), [PoC-HA-01](../../08-development/02-proof-of-concept/poc-postgresql-ha.md), [Production topology](../../05-deployment/03-production/01-topology-draft.md), [сетевой модели](../../05-deployment/04-network-and-configuration/README.md), [эксплуатационных runbooks](../../05-deployment/06-infrastructure-and-runbooks/README.md) и [технологическом стеке](../../04-technology-stack/09-selection-and-compatibility/01-stack-draft.md). Статус проверки документации фиксируется по фактическому запуску GitHub Actions; PoC-HA-01 остаётся Not Run.
 
-Подэтап 6 ведётся по [сквозному реестру архитектурной консолидации](../../03-architecture/09-consolidation-and-open-decisions.md). C4 workflow #13 — Success для Structurizr validation/export актуального DSL; VT-34-R1 остаётся открытым до повторной визуальной сверки. ADR-022–026 зарегистрированы; физическая реализация и все дополнительные PoC остаются Not Run.
+Подэтап 6 ведётся по [сквозному реестру архитектурной консолидации](../../03-architecture/09-consolidation-and-open-decisions.md). C4 workflow #13 — Success для Structurizr validation/export актуального DSL (commit `201275ffbd1580ce46c6a596e64ed970d266aed4`, artifact `15979098777`); VT-34-R1 остаётся открытым до повторной визуальной сверки. ADR-022–026 зарегистрированы и связаны с профильными моделями. Последующие изменения консолидации зафиксированы в GitHub; Architecture audit для итогового commit ожидает завершения. Физическая реализация и все дополнительные PoC остаются Not Run.
 
 ## Состояние этапов 1–4
 
