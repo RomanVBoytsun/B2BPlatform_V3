@@ -4,7 +4,7 @@
 **Область:** логическая модель Prototype и обязательные принципы для MVP/Production.  
 **Граница:** документ определяет назначение реестра, модель записи размещения, версии, состояния и протокол переноса. Он не задаёт физические таблицы/индексы, конкретный API, протокол репликации, инструмент миграции, числовые TTL/RPO/RTO или физическую топологию Production. Реализация и испытания не подтверждены.
 
-Нормативные документы: [API, модель данных и конкурентное управление Tenant Placement](07-tenant-placement-api-and-consistency.md), [Fencing и переключение Tenant DB](06-fencing-and-tenant-db-cutover.md), [жизненный цикл тенанта](../04-state-models/01-tenant-lifecycle-draft.md), [TD-05 — подключение и реактивация](../02-domain-model/joining-contract-traceability/technical-decisions/td-05-tenant-lifecycle.md), [владение данными](01-data-ownership-draft.md), [изоляция БД и Tenant DB Resolver](02-database-isolation-and-tenant-resolution.md), [жизненный цикл tenant-bound credentials](04-tenant-bound-credential-lifecycle.md), [VT-36](../../07-testing-methodology/02-test-specifications/VT-36-database-isolation.md).
+Нормативные документы: [перенос Tenant DB и восстановление](08-tenant-db-migration-and-recovery.md), [API, модель данных и конкурентное управление Tenant Placement](07-tenant-placement-api-and-consistency.md), [Fencing и переключение Tenant DB](06-fencing-and-tenant-db-cutover.md), [жизненный цикл тенанта](../04-state-models/01-tenant-lifecycle-draft.md), [TD-05 — подключение и реактивация](../02-domain-model/joining-contract-traceability/technical-decisions/td-05-tenant-lifecycle.md), [владение данными](01-data-ownership-draft.md), [изоляция БД и Tenant DB Resolver](02-database-isolation-and-tenant-resolution.md), [жизненный цикл tenant-bound credentials](04-tenant-bound-credential-lifecycle.md), [VT-36](../../07-testing-methodology/02-test-specifications/VT-36-database-isolation.md).
 
 ## 1. Назначение и граница ответственности
 
@@ -12,7 +12,7 @@ Tenant Placement Registry (реестр размещения тенантов) �
 
 **tenant_id → DB target + placement_version + placement_state**
 
-Реестр определяет, где находится рабочая Tenant DB конкретного тенанта и какая версия размещения разрешена для подключения/записи.
+Реестр определяет, где находится рабочая Tenant DB конкретного тенанта и какая версия размещения разрешена для подключения/записи. Сам физический перенос, backup/restore, CDC и сверка данных выполняются по [модели переноса Tenant DB и восстановления](08-tenant-db-migration-and-recovery.md), а не самим Registry.
 
 Реестр:
 - не хранит хозяйственные данные тенанта;
