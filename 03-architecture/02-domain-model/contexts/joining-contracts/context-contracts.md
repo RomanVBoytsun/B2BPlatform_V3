@@ -14,6 +14,7 @@
 | CC-06 | Joining Contracts → Contract Document Access | Договорные документы и основания выдачи | Требует детализации |
 | CC-07 | Joining Contracts → Independent Audit | Юридические и административные факты | Требует детализации |
 | CC-08 | Critical Operations Management → Joining Contracts | Независимые подтверждения | Требует детализации |
+| CC-09 | Tenant Lifecycle → Organization Registry | Подтверждённый результат первичной активации, реактивации или прекращения тенанта для изменения PlatformUserStatus | Концептуально определено; версия операции, проверка основания и непрерывной замены, идемпотентность и обработка устаревших результатов требуют детализации |
 
 ![Логические взаимодействия](../../joining-contract-traceability/audits/ddd/ddd-audit-context-map.svg)
 
