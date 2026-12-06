@@ -4,7 +4,7 @@
 
 ## Текущее состояние
 
-- Логические области владения данными и источники истины описаны в [матрице CT-001–015](../02-domain-model/01-ddd-foundations/17-data-ownership-source-of-truth.md).
+- Логические области владения данными и источники истины описаны в [матрице CT-001–015](../02-domain-model/01-ddd-foundations/17-data-ownership-source-of-truth.md); взаимодействие CORE-04 с IAM и синхронизация статуса Account определены в [модели Account/IAM](../07-security-model/22-account-iam-lifecycle-and-synchronization.md).
 - Сводное распределение данных между Control Plane, Owner Business и Tenant Business приведено в [модели владения данными](01-data-ownership-draft.md).
 - Согласованная логическая архитектура изоляции БД, доступа служебных идентичностей и Tenant DB Resolver закреплена в [модели изоляции БД и маршрутизации к БД тенанта](02-database-isolation-and-tenant-resolution.md).
 - Классы DB roles, матрица полномочий компонентов, ограничения grants и tenant-bound выдача credentials закреплены в [матрице служебных идентичностей и ролей PostgreSQL](03-service-identities-and-postgresql-roles.md).
