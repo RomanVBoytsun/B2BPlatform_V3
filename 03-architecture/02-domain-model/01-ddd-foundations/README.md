@@ -18,7 +18,8 @@
 | 24-ddd-verification-register.md | Реестр VT-01–61 и требования к техническим доказательствам |
 | 25–32 | Аудит профильных артефактов и SLA, покрытие инвариантов, сценарии VT, тестовые данные, шаблон доказательств и Gate допуска |
 | 33–36 | Аудит доменных границ и C4, протоколы VT-33/34 |
-| 37–39 | Детальные спецификации VT-35/36 и оценка готовности VT-36 перенесены в [раздел 07 — Методика тестирования и приёмки](../../../07-testing-methodology/02-test-specifications/README.md); в DDD foundations сохраняется только трассировочный реестр VT-01–61 |
+| 37–39 | Детальные спецификации VT-35/36 и оценка готовности VT-36 перенесены в раздел 07 |
+| [40-strategic-ddd-p1-baseline.md](40-strategic-ddd-p1-baseline.md) | Итоговый baseline этапа 4: классификация функциональных областей, окончательная доменная карта P1 и границы включения |
 
 Профильные контекстные паспорта и договорные спецификации являются источниками содержания в своих областях. Реестры и сводные документы ссылаются на них и не должны копировать их нормативные правила или детальные модели.
 
@@ -34,19 +35,19 @@
 - [22-ddd-blocker-resolution.md](22-ddd-blocker-resolution.md)
 - [23-ddd-blocker-verification.md](23-ddd-blocker-verification.md)
 - [24-ddd-verification-register.md](24-ddd-verification-register.md)
-- [25-profile-artifact-review.md](25-profile-artifact-review.md) — аудит 15 профильных DDD-артефактов CT-002–013.
-- [26-conditional-sla-profile-review.md](26-conditional-sla-profile-review.md) — проверка шести условных SLA-профилей CT-002–013.
-- [27-invariant-concurrency-evidence-review.md](27-invariant-concurrency-evidence-review.md) — аудит покрытия инвариантов и конкурентных операций.
-- [28-profiled-vt-test-specifications.md](28-profiled-vt-test-specifications.md) — проект исполнимых сценариев VT-39–61 и минимальных тестовых данных.
-- [29-core-vt-test-specifications.md](29-core-vt-test-specifications.md) — проект исполнимых сценариев VT-01–38.
-- [30-vt-evidence-record-template.md](30-vt-evidence-record-template.md) — шаблон регистрации фактических результатов и доказательств VT.
-- [31-vt-test-data-design.md](31-vt-test-data-design.md) — проект семи синтетических наборов тестовых данных D-01–D-07 для VT-01–61.
-- [32-vt-execution-readiness-gate.md](32-vt-execution-readiness-gate.md) — условия допуска к фактическому исполнению VT-01–61.
-- [33-domain-boundary-contract-audit.md](33-domain-boundary-contract-audit.md) — сверка 27 DP, 25 групп BC и 35 направленных контрактов RC.
-- [34-c4-logical-boundary-review.md](34-c4-logical-boundary-review.md) — сопоставление DP/BC с контейнерами C4 L2 и проверка логических потоков.
-- [35-vt-33-c4-dsl-validation-result.md](35-vt-33-c4-dsl-validation-result.md) — протокол Passed для VT-33.
-- [36-vt-34-c4-visual-consistency-result.md](36-vt-34-c4-visual-consistency-result.md) — протокол Passed для VT-34.
-- Детальные сценарии [VT-35 и VT-36](../../../07-testing-methodology/02-test-specifications/README.md) и оценка готовности VT-36 ведутся в разделе 07, а не в архитектурном каталоге.
+- [25-profile-artifact-review.md](25-profile-artifact-review.md)
+- [26-conditional-sla-profile-review.md](26-conditional-sla-profile-review.md)
+- [27-invariant-concurrency-evidence-review.md](27-invariant-concurrency-evidence-review.md)
+- [28-profiled-vt-test-specifications.md](28-profiled-vt-test-specifications.md)
+- [29-core-vt-test-specifications.md](29-core-vt-test-specifications.md)
+- [30-vt-evidence-record-template.md](30-vt-evidence-record-template.md)
+- [31-vt-test-data-design.md](31-vt-test-data-design.md)
+- [32-vt-execution-readiness-gate.md](32-vt-execution-readiness-gate.md)
+- [33-domain-boundary-contract-audit.md](33-domain-boundary-contract-audit.md)
+- [34-c4-logical-boundary-review.md](34-c4-logical-boundary-review.md)
+- [35-vt-33-c4-dsl-validation-result.md](35-vt-33-c4-dsl-validation-result.md)
+- [36-vt-34-c4-visual-consistency-result.md](36-vt-34-c4-visual-consistency-result.md)
+- [40-strategic-ddd-p1-baseline.md](40-strategic-ddd-p1-baseline.md) — итог этапа 4, обязательная точка входа для этапа 5.
 - [strategic-ddd.md](strategic-ddd.md)
 - [context-template.md](context-template.md)
 - [contract-development-standard.md](contract-development-standard.md)
