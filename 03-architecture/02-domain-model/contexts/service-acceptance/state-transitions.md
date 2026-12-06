@@ -1,0 +1,35 @@
+# DP-12 Service Acceptance — переходы состояний
+
+**Статус:** логическая state model (модель состояний); конкретные Permission, API и тесты — Not Run.
+
+## 1. Acceptance Case
+
+| Исходное состояние | Команда/условие | Целевое состояние | Гарантия |
+|---|---|---|---|
+| — | OpenAcceptanceCase | PendingReview | Основание и версия результата проверены |
+| PendingReview | StartAcceptanceReview | InReview | Уполномоченный участник назначен |
+| PendingReview / InReview | RequestAcceptanceClarification | ClarificationRequired | Замечания/вопросы зафиксированы |
+| ClarificationRequired | ReceiveClarification / resubmitted revision | InReview | Сохраняется история исходных запросов и версий |
+| InReview | AcceptResult | Accepted | Весь допустимый остаток принят атомарно |
+| InReview | PartiallyAcceptResult | PartiallyAccepted | Договор разрешает; объём и остаток зафиксированы |
+| InReview | RejectResult | Rejected | Мотивировка и объём/область отказа зафиксированы |
+| InReview | ReturnResultForRework | ReworkRequired | Требования к исправлению и ссылка на результат сохранены |
+| ReworkRequired | New WorkResult revision submitted | PendingReview | Новая revision связана с предыдущей; история не затирается |
+| Accepted / PartiallyAccepted | CorrectAcceptanceDecision | Corrected / Superseded | Только отдельное основание и полномочное решение; исходное сохраняется |
+| Accepted / PartiallyAccepted | SubmitAcceptedVolume | HandoffPending | Устойчивый operation_id и Outbox |
+| HandoffPending | HandoffConfirmed | HandoffConfirmed | DP-13 подтвердил приём передачи |
+| HandoffPending | HandoffRejected | HandoffRejected | Причина сохранена; исправление/сверка без потери решения |
+| HandoffPending | Unknown outcome | ReconciliationRequired | Нельзя создавать новый operation_id до сверки |
+
+## 2. Особые правила
+
+- PartiallyAccepted не означает, что непринятый остаток автоматически отклонён; он остаётся в состоянии, определённом решением и договором.
+- Rejected и ReworkRequired — разные исходы. Отклонение не предполагает автоматическую повторную подачу.
+- Deemed acceptance (молчаливая приёмка) — отдельный способ фиксации решения, допустимый только при прямом договорном основании и доказанном выполнении условий.
+- HandoffConfirmed не меняет Acceptance Decision; это состояние передачи в DP-13.
+- Финансовый отказ не отменяет решение приёмки автоматически.
+- Прекращение договора не удаляет уже принятые решения и не блокирует автоматически остаточные юридические/расчётные действия.
+
+## 3. WorkResult lifecycle независим
+
+WorkResult Submitted/Corrected/Withdrawn остаётся под управлением DP-10. Acceptance Case ссылается на точную revision и не копирует/не изменяет состояние WorkResult. Новая версия результата не переписывает ранее принятое количество; переход по открытым делам определяется отдельным правилом.
