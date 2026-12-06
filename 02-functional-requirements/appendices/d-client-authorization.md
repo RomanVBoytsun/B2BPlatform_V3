@@ -151,7 +151,7 @@ TenantState                       Tenant Lifecycle                 tenant_id, st
 AuthorizationDecision             Authorization / Audit            decision_id, subject, action,
                                                                    resource scope, versions, result,
                                                                    timestamp
-IdentityAccount                   IAM                              account_id, person_id, статус,
+IdentityAccount                   CORE-04 / IAM                              account_id, person_id, статус,
                                                                    даты активации и блокировки.
                                                                    У person_id не более одной
                                                                    действующей записи.
