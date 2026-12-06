@@ -70,19 +70,21 @@
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
 | 1 | Назначение | Проверка полномочий |
-| 2 | Границы ответственности | Проверка полномочий; не аутентификация |
-| 3 | Основные сущности | Authority, Appointment, Delegation |
-| 4 | Агрегаты и инварианты | AuthorityAssignment — кандидат; срок, основание и объём |
-| 5 | Владение данными | Конкретное владение назначениями уточнить по AUTH/ROOT |
-| 6 | Команды | ValidateAuthority; RevokeAuthority |
-| 7 | События | AuthorityChanged; AuthorityRevoked |
-| 8 | Контракты | Authority Decision |
-| 9 | Зависимости | Identity & Employment, Contract Access, CRIT |
-| 10 | Транзакции и согласованность | TOCTOU; отзыв зависимых прав с сохранением независимых |
+| 2 | Границы ответственности | Подтверждение и оценка юридических/внутренних полномочий; не аутентификация, не каталог системных Permission и не владение договорным Grant |
+| 3 | Основные сущности | RootAuthorityRecord, PowerOfAttorneyRecord, IAD, AuthorityEvidence, AuthorityDecision |
+| 4 | Агрегаты и инварианты | RootAuthority / PowerOfAttorney / IAD — отдельные кандидаты; независимые жизненные циклы, основание, scope, срок, статус и происхождение доказательства |
+| 5 | Владение данными | Authority & Access владеет платформенными записями проверки Root Authority, МЧД и IAD. Юридическое основание возникает вне платформы; запись не создаёт и не заменяет его. CORE-04 владеет системными ролями/Permission; DP-06 — индивидуальными Grant; договорный владелец — Entitlement. |
+| 6 | Команды | RegisterAuthorityEvidence; VerifyRootAuthority; RegisterPowerOfAttorney; CreateIAD; RevokeIAD; EvaluateAuthority |
+| 7 | События | RootAuthorityVerified/Changed; PowerOfAttorneyRegistered/StatusChanged; IADCreated/Revoked; AuthorityDecisionIssued |
+| 8 | Контракты | Authority Evidence / Authority Decision; Grant и Permission передаются как отдельные ссылки/результаты проверки |
+| 9 | Зависимости | Identity & Employment, CORE-04, DP-06 Contract Access, Owner/Tenant Contract Management, CRIT, Independent Audit |
+| 10 | Транзакции и согласованность | Версионность доказательств и решений; TOCTOU; сериализация отзыва IAD и производных назначений; независимость юридического прекращения МЧД от платформенной блокировки |
 | 11 | Безопасность | CRIT/SOD; отказ по умолчанию; аудит |
 | 12 | Оценка сервисной границы | Согласованный BC; не обязательно сервис |
 
-Открыто: индивидуальная трассировка, формальные отношения DDD, точная граница агрегата, TD/PoC и ответственные. Испытания Not Run (Не выполнено).
+Граница BC сохранена. CORE-05 является функциональным блоком для полномочий и делегирования; ограниченный TD-P10 входит в P1, полный CORE-05 — вне P1. CORE-04 не передаёт DP-02 владение системными Permission/Role; DP-06 не передаёт DP-02 владение Grant. DP-02 принимает их как входы для комплексной проверки полномочий.
+
+Открыто: точные агрегаты и связи Root Authority / МЧД / IAD, владение отдельными Appointment по типам, юридические источники и сроки актуальности, формальные DDD-отношения, трассировка, TD/PoC и ответственные. Испытания Not Run (Не выполнено).
 
 ## DP-03 — Organization Registry
 
