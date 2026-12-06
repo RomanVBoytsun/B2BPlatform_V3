@@ -4,7 +4,7 @@
 **Область:** логическая модель Prototype и обязательные инварианты MVP/Production.  
 **Граница:** документ фиксирует механизм защиты от устаревшего писателя и безопасную последовательность cutover. Он не утверждает, что PostgreSQL guard, триггеры, роли, Resolver или процедура переноса реализованы. Числовые тайм-ауты, продуктовые средства и эксплуатационные параметры требуют отдельного PoC.
 
-Нормативные документы: [Tenant Placement Registry](05-tenant-placement-registry.md), [матрица Service Identity и PostgreSQL roles](03-service-identities-and-postgresql-roles.md), [жизненный цикл tenant-bound credentials](04-tenant-bound-credential-lifecycle.md), [изоляция БД и Tenant DB Resolver](02-database-isolation-and-tenant-resolution.md), [VT-36](../../07-testing-methodology/02-test-specifications/VT-36-database-isolation.md).
+Нормативные документы: [перенос Tenant DB и восстановление](08-tenant-db-migration-and-recovery.md), [Tenant Placement Registry](05-tenant-placement-registry.md), [матрица Service Identity и PostgreSQL roles](03-service-identities-and-postgresql-roles.md), [жизненный цикл tenant-bound credentials](04-tenant-bound-credential-lifecycle.md), [изоляция БД и Tenant DB Resolver](02-database-isolation-and-tenant-resolution.md), [VT-36](../../07-testing-methodology/02-test-specifications/VT-36-database-isolation.md).
 
 ## 1. Цель и ключевой инвариант
 
@@ -108,7 +108,7 @@ WriteGuard function:
 ### Фаза 0 — подготовка
 
 1. Создать migration_operation_id и проверить отсутствие конкурирующей миграции.
-2. Подготовить целевую Tenant DB, проверить схему, данные, ограничения и ссылки.
+2. Подготовить целевую Tenant DB, инфраструктурные зависимости, совместимую схему и служебные роли. Перенос данных и полная проверка целостности выполняются после source fence по [протоколу переноса Tenant DB](08-tenant-db-migration-and-recovery.md).
 3. Создать LOGIN identity для tenant_id/E+1 и запись TenantWriterIdentity на target; оставить её неактивной.
 4. Установить на target write_enabled = false.
 5. Убедиться, что target не доступен для бизнес-записи через Resolver и не выдаёт рабочие credentials.
@@ -134,11 +134,22 @@ WriteGuard function:
 
 После успешного commit source fence старый target не может автоматически снова стать writer. Возврат к нему — отдельная recovery операция с новой эпохой и подтверждением состояния данных.
 
+### Фаза 2A — перенос и проверка данных
+
+Для Prototype после source fence выполняется Offline Consistent Copy:
+1. Создать database-scoped backup/copy fenced source DB и сохранить manifest.
+2. Восстановить только Tenant DB в target; не переносить произвольные cluster-wide roles и привилегии.
+3. Проверить schema_version, объекты, данные, ограничения, sequences, owners/grants, контрольные суммы и отсутствие данных других tenant.
+4. При любом расхождении оставить source fenced, target закрытым; Registry не публикует target как активный.
+5. Только после подтверждения validation перейти к публикации placement.
+
+Online Copy + CDC (начальная копия и поток изменений) не входит в базовый Prototype; целевой вариант для последующих этапов и допускается только после отдельного PoC. Подробности и ограничения — в [модели переноса Tenant DB и восстановления](08-tenant-db-migration-and-recovery.md).
+
 ### Фаза 3 — публикация нового размещения
 
 1. Tenant Lifecycle выполняет compare-and-swap (сравнение и условное обновление): ожидаемая текущая пара P/E должна совпадать с авторитетной записью.
 2. Если пара не совпадает или migration_operation_id не соответствует, операция прекращается; автоматический повтор без сверки запрещён.
-3. Registry публикует target_db_target_id как новый active target, placement_version = P+1, fencing_epoch = E+1, состояние остаётся CutoverInProgress/TargetPendingActivation.
+3. Registry публикует target_db_target_id как новый active target, placement_version = P+1, fencing_epoch = E+1, состояние остаётся CutoverInProgress/TargetPendingActivation. Публикация разрешена только после успешного переноса и проверки данных.
 4. Credential Issuer и Resolver не выдают write credentials и не разрешают запись, пока состояние не переведено в Active.
 
 ### Фаза 4 — активация target
@@ -172,7 +183,8 @@ WriteGuard function:
 | До freeze | Source — единственный writer | Отмена операции допустима |
 | После freeze, до source fence | Source — единственный writer, приём команд остановлен | Проверить активные транзакции; безопасно снять freeze или продолжить |
 | Во время ожидания lock на source | Source guard не переключён; текущие транзакции завершаются | Не публиковать target; завершить drain и повторить fence |
-| После source fence, до публикации registry | Ни один target не принимает запись | Сверить source fence и migration operation; продолжить публикацию либо отдельную recovery процедуру |
+| После source fence, до завершения copy/restore/validation | Ни один target не принимает запись | Повторить перенос из проверенного manifest либо выполнить отдельную recovery operation; target не публиковать |
+| После source fence и validation, до публикации registry | Ни один target не принимает запись | Сверить source fence, контрольные суммы и migration operation; продолжить CAS либо recovery процедуру |
 | После публикации registry, до target activation | Ни один target не принимает запись | Проверить CAS и source fence; активировать только назначенный target |
 | После target activation, до Registry Active | Target guard активен, но Resolver/Credential Issuer блокируют запись из-за состояния CutoverInProgress | Завершить проверку и перевести Registry в Active либо выполнить отдельный recovery; не активировать source |
 | После Registry Active, до снятия freeze | Target — единственный writer, входящие команды удерживаются | Проверить resolver/pools и возобновить admission |
