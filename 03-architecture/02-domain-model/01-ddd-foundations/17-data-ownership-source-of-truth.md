@@ -4,6 +4,16 @@
 
 [Общая модель](../02-contract-model/14-unified-contract-model.md) · [Матрица применимости](../02-contract-model/15-unified-model-applicability.md) · [Сквозная матрица](../02-contract-model/16-cross-contract-domain-matrix.md) · [Context Map](01-context-map-draft.md)
 
+## 0. Платформенная идентичность и кадровая принадлежность
+
+| ID | Согласованное правило |
+|---|---|
+| ID-01 | Identity & Employment — единый BC в Control Plane; CORE-04 владеет Person/Account, CORE-03 — Employment, employee_id и должностью. CORE-03/04 являются функциональными модулями, не отдельными BC. |
+| ID-02 | Person, Account и Employment — авторитетные платформенные факты в Central Owner DB. IAM DB содержит только технические данные провайдера аутентификации; она не является вторым источником истины Person/Account/Employment. |
+| ID-03 | IAM subject связывается с платформенным Account через устойчивую внешнюю ссылку. Пароли/credential verifiers, authentication sessions и технические токены принадлежат IAM; платформенный статус Account — CORE-04. |
+| ID-04 | Один Person имеет не более одной активной платформенной Account; у Person могут быть активные Employment в нескольких организациях, но не более одного действующего Employment на пару Person + Organization. |
+| ID-05 | Employment хранит ссылку на Person и Organization, employee_id, должность и период действия. Идентификаторы Person, Account, Employment и Organization независимы; employee_id не считается глобально уникальным без отдельного правила. |
+
 ## 1. Контур и договор
 
 | ID | Согласованное правило |
