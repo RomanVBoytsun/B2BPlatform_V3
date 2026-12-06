@@ -22,7 +22,7 @@
 | Область | Текущий кандидат/профиль | Что подтверждает PoC |
 |---|---|---|
 | IAM человека и OAuth 2.0 | Keycloak 26.8.2 — выбранный human IAM baseline | Client Credentials, audience/scope, service accounts, отзыв токенов и совместимость с mTLS-bound tokens |
-| Secrets Management | OpenBao 2.7.3.3 — выбранный secrets/PKI baseline | Аутентификация workload, policy mapping, PKI/сертификаты, динамические PostgreSQL credentials, аудит и отзыв |
+| Secrets Management | OpenBao 2.7.3 — выбранный secrets/PKI baseline | Аутентификация workload, policy mapping, PKI/сертификаты, динамические PostgreSQL credentials, аудит и отзыв |
 | Workload Identity / CA | Продукт не выбран | Bootstrap, выпуск/обновление/отзыв сертификата экземпляра, отдельные instance identities |
 | Runtime bootstrap | Локальный доверенный агент — логический вариант Prototype | Проверка OS identity, подписанного deployment authorization и artifact digest; защита закрытого ключа |
 | PostgreSQL | PostgreSQL — базовая СУБД | Tenant-bound login/role, credential TTL/rotation/revocation и связь с fencing_epoch |
@@ -114,7 +114,7 @@ DB-side WriteGuard и защита stale writer проверяются отде�
 
 ## 8. Обязательные доказательства
 
-- версии Keycloak 26.8.2, OpenBao 2.7.3.3, PKI/CA и PostgreSQL 18.7;
+- версии Keycloak 26.8.2, OpenBao 2.7.3, PKI/CA и PostgreSQL 18.7;
 - конфигурации realm/client, mTLS, issuer, audience, scopes и policies;
 - подписанный deployment authorization и digest артефакта;
 - сведения о сертификатах и credential versions без закрытых ключей;
