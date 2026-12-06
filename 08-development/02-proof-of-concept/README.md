@@ -15,7 +15,9 @@
 - [PoC-MOVE-01 — перенос Tenant DB между DB targets](poc-tenant-db-migration.md) — согласованная копия, restore, проверка целостности, cutover и восстановление. Дополнительный PoC; Design Ready / Not Run.
 
 - [PoC-HA-01 — PostgreSQL HA и Disaster Recovery](poc-postgresql-ha.md) — quorum, split-brain prevention, primary fencing, backup/WAL/PITR, tenant restore и DR. Дополнительный PoC; Design Ready / Not Run.
-- [PoC-ACCEPT-AUTH-CONFIRM-01 — однооперационное подтверждение полномочия для DP-12](poc-acceptance-authorization-lease.md) — применение Приложения G, 5-секундное окно, локальная блокировка той же строки и много-БД отзыв. Дополнительный PoC; Design Ready / Not Run.\n- [PoC-BPM-01 — Temporal workflow runtime](poc-bpm-temporal.md) — durable execution, restart/replay, Activity idempotency, tenant isolation и persistence boundary. Дополнительный PoC; Design Ready / Not Run.\n- [PoC-AUDIT-WORM-01 — WORM Object Storage](poc-audit-worm.md) — Object Lock, retention/legal hold, независимое администрирование, encryption at rest и восстановление. Дополнительный PoC; Design Ready / Not Run.
+- [PoC-ACCEPT-AUTH-CONFIRM-01 — однооперационное подтверждение полномочия для DP-12](poc-acceptance-authorization-lease.md) — применение Приложения G, 5-секундное окно, локальная блокировка той же строки и много-БД отзыв. Дополнительный PoC; Design Ready / Not Run.
+- [PoC-BPM-01 — Temporal workflow runtime](poc-bpm-temporal.md) — durable execution, restart/replay, Activity idempotency, tenant isolation и persistence boundary. Дополнительный PoC; Design Ready / Not Run.
+- [PoC-AUDIT-WORM-01 — WORM Object Storage](poc-audit-worm.md) — Object Lock, retention/legal hold, независимое администрирование, encryption at rest и восстановление. Дополнительный PoC; Design Ready / Not Run.
 
 ## Сценарии испытаний
 
