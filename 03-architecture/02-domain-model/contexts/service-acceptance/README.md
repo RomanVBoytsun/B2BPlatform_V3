@@ -37,6 +37,7 @@ DP-12 не владеет:
 - [Межконтекстные контракты](context-contracts.md).
 - [Владение данными, транзакции и безопасность](data-ownership.md).
 - [Транзакционная граница TX-06 и конкурентная защита](transaction-boundary.md).
+- [Authorization Commit Lease — защита от гонки отзыва полномочий](authorization-lease-protocol.md).
 - [Переходы состояний](state-transitions.md).
 - [Транзакционные сценарии и критерии испытаний VT-109–163](transaction-test-cases.md).
 
@@ -49,4 +50,4 @@ DP-12 не владеет:
 
 ## Статусы и ограничения
 
-Для CT-014 DP-12 размещается логическим модулем Owner Business API; авторитетные данные приёмки находятся в Owner Business DB. Логическая транзакционная граница TX-06 описана в [transaction-boundary.md](transaction-boundary.md). Физическая ER-модель, SQL, уровень изоляции, API/event schemas и реализация не утверждены. Все VT-109–163 — Not Run (Не выполнено).
+Для CT-014 DP-12 размещается логическим модулем Owner Business API; авторитетные данные приёмки находятся в Owner Business DB. Логическая транзакционная граница TX-06 описана в [transaction-boundary.md](transaction-boundary.md). Физическая ER-модель, SQL, уровень изоляции, API/event schemas и реализация не утверждены. Authorization Commit Lease требует согласования DP-01/02/06/09 и PoC. Все VT-109–171 — Not Run (Не выполнено).
