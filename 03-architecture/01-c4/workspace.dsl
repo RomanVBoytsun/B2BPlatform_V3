@@ -74,8 +74,6 @@ workspace "B2BPlatform_V3" "Accepted logical architecture baseline for Prototype
         business -> iam "Проверка идентичности"
         business -> management "Проверка центральных полномочий и получение tenant placement через Tenant Lifecycle API"
         management -> ownerDb "Центральные данные"
-        management -> ownerBusiness "CORE-10: метрики использования"
-        ownerBusiness -> management "CORE-09: подписки и коммерческие условия"
         iam -> iamDb "Данные IAM"
         business -> tenantA "Данные Tenant A"
         business -> tenantN "Данные Tenant N"
