@@ -35,7 +35,7 @@
 | BPM runtime | Temporal Server 1.32.2 + Temporal .NET SDK 1.22.0 | Preferred P1 selection; PoC gate | Durable workflow runtime для блока 32; self-hosted, не Temporal Cloud. PoC обязателен до утверждения production configuration |
 | Human IAM | Keycloak 26.8.2 | Selected for P1; PoC-3 gate | OIDC/OAuth 2.0, пользователи и сессии; Organizations, account binding и revoke semantics подтверждаются PoC-3 |
 | Workload identity | mTLS + краткоживущий сертификат на экземпляр; OAuth 2.0 Client Credentials с audience/scope | Selected architecture profile | Keycloak не является автоматически корнем доверия workloads; bootstrap и CA/issuer отдельны |
-| Secrets management | OpenBao 2.7.3.3 | Preferred P1 selection; PoC-WI-01 gate | Открытый secrets manager; PostgreSQL dynamic credentials, PKI, policy mapping, revocation и recovery проверяются PoC-WI-01 |
+| Secrets management | OpenBao 2.7.3 | Preferred P1 selection; PoC-WI-01 gate | Открытый secrets manager; PostgreSQL dynamic credentials, PKI, policy mapping, revocation и recovery проверяются PoC-WI-01 |
 | Object storage | S3-compatible Object Storage; MinIO AIStor Enterprise — preferred candidate | Candidate / license gate | MinIO OSS community edition заморожена и больше не сопровождается; AIStor требует коммерческой лицензии/условий. Не использовать старую OSS edition |
 | Audit immutability | WORM Object Lock + отдельная поисковая проекция OpenSearch | Architecture selected; product gate | WORM должен быть независимо администрируемым и реально защищать версии от удаления/перезаписи; конкретный продукт/лицензия/PoC ещё нужны |
 | Monitoring | Zabbix 8.0 LTS | Selected | LTS ветка с полным сопровождением до 30.11.2029 и ограниченным до 30.11.2031 |
