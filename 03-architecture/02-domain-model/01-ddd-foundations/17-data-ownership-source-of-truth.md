@@ -25,6 +25,18 @@
 | AUTH-DATA-05 | Critical Operations Management координирует заявки, подтверждения и версию критической операции; он потребляет решения полномочий, но не владеет Root Authority, МЧД, IAD, Permission или Grant. |
 | AUTH-DATA-06 | Прекращение Employment блокирует внутреннее использование полномочий в соответствующем employment scope, но не является юридическим отзывом МЧД. Юридический статус МЧД определяется отдельным основанием и подтверждением. |
 
+## 0. Жизненный цикл тенанта
+
+| ID | Согласованное правило |
+|---|---|
+| TL-DATA-01 | Tenant Lifecycle / DP-05 владеет tenant_id, TenantState, lifecycle_version, Lifecycle Operation и состояниями Provisioning/Reactivation/Decommissioning. tenant_id неизменяем в рамках экземпляра тенанта. |
+| TL-DATA-02 | Joining Contracts владеет CT-001 и Contract Basis; Tenant Lifecycle потребляет версионированное применимое основание и не изменяет юридические факты. |
+| TL-DATA-03 | Organization Registry / CORE-02 владеет PlatformUserStatus; он фиксируется по подтверждённому результату Tenant Lifecycle и правилам JC-307/308. |
+| TL-DATA-04 | Tenant Placement Registry владеет tenant_id → db_target_id, placement_version, fencing_epoch и историей размещения. Placement state не является TenantState; перенос не меняет tenant_id или юридическое основание. |
+| TL-DATA-05 | Resource Workers/Infrastructure владеют фактическим исполнением создания, восстановления, приостановки и вывода ресурсов; Tenant Lifecycle хранит operation state и ссылки на подтверждения, но не считает команду/ACK доказательством результата. |
+| TL-DATA-06 | Reactivation до Decommissioned сохраняет tenant_id; после Decommissioned повторное подключение создаёт новый tenant_id и новую Tenant DB, сохраняя organization_id и юридическую историю. |
+| TL-DATA-07 | Decommissioned требует Retention/Export/Legal Hold Gate, CRIT/SOD, подтверждения фактического вывода ресурсов и аудита; Terminated CT-001 или запрос удаления сами по себе не означают Decommissioned. |
+
 ## 0. Глобальная идентичность организации
 
 | ID | Согласованное правило |
