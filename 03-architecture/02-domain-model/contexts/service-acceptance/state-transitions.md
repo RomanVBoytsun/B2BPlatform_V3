@@ -49,6 +49,24 @@
 - Финансовый отказ не отменяет решение приёмки автоматически.
 - Прекращение договора не удаляет уже принятые решения и не блокирует автоматически остаточные юридические/расчётные действия.
 
+## 2.1. Жизненный цикл спора и апелляции
+
+| Состояние | Команда/условие | Следующее состояние | Гарантия |
+|---|---|---|---|
+| — | OpenAcceptanceDispute | Open | Есть полномочие, срок, decision revision и точный scope |
+| Open | RequestEvidence | EvidenceRequested | Запрос и срок сохранены |
+| Open / EvidenceRequested | AssignDisputeReviewer | UnderReview | Проверена независимость по person_id и scope |
+| UnderReview | ResolveAcceptanceDispute | Upheld / PartiallyUpheld / Overturned | Новое решение связано с исходным; история неизменяема |
+| Open / EvidenceRequested | WithdrawDispute | Withdrawn | Отзыв не удаляет исходное Acceptance Decision |
+| Upheld / PartiallyUpheld / Overturned | CloseDispute | Closed | Финансовые последствия передаются DP-13 отдельным контрактом |
+| Любое состояние | Неизвестные/противоречивые доказательства | ReconciliationRequired | Нет автоматического выбора и изменения accepted quantity |
+
+Апелляция создаёт отдельный связанный процесс рассмотрения и не меняет исходное решение до принятия самостоятельного результата по применимым правилам. Сам факт спора не устанавливает финансовый hold.
+
+## 2.2. Частичные финансовые handoff
+
+Каждое принятое решение/scope, передаваемое в DP-13, имеет отдельный operation_id. HandoffPending, HandoffConfirmed, HandoffRejected и ReconciliationRequired ведутся отдельно для каждой операции. Корректировка подтверждённой передачи выполняется отдельным compensating handoff с original_operation_id; исходная операция и её результат сохраняются.
+
 ## 3. WorkResult lifecycle независим
 
 WorkResult Submitted/Corrected/Withdrawn остаётся под управлением DP-10. Acceptance Case ссылается на точную revision и не копирует/не изменяет состояние WorkResult. Новая версия результата не переписывает ранее принятое количество; переход по открытым делам определяется отдельным правилом.
