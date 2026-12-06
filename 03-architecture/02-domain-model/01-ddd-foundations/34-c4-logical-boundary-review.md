@@ -17,7 +17,7 @@
 | BC-07 Cross-Tenant Access / DP-07 | Platform Management API + Target Tenant Business API | GuestAccessRequest/Decision и согласие владельца ресурса; Approved не создаёт Grant, Target API выполняет финальную авторизацию |
 | BC-07 Contractor Directory / DP-08 | Owner Business API + Owner Business DB и Tenant Business API + каждая Tenant DB | Одна доменная модель, отдельные локальные экземпляры; global organization_id — только ссылка DP-03; нет shared directory и межтенантной репликации |
 | BC-08 Contract Management / DP-09 | Owner Business API + Owner Business DB / Tenant Business API + соответствующая Tenant DB | Общая модель ядра, раздельные локальные экземпляры: CT-014/015 у Владельца, CT-002–013 у Пользователей; типоспецифичные модели не унифицируются |
-| BC-09 Service Fulfilment / DP-10 | Owner Business API и Tenant Business API | Общая модель обязательств/работ в каждом контуре; предметные факты остаются профильными |
+| BC-09 Service Fulfilment / DP-10 | Owner Business API / Tenant Business API | Локальные обязательства, работы и результаты исполнения; общая модель только при совпадении семантики; CT-014 остаётся детализированным профилем |
 | BC-10 SLA / DP-11 | Модуль внутри Owner/Tenant Business API | Отдельный контейнер не обоснован; SLA активируется только по договорному основанию |
 | BC-11 Service Acceptance / DP-12 | Модуль внутри Owner/Tenant Business API | Решение приёмки отдельно от технического результата |
 | BC-12 Financial Settlement / DP-13 | Модуль внутри Owner/Tenant Business API | Расчёты и документы отдельно от приёмки/платежа/титула |
