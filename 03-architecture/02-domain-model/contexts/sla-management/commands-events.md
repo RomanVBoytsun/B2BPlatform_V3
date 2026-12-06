@@ -9,6 +9,14 @@
 - AmendSLAProfileForFuturePeriod
 - StartSLAMeasurement
 - RecordSLAEvent
+- RequestSLAPause
+- ApproveSLAPause
+- RejectSLAPause
+- EndSLAPause
+- RevokeSLAPause
+- RequestSLAException
+- ApproveSLAException
+- RejectSLAException
 - ApplySLAPause
 - ResumeSLAMeasurement
 - ApplySLAException
@@ -27,13 +35,15 @@
 - SLAProfileActivated / SLAProfileRevisionCreated
 - SLAMeasurementStarted
 - SLAEventRecorded
+- SLAPauseRequested / SLAPauseApproved / SLAPauseRejected / SLAPauseEnded / SLAPauseRevoked
+- SLAExceptionRequested / SLAExceptionApproved / SLAExceptionRejected / SLAExceptionApplied
 - SLAPauseApplied / SLAMeasurementResumed
 - SLAExceptionApplied
 - SLAMetricMeasurementStarted / SLAMetricMeasurementStopped
 - SLACalculationCompleted / SLACalculationSuperseded
-- SLABreachDetected / SLABreachClearedByRecalculation
+- SLABreachDetected / SLABreachDisputed / SLABreachSuperseded / SLABreachClearedByRecalculation
 - SLADisputeRegistered / SLADisputeResolved
-- SLAEscalationRaised / SLAEscalationResolved
+- SLAEscalationRaised / SLAEscalationDelivered / SLAEscalationAcknowledged / SLAEscalationFailed / SLAEscalationResolved / SLAEscalationSuperseded
 - SLAReconciliationRequired / SLAReconciled
 
 Входящее событие соответствует [контракту DP-10 → DP-11](event-contracts.md): общий envelope, source revision, occurred_at/recorded_at, actor/authority, subject correlation, scope, evidence и типоспецифичный payload. Дедупликация строится по устойчивому ключу источника; поздние события инициируют контролируемый пересчёт, а не отбрасываются по времени поступления.
