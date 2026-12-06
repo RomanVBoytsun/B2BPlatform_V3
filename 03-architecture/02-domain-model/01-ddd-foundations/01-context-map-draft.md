@@ -22,8 +22,8 @@
 | Organization Registry | Control Plane | CORE-02 владеет organization_id, типизированными ExternalIdentifier/IdentityMatch и отдельным PlatformUserStatus; не владеет CT-001 или Tenant Lifecycle state | Кандидат BC; модуль CORE-02 в Platform Management API до проверки агрегатов/контрактов |
 | Joining Contracts | Control Plane | CT-001, юридическое основание присоединения и его жизненный цикл | Кандидат |
 | Tenant Lifecycle | Control Plane | DP-05 владеет tenant_id, TenantState, lifecycle_version, Provisioning/Reactivation/Decommissioning workflows; Tenant Placement Registry — отдельная capability размещения внутри этого контекста | Кандидат BC; модуль Platform Management API + Workflow Workers, не отдельный сервис по умолчанию |
-| Contract Access | Control Plane / Tenant Business | Максимальная область договорного доступа и индивидуальные Grant | Кандидат; центральные и локальные обязанности разделяются |
-| Cross-Tenant Access | Control Plane / Tenant Business | Гостевой доступ к конкретному тенанту по заявке и ограниченному разрешению | Кандидат |
+| Contract Access | Control Plane | DP-06 владеет индивидуальными EmployeeGrant и историей; Entitlement остаётся у Contract Management, Permission — у CORE-04 | Самостоятельный кандидат BC; модуль Control Plane, отдельный сервис не утверждён |
+| Cross-Tenant Access | Control Plane | DP-07 владеет GuestAccessRequest/Decision и согласием владельца ресурса; не создаёт Grant автоматически | Самостоятельный кандидат BC; отдельный модуль Control Plane, целевой API тенанта выполняет финальную авторизацию |
 | Contractor Directory | Owner Business / Tenant Business | Локальные карточки контрагентов и внутренние метаданные в соответствующем контуре; не глобальная идентичность | Кандидат; отдельные экземпляры по контурам |
 | Contract Management | Owner Business / Tenant Business | Хозяйственные договоры, версии, позиции, документы и договорные условия | Кандидатные раздельные экземпляры по контурам |
 | Service Fulfilment | Owner Business / Tenant Business | Обязательства, задания, исполнение и результаты услуг | Кандидатные раздельные экземпляры |
@@ -52,7 +52,7 @@
 - Organization Registry (CORE-02) отвечает за глобальную идентичность организации и отдельный PlatformUserStatus; Contractor Directory — за локальную карточку контрагента конкретного тенанта или Owner Business. PlatformUserStatus фиксируется по подтверждённому результату Tenant Lifecycle с учётом CT-001, но не объединяется с ними. Локальная карточка может ссылаться на organization_id только после подтверждённого сопоставления; её хозяйственные поля остаются локальными.
 - Contract Management владеет договорными условиями в своём контуре. Исполнение, приёмка и финансовый расчёт получают необходимые данные через явные контракты и не изменяют чужие агрегаты напрямую.
 - Owner Business и Tenant Business используют сопоставимые функциональные возможности, но не общие хозяйственные записи или автоматические права доступа.
-- Contract Access и Cross-Tenant Access не расширяют договорное основание и не обходят серверную авторизацию владельца ресурса.
+- Contract Access владеет индивидуальными Grant; Cross-Tenant Access владеет гостевыми заявками/решениями. Одобрение DP-07 не является Grant и при необходимости передаётся в DP-06 как основание для независимой оценки. Ни один из контекстов не расширяет Entitlement и не обходит серверную авторизацию владельца ресурса.
 - Independent Audit является источником доказательств; Observability предназначена для мониторинга и диагностики. Поисковая копия аудита не является авторитетным хранилищем.
 - Document Signing и Approval Workflow могут использовать общие технические компоненты, но юридические факты, внутренние согласования и системные разрешения остаются различными понятиями.
 
