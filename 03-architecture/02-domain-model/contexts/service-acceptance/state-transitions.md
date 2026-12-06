@@ -14,12 +14,20 @@
 | InReview | PartiallyAcceptResult | PartiallyAccepted | Договор разрешает; объём и остаток зафиксированы |
 | InReview | RejectResult | Rejected | Мотивировка и объём/область отказа зафиксированы |
 | InReview | ReturnResultForRework | ReworkRequired | Требования к исправлению и ссылка на результат сохранены |
-| ReworkRequired | New WorkResult revision submitted | PendingReview | Новая revision связана с предыдущей; история не затирается |
+| ReworkRequired | New WorkResult revision submitted | PendingReview | Новая revision связана с предыдущей; история не затирается; устойчивое acceptance_basis_id сохраняется для той же линии предъявления |
 | Accepted / PartiallyAccepted | CorrectAcceptanceDecision | Corrected / Superseded | Только отдельное основание и полномочное решение; исходное сохраняется |
 | Accepted / PartiallyAccepted | SubmitAcceptedVolume | HandoffPending | Устойчивый operation_id и Outbox |
 | HandoffPending | HandoffConfirmed | HandoffConfirmed | DP-13 подтвердил приём передачи |
 | HandoffPending | HandoffRejected | HandoffRejected | Причина сохранена; исправление/сверка без потери решения |
 | HandoffPending | Unknown outcome | ReconciliationRequired | Нельзя создавать новый operation_id до сверки |
+
+## 1.1. Переход при новой revision WorkResult
+
+- DP-10 передаёт стабильный work_result_lineage_id и явный revision_change_scope.
+- При нулевом принятом объёме новая revision может заменить рассматриваемую после проверки условий.
+- При уже принятом объёме новая revision рассматривается только для непринятого остатка; accepted_quantity не сбрасывается.
+- Изменение ранее принятого объёма требует отдельной корректировки решения и финансового последствия.
+- Неизвестный или противоречивый revision_change_scope блокирует автоматическое рассмотрение и требует clarification/reconciliation.
 
 ## 2. Особые правила
 
