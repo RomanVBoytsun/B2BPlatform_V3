@@ -113,26 +113,11 @@
 
 Назначение — юридическое основание присоединения организации и управление жизненным циклом CT-001: регистрация, проверка, признание Effective, изменения, замена, прекращение и корректировка. Joining Contracts владеет договором, его юридическими фактами, версиями и применимостью основания. Он не владеет organization_id/IdentityMatch (DP-03), PlatformUserStatus (CORE-02), tenant_id/состоянием/provision (DP-05), Person/Account/Employment (DP-01), полномочиями/Grant или документным хранилищем. Междоменные контракты CC-01–09 и транзакционные ограничения описаны в профильном паспорте. Граница Bounded Context остаётся кандидатом; для Prototype/MVP используется модуль Control Plane (S1), отдельный сервис не утверждён.
 
-## DP-05 — Tenant Lifecycle
+[Единственный профильный DDD-паспорт](../contexts/tenant-lifecycle/README.md) · [Нормативная state model](../../04-state-models/01-tenant-lifecycle-draft.md) · [Tenant Placement Registry](../../06-data-model/05-tenant-placement-registry.md)
 
-[Основание](../02-contract-model/05-joining-contract.md) · [DM](18-ddd-context-decomposition.md)
+Tenant Lifecycle владеет tenant_id, TenantState, lifecycle_version и lifecycle operations: Provisioning, activation, suspension/resume, reactivation, termination и decommissioning. Joining Contracts владеет CT-001 и Contract Basis; Organization Registry / CORE-02 — PlatformUserStatus; Tenant Placement Registry — DB target, placement_version и fencing_epoch. Физические исполнители возвращают подтверждения, но не изменяют TenantState напрямую.
 
-| № | Раздел | Концептуальная детализация |
-|---:|---|---|
-| 1 | Назначение | Provision, блокировка, миграция и прекращение тенанта |
-| 2 | Границы ответственности | Provision, блокировка, миграция и прекращение тенанта; не заключение договора |
-| 3 | Основные сущности | Tenant, ProvisioningOperation |
-| 4 | Агрегаты и инварианты | Tenant: уникальность и последовательность provision |
-| 5 | Владение данными | Центральные метаданные; результат подтверждает исполнитель |
-| 6 | Команды | RequestProvisioning; ConfirmProvisioningOutcome |
-| 7 | События | ProvisioningRequested; ProvisioningOutcomeRecorded |
-| 8 | Контракты | Tenant Lifecycle Reference |
-| 9 | Зависимости | Joining Contracts, IAM, инфраструктура |
-| 10 | Транзакции и согласованность | Повторы, неопределённость, компенсация по CC |
-| 11 | Безопасность | Служебная идентичность; изоляция |
-| 12 | Оценка сервисной границы | Кандидат; сверить действующий C4 |
-
-Открыто: индивидуальная трассировка, формальные отношения DDD, точная граница агрегата, TD/PoC и ответственные. Испытания Not Run (Не выполнено).
+Для Prototype/MVP используется модуль Tenant Lifecycle внутри Platform Management API с Workflow Workers для асинхронного исполнения; отдельный микросервис не утверждён. Подробные агрегаты-кандидаты, Gate, инварианты, CC и транзакционные гарантии приведены в профильном паспорте. Испытания и реализация — Not Run.
 
 ## DP-06 — Contract Access
 
