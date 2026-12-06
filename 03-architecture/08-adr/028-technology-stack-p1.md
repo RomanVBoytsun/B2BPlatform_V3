@@ -9,7 +9,7 @@
 
 ## Решение
 
-1. Канонический стек и версии фиксируются в [Technology Stack P1](../10-p1-technology-baseline.md).
+1. Канонический стек и версии фиксируются в [Technology Stack P1](../../04-technology-stack/10-p1-technology-baseline.md).
 2. Серверная платформа: .NET 10 LTS / ASP.NET Core 10 / EF Core 10 / Npgsql 10.x.
 3. Frontend: React 19.3, TypeScript 6.0.x stable, Ant Design 6.7.x, Node.js 26 LTS, React Flow 12.11.x для P1.
 4. PostgreSQL 18.7 — базовая СУБД Prototype; PostgreSQL 19 пересматривается после compatibility/upgrade review.
@@ -32,7 +32,7 @@
 
 ## Связанные документы
 
-- [Technology Stack P1](../10-p1-technology-baseline.md)
+- [Technology Stack P1](../../04-technology-stack/10-p1-technology-baseline.md)
 - [PoC-WI-01 — Workload Identity](../../08-development/02-proof-of-concept/poc-workload-identity.md)
 - [PoC-BPM-01 — Temporal BPM runtime](../../08-development/02-proof-of-concept/poc-bpm-temporal.md)
 - [PoC-AUDIT-WORM-01 — WORM Object Storage](../../08-development/02-proof-of-concept/poc-audit-worm.md)
