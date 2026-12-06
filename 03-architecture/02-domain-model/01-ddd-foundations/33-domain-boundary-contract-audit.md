@@ -25,7 +25,7 @@
 | BC-05 | DP-05 | Tenant Lifecycle | Самостоятельная модель-кандидат; владеет tenant_id/TenantState/lifecycle_version и Provisioning/Reactivation/Decommissioning; Placement Registry — отдельная capability с собственными placement_version/fencing_epoch; исполнители ресурсов не владеют TenantState |
 | BC-06A | DP-06 | Contract Access | Отдельный кандидат BC: владеет EmployeeGrant/Grant lifecycle; Entitlement, Authority Decision, Permission и Employment принадлежат своим контекстам |
 | BC-06B | DP-07 | Cross-Tenant Access | Отдельный кандидат BC: владеет GuestAccessRequest/Decision и согласием владельца ресурса; Approved не создаёт Grant; при необходимости DP-06 выполняет независимую выдачу |
-| BC-07 | DP-08 | Contractor Directory | Локальный модуль в Owner Business и каждом Tenant Business; глобальная идентичность остаётся DP-03 |
+| BC-07 | DP-08 | Contractor Directory | Общая доменная модель с отдельными локальными экземплярами в Owner Business DB и каждой Tenant DB; owner_scope, карточки, права и история изолированы; organization_id только как ссылка на DP-03 |
 | BC-08 | DP-09 | Contract Management | Раздельные OB/TB экземпляры; юридические условия, версии и позиции не смешиваются между хозяйственными контурами |
 | BC-09 | DP-10 | Service Fulfilment | Раздельные OB/TB экземпляры; владеет обязательствами исполнения и WorkItem/WorkResult, не профильными фактами CT |
 | BC-10 | DP-11 | SLA Management | Логический модуль-кандидат; отдельный BC только при самостоятельном жизненном цикле измерения и доказанной автономности |
