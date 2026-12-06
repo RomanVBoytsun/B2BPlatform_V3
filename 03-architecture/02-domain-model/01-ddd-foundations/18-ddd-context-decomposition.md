@@ -11,7 +11,7 @@
 | DM-01 | Назначение | Сохранить три контура Control Plane, Owner Business и Tenant Business. Identity & Employment и Authority & Access — существующие Bounded Context; остальные границы оценивать отдельно. |
 | DM-02 | Границы | Control Plane: Joining Contracts, Organization Registry, Tenant Lifecycle, Contract Access (DP-06) и Cross-Tenant Access (DP-07) как отдельные логические кандидаты. Contractor Directory (DP-08) — одна доменная модель с независимыми экземплярами Owner Business и каждого Tenant Business. Не переносить локальные карточки/хозяйственные данные в центральный контур. |
 | DM-03 | Сущности | Организация, лицо, Account, Employment и договорные роли имеют независимые идентификаторы; локальные карточки контрагентов — не центральные master-записи. |
-| DM-04 | Агрегаты | Contract/ContractVersion/ContractPosition — кандидаты общего юридического ядра; не утверждать один большой агрегат. Обязательство, WorkItem, WorkResult, Acceptance, Settlement — отдельные кандидаты по инвариантам. |
+| DM-04 | Агрегаты | Contract/ContractVersion/ContractPosition — кандидаты общего ядра DP-09 с типизированными расширениями CT-002–015; не утверждать один большой агрегат или универсальный BC. Обязательство, WorkItem, WorkResult, Acceptance, Settlement — отдельные кандидаты по инвариантам. |
 | DM-05 | Владение данными | Owner Business: пять согласованных логических областей CT-014/015. Tenant Business: аналогичные возможности только по применимости; отдельные экземпляры данных и полномочий. |
 | DM-06 | Команды | Команда направляется владельцу инварианта: регистрация договора, создание обязательства, назначение вагона, подтверждение результата, принятие, расчёт. Не разрешать запись в чужую область. |
 | DM-07 | События | Доменные события фиксируются после подтверждения факта. Различать юридическое событие, факт внешней системы и локальное решение; версия, источник, корреляция и идемпотентность обязательны по применимости. |
@@ -44,7 +44,7 @@
 | Cross-Tenant Access | Contract Access / Target Tenant Business API | Guest Access Decision Reference | DP-07 владеет гостевой заявкой/согласием; DP-06 независимо решает вопрос EmployeeGrant; Target API проверяет все Gate |
 | Joining Contracts | Tenant Lifecycle | Версионированный Applicable Contract Basis по CC-04 | Effective не активирует tenant автоматически; непрерывная замена и termination оцениваются Tenant Lifecycle по авторитетным версиям |
 | Authority & Access / Contract Access | DP-02 → DP-06 → API владельца ресурса | Authority Decision и индивидуальный Grant | DP-02 владеет Authority Decision; DP-06 независимо оценивает и владеет Grant; Contract Management владеет Entitlement; CORE-04 — Permission; Employment принадлежит DP-01; Target API выполняет финальную авторизацию |
-| Contract Management | Service Fulfilment | Условия, позиция, основание обязательства | IC-01 как ориентир; проверка применимости |
+| Contract Management / DP-09 | Service Fulfilment | Версионированные Contract Terms, Position и Obligation Basis | IC-01 как ориентир; проверка применимости |
 | Contract Management | SLA / Acceptance / Finance | Версии соответствующих условий | IC-02/05/07 как ориентир |
 | Service Fulfilment | SLA / Acceptance | Факты исполнения и доказательства результата | IC-03/04 как ориентир |
 | Service Acceptance | Financial Settlement | Принятый расчётный объём | IC-06; отдельные основания авансов открыты |
