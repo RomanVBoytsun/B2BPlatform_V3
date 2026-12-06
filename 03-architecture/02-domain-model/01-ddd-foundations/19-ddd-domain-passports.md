@@ -92,20 +92,20 @@
 
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
-| 1 | Назначение | Сопоставление организаций |
-| 2 | Границы ответственности | Сопоставление организаций; не хозяйственная карточка |
-| 3 | Основные сущности | Organization, ExternalIdentifier, IdentityMatch |
-| 4 | Агрегаты и инварианты | OrganizationIdentity: исключить неоднозначное автоматическое объединение |
-| 5 | Владение данными | Центральная идентичность; внешние реквизиты по правилам A |
-| 6 | Команды | RegisterOrganization; ConfirmIdentityMatch |
-| 7 | События | OrganizationRegistered; IdentityMatchConfirmed |
-| 8 | Контракты | Organization Reference |
-| 9 | Зависимости | Identity, Joining Contracts, Contractor Directory |
-| 10 | Транзакции и согласованность | Конкурирующее сопоставление; конфликт на сверку |
-| 11 | Безопасность | Минимальные публикации |
-| 12 | Оценка сервисной границы | Кандидат совместного размещения |
+| 1 | Назначение | Глобальная платформенная идентичность организаций и контролируемое сопоставление с внешними идентификаторами |
+| 2 | Границы ответственности | organization_id, ExternalIdentifier, IdentityMatch и история подтверждения/исправления; не локальная карточка контрагента, не CT-001 и не Tenant Lifecycle |
+| 3 | Основные сущности | Organization, ExternalIdentifier, IdentityMatch, OrganizationRelationship |
+| 4 | Агрегаты и инварианты | OrganizationIdentity — кандидат; внутренний ID неизменяем; внешние идентификаторы типизированы namespace/source/jurisdiction; неоднозначность не объединяет записи автоматически |
+| 5 | Владение данными | CORE-02 / Organization Registry в Control Plane владеет organization_id и подтверждёнными внешними сопоставлениями; Contractor Directory владеет локальными карточками в OB/TB |
+| 6 | Команды | RegisterOrganization; AddExternalIdentifier; SubmitIdentityMatch; ConfirmIdentityMatch; RejectIdentityMatch; CorrectOrganizationData |
+| 7 | События | OrganizationRegistered; IdentityMatchSubmitted/Confirmed/Rejected; ExternalIdentifierRevoked; OrganizationDataCorrected |
+| 8 | Контракты | Organization Reference; Identity Match Evidence |
+| 9 | Зависимости | Identity & Employment, Joining Contracts, Tenant Lifecycle, Contractor Directory, Authority & Access |
+| 10 | Транзакции и согласованность | Конкурирующая регистрация/сопоставление сериализуются; конфликт — на сверку; исправление не переписывает историю и не переносит договоры/тенанты/права автоматически |
+| 11 | Безопасность | Минимальная публикация; проверка полномочий подтверждающего; аудит и защита доказательств |
+| 12 | Оценка сервисной границы | Кандидат BC; на текущем этапе модуль CORE-02 в Platform Management API, отдельный сервис/БД не утверждены |
 
-Открыто: индивидуальная трассировка, формальные отношения DDD, точная граница агрегата, TD/PoC и ответственные. Испытания Not Run (Не выполнено).
+Подробная логическая модель — [Organization Registry](25-organization-registry-model.md). Граница DP-03 остаётся кандидатом самостоятельного BC до проверки агрегата, API/event contracts, юридических источников и PoC. Испытания Not Run (Не выполнено).
 
 ## DP-04 — Joining Contracts
 
