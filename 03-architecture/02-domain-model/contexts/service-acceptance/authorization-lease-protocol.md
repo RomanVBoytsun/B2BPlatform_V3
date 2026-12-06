@@ -1,6 +1,6 @@
 # DP-12 Service Acceptance — Authorization Commit Lease
 
-**Статус:** архитектурное решение-кандидат для закрытия revoke-vs-commit race (гонки отзыва полномочия и фиксации). Требует согласования/детализации владельцами DP-01, DP-02, DP-06 и DP-09. Не является подтверждённой реализацией. VT-164–171 — Not Run.
+**Статус:** архитектурное решение-кандидат для закрытия revoke-vs-commit race (гонки отзыва полномочия и фиксации). Требует согласования/детализации владельцами DP-01, DP-02 и DP-06; Entitlement DP-09 для CT-014 защищается локальной версией в Owner Business DB. Не является подтверждённой реализацией. VT-164–174 — Not Run.
 
 [DP-12 passport](README.md) · [TX-06 consistency boundary](transaction-boundary.md) · [DP-12 data ownership](data-ownership.md) · [Contract Access / DP-06](../contract-access/README.md) · [Account/Employment lifecycle](../../../07-security-model/22-account-iam-lifecycle-and-synchronization.md) · [Transactional guarantees](../../../07-security-model/23-account-iam-transactional-guarantees.md)
 
