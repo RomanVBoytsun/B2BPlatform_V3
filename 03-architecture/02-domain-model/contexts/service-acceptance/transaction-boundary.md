@@ -1,6 +1,6 @@
 # DP-12 Service Acceptance — транзакционная граница TX-06
 
-**Статус:** согласованное логическое архитектурное решение для CT-014. Физическая схема БД, SQL, уровень изоляции и реализация не утверждены; все VT-152–163 — Not Run (Не выполнено).
+**Статус:** согласованное логическое архитектурное решение для CT-014. Физическая схема БД, SQL, уровень изоляции и реализация не утверждены; VT-152–163 — Not Run (Не выполнено); revoke-vs-commit описан отдельно в [Authorization Commit Lease protocol](authorization-lease-protocol.md), его PoC также Not Run.
 
 [DDD-паспорт](README.md) · [Доменная модель](domain-model.md) · [Владение и безопасность](data-ownership.md) · [Контракты](context-contracts.md) · [Тестовые сценарии](transaction-test-cases.md) · [TD-03](../../joining-contract-traceability/technical-decisions/td-03-transactions.md)
 
