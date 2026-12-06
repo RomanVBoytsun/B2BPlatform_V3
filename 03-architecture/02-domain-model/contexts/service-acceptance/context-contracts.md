@@ -11,6 +11,32 @@
 | SA-IC-05 | DP-13 → DP-12 | Handoff Processing Acknowledgement | operation_id, outcome, receiving reference, accepted/rejected reason, schema version. Подтверждает только обработку передачи, не меняет решение приёмки |
 | SA-IC-06 | DP-12 → DP-26 | Acceptance Audit Evidence | Кто, на каком основании, по какой версии результата/договора и с каким количеством принял решение; исходные и корректирующие revisions, полномочия, evidence refs и причинная цепочка. DP-26 владеет независимым аудитом |
 
+## Подтверждения полномочий для защищённой записи — Приложение G
+
+Это локальные профильные контракты авторизации DP-12, не новые сквозные IC-01–10 и не утверждённые API-схемы.
+
+| Локальный контракт | Источник → потребитель | Что подтверждается | Ограничение |
+|---|---|---|---|
+| SA-AUTH-01 | DP-01 Identity & Employment → DP-12 | Активность конкретного Employment и соответствие person/account/organization на версии источника | Только кадровое основание; не подтверждает юридическое представительство или Grant |
+| SA-AUTH-02 | DP-02 Authority & Access → DP-12 | Конкретная версия Authority Decision/IAD/Root Authority и статус проверки применимых доказательств | Только если требуется применимой acceptance/representation policy; внешняя МЧД подтверждается по freshness policy и не получает гарантию отсутствия неизвестного будущего события |
+| CA-08 | DP-06 Contract Access → DP-12 | Активный EmployeeGrant/GrantGeneration для конкретного subject/action/object/scope | Только индивидуальный Grant; не подтверждает Employment, Authority Decision, Permission или Entitlement |
+| Local check | DP-09 Contract Management / Owner Business DB → DP-12 | ContractVersion, Position, Entitlement и Acceptance Terms | Проверка и блокировка версии в той же локальной транзакции Owner Business DB |
+| Local check | CORE-04 → DP-12 | System Role/Permission, Account status | Системное право остаётся отдельным от Employment, Authority и Grant |
+
+### Единый envelope подтверждения
+
+Каждый обязательный источник возвращает однооперационное подтверждение, привязанное как минимум к:
+- confirmation_ref и source_context;
+- source_record_ref и source_version/generation;
+- subject/person_id, employment_id (если применимо);
+- accepting organization/owner_scope;
+- action, object_ref, acceptance_case_id/acceptance_scope_ref;
+- operation_id и hash нормализованной команды;
+- decision (Allowed/Deny) и reason_code;
+- issued_at, schema_version и policy/verification version.
+
+Подтверждение используется только для этой операции и проверяется не позднее 5 секунд с получения под локальной блокировкой той же строки полномочия. Повторное использование, кэширование как долгоживущего права или перенос на другой scope запрещены. Транспорт, подпись envelope и точные типы полей требуют отдельной спецификации.
+
 ## Соответствие сквозному каталогу CT-014
 
 | Сквозной контракт | Локальный контракт DP-12 | Примечание |
