@@ -19,10 +19,10 @@
 5. API владельца ресурса выполняет окончательную проверку перед чтением/записью, включая tenant scope и актуальность всех оснований.
 6. Отзыв Grant не зависит только от JWT exp; действующая модель задаёт SLO ≤5 минут, техническое соблюдение требует PoC.
 
-## Кандидат CA-08 — Authorization Use Lease
+## Кандидат CA-08 — One-Operation Grant Confirmation (однооперационное подтверждение Grant)
 
 | ID | Источник → получатель | Контракт | Правила |
 |---|---|---|---|
-| CA-08 | Contract Access / DP-06 → критические операции Owner/Tenant Business API | Authorization Use Lease | Короткоживущее резервирование одной операции по operation_id, GrantGeneration, subject, scope и payload hash; отзыв блокирует новые leases и завершается после Consumed/Released/Expired действующих reservations |
+| CA-08 | Contract Access / DP-06 → защищённые операции Owner/Tenant Business API | One-Operation Grant Confirmation | Подтверждение конкретного EmployeeGrant/GrantGeneration для одного субъекта, действия, объекта, scope и версии; используется не позднее 5 секунд до проверки под локальной блокировкой по Приложению G.4; не является резервом или долгоживущим правом |
 
-CA-08 — архитектурный кандидат для согласования, не действующий/реализованный контракт. DP-06 может резервировать только собственный EmployeeGrant/GrantGeneration и не удостоверяет самостоятельно актуальность Employment DP-01 или Authority Decision DP-02. Для полной гарантии revoke-vs-commit нужны отдельные подтверждения/lease capabilities от DP-01 и DP-02. Для CT-014 Entitlement DP-09 расположен в той же Owner Business DB и защищается локальной версией/транзакцией DP-12; удалённый lease DP-09 не нужен, пока это размещение сохраняется. См. [DP-12 Authorization Commit Lease](../service-acceptance/authorization-lease-protocol.md).
+CA-08 — архитектурная специализация согласованного Приложения G.1–G.4, не подтверждённая реализация. DP-06 подтверждает только собственный EmployeeGrant/GrantGeneration и не удостоверяет самостоятельно актуальность Employment DP-01 или Authority Decision DP-02. DP-01/02 подтверждают свои основания отдельно, если они обязательны для конкретного действия. Отзыв и защищённая запись сериализуются на одной локальной строке в каждой затронутой БД; multi-DB coordinator завершает отзыв после всех подтверждений. Для CT-014 Entitlement DP-09 находится в Owner Business DB и защищается локальной версией/транзакцией DP-12. Каноническая специализация — [DP-12 Authorization Commit Confirmation](../service-acceptance/authorization-commit-confirmation.md) и [Приложение G](../../../../02-functional-requirements/appendices/g-authority-confirmation-and-write-revocation.md).
