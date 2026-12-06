@@ -18,7 +18,7 @@
 | 8 | 03. Архитектура системы | Архитектура безопасности | Однопроходная Security Architecture P1: IAM/Account, серверная авторизация, tenant isolation, Grant/Entitlement, ограниченный TD-P10, C0–C3/CE, Workload Identity, secrets, audit, STRIDE и incident response; Architecture audit #1059 — Success; юридическая матрица ПДн остаётся обязательным pre-pilot gate; [44-security-architecture-p1-baseline.md](../../03-architecture/44-security-architecture-p1-baseline.md) | Завершён |
 | 9 | 03. Архитектура системы | Архитектура интеграций | Единый Integration Architecture P1: внутренние API/контракты IC-01–19, каталог событий, Outbox/Inbox, версии, идемпотентность, retry/DLQ/reconciliation, внешние адаптеры и P1/P2–P4 приоритеты; Architecture audit #1066 — Success; [45-integration-architecture-p1-baseline.md](../../03-architecture/45-integration-architecture-p1-baseline.md) | Завершён |
 | 10 | 03. Архитектура системы | Согласование и проверка логической архитектуры | Сквозная сверка функциональной модели, DDD, трёх приложений, C4, данных, безопасности, интеграций и P1/P2; устранение междокументных противоречий; C4 workflow #22 — Success, VT-34-R4 — Passed, Architecture audit #1093 — Success; [46-logical-architecture-consolidation-p1.md](../../03-architecture/46-logical-architecture-consolidation-p1.md) | Завершён |
-| 11 | 04. Технологический стек | Формирование технологического стека | Выбор технологий, платформ, инструментов и обоснование решений | Не начат |
+| 11 | 04. Технологический стек | Формирование технологического стека | Однопроходный выбор версий и продуктов P1: frontend, .NET, PostgreSQL, RabbitMQ, Temporal, Keycloak, OpenBao, Gateway/Edge, observability, Docker/CI; матрица совместимости, лицензий и PoC gates; [10-p1-technology-baseline.md](../../04-technology-stack/10-p1-technology-baseline.md), [ADR-028](../../03-architecture/08-adr/028-technology-stack-p1.md) | На проверке |
 | 12 | 05. Модель развёртывания | Проектирование модели развёртывания | Серверы, окружения, контейнеры, сети, БД, CI/CD | Не начат |
 | 13 | 06. Техническое задание | Проектирование UX/UI | Рабочие пространства, пользовательские интерфейсы, карта экранов, макеты и интерактивные прототипы | Не начат |
 | 14 | 06. Техническое задание | Подготовка технического задания | Детализация требований, функциональные спецификации, алгоритмы и правила реализации | Не начат |
@@ -72,6 +72,6 @@
 
 **Этапы 1–10 из 22 — ЗАВЕРШЕНЫ.** Сквозная логическая архитектура P1 консолидирована, междокументные противоречия исправлены, C4 L1/L2 проверены. C4 workflow #22 — Success, VT-34-R4 — Passed, Architecture audit #1089 — Success. Реализация, DDL, runtime-проверки и PoC остаются отдельными последующими работами.
 
-**Текущая позиция: этап 11 из 22 — Формирование технологического стека.**
+**Текущая позиция: этап 11 из 22 — проверка Technology Stack P1 и ADR-028.** Базовые версии и продукты зафиксированы в Git; проверяются согласованность компонентных README, PoC gates, лицензии и Architecture audit. MinIO AIStor/WORM, Production HA/DR и Workload Identity bootstrap остаются явными продуктово-техническими gates.
 
 [К управлению проектом](../README.md)
