@@ -2,7 +2,7 @@
 
 **Тип:** дополнительный архитектурный Proof of Concept (проверка концепции).  
 **Статус:** Design Ready / Not Run (Проектирование подготовлено / испытание не выполнено).  
-**Связи:** DP-12 [Authorization Commit Lease](../../03-architecture/02-domain-model/contexts/service-acceptance/authorization-lease-protocol.md), [TX-06 boundary](../../03-architecture/02-domain-model/contexts/service-acceptance/transaction-boundary.md), Contract Access CA-08, DP-01/02/06/09, VT-164–171.
+**Связи:** DP-12 [Authorization Commit Lease](../../03-architecture/02-domain-model/contexts/service-acceptance/authorization-lease-protocol.md), [TX-06 boundary](../../03-architecture/02-domain-model/contexts/service-acceptance/transaction-boundary.md), Contract Access CA-08, DP-01/02/06, VT-164–174.
 
 ## 1. Цель
 
@@ -25,7 +25,7 @@ PoC должен показать:
 
 Если тестовый стенд располагает только одним PostgreSQL instance, DB должны быть отдельными database с раздельными credentials и pools. Это проверяет отсутствие общей транзакции, но не физическую отказоустойчивость независимых кластеров.
 
-DP-01/02/06/09 в PoC могут быть представлены независимыми lease issuers/adapters с разными generation и локальными журналами. Такая имитация проверяет протокол координации, но не является проверкой реальной интеграции этих доменов. Не использовать реальные пользовательские данные, действующие Grant или юридические документы.
+DP-01/02/06 в PoC могут быть представлены независимыми lease issuers/adapters с разными generation и локальными журналами. DP-09 для CT-014 не является удалённым issuer: ContractVersion/Position/Entitlement проверяются локально в Owner Business DB в одной транзакции с DP-12. Такая имитация проверяет протокол координации, но не является проверкой реальной интеграции этих доменов. Не использовать реальные пользовательские данные, действующие Grant или юридические документы.
 
 ## 3. Объекты стенда
 
@@ -59,6 +59,9 @@ DP-01/02/06/09 в PoC могут быть представлены незави�
 | AL-13 | Два параллельных operation_id на один Grant | Отзыв ждёт все leases; операции имеют отдельные reservations |
 | AL-14 | Lease payload hash отличается от команды DP-12 | Отказ; lease нельзя переиспользовать для другой команды |
 | AL-15 | Старый generation предъявлен после новой версии основания | Отказ и reconciliation; старый lease не восстанавливает полномочие |
+| AL-16 | DP-09 Entitlement меняется в той же Owner Business DB до DP-12 commit | Локальная version check/transaction не допускает приёмку на устаревшем ContractVersion/Position; удалённый DP-09 lease не используется |
+| AL-17 | RevocationPending установлен, пока ранее выданный lease ещё активен | Новые операции/leases запрещены в пределах SLO; in-flight lease обрабатывается только по явно согласованной политике |
+| AL-18 | Политика требует запретить commit in-flight операции после RevocationPending | DP-12 commit блокируется подтверждённым cancellation/fencing mechanism; обычный event invalidation не считается доказательством
 
 ## 5. Тестовая процедура
 
@@ -67,6 +70,8 @@ DP-01/02/06/09 в PoC могут быть представлены незави�
 3. Реализовать минимальный lease issuer с сериализацией issue-vs-revoke на одной authority basis.
 4. Реализовать DP-12 transaction с aggregate_version compare-and-swap, остатком, idempotency и Outbox.
 5. Запустить AL-01/02 с управляемыми барьерами и конкурентными транзакциями.
+11. Проверить, что RevocationPending блокирует новые операции в пределах целевого SLO ≤5 минут, независимо от drain уже выданных leases.
+12. Проверить допустимость завершения in-flight операции, lease которой выдан до RevocationPending; при политике немедленного запрета commit должен быть отклонён.
 6. Повторить сценарии на уровнях изоляции, выбранных для продукта; зафиксировать serialization failures, lock waits и retry policy.
 7. Внести crash points до/после каждого commit и ACK.
 8. Проверить expiry, clock skew, потерю Release/Consumed и reconciliation.
