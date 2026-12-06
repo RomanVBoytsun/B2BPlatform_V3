@@ -4,7 +4,7 @@
 **Область:** Prototype; обязательные принципы для последующих этапов.  
 **Граница:** матрица определяет классы идентичностей и минимальные полномочия. Она не является готовым SQL-скриптом, не задаёт имена физических ролей/схем/таблиц и не подтверждает реализацию.
 
-Нормативные документы: [жизненный цикл tenant-bound credentials](04-tenant-bound-credential-lifecycle.md), [изоляция БД и Tenant DB Resolver](02-database-isolation-and-tenant-resolution.md), [Service Identity — SI-01–SI-20](../07-security-model/10-service-identity.md), [Secrets Management — SEC-01–SEC-20](../07-security-model/08-secrets-management.md), [владение данными](01-data-ownership-draft.md), [VT-36](../02-domain-model/01-ddd-foundations/38-vt-36-database-isolation-matrix.md).
+Нормативные документы: [жизненный цикл tenant-bound credentials](04-tenant-bound-credential-lifecycle.md), [изоляция БД и Tenant DB Resolver](02-database-isolation-and-tenant-resolution.md), [Service Identity — SI-01–SI-20](../07-security-model/10-service-identity.md), [Secrets Management — SEC-01–SEC-20](../07-security-model/08-secrets-management.md), [владение данными](01-data-ownership-draft.md), [VT-36](../../07-testing-methodology/02-test-specifications/VT-36-database-isolation.md).
 
 ## 1. Принципы назначения идентичностей
 
@@ -191,4 +191,4 @@ MIGRATOR:
 5. Конкретные grants для каждого компонента по его операциям и контрактам.
 6. Процедуры DBA, backup/restore, миграций, ротации и аварийного отзыва.
 
-[Изоляция БД и Tenant DB Resolver](02-database-isolation-and-tenant-resolution.md) · [Service Identity](../07-security-model/10-service-identity.md) · [Secrets Management](../07-security-model/08-secrets-management.md) · [VT-36](../02-domain-model/01-ddd-foundations/38-vt-36-database-isolation-matrix.md)
+[Изоляция БД и Tenant DB Resolver](02-database-isolation-and-tenant-resolution.md) · [Service Identity](../07-security-model/10-service-identity.md) · [Secrets Management](../07-security-model/08-secrets-management.md) · [VT-36](../../07-testing-methodology/02-test-specifications/VT-36-database-isolation.md)
