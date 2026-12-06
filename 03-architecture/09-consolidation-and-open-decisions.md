@@ -29,7 +29,7 @@
 | Tenant Placement | [Registry](06-data-model/05-tenant-placement-registry.md), [API и согласованность](06-data-model/07-tenant-placement-api-and-consistency.md) | Логический агрегат, API-поведение, версии, CAS, Outbox и роли определены | OpenAPI 3.1, физическая ER-модель, конкурентная реализация и нагрузочные пределы открыты |
 | Tenant DB fencing | [Fencing и cutover](06-data-model/06-fencing-and-tenant-db-cutover.md) | Логический DB-side WriteGuard и epoch-specific LOGIN identities согласованы | PostgreSQL SQL/trigger coverage, уровни изоляции, HA и производительность не доказаны; PoC-FENCE-01 Not Run |
 | Workload Identity | [Модель Workload Identity](07-security-model/21-workload-identity-and-service-authentication.md) | mTLS + краткоживущая identity экземпляра и OAuth 2.0 audience/scope приняты как профиль | CA/PKI, bootstrap agent, Keycloak/Vault интеграция и отзыв не проверены; PoC-WI-01 Not Run |
-| Account / IAM lifecycle | [Модель Account/IAM](07-security-model/22-account-iam-lifecycle-and-synchronization.md) | CORE-04 владеет платформенным Account; IAM — credentials и сессиями; идемпотентный async provision/revoke профиль определён | Keycloak integration, отзыв сессий, generation check, reconciliation и failure recovery не проверены; PoC/implementation Not Run |
+| Account / IAM lifecycle | [Модель Account/IAM](07-security-model/22-account-iam-lifecycle-and-synchronization.md), [транзакционный протокол](07-security-model/23-account-iam-transactional-guarantees.md) | CORE-04 владеет платформенным Account; IAM — credentials и сессиями; at-least-once, Outbox/Inbox, generation, сериализация и reconciliation определены; ADR-027 Accepted | Keycloak integration, отзыв сессий, SLO ≤5 минут, stale token rejection и failure recovery не проверены; PoC/implementation Not Run |
 | Tenant DB migration / recovery | [Модель переноса и восстановления](06-data-model/08-tenant-db-migration-and-recovery.md) | Offline Consistent Copy принят для Prototype; Online Copy + CDC — условный будущий вариант | Инструменты, совместимость, сверка данных и восстановление не проверены; PoC-MOVE-01 Not Run |
 | PostgreSQL HA / DR | [Модель HA и отказовых доменов](06-data-model/09-postgresql-ha-and-failure-domains.md) | Логическая модель Primary/Standby/Quorum, fencing, backup/WAL/PITR и DR определена | Физическая топология, HA manager, репликация, backup product и RTO/RPO для Production открыты; PoC-HA-01 Not Run |
 | Технологический стек | [Матрица выбора](../04-technology-stack/09-selection-and-compatibility/01-stack-draft.md) | PostgreSQL и базовый Prototype stack определены; Keycloak/Vault и HA продукты остаются кандидатами | Версии, лицензии, интеграции, безопасность и эксплуатационная пригодность требуют проверки |
@@ -70,6 +70,7 @@
 | [ADR-024](08-adr/024-workload-identity.md) | Workload Identity и аутентификация сервисов | Accepted — профиль; PoC Pending |
 | [ADR-025](08-adr/025-postgresql-ha.md) | PostgreSQL HA и отказовые домены | Accepted — логическая модель; топология Pending |
 | [ADR-026](08-adr/026-tenant-db-migration.md) | Tenant DB Placement Migration и восстановление | Accepted — Prototype profile; PoC Pending |
+| [ADR-027](08-adr/027-account-iam-transactional-synchronization.md) | Транзакционная синхронизация Account с IAM | Accepted — логический протокол; PoC Pending |
 
 Эти ADR уточняют связанные темы ADR-001, 002, 004, 005, 008, 012, 014, 017 и 021, но не закрывают их автоматически. Остальные ADR сохраняют статусы из [реестра ADR](08-adr/01-adr-roadmap-draft.md).
 
@@ -80,7 +81,7 @@
 3. Физическая ER-модель Central Owner DB, Owner Business DB, IAM DB и Tenant DB; физические ограничения и миграции.
 4. OpenAPI 3.1 / AsyncAPI / JSON Schema для внутренних и внешних контрактов, включая Tenant Placement API.
 5. Выбор PKI/CA и Workload Identity Authority, проверка связки Keycloak/Vault и PoC-WI-01.
-6. Проверка Account/IAM lifecycle: provision, binding, block/revoke, stale token rejection, reactivate race и восстановление IAM; определить интеграционный контракт и PoC.
+6. PoC Account/IAM: provision, binding, дублированная доставка, неопределённый IAM outcome, block/reactivate race, stale token rejection, SLO отзыва ≤5 минут и восстановление IAM.
 7. PoC-FENCE-01: DB-side WriteGuard, блокировки, stale writer и полное покрытие writable объектов.
 8. PoC-MOVE-01: перенос Tenant DB, backup/restore, validation, source retention и восстановление.
 9. PoC-HA-01: quorum, split-brain prevention, primary fencing, WAL/PITR, DR и failback.
