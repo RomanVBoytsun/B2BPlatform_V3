@@ -23,7 +23,7 @@
 | Область | Канонический источник | Текущее состояние | Оставшийся вопрос / ограничение |
 |---|---|---|---|
 | Архитектурные принципы и логические области | [Обзор архитектуры](01-architecture-overview.md) | Control Plane, Owner Business, Tenant Business и Shared Infrastructure разделены логически | Финальная сквозная сверка с требованиями и физической моделью продолжается |
-| C4 L1/L2 | [workspace.dsl](01-c4/workspace.dsl), [C4 logical boundary review](02-domain-model/01-ddd-foundations/34-c4-logical-boundary-review.md) | Канонический DSL SHA `f00f543587f5fde595ed24601a424068883b2eb9`; workflow #17 для source commit `d84a94f881f061c86285b2a947ae9de7aafe88a8` — validation/export Success | VT-34-R4 (визуальная проверка текущего экспорта) и формальное согласование владельцем остаются Open; C4 L1/L2 — Draft, L3 не разработан |
+| C4 L1/L2 | [workspace.dsl](01-c4/workspace.dsl), [C4 logical boundary review](02-domain-model/01-ddd-foundations/34-c4-logical-boundary-review.md) | L1/L2 приняты как логическая базовая модель Prototype P1; гипотеза A — три крупных модульных приложения. Канонический DSL уточнён под P1/P2 scope в commit `ddd9181072c7645a78ec8a4eaf642b287f974f46` | Новая DSL-редакция ожидает автоматической проверки после итогового commit; VT-34-R4 — Not Run; физическая топология, L3 и микросервисная декомпозиция не утверждаются |
 | DDD и доменные границы | [DP/BC/RC audit](02-domain-model/01-ddd-foundations/33-domain-boundary-contract-audit.md), [C4 logical boundary review](02-domain-model/01-ddd-foundations/34-c4-logical-boundary-review.md), [DP-11 passport](02-domain-model/contexts/sla-management/README.md) | DP-01/02 — утверждённые BC; DP-03–10 и DP-12–13 — логические кандидаты/модули с отдельным владением; DP-11 консолидирован как логическая область и модуль-кандидат в раздельных OB/TB экземплярах. IC-02/03/08/09 сопоставлены с SLA-01/02/03/04; SLA-05 ведёт к DP-26; IC-10 — отдельный информационный обратный поток DP-13 → DP-10; DP-12 начал отдельную детализацию Acceptance Case, совокупного принятого объёма и контрактов IC-04/05/06/08 | Границы BC, формальные типы отношений и физические сервисы не утверждены; VT-62–108 и D-10–D-14 — Not Run; DP-12/13 требуют самостоятельной детализации; BT-01–09 и физические доказательства остаются открытыми |
 | Модель данных и владение | [Модель данных](06-data-model/README.md) | Логические владельцы и области хранения определены | Физическая ER-модель, таблицы, индексы, DDL и миграции не подготовлены полностью |
 | Tenant Placement | [Registry](06-data-model/05-tenant-placement-registry.md), [API и согласованность](06-data-model/07-tenant-placement-api-and-consistency.md) | Логический агрегат, API-поведение, версии, CAS, Outbox и роли определены | OpenAPI 3.1, физическая ER-модель, конкурентная реализация и нагрузочные пределы открыты |
@@ -49,13 +49,13 @@
 - VT-33 Passed для актуального DSL. VT-34 Passed относится к commit `0c0b88accf58b1dc9c2f44d3160a3ceb4f3ede00`.
 - VT-34-R1 Passed: L1, полный L2 и три сфокусированных L2 views визуально проверены по PNG из артефакта workflow #13. Протокол: [VT-34-R1](02-domain-model/01-ddd-foundations/37-vt-34-r1-c4-visual-consistency-result.md). После уточнения подписей IAM и Platform Management в DSL требуется повторный validation/export и VT-34-R2; новый source commit: `b28d383ed3efb18f6dd3886cc63abb5082e24af0`.
 - Полный L2 отмечен как плотное обзорное представление; специализированные views используются для детального чтения. Критических наложений, скрывающих контейнеры или смысл ключевых связей, не выявлено.
-- C4 L1/L2 остаются Draft до формального согласования владельцем проекта.
+- C4 L1/L2 приняты как логическая базовая модель P1; VT-34-R4 для текущей редакции DSL остаётся Not Run. Это не утверждает физическую топологию или Production deployment.
 
 ### 3.2 DDD и исполняемые границы
 
 - Сохраняется базовая гипотеза A: Platform Management API, Owner Business API и Tenant Business API как крупные модульные приложения.
 - Не вводить отдельный физический сервис только на основании наличия DP/BC паспорта.
-- Только Identity & Employment и Authority & Access остаются утверждёнными BC; остальные границы — кандидаты.
+- Только Identity & Employment и Authority & Access остаются утверждёнными BC; остальные границы — логические кандидаты/модули. BC-06B обозначает Cross-Tenant Access, BC-07 — Contractor Directory.
 - DP-22 остаётся специализацией Owner Business Service Fulfilment; DP-27 не превращается автоматически в единый BC.
 - BT-01–09 остаются Open до полного набора относящихся доказательств.
 
