@@ -26,7 +26,10 @@ workspace "B2BPlatform_V3" "Accepted logical architecture baseline for Prototype
             workers = container "Workflow Workers" "Temporal workers: Activities, workflow tasks, provisioning, retries and reconciliation" "Background workers"
             temporal = container "Temporal Server" "Durable workflow runtime for BPM and long-running Saga; no business aggregates" "Temporal 1.32.2"
             broker = container "Event Broker" "Асинхронные события" "RabbitMQ (базовый выбор P1; эксплуатационная конфигурация pending)"
-            temporalDb = container "Temporal Persistence DB" "Technical workflow histories, task queues, timers and visibility metadata only" "PostgreSQL logical DB" {\n                tags "Database"\n            }\n            ownerDb = container "Central Owner DB" "Центральные данные Владельца" "PostgreSQL logical DB" {
+            temporalDb = container "Temporal Persistence DB" "Technical workflow histories, task queues, timers and visibility metadata only" "PostgreSQL logical DB" {
+                tags "Database"
+            }
+            ownerDb = container "Central Owner DB" "Центральные данные Владельца" "PostgreSQL logical DB" {
                 tags "Database"
             }
             ownerBusinessDb = container "Owner Business DB" "Limited CT-014 P1 record; CT-015 and Block 51 P2 data; Owner-local Contractor Directory and contract-owned Entitlement; separate logical DB" "PostgreSQL logical DB" {
@@ -81,7 +84,11 @@ workspace "B2BPlatform_V3" "Accepted logical architecture baseline for Prototype
         business -> documents "Документы Tenant scope"
         management -> broker "События (Outbox)"
         business -> broker "События (Outbox)"
-        ownerBusiness -> temporal "Start/signal authorized Owner workflows"\n        business -> temporal "Start/signal authorized Tenant workflows"\n        workers -> temporal "Poll workflow tasks and report Activity results"\n        temporal -> temporalDb "Persist workflow history and execution state"\n        broker -> management "Usage facts и другие разрешённые события через подписки"
+        ownerBusiness -> temporal "Start/signal authorized Owner workflows"
+        business -> temporal "Start/signal authorized Tenant workflows"
+        workers -> temporal "Poll workflow tasks and report Activity results"
+        temporal -> temporalDb "Persist workflow history and execution state"
+        broker -> management "Usage facts и другие разрешённые события через подписки"
         broker -> workers "Доставляет события"
         workers -> management "Команды lifecycle"
         workers -> business "Команды исполнения"
