@@ -81,14 +81,14 @@
 4. OpenAPI 3.1 / AsyncAPI / JSON Schema для внутренних и внешних контрактов, включая Tenant Placement API.
 5. Выбор PKI/CA и Workload Identity Authority, проверка связки Keycloak/Vault и PoC-WI-01.
 6. Проверка Account/IAM lifecycle: provision, binding, block/revoke, stale token rejection, reactivate race и восстановление IAM; определить интеграционный контракт и PoC.
-6. PoC-FENCE-01: DB-side WriteGuard, блокировки, stale writer и полное покрытие writable объектов.
-7. PoC-MOVE-01: перенос Tenant DB, backup/restore, validation, source retention и восстановление.
-8. PoC-HA-01: quorum, split-brain prevention, primary fencing, WAL/PITR, DR и failback.
-9. Утверждение NFR для доступности, нагрузки, latency, RTO/RPO и допустимого окна placement cutover; не подменять ими исходные критерии PoC-5.
-10. Выбор Production failure domains, PostgreSQL HA manager, backup/WAL tooling, объектного хранилища, WORM и KMS.
-11. Завершение сетевой модели: CIDR, порты, ingress/egress, replication, quorum, backup и management network.
-12. Разработка IaC, runbooks, мониторинга, alerting, restore drills и процедур независимого аудита.
-13. Согласование оставшихся ADR-001–021 по их приоритетам и устранение дублирования/пробелов в решениях.
+7. PoC-FENCE-01: DB-side WriteGuard, блокировки, stale writer и полное покрытие writable объектов.
+8. PoC-MOVE-01: перенос Tenant DB, backup/restore, validation, source retention и восстановление.
+9. PoC-HA-01: quorum, split-brain prevention, primary fencing, WAL/PITR, DR и failback.
+10. Утверждение NFR для доступности, нагрузки, latency, RTO/RPO и допустимого окна placement cutover; не подменять ими исходные критерии PoC-5.
+11. Выбор Production failure domains, PostgreSQL HA manager, backup/WAL tooling, объектного хранилища, WORM и KMS.
+12. Завершение сетевой модели: CIDR, порты, ingress/egress, replication, quorum, backup и management network.
+13. Разработка IaC, runbooks, мониторинга, alerting, restore drills и процедур независимого аудита.
+14. Согласование оставшихся ADR-001–021 по их приоритетам и устранение дублирования/пробелов в решениях.
 
 ## 6. Критерий завершения архитектурной консолидации
 
