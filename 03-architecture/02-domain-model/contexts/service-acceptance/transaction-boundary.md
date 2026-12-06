@@ -94,6 +94,8 @@ DP-10 передаёт стабильные work_result_lineage_id, work_result_
 
 Распределённая транзакция DP-12 + DP-13 не предполагается. При отказе DP-13 принятое решение DP-12 сохраняется; состояние handoff остаётся ожидающим/требующим сверки и не переписывает Acceptance Decision.
 
+Механизм устранения гонки отзыва удалённых полномочий не реализуется простым повторным чтением: для него определён отдельный [Authorization Commit Lease protocol](authorization-lease-protocol.md). TX-06 должен получать действующие leases до локальной фиксации; если любой обязательный владелец не поддерживает lease/fencing, положительная гарантия revoke-vs-commit не доказана.
+
 ## 7. Открытые физические решения и доказательства
 
 До реализации необходимо выбрать и подтвердить: физические таблицы/индексы; точную нормализацию scope reference; типы decimal/units; SQL compare-and-swap или row lock; поддерживаемый isolation level; механизм fencing/version gate, который закрывает гонку revoke-vs-acceptance между внешним владельцем полномочий и Owner Business DB; retention idempotency keys; схему Outbox/Inbox и reconciliation; ограничения доступа DB roles.
