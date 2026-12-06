@@ -39,7 +39,7 @@ DP-12 не владеет:
 - [Транзакционная граница TX-06 и конкурентная защита](transaction-boundary.md).
 - [Authorization Commit Lease — защита от гонки отзыва полномочий](authorization-lease-protocol.md).
 - [Переходы состояний](state-transitions.md).
-- [Транзакционные сценарии и критерии испытаний VT-109–163](transaction-test-cases.md).
+- [Транзакционные сценарии и критерии испытаний VT-109–171](transaction-test-cases.md).
 
 ## Связи
 
