@@ -39,7 +39,7 @@ DP-12 не владеет:
 - [Транзакционная граница TX-06 и конкурентная защита](transaction-boundary.md).
 - [Authorization Commit Confirmation — применение Приложения G к приёмке](authorization-commit-confirmation.md).
 - [Переходы состояний](state-transitions.md).
-- [Транзакционные сценарии и критерии испытаний VT-109–181](transaction-test-cases.md).
+- [Транзакционные сценарии и критерии испытаний VT-109–182](transaction-test-cases.md).
 
 ## Связи
 
