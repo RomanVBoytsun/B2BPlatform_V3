@@ -1,6 +1,6 @@
 # Сверка логических доменных границ с C4 L2
 
-**Статус:** Logical Mapping Review Complete (сверка логического размещения завершена). C4 L2 остаётся Draft. VT-33/VT-34-R1 Passed для DSL commit `201275ffbd1580ce46c6a596e64ed970d266aed4`; после уточнения описаний IAM и Platform Management в commit `b28d383ed3efb18f6dd3886cc63abb5082e24af0` повторный validation/export и VT-34-R2 ожидают выполнения. Формальное согласование владельцем, физическая архитектура и VT-35–38 остаются открытыми.
+**Статус:** Logical Mapping Review Complete (сверка логического размещения завершена). C4 L2 остаётся Draft. VT-33/VT-34-R1 Passed для DSL commit `201275ffbd1580ce46c6a596e64ed970d266aed4`; C4 workflow #14/VT-34-R2 Passed для commit `b28d383ed3efb18f6dd3886cc63abb5082e24af0`; C4 workflow #15/VT-34-R3 Passed для commit `f505096e91517928e54738cfa553b04ffd8ecfdd`. Формальное согласование владельцем, физическая архитектура и VT-35–38 остаются открытыми.
 
 Источники: [DP/BC/RC audit](33-domain-boundary-contract-audit.md), [оценка BC](21-ddd-boundary-assessment.md), [C4 L2](../../01-c4/02-containers/README.md), [workspace.dsl](../../01-c4/workspace.dsl), [Owner Business delta](../../01-c4/owner-business-delta.md), [ARCH-02](../../service-granularity.md).
 
@@ -10,8 +10,8 @@
 |---|---|---|
 | BC-01 Identity & Employment / DP-01 | Platform Management API (CORE-04 Person/Account; CORE-03 Employment) + внешний IAM/Keycloak для аутентификации | Платформенные идентификационные и кадровые факты принадлежат BC в Control Plane; IAM хранит только технические данные аутентификации |
 | BC-02 Authority & Access / DP-02 | Platform Management API | Root Authority, МЧД, IAD и Authority Decision; системные Role/Permission принадлежат CORE-04, Entitlement — Contract Management, Grant — DP-06 |
-| BC-03 Organization Registry / DP-03 | Platform Management API | Центральная идентичность организации; локальные карточки остаются в OB/TB |
-| BC-04 Joining Contracts / DP-04 | Platform Management API | Юридическое присоединение отдельно от provision |
+| BC-03 Organization Registry / DP-03 | Platform Management API (CORE-02) | organization_id, ExternalIdentifier/IdentityMatch и отдельный PlatformUserStatus; локальные карточки остаются в OB/TB |
+| BC-04 Joining Contracts / DP-04 | Platform Management API | CT-001 и юридическое основание; PlatformUserStatus принадлежит CORE-02, Tenant Lifecycle владеет provision/state; юридический и технический циклы раздельны |
 | BC-05 Tenant Lifecycle / DP-05 | Platform Management API + Workflow Workers | Жизненный цикл/провижининг отделён от юридического договора |
 | BC-06 Contract/Cross-Tenant Access / DP-06/07 | Platform Management API | DP-06 владеет индивидуальными Grant; DP-07 — гостевыми заявками/решениями. Договорный Entitlement остаётся у Contract Management; Grant не является копией Permission или МЧД |
 | BC-07 Contractor Directory / DP-08 | Owner Business API и Tenant Business API, локальные экземпляры | Глобальный Organization Registry не становится локальной карточкой контрагента |
