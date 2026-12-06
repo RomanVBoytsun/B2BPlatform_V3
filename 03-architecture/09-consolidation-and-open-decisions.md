@@ -108,14 +108,14 @@
 
 **Статус:** начальная логическая модель создана; архитектурная консолидация DP-12 не завершена.
 
-- Профильный комплект: [DP-12 passport](02-domain-model/contexts/service-acceptance/README.md), domain model, commands/events, context contracts, ownership/transactions, state transitions и VT-109–128.
+- Профильный комплект: [DP-12 passport](02-domain-model/contexts/service-acceptance/README.md), domain model, commands/events, context contracts, ownership/transactions, state transitions и VT-109–132.
 - Ключевой кандидат агрегата — Acceptance Case по устойчивому acceptance_basis_id и конкретной revision WorkResult. Решения неизменяемы; совокупный принятый объём не превышает доступный предъявленный объём.
 - Владение: DP-09 — юридические условия; DP-10 — WorkResult/evidence; DP-11 — SLA Assessment; DP-12 — решение/объём приёмки; DP-13 — финансовые факты; DP-26 — независимый аудит.
 - Контракты CT-014: IC-04/05/08 входят в DP-12; IC-06 передаёт только подтверждённый принятый объём DP-13. Успешная передача не равна счёту или оплате.
 - C4-размещение остаётся модулем внутри Owner/Tenant Business API; отдельный контейнер не добавляется.
 - Все VT-109–124 — Not Run; API/event schemas, ER, юридические формы документов, полномочия/SoD и техническая защита конкурентного остатка открыты.
 
-**Следующие вопросы DP-12:** стабильный ключ acceptance_basis_id при нескольких позициях/периодах; единицы/точность/округление; точная семантика revision_change_scope и связь WorkResult Lineage с acceptance_basis_id; коррекция уже принятого объёма и её финансовые последствия; договорные условия молчаливой приёмки; порядок спора/апелляции; точный scope IC-06 и обработка нескольких частичных передач; физическая атомарность TX-06.
+**Следующие вопросы DP-12:** стабильный ключ acceptance_basis_id при нескольких позициях/периодах; договорная measure basis (Quantity/Deliverable/Milestone/Period/Criteria), единицы/точность/округление; точная семантика revision_change_scope и связь WorkResult Lineage с acceptance_basis_id; коррекция уже принятого объёма и её финансовые последствия; договорные условия молчаливой приёмки; порядок спора/апелляции; точный scope IC-06 и обработка нескольких частичных передач; физическая атомарность TX-06.
 
 ## 6. Критерий завершения архитектурной консолидации
 
