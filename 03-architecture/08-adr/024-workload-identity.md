@@ -15,7 +15,7 @@
 4. Private Key JWT допускается как контролируемая альтернатива; общий долгоживущий Client Secret не является базовым механизмом.
 5. Bootstrap identity связан с доверенным deployment authorization, environment, service_id, deployment_id и artifact_digest. Атрибуты из клиентских headers не являются доказательством идентичности.
 6. Tenant DB credential выдаётся отдельно, только после проверки Workload Identity, tenant scope и актуального placement; он связан с tenant_id, db_target_id и fencing_epoch.
-7. Keycloak остаётся кандидатом IAM людей/OAuth 2.0; Vault — кандидатом Secrets Management. Ни один продукт автоматически не считается корнем доверия Workload Identity.
+7. Keycloak 26.8.2 выбран для IAM людей/OAuth 2.0; OpenBao 2.7.2 выбран как базовый Secrets Management/PKI-кандидат для P1. PoC-WI-01 проверяет связку; ни один продукт не считается автоматически корнем доверия Workload Identity. Ни один продукт автоматически не считается корнем доверия Workload Identity.
 
 ## Последствия
 
