@@ -20,10 +20,10 @@ DP-11 не владеет:
 - [Паузы, исключения, нарушения и эскалации](pause-breach-escalation.md)
 - [Контракт контрольных событий DP-10 → DP-11](event-contracts.md) — включая политику авторитетности источников и подтверждения.
 - [Команды и события](commands-events.md)
-- [Межконтекстные контракты](context-contracts.md)
+- [Межконтекстные контракты](context-contracts.md) — SLA-01–05, включая SLA Assessment DP-11 → DP-12 и SLA Consequence Evidence DP-11 → DP-13.
 - [Владение данными, транзакции и безопасность](data-ownership.md)
 - [Транзакционные сценарии DP-11](transaction-test-cases.md) — VT-62–108.
-- [Общий реестр сценариев VT-39–80](../../01-ddd-foundations/28-profiled-vt-test-specifications.md).
+- [Общий реестр сценариев VT-39–108](../../01-ddd-foundations/28-profiled-vt-test-specifications.md).
 
 ## Размещение и ограничения
 Раздельные хозяйственные экземпляры Owner Business и каждого Tenant Business. Данные, профили, календарные снимки, события и эскалации не объединяются между owner_scope/tenant_id. Общая логика не означает общий хозяйственный реестр.
