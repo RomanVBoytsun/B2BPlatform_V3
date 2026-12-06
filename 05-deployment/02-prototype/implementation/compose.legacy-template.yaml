@@ -1,0 +1,272 @@
+name: b2bplatform-prototype
+
+services:
+  caddy:
+    image: ${CADDY_IMAGE:-caddy:2.11.9-alpine}
+    restart: unless-stopped
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:-localhost}
+      ADMIN_ALLOWED_CIDRS: ${ADMIN_ALLOWED_CIDRS:-127.0.0.1/32 ::1/128}
+      API_GATEWAY_UPSTREAM: ${API_GATEWAY_UPSTREAM:-api-gateway:8080}
+    ports:
+      - "80:80/tcp"
+      - "443:443/tcp"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./frontend/dist:/srv:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    networks:
+      edge: {}
+      proxy_backend:
+        ipv4_address: 172.30.10.10
+    mem_limit: 256m
+    cpus: 0.25
+    security_opt:
+      - no-new-privileges:true
+
+  postgres:
+    image: ${POSTGRES_IMAGE:-postgres:18.7-bookworm}
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_SUPERUSER_PASSWORD:?Run bash scripts/init-env.sh first}
+      POSTGRES_DB: postgres
+      POSTGRES_INITDB_ARGS: --auth-host=scram-sha-256
+      B2B_OWNER_DB_PASSWORD: ${B2B_OWNER_DB_PASSWORD:?Run bash scripts/init-env.sh first}
+      B2B_TENANT_DEMO_DB_PASSWORD: ${B2B_TENANT_DEMO_DB_PASSWORD:?Run bash scripts/init-env.sh first}
+      KEYCLOAK_DB_PASSWORD: ${KEYCLOAK_DB_PASSWORD:?Run bash scripts/init-env.sh first}
+      ZABBIX_DB_PASSWORD: ${ZABBIX_DB_PASSWORD:?Run bash scripts/init-env.sh first}
+      TZ: UTC
+    command:
+      - postgres
+      - -c
+      - shared_buffers=768MB
+      - -c
+      - max_connections=100
+      - -c
+      - work_mem=8MB
+      - -c
+      - maintenance_work_mem=128MB
+      - -c
+      - timezone=UTC
+    shm_size: 256mb
+    volumes:
+      - postgres_data:/var/lib/postgresql
+      - ./postgres/init/01-create-databases.sh:/docker-entrypoint-initdb.d/01-create-databases.sh:ro
+    networks:
+      - data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+    mem_limit: 3g
+    cpus: 1.5
+    security_opt:
+      - no-new-privileges:true
+
+  rabbitmq:
+    image: ${RABBITMQ_IMAGE:-rabbitmq:4.4.1-management-alpine}
+    restart: unless-stopped
+    environment:
+      RABBITMQ_DEFAULT_USER: ${RABBITMQ_DEFAULT_USER:-b2bprototype}
+      RABBITMQ_DEFAULT_PASS: ${RABBITMQ_DEFAULT_PASS:?Run bash scripts/init-env.sh first}
+      RABBITMQ_DEFAULT_VHOST: ${RABBITMQ_DEFAULT_VHOST:-/b2bplatform}
+      RABBITMQ_VM_MEMORY_HIGH_WATERMARK: "0.35"
+    volumes:
+      - rabbitmq_data:/var/lib/rabbitmq
+    ports:
+      - "127.0.0.1:15672:15672/tcp"
+    networks:
+      - messaging
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+      start_period: 30s
+    mem_limit: 768m
+    cpus: 0.5
+    security_opt:
+      - no-new-privileges:true
+
+  keycloak:
+    image: ${KEYCLOAK_IMAGE:-quay.io/keycloak/keycloak:26.8.2}
+    restart: unless-stopped
+    command:
+      - start
+      - --http-enabled=true
+    environment:
+      KC_DB: postgres
+      KC_DB_URL: jdbc:postgresql://postgres:5432/keycloak
+      KC_DB_USERNAME: keycloak
+      KC_DB_PASSWORD: ${KEYCLOAK_DB_PASSWORD:?Run bash scripts/init-env.sh first}
+      KC_BOOTSTRAP_ADMIN_USERNAME: ${KEYCLOAK_ADMIN_USERNAME:-prototype-admin}
+      KC_BOOTSTRAP_ADMIN_PASSWORD: ${KEYCLOAK_ADMIN_PASSWORD:?Run bash scripts/init-env.sh first}
+      KC_HTTP_ENABLED: "true"
+      KC_HTTP_RELATIVE_PATH: /auth
+      KC_HOSTNAME: ${KEYCLOAK_HOSTNAME:-https://localhost/auth}
+      KC_HOSTNAME_STRICT: "true"
+      KC_PROXY_HEADERS: xforwarded
+      KC_PROXY_TRUSTED_ADDRESSES: 172.30.10.10/32
+      KC_HEALTH_ENABLED: "true"
+      KC_METRICS_ENABLED: "true"
+      KC_LOG_LEVEL: info
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - proxy_backend
+      - app
+      - data
+    mem_limit: 1536m
+    cpus: 1.0
+    security_opt:
+      - no-new-privileges:true
+
+  jaeger:
+    image: ${JAEGER_IMAGE:-cr.jaegertracing.io/jaegertracing/jaeger:2.23.0}
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:16686:16686/tcp"
+    networks:
+      - observability
+    mem_limit: 512m
+    cpus: 0.5
+    security_opt:
+      - no-new-privileges:true
+
+  otel-collector:
+    image: ${OTELCOL_IMAGE:-otel/opentelemetry-collector:0.165.0}
+    restart: unless-stopped
+    command:
+      - --config=/etc/otelcol/config.yaml
+    volumes:
+      - ./otel-collector-config.yaml:/etc/otelcol/config.yaml:ro
+    depends_on:
+      - jaeger
+    networks:
+      - observability
+    mem_limit: 256m
+    cpus: 0.25
+    security_opt:
+      - no-new-privileges:true
+
+  zabbix-server:
+    image: ${ZABBIX_SERVER_IMAGE:-zabbix/zabbix-server-pgsql:REPLACE_WITH_VERIFIED_VERSION_AND_DIGEST}
+    profiles: ["monitoring"]
+    restart: unless-stopped
+    environment:
+      DB_SERVER_HOST: postgres
+      DB_SERVER_PORT: 5432
+      POSTGRES_USER: zabbix
+      POSTGRES_PASSWORD: ${ZABBIX_DB_PASSWORD:?Run bash scripts/init-env.sh first}
+      POSTGRES_DB: zabbix
+      ZBX_CACHESIZE: 64M
+      ZBX_HISTORYCACHESIZE: 32M
+      ZBX_TRENDCACHESIZE: 16M
+      ZBX_VALUECACHESIZE: 32M
+    ports:
+      - "127.0.0.1:10051:10051/tcp"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - data
+      - monitoring
+    mem_limit: 512m
+    cpus: 0.5
+    security_opt:
+      - no-new-privileges:true
+
+  zabbix-web:
+    image: ${ZABBIX_WEB_IMAGE:-zabbix/zabbix-web-nginx-pgsql:REPLACE_WITH_VERIFIED_VERSION_AND_DIGEST}
+    profiles: ["monitoring"]
+    restart: unless-stopped
+    environment:
+      ZBX_SERVER_HOST: zabbix-server
+      DB_SERVER_HOST: postgres
+      DB_SERVER_PORT: 5432
+      POSTGRES_DB: zabbix
+      POSTGRES_USER: zabbix
+      POSTGRES_PASSWORD: ${ZABBIX_DB_PASSWORD:?Run bash scripts/init-env.sh first}
+      PHP_TZ: Etc/UTC
+    ports:
+      - "127.0.0.1:8081:8080/tcp"
+    depends_on:
+      zabbix-server:
+        condition: service_started
+    networks:
+      - monitoring
+      - data
+    mem_limit: 384m
+    cpus: 0.35
+    security_opt:
+      - no-new-privileges:true
+
+  opensearch:
+    image: ${OPENSEARCH_IMAGE:-opensearchproject/opensearch:3.10.0}
+    profiles: ["search"]
+    restart: unless-stopped
+    environment:
+      discovery.type: single-node
+      OPENSEARCH_INITIAL_ADMIN_PASSWORD: ${OPENSEARCH_INITIAL_ADMIN_PASSWORD:?Run bash scripts/init-env.sh first}
+      OPENSEARCH_JAVA_OPTS: -Xms512m -Xmx512m
+    volumes:
+      - opensearch_data:/usr/share/opensearch/data
+    networks:
+      - search
+    ulimits:
+      memlock:
+        soft: -1
+        hard: -1
+      nofile:
+        soft: 65536
+        hard: 65536
+    mem_limit: 1536m
+    cpus: 1.0
+    security_opt:
+      - no-new-privileges:true
+
+networks:
+  edge:
+    driver: bridge
+  proxy_backend:
+    driver: bridge
+    internal: true
+    ipam:
+      config:
+        - subnet: 172.30.10.0/24
+  app:
+    driver: bridge
+    internal: true
+  data:
+    driver: bridge
+    internal: true
+  messaging:
+    driver: bridge
+    internal: true
+  observability:
+    driver: bridge
+    internal: true
+  monitoring:
+    driver: bridge
+    internal: true
+  search:
+    driver: bridge
+    internal: true
+
+volumes:
+  postgres_data:
+    name: b2bplatform_prototype_postgres
+  rabbitmq_data:
+    name: b2bplatform_prototype_rabbitmq
+  caddy_data:
+    name: b2bplatform_prototype_caddy_data
+  caddy_config:
+    name: b2bplatform_prototype_caddy_config
+  opensearch_data:
+    name: b2bplatform_prototype_opensearch
