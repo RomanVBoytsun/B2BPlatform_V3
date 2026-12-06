@@ -11,8 +11,8 @@
 | BC-01 Identity & Employment / DP-01 | Platform Management API (CORE-04 Person/Account; CORE-03 Employment) + внешний IAM/Keycloak для аутентификации | Платформенные идентификационные и кадровые факты принадлежат BC в Control Plane; IAM хранит только технические данные аутентификации |
 | BC-02 Authority & Access / DP-02 | Platform Management API | Root Authority, МЧД, IAD и Authority Decision; системные Role/Permission принадлежат CORE-04, Entitlement — Contract Management, Grant — DP-06 |
 | BC-03 Organization Registry / DP-03 | Platform Management API (CORE-02) | organization_id, ExternalIdentifier/IdentityMatch и отдельный PlatformUserStatus; локальные карточки остаются в OB/TB |
-| BC-04 Joining Contracts / DP-04 | Platform Management API | CT-001 и юридическое основание; PlatformUserStatus принадлежит CORE-02, Tenant Lifecycle владеет provision/state; юридический и технический циклы раздельны |
-| BC-05 Tenant Lifecycle / DP-05 | Platform Management API + Workflow Workers | Жизненный цикл/провижининг отделён от юридического договора |
+| BC-04 Joining Contracts / DP-04 | Platform Management API | CT-001 и юридическое основание; PlatformUserStatus принадлежит CORE-02, Tenant Lifecycle владеет tenant_id/state/workflows; юридический и технический циклы раздельны |
+| BC-05 Tenant Lifecycle / DP-05 | Platform Management API + Workflow Workers | TenantState/lifecycle_version и Provisioning/Reactivation/Decommissioning; Tenant Placement Registry отдельно владеет placement_version/fencing_epoch |
 | BC-06 Contract/Cross-Tenant Access / DP-06/07 | Platform Management API | DP-06 владеет индивидуальными Grant; DP-07 — гостевыми заявками/решениями. Договорный Entitlement остаётся у Contract Management; Grant не является копией Permission или МЧД |
 | BC-07 Contractor Directory / DP-08 | Owner Business API и Tenant Business API, локальные экземпляры | Глобальный Organization Registry не становится локальной карточкой контрагента |
 | BC-08 Contract Management / DP-09 | Owner Business API и Tenant Business API | Раздельные OB/TB модели и логические хранилища |
