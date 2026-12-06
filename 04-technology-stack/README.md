@@ -14,7 +14,7 @@
 | Gateway / Edge | YARP 2.3.0 / Caddy 2.11.x |
 | Database | PostgreSQL 18.7 |
 | Messaging / BPM | RabbitMQ 4.4.1 / Temporal 1.32.2 + .NET SDK 1.22.0 |
-| Human IAM / Secrets | Keycloak 26.8.2 / OpenBao 2.7.3.3 |
+| Human IAM / Secrets | Keycloak 26.8.2 / OpenBao 2.7.3 |
 | Observability | Zabbix 8.0 LTS, OpenTelemetry, Jaeger 2.23.x |
 | Containers / CI | Docker Engine 29.x, Compose 5.x, GitHub Actions |
 | Object/Audit storage | S3-compatible; MinIO AIStor Enterprise preferred candidate, license/PoC gate |
