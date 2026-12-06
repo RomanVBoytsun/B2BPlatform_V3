@@ -24,9 +24,9 @@ workspace "B2BPlatform_V3" "Accepted logical architecture baseline for Prototype
             business = container "Tenant Business API" "Tenant-local DP-08 Contractor Directory; DP-09 Contract Management CT-002–013 (P1: limited CT-002; remaining contract types P2); DP-10–13 fulfilment/SLA/acceptance/settlement modules for future contract scope (outside P1); Documents; Field Access; Tenant DB Resolver" "Модульное приложение"
             ownerBusiness = container "Owner Business API" "Owner-local DP-08 Contractor Directory; DP-09 Contract Management CT-014 (P1: limited contract record) and CT-015 (P2); DP-10/11/12/13 modules for future full CT-014 execution; Block 51 commercial tariffs, subscriptions and platform billing (P2)" "Модульное приложение"
             workers = container "Workflow Workers" "Temporal workers: Activities, workflow tasks, provisioning, retries and reconciliation" "Background workers"
-            temporal = container "Temporal Server" "Durable workflow runtime for BPM and long-running Saga; no business aggregates" "Temporal 1.32.2"
+            temporal = container "Temporal Server" "Durable workflow runtime for BPM and long-running Saga; no business aggregates; PoC-BPM-01 gate" "Temporal 1.32.2 self-hosted"
             broker = container "Event Broker" "Асинхронные события" "RabbitMQ (базовый выбор P1; эксплуатационная конфигурация pending)"
-            temporalDb = container "Temporal Persistence DB" "Technical workflow histories, task queues, timers and visibility metadata only" "PostgreSQL logical DB" {
+            temporalDb = container "Temporal Persistence DB" "Technical workflow histories, task queues, timers and visibility metadata only; accessible only to Temporal Server" "PostgreSQL logical DB" {
                 tags "Database"
             }
             ownerDb = container "Central Owner DB" "Центральные данные Владельца" "PostgreSQL logical DB" {
