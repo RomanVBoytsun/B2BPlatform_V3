@@ -1,5 +1,5 @@
 // DP/BC/RC logical boundary review: see ../02-domain-model/01-ddd-foundations/33-domain-boundary-contract-audit.md and 34-c4-logical-boundary-review.md.
-workspace "B2BPlatform_V2" "Logical architecture model for Prototype and Production; C4 L1-L2 remain draft pending full visual review and acceptance" {
+workspace "B2BPlatform_V3" "Logical architecture model for Prototype and Production; C4 L1-L2 remain draft pending full visual review and acceptance" {
     model {
         owner = person "Сотрудник Владельца" "Управление платформой, СТП, аудит; собственные ИТ-услуги по отдельным полномочиям"
         user = person "Сотрудник Пользователя" "Работа в собственном тенанте"
@@ -14,7 +14,7 @@ workspace "B2BPlatform_V2" "Logical architecture model for Prototype and Product
         edo = softwareSystem "Внешний ЭДО" "Будущая интеграция, вне MVP" {
             tags "External"
         }
-        platform = softwareSystem "B2BPlatform_V2" "Управление организациями, договорами, тенантами и доступом" {
+        platform = softwareSystem "B2BPlatform_V3" "Управление организациями, договорами, тенантами и доступом" {
             edge = container "Edge / Reverse Proxy" "HTTPS, внешняя точка входа" "Reverse proxy"
             spa = container "Web SPA" "Пользовательские интерфейсы" "React (кандидат)"
             gateway = container "API Gateway" "JWT, маршрутизация и технические политики" "HTTP API"
