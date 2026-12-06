@@ -23,6 +23,8 @@
 | Local check | DP-09 Contract Management / Owner Business DB → DP-12 | ContractVersion, Position, Entitlement и Acceptance Terms | Проверка и блокировка версии в той же локальной транзакции Owner Business DB |
 | Local check | CORE-04 → DP-12 | System Role/Permission, Account status | Системное право остаётся отдельным от Employment, Authority и Grant |
 
+**Открытое сопоставление G.2:** Приложение G.2 использует термин IAM для подтверждения администратора/Employment. В архитектуре Keycloak/IAM DB не является источником Person/Employment; для DP-12 источники — DP-01 и CORE-04, а IAM может выступать только серверным фасадом, объединяющим подтверждения. Это требует подтверждения владельцами G/Identity и не должно интерпретироваться как перенос владения Employment в Keycloak.
+
 ### Единый envelope подтверждения
 
 Каждый обязательный источник возвращает однооперационное подтверждение, привязанное как минимум к:
