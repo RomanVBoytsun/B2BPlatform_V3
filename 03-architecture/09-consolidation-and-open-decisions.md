@@ -108,14 +108,14 @@
 
 **Статус:** логическая модель TX-06 и авторитетная граница хранения DP-12 для CT-014 уточнены; архитектурная консолидация DP-12 не завершена.
 
-- Профильный комплект: [DP-12 passport](02-domain-model/contexts/service-acceptance/README.md), domain model, commands/events, context contracts, ownership/transactions, [TX-06 consistency boundary](02-domain-model/contexts/service-acceptance/transaction-boundary.md), state transitions и VT-109–160.
+- Профильный комплект: [DP-12 passport](02-domain-model/contexts/service-acceptance/README.md), domain model, commands/events, context contracts, ownership/transactions, [TX-06 consistency boundary](02-domain-model/contexts/service-acceptance/transaction-boundary.md), state transitions и VT-109–163.
 - Ключевой кандидат агрегата — Acceptance Case по устойчивому acceptance_basis_id и конкретной revision WorkResult. Решения неизменяемы; совокупный принятый объём не превышает доступный предъявленный объём.
 - Владение: DP-09 — юридические условия; DP-10 — WorkResult/evidence; DP-11 — SLA Assessment; DP-12 — решение/объём приёмки; DP-13 — финансовые факты; DP-26 — независимый аудит.
 - Контракты CT-014: IC-04/05/08 входят в DP-12; IC-06 передаёт только подтверждённый принятый объём DP-13. Успешная передача не равна счёту или оплате.
 - C4-размещение DP-12 для CT-014 — модуль Owner Business API; авторитетная БД — Owner Business DB. Отдельный контейнер не добавляется.
 - Все VT-109–160 — Not Run; API/event schemas, ER, SQL/изоляция, точные ключи scope/idempotency, PoC, юридические формы документов и полномочия/SoD открыты.
 
-**Следующие вопросы DP-12:** стабильный ключ acceptance_basis_id при нескольких позициях/периодах; договорная measure basis (Quantity/Deliverable/Milestone/Period/Criteria), единицы/точность/округление; точная семантика revision_change_scope; authority/SoD принимающей стороны и договорные условия deemed acceptance; юридическая модель споров/апелляций и точные правила partial/compensating handoff и связь WorkResult Lineage с acceptance_basis_id; коррекция уже принятого объёма и её финансовые последствия; договорные условия молчаливой приёмки; порядок спора/апелляции; точный scope IC-06 и обработка нескольких частичных передач; физическая атомарность TX-06: SQL/ER, isolation level, scope key, idempotency retention и authority revalidation на commit.
+**Следующие вопросы DP-12:** точная нормализация acceptance_scope_ref/scope_item_id и физические ключи ER; договорная measure basis (Quantity/Deliverable/Milestone/Period/Criteria), единицы/точность/округление; окончательная семантика revision_change_scope и полномочия/SoD принимающей стороны; конкретные юридические условия deemed acceptance, споров/апелляций и корректировок ранее принятого объёма; физическая реализация TX-06: SQL/ER, isolation level, compare-and-swap vs row lock, idempotency retention, authority revalidation на commit и PoC. Логическая граница TX-06 и принадлежность CT-014 к Owner Business DB определены; физическая гарантия не проверена.
 
 ## 6. Критерий завершения архитектурной консолидации
 
