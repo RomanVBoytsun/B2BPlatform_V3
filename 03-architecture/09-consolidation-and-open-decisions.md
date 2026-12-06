@@ -30,7 +30,7 @@
 | Безопасность | [44-security-architecture-p1-baseline.md](44-security-architecture-p1-baseline.md) | IAM/Account, server-side authorization, tenant isolation, Grant/Entitlement, C0–C3/CE, Workload Identity, secrets, audit, STRIDE; юридический ПДн gate обязателен до реальных данных/пилота |
 | Интеграции | [45-integration-architecture-p1-baseline.md](45-integration-architecture-p1-baseline.md) | IC-01–19, event envelope, P1 event catalog, Outbox/Inbox, retry/DLQ/reconciliation, P1/P2–P4 external scope |
 | C4 L1/L2 | [workspace.dsl](01-c4/workspace.dsl), [C4 README](01-c4/README.md) | Логическая модель L1/L2 принята; C4 workflow #22 — Success, VT-34-R4 — Passed для source commit `2269119bd7a912a2b37050271af5fd4e37b21741` |
-| Технологический стек | [Стек](../04-technology-stack/README.md), [матрица выбора](../04-technology-stack/09-selection-and-compatibility/01-stack-draft.md) | Базовый стек P1 описан; Keycloak 26.8.2 и OpenBao 2.7.3.3 выбраны как baseline; PKI bootstrap, HA manager, WORM product/license и storage deployment остаются gates |
+| Технологический стек | [Стек](../04-technology-stack/README.md), [матрица выбора](../04-technology-stack/09-selection-and-compatibility/01-stack-draft.md) | Базовый стек P1 описан; Keycloak 26.8.2 и OpenBao 2.7.3 выбраны как baseline; PKI bootstrap, HA manager, WORM product/license и storage deployment остаются gates |
 | Развёртывание | [Модель развёртывания](../05-deployment/README.md) | Prototype/Production topology и сеть требуют отдельного этапа 12; один PostgreSQL instance в Prototype — общий физический отказовый домен |
 | Технические контракты | [Техническое задание](../06-technical-specification/README.md) | OpenAPI 3.1, AsyncAPI и JSON Schema — выбранные форматы; конкретные схемы оформляются на этапе 14 |
 | Тестирование и PoC | [Методика](../07-testing-methodology/README.md), [реестр VT](02-domain-model/01-ddd-foundations/24-ddd-verification-register.md), [реестр PoC](../08-development/02-proof-of-concept/README.md) | Design baseline не меняет статусы VT/PoC; Not Run сохраняется до выполнения с доказательством |
@@ -47,7 +47,7 @@
 | Безопасность → операция | JWT не является бизнес-разрешением; целевой API проверяет Account, Employment, Tenant, Entitlement, Permission, Grant, Authority и SoD в применимом scope |
 | События → транзакции | Outbox в локальной транзакции, Inbox/dedup у потребителя, at-least-once, version check и reconciliation; exactly-once между БД и брокером не заявляется |
 | P1 → P2/P4 | Ограниченный CT-002/CT-014 scope отделён от полного DP-10–13, CT-015/DP-22, блока 51 и отраслевых интеграций |
-| Технологии → архитектура | RabbitMQ — базовый выбор прототипа; Keycloak/Vault/PKI и часть инфраструктурных продуктов остаются кандидатами до этапа 11/PoC |
+| Технологии → архитектура | RabbitMQ 4.4.1, Keycloak 26.8.2, OpenBao 2.7.3 и Temporal 1.32.2/.NET SDK 1.22.0 выбраны как P1 baseline; интеграции gated PoC; MinIO AIStor/WORM license и HA tooling остаются gates |
 
 ### 3.2. Расхождения, выявленные и устранённые на этапе 10
 
@@ -75,11 +75,11 @@
 |---|---|---|
 | Архитектурные границы | Три модульных приложения и три хозяйственных контура | Accepted — logical |
 | Данные | Отдельные логические БД; один PostgreSQL instance в Prototype | Accepted — logical; физический instance общий failure domain |
-| IAM людей | Keycloak | Candidate; PoC-3 и ADR-005 должны подтвердить конфигурацию |
+| IAM людей | Keycloak 26.8.2 | Selected P1 baseline; PoC-3 подтверждает Organizations/account/revoke configuration |
 | Workload Identity | mTLS + краткоживущая identity workload + OAuth audience/scope | Accepted — profile; CA/agent/PoC-WI-01 Pending |
-| Секреты | Vault | Candidate; PoC-WI-01 и этап 11 |
+| Секреты | OpenBao 2.7.3 | Selected preferred P1 baseline; PoC-WI-01 подтверждает workload auth/PKI/dynamic credentials |
 | Сообщения | RabbitMQ + Transactional Outbox/Inbox | Base stack P1; версия, HA и эксплуатация pending |
-| BPM engine | Temporal | Candidate; выбрать на этапе 11 после PoC/совместимости |
+| BPM engine | Temporal 1.32.2 + .NET SDK 1.22.0 | Preferred P1 selection; PoC BPM обязателен до реализации |
 | API contracts | OpenAPI 3.1 | Format selected; concrete schema pending stage 14 |
 | Event contracts | AsyncAPI + JSON Schema | Format selected; concrete schema pending stage 14 |
 | Document Storage | S3-compatible Object Storage | Класс выбран; продукт и lifecycle pending |
@@ -92,7 +92,7 @@
 ## 5. Открытые gates и дальнейшая последовательность
 
 1. **C4 current DSL:** Structurizr validation/export и VT-34-R4 Passed для актуальной редакции; формальное согласование C4 владельцем проекта остаётся отдельным действием. Результат не подменяется Architecture audit.
-2. **Этап 11 — технологический стек:** финальные версии, совместимость, лицензии и продуктовые решения; Keycloak, Vault/PKI, Temporal, WORM, Object Storage, PostgreSQL HA tooling.
+2. **Этап 11 — технологический стек:** финальные версии, совместимость, лицензии и продуктовые решения; OpenBao/PKI bootstrap, Temporal BPM PoC, WORM/Object Storage license, PostgreSQL HA tooling.
 3. **Этап 12 — развёртывание:** физические узлы, сети, отказовые домены, среды, CI/CD, backup/restore topology и runbooks.
 4. **Этап 14 — ТЗ и контракты:** конкретные OpenAPI/AsyncAPI/JSON Schema, таблицы/DDL, интеграционные и бизнес-спецификации.
 5. **Этап 15 — тестирование:** contract tests, negative authorization, concurrency, tenant isolation, recovery, security и acceptance tests.
