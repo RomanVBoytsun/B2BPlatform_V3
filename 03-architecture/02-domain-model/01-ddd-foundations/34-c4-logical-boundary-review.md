@@ -8,7 +8,7 @@
 
 | Доменная группа | Логическое размещение C4 L2 | Проверка |
 |---|---|---|
-| BC-01 Identity & Employment / DP-01 | IAM + Platform Management API | Идентичность/аутентификация отделены от хозяйственных полномочий |
+| BC-01 Identity & Employment / DP-01 | Platform Management API (CORE-04 Person/Account; CORE-03 Employment) + внешний IAM/Keycloak для аутентификации | Платформенные идентификационные и кадровые факты принадлежат BC в Control Plane; IAM хранит только технические данные аутентификации |
 | BC-02 Authority & Access / DP-02 | Platform Management API | Центральная проверка полномочий; Grant и Entitlement не превращаются в хозяйственные данные |
 | BC-03 Organization Registry / DP-03 | Platform Management API | Центральная идентичность организации; локальные карточки остаются в OB/TB |
 | BC-04 Joining Contracts / DP-04 | Platform Management API | Юридическое присоединение отдельно от provision |
