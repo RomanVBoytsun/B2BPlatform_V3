@@ -59,7 +59,7 @@ Authority & Access (DP-02) владеет платформенными запи�
 3. [IAD Lifecycle](19-iad-lifecycle.md) согласован; точные процедуры и технические гарантии открыты.
 4. Детализация финансовых лимитов, глубины и технических гарантий иерархии IAD.
 5. [Internal Approval & Signing](20-internal-approval-signing.md) согласован; матрица внутренних документов требует детализации.
-6. Владение данными, агрегаты, контракты, технические форматы, транзакционные гарантии отзыва и границы Authority & Access; состав MVP.
+6. Остаются открытыми точные агрегаты Root Authority/МЧД/IAD, юридические источники и сроки актуальности, Appointment ownership по типам, Published Language/API, транзакционные гарантии отзыва и состав MVP. Разграничение владельцев DP-02, CORE-04, Contract Management и DP-06 зафиксировано в разделе «Архитектурная граница и владение».
 
 [Авторизация](01-authorization-draft.md) · [Подписание](../02-domain-model/02-contract-model/06-contract-signing.md) · [Организационная модель](../02-domain-model/02-contract-model/03-organizational-model.md) · [К модели безопасности](README.md)
 
