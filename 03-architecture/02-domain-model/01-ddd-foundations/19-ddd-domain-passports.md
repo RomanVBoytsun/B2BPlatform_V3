@@ -113,7 +113,7 @@
 
 Назначение — юридическое основание присоединения организации и управление жизненным циклом CT-001: регистрация, проверка, признание Effective, изменения, замена, прекращение и корректировка. Joining Contracts владеет договором, его юридическими фактами, версиями и применимостью основания. Он не владеет organization_id/IdentityMatch (DP-03), PlatformUserStatus (CORE-02), tenant_id/состоянием/provision (DP-05), Person/Account/Employment (DP-01), полномочиями/Grant или документным хранилищем. Междоменные контракты CC-01–09 и транзакционные ограничения описаны в профильном паспорте. Граница Bounded Context остаётся кандидатом; для Prototype/MVP используется модуль Control Plane (S1), отдельный сервис не утверждён.
 
-[Единственный профильный DDD-паспорт](../contexts/tenant-lifecycle/README.md) · [Нормативная state model](../../04-state-models/01-tenant-lifecycle-draft.md) · [Tenant Placement Registry](../../06-data-model/05-tenant-placement-registry.md)
+[Единственный профильный DDD-паспорт](../contexts/tenant-lifecycle/README.md) · [Нормативная state model](../../04-state-models/01-tenant-lifecycle-draft.md) · [Tenant Placement Registry](../../06-data-model/05-tenant-placement-registry.md) · [DDD Context Map](01-context-map-draft.md) · [матрица владения данными](17-data-ownership-source-of-truth.md)
 
 Tenant Lifecycle владеет tenant_id, TenantState, lifecycle_version и lifecycle operations: Provisioning, activation, suspension/resume, reactivation, termination и decommissioning. Joining Contracts владеет CT-001 и Contract Basis; Organization Registry / CORE-02 — PlatformUserStatus; Tenant Placement Registry — DB target, placement_version и fencing_epoch. Физические исполнители возвращают подтверждения, но не изменяют TenantState напрямую.
 
