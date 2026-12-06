@@ -4,7 +4,7 @@
 **Область:** Tenant Lifecycle внутри Platform Management API; Prototype и последующие этапы.  
 **Граница:** документ фиксирует логическую модель агрегата, команды/запросы API, согласованность, конкурентный контроль и события. Он не задаёт окончательные URL/JSON Schema, физические таблицы/индексы, продукт хранения, числовые SLO и не подтверждает реализацию.
 
-Нормативные документы: [Tenant Placement Registry](05-tenant-placement-registry.md), [Fencing и переключение Tenant DB](06-fencing-and-tenant-db-cutover.md), [Workload Identity](../07-security-model/21-workload-identity-and-service-authentication.md), [Tenant Lifecycle](../04-state-models/01-tenant-lifecycle-draft.md), [TD-05](../02-domain-model/joining-contract-traceability/technical-decisions/td-05-tenant-lifecycle.md), [контракты API и событий](../../../06-technical-specification/03-api-and-event-contracts/README.md).
+Нормативные документы: [Tenant Placement Registry](05-tenant-placement-registry.md), [Fencing и переключение Tenant DB](06-fencing-and-tenant-db-cutover.md), [Workload Identity](../07-security-model/21-workload-identity-and-service-authentication.md), [Tenant Lifecycle](../04-state-models/01-tenant-lifecycle-draft.md), [TD-05](../02-domain-model/joining-contract-traceability/technical-decisions/td-05-tenant-lifecycle.md), [контракты API и событий](../../06-technical-specification/03-api-and-event-contracts/README.md).
 
 ## 1. Архитектурное размещение и владелец
 
@@ -278,4 +278,4 @@ Registry API не заменяет DB-side WriteGuard и не может объ�
 7. Политика хранения истории, доказательств и событий.
 8. Физическая топология DB Target Catalog и интеграция с Deployment/Secrets.
 
-[Каноническая модель Tenant Placement](05-tenant-placement-registry.md) · [Fencing и cutover](06-fencing-and-tenant-db-cutover.md) · [Workload Identity](../07-security-model/21-workload-identity-and-service-authentication.md) · [API и event contracts](../../../06-technical-specification/03-api-and-event-contracts/README.md)
+[Каноническая модель Tenant Placement](05-tenant-placement-registry.md) · [Fencing и cutover](06-fencing-and-tenant-db-cutover.md) · [Workload Identity](../07-security-model/21-workload-identity-and-service-authentication.md) · [API и event contracts](../../06-technical-specification/03-api-and-event-contracts/README.md)
