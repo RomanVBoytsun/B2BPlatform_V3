@@ -17,11 +17,12 @@ DP-11 не владеет:
 
 ## Комплект паспорта
 - [Доменная модель](domain-model.md)
+- [Паузы, исключения, нарушения и эскалации](pause-breach-escalation.md)
 - [Контракт контрольных событий DP-10 → DP-11](event-contracts.md) — включая политику авторитетности источников и подтверждения.
 - [Команды и события](commands-events.md)
 - [Межконтекстные контракты](context-contracts.md)
 - [Владение данными, транзакции и безопасность](data-ownership.md)
-- [Транзакционные сценарии DP-11](transaction-test-cases.md) — VT-62–92.
+- [Транзакционные сценарии DP-11](transaction-test-cases.md) — VT-62–101.
 - [Общий реестр сценариев VT-39–80](../../01-ddd-foundations/28-profiled-vt-test-specifications.md).
 
 ## Размещение и ограничения
