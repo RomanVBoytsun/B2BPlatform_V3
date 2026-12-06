@@ -27,7 +27,8 @@
 | INT-03 | Platform Management API ↔ IAM | OIDC/OAuth 2.0/Admin API | Аутентификация, связывание subject, provision/disable/revoke sessions | Да, после PoC-3 |
 | INT-04 | Tenant Business API → Platform Management API | mTLS + внутренний REST | Проверка tenant state, placement, центральных ссылок и разрешённых Grant/Entitlement references | Да |
 | INT-05 | Owner/Tenant API ↔ Event Broker | Outbox/Inbox + AMQP-кандидат | Асинхронные события, фоновые команды, повтор и сверка | Да |
-| INT-06 | Workflow Workers → API владельцев | mTLS + OAuth scope | Выполнение длительных процессов, provisioning и зарегистрированных бизнес-команд | Да |\n| INT-20 | Owner/Tenant API и Workflow Workers ↔ Temporal Server | Temporal gRPC/API + Workload Identity | Start/signal/query workflow, polling task queues, выполнение Activities; Temporal Persistence DB доступна только Temporal Server | Да, PoC-BPM-01 gate |
+| INT-06 | Workflow Workers → API владельцев | mTLS + OAuth scope | Выполнение длительных процессов, provisioning и зарегистрированных бизнес-команд | Да |
+| INT-20 | Owner/Tenant API и Workflow Workers ↔ Temporal Server | Temporal gRPC/API + Workload Identity | Start/signal/query workflow, polling task queues, выполнение Activities; Temporal Persistence DB доступна только Temporal Server | Да, PoC-BPM-01 gate |
 | INT-07 | Owner/Tenant API → Document Storage | Защищённый внутренний API | Хранение/чтение бинарных версий файлов с проверкой scope | Да |
 | INT-08 | Приложения/Workers → Independent Audit | Durable audit contract | Независимая фиксация доказательств | Да |
 | INT-09 | Domain events → Notification Adapter → Email provider | Adapter API/SMTP provider | Почтовые уведомления | Да, выбранный провайдер/канал после настройки |
