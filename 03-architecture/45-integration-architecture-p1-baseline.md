@@ -26,7 +26,7 @@
 | INT-02 | Gateway/BFF → Platform/Owner/Tenant API | HTTPS/REST | Маршрутизация и сборка разрешённых данных | Да |
 | INT-03 | Platform Management API ↔ IAM | OIDC/OAuth 2.0/Admin API | Аутентификация, связывание subject, provision/disable/revoke sessions | Да, после PoC-3 |
 | INT-04 | Tenant Business API → Platform Management API | mTLS + внутренний REST | Проверка tenant state, placement, центральных ссылок и разрешённых Grant/Entitlement references | Да |
-| INT-05 | Owner/Tenant API ↔ Event Broker | Outbox/Inbox + AMQP-кандидат | Асинхронные события, фоновые команды, повтор и сверка | Да |
+| INT-05 | Owner/Tenant API ↔ Event Broker | Outbox/Inbox + AMQP 0-9-1 (RabbitMQ 4.4.1) | Асинхронные события, фоновые команды, повтор и сверка | Да |
 | INT-06 | Workflow Workers → API владельцев | mTLS + OAuth scope | Выполнение длительных процессов, provisioning и зарегистрированных бизнес-команд | Да |
 | INT-20 | Owner/Tenant API и Workflow Workers ↔ Temporal Server | Temporal gRPC/API + Workload Identity | Start/signal/query workflow, polling task queues, выполнение Activities; Temporal Persistence DB доступна только Temporal Server | Да, PoC-BPM-01 gate |
 | INT-07 | Owner/Tenant API → Document Storage | Защищённый внутренний API | Хранение/чтение бинарных версий файлов с проверкой scope | Да |
