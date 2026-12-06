@@ -125,7 +125,7 @@ Owner Business DB — отдельный хозяйственный контур
 | approval_case / approval_step / approval_decision | case_id, target_ref/version, route_version, step, actor, decision | DP-24: согласование версии |
 | signing_record | signing_id, document_ref, signer_ref, external_evidence_ref, signed_at, provenance | DP-23: внешний факт подписания |
 | user_task / task_history | task_id, assignee_ref, target_ref, status, due_at, history | Блок 22: пользовательские поручения |
-| process_definition / process_instance | definition_id/version, instance_id, status, context_ref, history | Блок 32: P1 BPM |
+| process_definition / process_instance | definition_id/version, instance_id, status, context_ref, temporal_workflow_id, temporal_namespace, workflow_version | Блок 32: бизнес-определение и карточка процесса; техническая history хранится в Temporal Persistence DB |
 | reference_dataset / reference_item | dataset_id, version, source_ref, code, value, validity | Блок 13: НСИ |
 | calendar / calendar_version / calendar_day | calendar_id, version, date, work_status, timezone | Блок 23: календарь |
 | conversation / conversation_message | conversation_id, message_id, participants, content_ref, status | Блок 25: чат |
@@ -154,7 +154,7 @@ Owner Business DB — отдельный хозяйственный контур
 | approval_case / approval_step / approval_decision | Согласование документов/объектов | DP-24 |
 | signing_record | Регистрация подтверждённых фактов внешнего подписания | DP-23 |
 | user_task / task_history | Задачи сотрудников тенанта | Блок 22 |
-| process_definition / process_instance | Определения и экземпляры процессов | Блок 32 |
+| process_definition / process_instance | Определения и карточки экземпляров; temporal_workflow_id, namespace и workflow_version | Блок 32; техническая history хранится в Temporal Persistence DB |
 | reference_dataset / reference_item | Локальные и импортируемые справочники | Блок 13 |
 | calendar / calendar_version / calendar_day | Производственные календари | Блок 23 |
 | conversation / conversation_message | Чаты и история сообщений | Блок 25 |
