@@ -28,7 +28,7 @@
 
 | CT | Область-кандидат | Факты и ответственность |
 |---|---|---|
-| CT-001 | Joining Contracts | Юридический факт присоединения; provision — Tenant Lifecycle |
+| CT-001 | Joining Contracts | Юридический факт присоединения и Contract Basis; Tenant Lifecycle выполняет provisioning по CC-04/05, не меняя юридическое состояние |
 | CT-002/003 | Transport Operations | Заказ, поручение, участок, транспортный факт |
 | CT-012 | Wagon Availability / Fleet Transactions | DP-16: проверка совместимости и резервирование; DP-19: заказ предоставления, факт передачи/предоставления и освобождения |
 | CT-004/008 | Wagon Maintenance | Ремонтное посещение, обработка, доказательство качества |
@@ -42,7 +42,7 @@
 | Источник | Получатель | Семантика | Ограничение |
 |---|---|---|---|
 | Identity & Employment | Authority & Access | Подтверждённые Account/Employment | Существующая граница Bounded Context; Authority & Access использует Person/Employment references, не копирует их владение |
-| Joining Contracts | Tenant Lifecycle | Подтверждённое основание provision | Существующие CC; не менять |
+| Joining Contracts | Tenant Lifecycle | Версионированный Applicable Contract Basis по CC-04 | Effective не активирует tenant автоматически; непрерывная замена и termination оцениваются Tenant Lifecycle по авторитетным версиям |
 | Authority & Access / Contract Access | Owner / Tenant Business | Authority Decision и индивидуальный Grant | DP-02 предоставляет проверенное юридическое/внутреннее полномочие; DP-06 владеет Grant; Contract Management владеет Entitlement; CORE-04 владеет системным Permission |
 | Contract Management | Service Fulfilment | Условия, позиция, основание обязательства | IC-01 как ориентир; проверка применимости |
 | Contract Management | SLA / Acceptance / Finance | Версии соответствующих условий | IC-02/05/07 как ориентир |
