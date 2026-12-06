@@ -13,7 +13,7 @@
 2. **Owner Business API — API хозяйственного контура Владельца.**
 3. **Tenant Business API — API хозяйственного контура Пользователя.**
 
-Вокруг них работают общие инфраструктурные компоненты: Edge/Reverse Proxy, API Gateway, BFF, IAM, Workflow Workers, Event Broker, Document Storage, Audit Storage, Observability и Notification Adapter.
+Вокруг них работают общие инфраструктурные компоненты: Edge/Reverse Proxy, API Gateway, BFF, IAM, Workflow Workers, Temporal Server, Event Broker, Document Storage, Audit Storage, Observability и Notification Adapter.
 
 **Новые микросервисы для каждого BC, агрегата или функционального блока не создаются.** Доменная граница определяет владение моделью и данными; модульная граница — внутреннюю ответственность приложения; отдельный исполняемый сервис появляется только при самостоятельном обосновании по ARCH-02.
 
@@ -31,7 +31,9 @@ Tenant Business API обслуживает множество тенантов �
 | Platform Management API | Модульное приложение | Центральные платформенные функции и Control Plane | Central Owner DB через собственные репозитории |
 | Owner Business API | Модульное приложение | Хозяйственные функции Владельца | Только Owner Business DB через собственные репозитории |
 | Tenant Business API | Модульное приложение | Хозяйственные функции Пользователей | Только выбранная Tenant DB через tenant-aware data access |
-| Workflow Workers | Фоновые обработчики | Saga, provisioning, lifecycle, повторы, reconciliation, фоновые интеграции и выполнение разрешённых процессных действий | Через API/команды владельцев; прямое изменение чужих агрегатов запрещено |
+| Workflow Workers | Фоновые обработчики | Temporal workers для Activities/Workflow tasks, provisioning, lifecycle, retry, reconciliation и разрешённых процессных действий | Собственная Workload Identity; бизнес-изменения только через API владельцев; прямой SQL в чужие БД запрещён |
+| Temporal Server | Инфраструктурный workflow runtime | Durable execution процессов BPM и длительных Saga: history, timers, retries, task queues и workflow state | Отдельная Workload Identity; не владеет бизнес-агрегатами и не заменяет UserTask/Approval/Audit |
+| Temporal Persistence DB | Техническая логическая БД | Внутреннее состояние Temporal Server, workflow histories и visibility metadata; не хранит авторитетные бизнес-объекты | Доступ только Temporal Server; отдельная DB identity и migration history |
 | Event Broker | Инфраструктурный компонент | Асинхронная доставка событий | Не владеет бизнес-фактами |
 | Document Storage | Хранилище содержимого | Бинарные версии документов и файлов с разделением owner/tenant scope | Доступ только через контролируемый API |
 | Audit Storage | Независимое хранилище | Авторитетные неизменяемые аудиторские доказательства и отдельная поисковая копия | Запись через разрешённый audit writer; бизнес-приложения не переписывают историю |
@@ -108,7 +110,8 @@ Tenant Business API обслуживает множество тенантов �
 - Document Management, File Management, Approval, Signing Registry, BPM, Tasks, Calendars, Communications, Reference Data, Import/Export, Reporting и Support реализуются как логически повторно используемые модули внутри Owner Business API и Tenant Business API по применимости.
 - Их хозяйственные данные и экземпляры изолированы по Owner scope и tenant scope.
 - DP-26 Independent Audit — общая независимая способность с отдельным авторитетным хранилищем. Аудиторские доказательства поступают от всех контуров; обычная телеметрия их не заменяет.
-- Workflow Workers — инфраструктурные исполнители Saga и фоновых операций. Они не владеют Tenant, Grant, Contract или иным доменным агрегатом.
+- Workflow Workers — инфраструктурные исполнители Activities/Workflow tasks и фоновых операций. Они не владеют Tenant, Grant, Contract или иным доменным агрегатом.
+- Temporal Server — выбранный workflow runtime P1; его persistence — отдельная техническая БД, не источник бизнес-фактов.
 - Notification Adapter — доставка, а не владелец уведомляемого бизнес-факта.
 - Event Broker — транспорт и буфер сообщений, а не источник истины.
 - BFF и Gateway — фасады и инфраструктурная маршрутизация; авторизация бизнес-операции остаётся у API-владельца ресурса.
@@ -146,7 +149,7 @@ Tenant Business API обслуживает множество тенантов �
 
 1. Joining Contracts фиксирует юридический факт и применимое основание CT-001.
 2. Tenant Lifecycle принимает отдельную команду на создание/подготовку тенанта после проверки основания и актуальной версии.
-3. Workflow Workers выполняют provisioning как Saga с устойчивым operation_id и идемпотентными шагами.
+3. Workflow Workers и Temporal Server выполняют provisioning как Saga с устойчивым operation_id и идемпотентными шагами.
 4. Tenant Placement Registry фиксирует разрешённое размещение и версию; DB-side fencing подтверждает единственного допустимого writer.
 5. Tenant Lifecycle активирует тенант только после прохождения Activation Gate и получения подтверждений готовности.
 6. Organization Registry фиксирует PlatformUserStatus по подтверждённому результату.
@@ -174,12 +177,12 @@ CT-001 Effective, готовность БД и Tenant Active — три разн
 
 ### 6.5. BPM и пользовательские задачи
 
-1. BPM принимает валидированное определение процесса и создаёт ProcessInstance в разрешённом scope.
-2. Исполнение выполняется Workflow Workers/движком исполнения; конкретная технологическая реализация остаётся в рамках кандидатов технического проекта и PoC.
-3. Для бизнес-действия BPM вызывает публичную команду API-владельца объекта.
+1. BPM принимает валидированное определение процесса и создаёт ProcessInstance в разрешённом scope в бизнес-БД соответствующего Owner/Tenant контура.
+2. Temporal Server 1.32.2 исполняет durable Workflow; Workflow Workers на .NET SDK 1.22.0 выполняют зарегистрированные Activities. Выбор требует успешного PoC BPM до реализации.
+3. Temporal хранит техническую историю исполнения в Temporal Persistence DB; бизнес-определение/карточка ProcessInstance остаются в Owner/Tenant DB. Для бизнес-действия Activity вызывает публичную команду API-владельца объекта.
 4. Результат команды сохраняется как результат шага; повтор защищён idempotency key.
 5. UserTask и ApprovalCase создаются/обрабатываются их владельцами; BPM хранит состояние оркестрации и ссылки на результаты.
-6. BPM не записывает напрямую в Contract, Grant, Tenant или другой чужой агрегат.
+6. BPM/Temporal не записывает напрямую в Contract, Grant, Tenant или другой чужой агрегат. Workflow history содержит минимальные идентификаторы и ссылки; ПДн, документы и полные бизнес-payload в history не передаются.
 
 ### 6.6. Событийная обработка
 
@@ -195,7 +198,7 @@ CT-001 Effective, готовность БД и Tenant Active — три разн
 | Правило | Обязательное ограничение |
 |---|---|
 | Владение данными | Каждый агрегат изменяется только API/модулем-владельцем |
-| БД | Platform Management API, Owner Business API, IAM и каждый Tenant scope используют свои логические БД/учётные данные |
+| БД | Platform Management API, Owner Business API, IAM, Temporal Server и каждый Tenant scope используют отдельные логические БД/учётные данные; Temporal Persistence DB доступна только Temporal Server |
 | Gateway/BFF | Нет прямого SQL/ORM-доступа к прикладным БД и нет самостоятельного решения о бизнес-доступе |
 | Tenant routing | tenant_id берётся из доверенного серверного контекста/placement registry, не принимается как доказательство полномочия из клиентского payload |
 | Межконтекстный вызов | Публичный API или версионируемое событие; не прямой доступ к чужим таблицам |
@@ -225,7 +228,7 @@ CT-001 Effective, готовность БД и Tenant Active — три разн
 ### 8.3. Что является отдельным инфраструктурным компонентом C4
 
 - Edge, Gateway, BFF, IAM.
-- Workflow Workers, Event Broker, Notification Adapter.
+- Workflow Workers, Temporal Server, Event Broker, Notification Adapter.
 - Document Storage, Audit Storage, Observability.
 
 Их наличие в C4 не означает, что каждый компонент уже реализован или что его продукт/версия окончательно выбраны.
