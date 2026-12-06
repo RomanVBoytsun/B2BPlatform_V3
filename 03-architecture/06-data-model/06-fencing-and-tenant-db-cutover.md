@@ -86,7 +86,7 @@ WriteGuard function:
 - использует аутентифицированную session_user;
 - не допускает отключения или подмены триггеров runtime identity.
 
-Окончательный SQL, набор триггеров, обработка partitioning и защита от обходов фиксируются в технологическом PoC. Само наличие функции или поля fencing_epoch не является доказательством защиты.
+Окончательный SQL, набор триггеров, обработка partitioning и защита от обходов проверяются в [PoC-FENCE-01 — PostgreSQL WriteGuard и fencing](../../08-development/02-proof-of-concept/poc-writeguard-fencing.md). Само наличие функции или поля fencing_epoch не является доказательством защиты.
 
 ## 4. Жизненный цикл writer identities
 
