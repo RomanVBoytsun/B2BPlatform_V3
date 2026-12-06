@@ -25,8 +25,8 @@
 | BFF | Агрегация разрешённых представлений |
 | IAM | Внешний провайдер аутентификации (Keycloak); технические credentials и сессии. Не владеет Person, Account и Employment |
 | Platform Management API | CORE-02 Organization Registry (organization_id/IdentityMatch), CORE-04 (Person/Account), CORE-03 (Employment), присоединение, жизненный цикл тенантов и центральные полномочия |
-| Owner Business API | Хозяйственные операции Владельца: CT-014/015, Block 51 и локальный экземпляр Contractor Directory / DP-08 |
-| Tenant Business API | Хозяйственные операции Пользователей; отдельный экземпляр Contractor Directory / DP-08 для каждого tenant_id |
+| Owner Business API | Contract Management / DP-09 для CT-014/015, Contractor Directory / DP-08 и коммерческое управление платформой (Block 51) |
+| Tenant Business API | Contract Management / DP-09 для CT-002–013, Contractor Directory / DP-08 и хозяйственные операции соответствующего Пользователя |
 | Workflow Workers | Фоновые процессы, Saga, миграции, повторы и отзыв |
 | Event Broker | Асинхронные события |
 | Central Owner DB / Owner Business DB / IAM DB / Tenant DB | Раздельное логическое хранение |
