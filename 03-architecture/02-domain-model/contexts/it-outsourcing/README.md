@@ -65,7 +65,7 @@ Task первоначально является кандидатом дочер
 - [Трассируемость CT-014](traceability.md) — требования, правила, UC и критерии проверки.
 - [Сценарии использования](use-cases.md).
 - [Транзакционные тестовые сценарии](transaction-test-cases.md).
-- Профильная детализация [DP-12 Service Acceptance](../service-acceptance/README.md) и её [модель агрегата и инвариантов](../service-acceptance/domain-model.md).
+- Профильная детализация [DP-12 Service Acceptance](../service-acceptance/README.md) и её [модель агрегата и инвариантов](../service-acceptance/domain-model.md). Споры, апелляции и частичные передачи детализированы в DP-12; это архитектурная модель, не добавление юридических условий к CT-014.
 - [Открытые технические решения](technical-decisions.md).
 - [Навигационный реестр аудита](audit.md).
 
