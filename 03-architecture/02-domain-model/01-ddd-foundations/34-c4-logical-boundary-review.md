@@ -1,6 +1,6 @@
 # Сверка логических доменных границ с C4 L2
 
-**Статус:** Logical Mapping Review Complete (сверка логического размещения завершена). C4 L2 остаётся Draft. VT-33/VT-34-R1 Passed для DSL commit `201275ffbd1580ce46c6a596e64ed970d266aed4`; C4 workflow #14/VT-34-R2 Passed для commit `b28d383ed3efb18f6dd3886cc63abb5082e24af0`; C4 workflow #15/VT-34-R3 Passed для commit `f505096e91517928e54738cfa553b04ffd8ecfdd`. Дополнительный C4 workflow #17 для текущего канонического `workspace.dsl` (SHA `f00f543587f5fde595ed24601a424068883b2eb9`, source commit `d84a94f881f061c86285b2a947ae9de7aafe88a8`) завершился Success: Structurizr validation и рендеринг L1/L2 успешны. Этот результат подтверждает DSL/export, но не закрывает визуальную приёмку VT-34-R4. Формальное согласование владельцем, физическая архитектура и VT-35–38 остаются открытыми.
+**Статус:** Logical Mapping Review Complete (сверка логического размещения завершена). C4 L1/L2 приняты как логическая базовая модель P1; физическая топология и микросервисная декомпозиция не утверждаются. VT-33/VT-34-R1 Passed для DSL commit `201275ffbd1580ce46c6a596e64ed970d266aed4`; C4 workflow #14/VT-34-R2 Passed для commit `b28d383ed3efb18f6dd3886cc63abb5082e24af0`; C4 workflow #15/VT-34-R3 Passed для commit `f505096e91517928e54738cfa553b04ffd8ecfdd`. Дополнительный C4 workflow #17 для текущего канонического `workspace.dsl` (SHA `f00f543587f5fde595ed24601a424068883b2eb9`, source commit `d84a94f881f061c86285b2a947ae9de7aafe88a8`) завершился Success: Structurizr validation и рендеринг L1/L2 успешны. Этот результат подтверждает DSL/export, но не закрывает визуальную приёмку VT-34-R4. VT-34-R4 (визуальная повторная проверка текущего DSL после изменений P1/P2) и VT-35–38 остаются Not Run; физическая архитектура и технические гарантии остаются открытыми.
 
 Источники: [DP/BC/RC audit](33-domain-boundary-contract-audit.md), [оценка BC](21-ddd-boundary-assessment.md), [C4 L2](../../01-c4/02-containers/README.md), [workspace.dsl](../../01-c4/workspace.dsl), [Owner Business delta](../../01-c4/owner-business-delta.md), [ARCH-02](../../service-granularity.md).
 
@@ -14,7 +14,7 @@
 | BC-04 Joining Contracts / DP-04 | Platform Management API | CT-001 и юридическое основание; PlatformUserStatus принадлежит CORE-02, Tenant Lifecycle владеет tenant_id/state/workflows; юридический и технический циклы раздельны |
 | BC-05 Tenant Lifecycle / DP-05 | Platform Management API + Workflow Workers | TenantState/lifecycle_version и Provisioning/Reactivation/Decommissioning; Tenant Placement Registry отдельно владеет placement_version/fencing_epoch |
 | BC-06 Contract Access / DP-06 | Platform Management API | Индивидуальные EmployeeGrant и их отзыв; Entitlement остаётся у Contract Management, Authority Decision — у DP-02, Permission — у CORE-04 |
-| BC-07 Cross-Tenant Access / DP-07 | Platform Management API + Target Tenant Business API | GuestAccessRequest/Decision и согласие владельца ресурса; Approved не создаёт Grant, Target API выполняет финальную авторизацию |
+| BC-06B Cross-Tenant Access / DP-07 | Platform Management API + Target Tenant Business API | GuestAccessRequest/Decision и согласие владельца ресурса; Approved не создаёт Grant, Target API выполняет финальную авторизацию |
 | BC-07 Contractor Directory / DP-08 | Owner Business API + Owner Business DB и Tenant Business API + каждая Tenant DB | Одна доменная модель, отдельные локальные экземпляры; global organization_id — только ссылка DP-03; нет shared directory и межтенантной репликации |
 | BC-08 Contract Management / DP-09 | Owner Business API + Owner Business DB / Tenant Business API + соответствующая Tenant DB | Общая модель ядра, раздельные локальные экземпляры: CT-014/015 у Владельца, CT-002–013 у Пользователей; типоспецифичные модели не унифицируются |
 | BC-09 Service Fulfilment / DP-10 | Owner Business API / Tenant Business API | Локальные обязательства, работы и результаты исполнения; общая модель только при совпадении семантики; CT-014 остаётся детализированным профилем |
@@ -62,7 +62,7 @@
 - сквозные способности не требуют отдельного сервиса автоматически.
 
 **Не подтверждено:**
-- формальное согласование C4 L1/L2 владельцем проекта; VT-34-R1 визуальную проверку актуальных экспортов завершил, но не заменяет такое согласование;
+- VT-34-R4 — визуальная повторная проверка текущей редакции DSL после P1/P2 уточнений;
 - фактическая маршрутизация, серверная авторизация и отсутствие прямого доступа к чужой БД;
 - Outbox/Inbox, аудит и отказ/восстановление;
 - физическая независимость БД, RPO/RTO, нагрузка и отказовые домены;
@@ -72,4 +72,4 @@ C4 workflow #13 (source commit `201275ffbd1580ce46c6a596e64ed970d266aed4`) за�
 
 ## 5. Решение
 
-**Результат:** логическое сопоставление DP/BC с C4 L2 непротиворечиво при перечисленных оговорках. Новые контейнеры не добавлять; базовую гипотезу A сохранить. C4 L2 остаётся Draft до формального согласования владельцем; workflow #17 подтверждает успешную валидацию/генерацию для текущего канонического DSL, но VT-34-R4 (визуальная проверка именно этой редакции) и формальное согласование остаются Open. BT-09 остаётся Open, VT-35–38 — Not Run. Следующие действия — визуальная сверка экспортов workflow #17, формальное согласование C4 владельцем и выполнение VT-35–38 после соответствующих Execution Gates.
+**Результат этапа 3:** логическое сопоставление DP/BC с C4 L2 непротиворечиво при перечисленных оговорках. Базовая гипотеза A принята для P1: Platform Management API, Owner Business API и Tenant Business API как крупные модульные приложения; новые контейнеры не добавлять. C4 L1/L2 приняты как логическая основа прототипа. Это не утверждает физическую топологию, окончательные BC/микросервисы или Production readiness. VT-34-R4 остаётся Not Run как повторная визуальная проверка текущего DSL; BT-01–09 и VT-35–38 остаются открытыми техническими gates и не блокируют подготовительную реализацию P1 на синтетических данных.
