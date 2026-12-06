@@ -15,6 +15,7 @@
 | Owner Business DB | Owner Business | Локальные контрагенты Владельца, ограниченная карточка CT-014 и общие хозяйственные функции P1 | Owner Business API |
 | Tenant DB каждого Пользователя | Tenant Business | Локальные контрагенты, ограниченный CT-002 и общие хозяйственные функции конкретной организации | Tenant Business API в scope выбранного tenant |
 | IAM DB | Shared Infrastructure | Технические credentials, аутентификационные сессии и внутреннее состояние IAM | IAM / Keycloak |
+| Temporal Persistence DB | Shared Infrastructure | Только внутреннее состояние Temporal Server: workflow history, task queues, timers и visibility metadata; не бизнес-объекты и не источник аудита | Temporal Server |
 
 Дополнительно используются отдельные логические хранилища:
 
@@ -24,7 +25,7 @@
 
 ### 1.2. Физическое размещение Prototype
 
-Согласованная модель — один физический PostgreSQL instance для отдельных логических БД Central Owner, Owner Business, IAM и Tenant DB.
+Согласованная модель Prototype — один физический PostgreSQL instance для отдельных логических БД Central Owner, Owner Business, IAM, Temporal Persistence и каждой Tenant DB.
 
 Это не одна общая БД и не общая схема таблиц. Обязательны:
 - отдельная database для каждого контура и каждого tenant;
@@ -40,7 +41,7 @@ Production topology, количество кластеров, HA, реплика
 
 ## 2. Правила логического моделирования
 
-1. Каждая таблица и изменяемый факт имеют одного авторитетного владельца.
+1. Каждая таблица и изменяемый факт имеют одного авторитетного владельца. Temporal Persistence DB — техническое хранилище workflow runtime, не бизнес-владелец фактов.
 2. Агрегат из этапа 5 — граница бизнес-инварианта; он не обязательно равен одной таблице. Вложенные сущности могут храниться в нескольких таблицах одной БД.
 3. Один агрегат не пересекает границу логической БД. Распределённые инварианты решаются процессом, версионированными контрактами, Outbox/Inbox и сверкой.
 4. Внешние ссылки между БД — только устойчивые идентификаторы и версии. Между разными БД физические FK запрещены.
@@ -183,6 +184,21 @@ Owner Business DB — отдельный хозяйственный контур
 - Авторитетная запись хранится в независимом WORM-профиле; OpenSearch и другие поисковые индексы — восстанавливаемые проекции.
 - Сбой audit writer для критических операций обрабатывается по fail-closed или гарантированному durable protocol, установленному моделью безопасности; молчаливая потеря аудита запрещена.
 
+### 6.3. Temporal Persistence DB
+
+Temporal Server использует отдельную логическую PostgreSQL database для собственного runtime state. Она содержит workflow execution history, task queues, timers, retry metadata и visibility metadata.
+
+Обязательные границы:
+- Temporal Persistence DB не заменяет бизнес-таблицы process_definition/process_instance в Owner/Tenant DB.
+- Бизнес-карточка ProcessInstance и определение процесса остаются в авторитетной БД Owner/Tenant контура; temporal_workflow_id и namespace — ссылки на runtime execution.
+- Temporal Server — единственный runtime-владелец Temporal Persistence DB; приложение и Workflow Workers не получают прямой SQL доступ к ней.
+- Temporal Persistence DB имеет отдельные credentials, DB roles, migration history и backup policy.
+- Workflow history не должна содержать документы, секреты, полные ПДн или большие бизнес-payload. Передаются минимальные идентификаторы, tenant scope, correlation/causation и ссылки на бизнес-объекты.
+- Клиент не получает прямого доступа к Temporal UI/API; чтение и управление процессом идут через авторизованный backend.
+- Для Tenant isolation каждый workflow связан с owner_scope/tenant_id; все Activities повторно проверяют tenant scope через API владельца. Workflow ID не является доказательством доступа.
+- Temporal Persistence DB может содержать технические записи нескольких tenant scopes; это не общая хозяйственная БД. Доступ операторов, поиск и retention должны учитывать межтенантную конфиденциальность.
+- Аудиторские доказательства критических действий по-прежнему пишутся в Independent Audit Storage; Temporal history не является независимым аудитом.
+
 ## 7. Связи между логическими БД
 
 Между разными БД физические внешние ключи запрещены. Связи оформляются ссылочными полями и проверяются через API/контракт владельца:
@@ -197,6 +213,7 @@ Owner Business DB — отдельный хозяйственный контур
 | Owner/Tenant DB | grant_id, entitlement_ref, authority_ref | Central Owner/Contract Management API по применимому контракту |
 | Owner/Tenant DB | actor_ref, audit_correlation_ref | Independent Audit по отдельному контракту |
 | Owner/Tenant DB | source_event_id, message_id, correlation_id | Outbox/Inbox и потребитель события |
+| Owner/Tenant DB | process_instance_id, temporal_workflow_id, namespace | Temporal Server API; workflow history остаётся в Temporal Persistence DB |
 
 Ссылка на центральный факт не означает его копирование или возможность изменения. Разрешённые проекции содержат минимальные данные и сохраняют source_id, source_version и время получения.
 
