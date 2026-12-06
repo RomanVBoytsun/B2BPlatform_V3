@@ -11,6 +11,7 @@
 - Полный жизненный цикл tenant-bound credentials — выдача, ротация, отзыв, завершение соединений, placement change и аудит — определён в [модели жизненного цикла tenant-bound credentials](04-tenant-bound-credential-lifecycle.md).
 - Авторитетный Tenant Placement Registry и протокол переноса Tenant DB определены в [модели реестра размещения тенантов](05-tenant-placement-registry.md).
 - Полная модель физического переноса Tenant DB, Offline Consistent Copy для Prototype, условного Online Copy + CDC, сверки данных и Recovery Gate закреплена в [модели переноса Tenant DB и восстановления](08-tenant-db-migration-and-recovery.md).
+- Целевая модель PostgreSQL HA, отказовых доменов, quorum, backup/WAL/PITR и DR закреплена в [модели PostgreSQL HA и отказовых доменов](09-postgresql-ha-and-failure-domains.md).
 - Логическая модель агрегата, внутренних API, конкурентного управления, CAS, Outbox и отказного поведения определена в [модели API и согласованности Tenant Placement](07-tenant-placement-api-and-consistency.md).
 - Механизм DB-side fencing, эпохи LOGIN identities и fail-closed cutover определён в [модели Fencing и переключения Tenant DB](06-fencing-and-tenant-db-cutover.md); проверяемый сценарий stale writer включён в VT-36-J. Проект технической проверки WriteGuard подготовлен в [PoC-FENCE-01](../../08-development/02-proof-of-concept/poc-writeguard-fencing.md).
 - Физическая ER-модель и спецификация таблиц ещё не подготовлены.
@@ -26,9 +27,10 @@
 6. [Fencing и переключение Tenant DB](06-fencing-and-tenant-db-cutover.md).
 7. [Tenant Placement API и конкурентная согласованность](07-tenant-placement-api-and-consistency.md).
 8. [Перенос Tenant DB и восстановление](08-tenant-db-migration-and-recovery.md).
-9. [Матрица владельцев данных CT-001–015](../02-domain-model/01-ddd-foundations/17-data-ownership-source-of-truth.md).
-10. [DDD Context Map](../02-domain-model/01-ddd-foundations/01-context-map-draft.md).
-11. [ADR Owner Business](../08-adr/02-owner-business-storage.md).
+9. [PostgreSQL HA и отказовые домены](09-postgresql-ha-and-failure-domains.md).
+10. [Матрица владельцев данных CT-001–015](../02-domain-model/01-ddd-foundations/17-data-ownership-source-of-truth.md).
+11. [DDD Context Map](../02-domain-model/01-ddd-foundations/01-context-map-draft.md).
+12. [ADR Owner Business](../08-adr/02-owner-business-storage.md).
 
 ## Принципы
 
