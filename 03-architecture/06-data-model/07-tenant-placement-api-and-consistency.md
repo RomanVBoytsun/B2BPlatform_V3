@@ -32,7 +32,12 @@ Tenant Placement Registry является модулем Tenant Lifecycle вн�
 | target_db_target_id | Целевой target текущей миграции | NULL вне операции переноса |
 | placement_state | Состояние Placement Lifecycle | Только допустимые переходы |
 | active_operation_id | Текущая операция миграции | Не более одной активной операции на tenant |
-| concurrency_version | Токен оптимистической конкуренции | Изменяется при каждой записи агрегата |
+| concurrency_version | Токен оптимистической конкуренции | Изменяется при каждой записи агрегата, включая служебные checkpoints |
+
+Семантика версий:
+- placement_version увеличивается при любом изменении опубликованного состояния, влияющего на маршрутизацию или разрешённый режим доступа;
+- fencing_epoch увеличивается только при смене/отзыве write authority;
+- concurrency_version меняется при каждой мутации агрегата, даже если маршрутизация не изменилась.
 | updated_at | Время последнего изменения | UTC |
 | policy_version | Версия политики допуска | Фиксируется на переходе |
 
@@ -56,7 +61,12 @@ Tenant Placement Registry является модулем Tenant Lifecycle вн�
 
 Одновременно допускается только одна активная PlacementOperation для tenant_id. Операция не меняет tenant_id и не становится владельцем бизнес-данных.
 
-### 2.3 TenantPlacementHistory — история версий
+### 2.3 PlacementOperationHistory — история переходов операции
+
+Append-only журнал переходов PlacementOperation: operation_id, sequence_no, from_state, to_state, command_id, idempotency_key, actor_workload_id, reason_code, checkpoint_reference, occurred_at и результат проверки. Повторная доставка команды не создаёт повторный переход; конфликт фиксируется отдельным результатом. Секреты и хозяйственные данные не сохраняются.
+
+
+### 2.4 TenantPlacementHistory — история версий
 
 Append-only (только добавление) история. Каждая публикация новой версии создаёт неизменяемую запись:
 - tenant_id;
@@ -74,7 +84,7 @@ Append-only (только добавление) история. Каждая п�
 
 Запись истории нельзя обновлять или удалять обычными прикладными ролями. Текущий TenantPlacement является рабочей проекцией последней опубликованной версии; история — источник аудиторской трассировки изменений.
 
-### 2.4 DbTargetCatalog — доверенный каталог размещения
+### 2.5 DbTargetCatalog — доверенный каталог размещения
 
 | Атрибут | Назначение |
 |---|---|
@@ -184,7 +194,8 @@ ReadWrite — разрешённый режим по состоянию Registry
 - TenantPlacementChanged;
 - PlacementOperationStateChanged;
 - TenantPlacementWriteFrozen;
-- TenantPlacementTargetActivated.
+- TenantPlacementTargetActivated;
+- TenantPlacementSourceFenceConfirmed — только после подтверждения фактического source DB fence и проверки старой writer identity.
 
 Событие содержит event_id, tenant_id, placement_version, fencing_epoch, db_target_id по назначению, operation_id, state, occurred_at и reason_code. Оно не содержит секретов, connection strings или бизнес-данных Tenant DB.
 
