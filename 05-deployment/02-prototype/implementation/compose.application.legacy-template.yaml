@@ -1,0 +1,118 @@
+# Example only. Copy to compose.application.yaml and replace image names
+# with immutable OCI images published by the B2BPlatform application repositories.
+# The api-gateway service is the YARP ASP.NET Core API Gateway.
+# Promote the same image digest from Prototype to Production; do not rebuild.
+# Start ONE approved service after G-P7-NET and its prerequisite Gate:
+# docker compose -f compose.yaml -f compose.application.yaml --profile application up -d --no-deps api-gateway
+# Never run profile-wide up -d: it bypasses per-service acceptance Gates.
+# Prefer Invoke-PrototypeStage.ps1 -Stage Application.
+
+services:
+  # The base PostgreSQL service remains on "data" for infrastructure clients.
+  # These additional networks give CP and TD separate paths to the same
+  # Prototype PostgreSQL process; database roles remain the security boundary.
+  postgres:
+    networks:
+      - cp_data
+      - tenant_data
+
+  api-gateway:
+    image: ${B2B_GATEWAY_IMAGE:?Set B2B_GATEWAY_IMAGE in .env}
+    profiles: ["application"]
+    restart: unless-stopped
+    environment:
+      ASPNETCORE_URLS: http://+:8080
+      OTEL_EXPORTER_OTLP_ENDPOINT: http://otel-collector:4317
+      OTEL_EXPORTER_OTLP_PROTOCOL: grpc
+      OTEL_SERVICE_NAME: b2b-yarp-api-gateway
+    networks:
+      - proxy_backend
+      - app
+      - observability
+    mem_limit: 512m
+    cpus: 0.5
+
+  bff:
+    image: ${B2B_BFF_IMAGE:?Set B2B_BFF_IMAGE in .env}
+    profiles: ["application"]
+    restart: unless-stopped
+    environment:
+      ASPNETCORE_URLS: http://+:8080
+      OTEL_EXPORTER_OTLP_ENDPOINT: http://otel-collector:4317
+      OTEL_EXPORTER_OTLP_PROTOCOL: grpc
+      OTEL_SERVICE_NAME: b2b-bff
+    networks:
+      - app
+      - observability
+    mem_limit: 512m
+    cpus: 0.5
+
+  control-plane-api:
+    image: ${B2B_CONTROL_PLANE_API_IMAGE:?Set B2B_CONTROL_PLANE_API_IMAGE in .env}
+    profiles: ["application"]
+    restart: unless-stopped
+    environment:
+      ASPNETCORE_URLS: http://+:8080
+      OTEL_EXPORTER_OTLP_ENDPOINT: http://otel-collector:4317
+      OTEL_EXPORTER_OTLP_PROTOCOL: grpc
+      OTEL_SERVICE_NAME: b2b-control-plane-api
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - app
+      - cp_data
+      - observability
+    mem_limit: 1024m
+    cpus: 0.75
+
+  tenant-domain-api:
+    image: ${B2B_TENANT_DOMAIN_API_IMAGE:?Set B2B_TENANT_DOMAIN_API_IMAGE in .env}
+    profiles: ["application"]
+    restart: unless-stopped
+    environment:
+      ASPNETCORE_URLS: http://+:8080
+      OTEL_EXPORTER_OTLP_ENDPOINT: http://otel-collector:4317
+      OTEL_EXPORTER_OTLP_PROTOCOL: grpc
+      OTEL_SERVICE_NAME: b2b-tenant-domain-api
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - app
+      - tenant_data
+      - observability
+    mem_limit: 1024m
+    cpus: 0.75
+
+# Central/Tenant APIs do not join the messaging network. RabbitMQ is reserved
+# for the separately privileged Central/Tenant Relay/Worker classes.
+
+
+  # Placeholder for the audit projection worker.
+  # It consumes the approved audit event stream and writes a rebuildable search
+  # projection to OpenSearch. The WORM source remains separate and authoritative.
+  # This service is not runnable until its real image and configuration exist.
+  audit-projection:
+    image: ${B2B_AUDIT_PROJECTION_IMAGE:?Set B2B_AUDIT_PROJECTION_IMAGE in .env}
+    profiles: ["application"]
+    restart: unless-stopped
+    environment:
+      OTEL_EXPORTER_OTLP_ENDPOINT: http://otel-collector:4317
+      OTEL_EXPORTER_OTLP_PROTOCOL: grpc
+      OTEL_SERVICE_NAME: b2b-audit-projection
+    networks:
+      - app
+      - messaging
+      - search
+      - observability
+    mem_limit: 512m
+    cpus: 0.35
+
+networks:
+  cp_data:
+    driver: bridge
+    internal: true
+  tenant_data:
+    driver: bridge
+    internal: true
