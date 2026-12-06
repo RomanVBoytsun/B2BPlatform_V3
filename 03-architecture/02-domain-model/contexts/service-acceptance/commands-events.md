@@ -30,6 +30,12 @@
 | RegisterAcceptanceObjection | Зарегистрировать возражение | Адресат, время, полномочие, основание, scope; фиксирует возражение, но не переписывает решение |
 | SuspendDeemedAcceptanceDeadline | Приостановить срок deemed acceptance | Только договорно разрешённое основание и доказательство |
 | ReconcileDeemedAcceptance | Разрешить неопределённость молчаливой приёмки | Уведомление, deadline, objection window, channel delivery и применимая версия условий |
+| OpenAcceptanceDispute | Открыть спор по конкретному решению/scope | Полномочие заявителя, срок, decision revision и точный disputed scope |
+| SubmitAcceptanceAppeal | Подать апелляцию | Договорное/политическое основание, срок, полномочие и независимость рассмотрения |
+| AssignDisputeReviewer | Назначить независимого проверяющего | Проверка person_id, конфликта интересов и authority scope |
+| ResolveAcceptanceDispute | Вынести решение по спору | Полный evidence set, применимая версия и полномочие; исходное решение не удаляется |
+| SubmitCompensatingHandoff | Передать корректировку уже отправленного объёма | Ссылка на исходный operation_id, отдельный business operation ID и основание корректировки |
+| ReconcileDisputeHandoff | Сверить спорный/компенсирующий handoff | Проверка состояния и payload по operation_id у DP-13 |
 
 ## 2. Доменные события
 
@@ -53,6 +59,12 @@
 | AcceptanceObjectionRegistered | Возражение зарегистрировано |
 | DeemedAcceptanceDeadlineSuspended | Договорно допустимый срок приостановлен |
 | DeemedAcceptanceReconciled | Неопределённость deemed acceptance разрешена |
+| AcceptanceDisputeOpened | Спор зарегистрирован по конкретному решению и scope |
+| AcceptanceAppealSubmitted | Апелляция подана и связана с исходным спором |
+| DisputeReviewerAssigned | Независимый проверяющий назначен |
+| AcceptanceDisputeResolved | Зафиксирован результат рассмотрения без удаления исходного решения |
+| CompensatingHandoffSubmitted | Корректирующая финансовая передача отправлена DP-13 |
+| DisputeHandoffReconciled | Неопределённость передачи сверена с DP-13 |
 
 ## 3. Правила
 
