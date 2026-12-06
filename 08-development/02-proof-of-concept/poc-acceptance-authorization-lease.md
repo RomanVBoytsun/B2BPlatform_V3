@@ -3,7 +3,7 @@
 **Тип:** дополнительный архитектурный Proof of Concept (проверка концепции).  
 **Статус:** Design Ready / Not Run.  
 **Каноническое основание:** Приложение G.1–G.5 — однооперационное подтверждение, срок 5 секунд, локальная блокировка той же строки полномочия и координация отзыва в нескольких БД.  
-**Связи:** DP-12 [Authorization Commit Confirmation](../../03-architecture/02-domain-model/contexts/service-acceptance/authorization-commit-confirmation.md), [TX-06](../../03-architecture/02-domain-model/contexts/service-acceptance/transaction-boundary.md), [Приложение G](../../02-functional-requirements/appendices/g-authority-confirmation-and-write-revocation.md), DP-01/02/06, DP-09 local, VT-164–182.
+**Связи:** DP-12 [Authorization Commit Confirmation](../../03-architecture/02-domain-model/contexts/service-acceptance/authorization-commit-confirmation.md), [TX-06](../../03-architecture/02-domain-model/contexts/service-acceptance/transaction-boundary.md), [Приложение G](../../02-functional-requirements/appendices/g-authority-confirmation-and-write-revocation.md), DP-01/02/06, DP-09 local, VT-164–185.
 
 ## 1. Цель
 
