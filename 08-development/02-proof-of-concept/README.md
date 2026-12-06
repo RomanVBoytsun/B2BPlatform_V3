@@ -8,6 +8,10 @@
 
 [Матрица PoC-1–8](poc-audit.md) — критерии, сценарии и их текущий статус проверки.
 
+## Дополнительный PoC по DB fencing
+
+- [PoC-FENCE-01 — PostgreSQL WriteGuard и fencing](poc-writeguard-fencing.md) — дополнительная проверка концепции для VT-36-J. Не входит в исходные 8 обязательных PoC и 95 сценариев §19–23; статус Design Ready / Not Run.
+
 ## Сценарии испытаний
 
 - [PoC-1 и PoC-2](poc-scenarios-01-02.md).
