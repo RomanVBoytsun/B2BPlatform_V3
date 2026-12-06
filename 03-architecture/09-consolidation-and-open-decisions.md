@@ -24,7 +24,7 @@
 |---|---|---|---|
 | Архитектурные принципы и логические области | [Обзор архитектуры](01-architecture-overview.md) | Control Plane, Owner Business, Tenant Business и Shared Infrastructure разделены логически | Финальная сквозная сверка с требованиями и физической моделью продолжается |
 | C4 L1/L2 | [workspace.dsl](01-c4/workspace.dsl), [C4 logical boundary review](02-domain-model/01-ddd-foundations/34-c4-logical-boundary-review.md) | Канонический DSL SHA `f00f543587f5fde595ed24601a424068883b2eb9`; workflow #17 для source commit `d84a94f881f061c86285b2a947ae9de7aafe88a8` — validation/export Success | VT-34-R4 (визуальная проверка текущего экспорта) и формальное согласование владельцем остаются Open; C4 L1/L2 — Draft, L3 не разработан |
-| DDD и доменные границы | [DP/BC/RC audit](02-domain-model/01-ddd-foundations/33-domain-boundary-contract-audit.md), [C4 logical boundary review](02-domain-model/01-ddd-foundations/34-c4-logical-boundary-review.md), [DP-11 passport](02-domain-model/contexts/sla-management/README.md) | DP-01/02 — утверждённые BC; DP-03–10 и DP-12–13 — логические кандидаты/модули с отдельным владением; DP-11 консолидирован как логическая область и модуль-кандидат в раздельных OB/TB экземплярах. IC-02/03/08/09 сопоставлены с SLA-01/02/03/04; SLA-05 ведёт к DP-26; IC-10 — отдельный информационный обратный поток DP-13 → DP-10 | Границы BC, формальные типы отношений и физические сервисы не утверждены; VT-62–108 и D-10–D-14 — Not Run; DP-12/13 требуют самостоятельной детализации; BT-01–09 и физические доказательства остаются открытыми |
+| DDD и доменные границы | [DP/BC/RC audit](02-domain-model/01-ddd-foundations/33-domain-boundary-contract-audit.md), [C4 logical boundary review](02-domain-model/01-ddd-foundations/34-c4-logical-boundary-review.md), [DP-11 passport](02-domain-model/contexts/sla-management/README.md) | DP-01/02 — утверждённые BC; DP-03–10 и DP-12–13 — логические кандидаты/модули с отдельным владением; DP-11 консолидирован как логическая область и модуль-кандидат в раздельных OB/TB экземплярах. IC-02/03/08/09 сопоставлены с SLA-01/02/03/04; SLA-05 ведёт к DP-26; IC-10 — отдельный информационный обратный поток DP-13 → DP-10; DP-12 начал отдельную детализацию Acceptance Case, совокупного принятого объёма и контрактов IC-04/05/06/08 | Границы BC, формальные типы отношений и физические сервисы не утверждены; VT-62–108 и D-10–D-14 — Not Run; DP-12/13 требуют самостоятельной детализации; BT-01–09 и физические доказательства остаются открытыми |
 | Модель данных и владение | [Модель данных](06-data-model/README.md) | Логические владельцы и области хранения определены | Физическая ER-модель, таблицы, индексы, DDL и миграции не подготовлены полностью |
 | Tenant Placement | [Registry](06-data-model/05-tenant-placement-registry.md), [API и согласованность](06-data-model/07-tenant-placement-api-and-consistency.md) | Логический агрегат, API-поведение, версии, CAS, Outbox и роли определены | OpenAPI 3.1, физическая ER-модель, конкурентная реализация и нагрузочные пределы открыты |
 | Tenant DB fencing | [Fencing и cutover](06-data-model/06-fencing-and-tenant-db-cutover.md) | Логический DB-side WriteGuard и epoch-specific LOGIN identities согласованы | PostgreSQL SQL/trigger coverage, уровни изоляции, HA и производительность не доказаны; PoC-FENCE-01 Not Run |
@@ -103,6 +103,19 @@
 - Технические статусы: VT-62–108 = Not Run; наборы D-10–D-14 и технические PoC не считаются выполненными. Workflow Architecture audit #789 = Success для commit `35cf60c`; workflow #787 = Cancelled для предыдущего commit.
 
 **Открытые вопросы DP-11:** типоспецифичные метрики/события CT-002–015; юридическая политика перехода ContractVersion для открытого измерения; источники/доказательства и пределы рассогласования времени; tzdb/calendar horizon и ретроспективные исправления; полномочия и независимость пауз/исключений; эскалационные политики; конкретные API/event schemas, ER, PoC и выполнение VT-62–108. Эти вопросы не блокируют консолидацию логических границ, но блокируют техническую готовность.
+
+## 5.2. Проработка DP-12 — Service Acceptance
+
+**Статус:** начальная логическая модель создана; архитектурная консолидация DP-12 не завершена.
+
+- Профильный комплект: [DP-12 passport](02-domain-model/contexts/service-acceptance/README.md), domain model, commands/events, context contracts, ownership/transactions, state transitions и VT-109–124.
+- Ключевой кандидат агрегата — Acceptance Case по устойчивому acceptance_basis_id и конкретной revision WorkResult. Решения неизменяемы; совокупный принятый объём не превышает доступный предъявленный объём.
+- Владение: DP-09 — юридические условия; DP-10 — WorkResult/evidence; DP-11 — SLA Assessment; DP-12 — решение/объём приёмки; DP-13 — финансовые факты; DP-26 — независимый аудит.
+- Контракты CT-014: IC-04/05/08 входят в DP-12; IC-06 передаёт только подтверждённый принятый объём DP-13. Успешная передача не равна счёту или оплате.
+- C4-размещение остаётся модулем внутри Owner/Tenant Business API; отдельный контейнер не добавляется.
+- Все VT-109–124 — Not Run; API/event schemas, ER, юридические формы документов, полномочия/SoD и техническая защита конкурентного остатка открыты.
+
+**Следующие вопросы DP-12:** стабильный ключ acceptance_basis_id при нескольких позициях/периодах и связанных revision; единицы/точность/округление; коррекция уже принятого объёма и её финансовые последствия; договорные условия молчаливой приёмки; порядок спора/апелляции; точный scope IC-06 и обработка нескольких частичных передач; физическая атомарность TX-06.
 
 ## 6. Критерий завершения архитектурной консолидации
 
