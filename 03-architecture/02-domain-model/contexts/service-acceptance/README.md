@@ -37,7 +37,7 @@ DP-12 не владеет:
 - [Межконтекстные контракты](context-contracts.md).
 - [Владение данными, транзакции и безопасность](data-ownership.md).
 - [Транзакционная граница TX-06 и конкурентная защита](transaction-boundary.md).
-- [Authorization Commit Lease — защита от гонки отзыва полномочий](authorization-lease-protocol.md).
+- [Authorization Commit Confirmation — применение Приложения G к приёмке](authorization-commit-confirmation.md).
 - [Переходы состояний](state-transitions.md).
 - [Транзакционные сценарии и критерии испытаний VT-109–174](transaction-test-cases.md).
 
@@ -50,4 +50,4 @@ DP-12 не владеет:
 
 ## Статусы и ограничения
 
-Для CT-014 DP-12 размещается логическим модулем Owner Business API; авторитетные данные приёмки находятся в Owner Business DB. Логическая транзакционная граница TX-06 описана в [transaction-boundary.md](transaction-boundary.md). Физическая ER-модель, SQL, уровень изоляции, API/event schemas и реализация не утверждены. Authorization Commit Lease требует согласования DP-01/02/06 и PoC; для CT-014 Entitlement DP-09 защищается локальной версией Owner Business DB. Семантика RevocationPending и in-flight acceptance требует отдельного решения. Все VT-109–174 — Not Run (Не выполнено).
+Для CT-014 DP-12 размещается логическим модулем Owner Business API; авторитетные данные приёмки находятся в Owner Business DB. Логическая транзакционная граница TX-06 описана в [transaction-boundary.md](transaction-boundary.md). Физическая ER-модель, SQL, уровень изоляции, API/event schemas и реализация не утверждены. Однооперационное подтверждение и локальная блокировка той же строки применяются по Приложению G.1–G.4; физическая реализация и PoC не подтверждены. Для CT-014 Entitlement DP-09 защищается локальной версией Owner Business DB. Все VT-109–181 — Not Run (Не выполнено).
