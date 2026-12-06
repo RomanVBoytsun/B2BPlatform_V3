@@ -9,7 +9,7 @@
 | organization_id и идентичность организации | Organization Registry | Авторитетный источник идентичности |
 | person_id, Account, Employment | Identity & Employment | Не принадлежат Joining Contracts |
 | CT-001 и применимость основания | Joining Contracts | Ответственность контекста |
-| Статус Пользователя | Organization Registry | Не смешивать с юридическим статусом договора |
+| Статус Пользователя (PlatformUserStatus) | Organization Registry / CORE-02 | Отдельный авторитетный факт True/False; предоставляется после успешной активации/реактивации тенанта (JC-307), сохраняется при Suspended (JC-308), снимается при прекращении без непрерывной замены. Не является состоянием CT-001 или Tenant Lifecycle. Основание для изменения — подтверждённый результат Tenant Lifecycle и актуальные правила CT-001. |
 | Состояние тенанта | Tenant Lifecycle | Не принадлежит Joining Contracts |
 | Административное назначение | Authority & Access | Точное владение назначениями открыто |
 | Grant | Contract Access | Границы и виды Grant требуют детализации |
@@ -22,6 +22,8 @@
 | Неизменяемые записи аудита | Independent Audit | Функциональная область; отдельный BC не утверждён |
 
 Матрица описывает логическое владение, а не физические БД, таблицы или сервисы. Оригиналы документов, ссылки на доказательства и защищённые записи аудита — разные объекты ответственности.
+
+Joining Contracts владеет CT-001, юридическими фактами, договорными версиями и применимостью основания. Он не владеет PlatformUserStatus и Tenant Lifecycle state. Tenant Lifecycle владеет результатом provision/activation/reactivation/termination. Organization Registry владеет PlatformUserStatus и фиксирует его по подтверждённому lifecycle result с проверкой ссылки на organization_id и версии/операции. При отсутствии непрерывной замены прекращение без действующего основания приводит к снятию PlatformUserStatus; простое `JoiningContractTerminated` не является безусловной командой отзыва без проверки замены.
 
 ## Транзакции и согласованность
 
