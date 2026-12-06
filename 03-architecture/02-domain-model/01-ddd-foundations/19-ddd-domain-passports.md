@@ -119,47 +119,13 @@ Tenant Lifecycle владеет tenant_id, TenantState, lifecycle_version и lif
 
 Для Prototype/MVP используется модуль Tenant Lifecycle внутри Platform Management API с Workflow Workers для асинхронного исполнения; отдельный микросервис не утверждён. Подробные агрегаты-кандидаты, Gate, инварианты, CC и транзакционные гарантии приведены в профильном паспорте. Испытания и реализация — Not Run.
 
-## DP-06 — Contract Access
+[Единственный профильный DDD-паспорт](../contexts/contract-access/README.md) · [модель авторизации](../../07-security-model/01-authorization-draft.md) · [матрица владения данными](17-data-ownership-source-of-truth.md)
 
-[Основание](17-data-ownership-source-of-truth.md) · [DM](18-ddd-context-decomposition.md)
+DP-06 владеет индивидуальным EmployeeGrant и его жизненным циклом. Entitlement принадлежит Contract Management; Authority Decision — DP-02; Permission — CORE-04; Employment — DP-01. Grant привязан к employment_id, ограничен ресурсом/действием/scope/периодом и не шире всех применимых оснований. Отзыв должен распространяться ≤5 минут согласно целевому SLO модели авторизации; техническое соблюдение Not Run.
 
-| № | Раздел | Концептуальная детализация |
-|---:|---|---|
-| 1 | Назначение | Индивидуальные Grant и история |
-| 2 | Границы ответственности | Индивидуальные Grant и история; не хозяйственное Entitlement |
-| 3 | Основные сущности | EmployeeGrant, AccessBasis |
-| 4 | Агрегаты и инварианты | Grant не шире основания; независимые права сохраняются |
-| 5 | Владение данными | Центральный Grant; Entitlement у соответствующего договорного владельца |
-| 6 | Команды | IssueGrant; RevokeGrant |
-| 7 | События | GrantIssued; GrantRevoked |
-| 8 | Контракты | Grant Reference / Entitlement Evidence |
-| 9 | Зависимости | Authority, Owner/Tenant Contract Management |
-| 10 | Транзакции и согласованность | Отзыв ≤5 минут по применимому правилу; защита критической записи |
-| 11 | Безопасность | Субъект, организация, ресурс, действие, основание |
-| 12 | Оценка сервисной границы | DP-06 остаётся кандидатом BC; контракт DP-02 Authority Decision → DP-06 Grant evaluation направлен логически, физическая граница и атомарность отзыва открыты |
+[Единственный профильный DDD-паспорт](../contexts/cross-tenant-access/README.md) · [процесс подключения Клиента](../../03-business-processes/02-client-onboarding.md) · [DP-06 Contract Access](../contexts/contract-access/README.md)
 
-Открыто: индивидуальная трассировка, формальные отношения DDD, точная граница агрегата, TD/PoC и ответственные. Испытания Not Run (Не выполнено).
-
-## DP-07 — Cross-Tenant Access
-
-[Основание](../../03-business-processes/02-client-onboarding.md) · [DM](18-ddd-context-decomposition.md)
-
-| № | Раздел | Концептуальная детализация |
-|---:|---|---|
-| 1 | Назначение | Гостевые заявки |
-| 2 | Границы ответственности | Гостевые заявки; не прямой доступ к чужой БД |
-| 3 | Основные сущности | GuestAccessRequest, AccessDecision |
-| 4 | Агрегаты и инварианты | GuestAccessRequest: согласие полномочной стороны |
-| 5 | Владение данными | Центральная история решения; хозяйственные данные у тенанта |
-| 6 | Команды | SubmitGuestAccessRequest; DecideGuestAccessRequest |
-| 7 | События | GuestAccessRequested; GuestAccessDecided |
-| 8 | Контракты | Guest Access Decision |
-| 9 | Зависимости | Authority, Contract Access, Tenant Business |
-| 10 | Транзакции и согласованность | Повторы, отзыв, конфликт; нет автоматического Grant |
-| 11 | Безопасность | Минимальный scope; независимые основания |
-| 12 | Оценка сервисной границы | Граница с Contract Access открыта |
-
-Открыто: индивидуальная трассировка, формальные отношения DDD, точная граница агрегата, TD/PoC и ответственные. Испытания Not Run (Не выполнено).
+DP-07 владеет GuestAccessRequest и GuestAccessDecision, включая согласие владельца ресурса, scope и отзыв. Одобрение гостевой заявки не создаёт EmployeeGrant и не является самостоятельным разрешением на доступ. Если требуется индивидуальное право сотрудника, DP-07 передаёт Decision Reference в DP-06 для независимой оценки оснований. Оба контекста остаются отдельными логическими кандидатами BC; для Prototype/MVP размещаются отдельными модулями Control Plane, физические сервисы не утверждены. Испытания Not Run.
 
 ## DP-08 — Contractor Directory
 
