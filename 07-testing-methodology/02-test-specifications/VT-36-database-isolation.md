@@ -2,7 +2,7 @@
 
 **Статус:** Test Design Ready / Not Run. Документ определяет проверки логической, сетевой и полномочной изоляции. Он не утверждает, что физическая топология, прикладные компоненты или политики доступа уже реализованы.
 
-Источники: [согласованная модель изоляции БД и Tenant DB Resolver](../../03-architecture/06-data-model/02-database-isolation-and-tenant-resolution.md), [матрица service identities и DB roles](../../03-architecture/06-data-model/03-service-identities-and-postgresql-roles.md), [жизненный цикл tenant-bound credentials](../../03-architecture/06-data-model/04-tenant-bound-credential-lifecycle.md), [Tenant Placement Registry](../../03-architecture/06-data-model/05-tenant-placement-registry.md), [матрица владельцев данных CT-001–015](../../03-architecture/02-domain-model/01-ddd-foundations/17-data-ownership-source-of-truth.md), [модель владения данными](../../03-architecture/06-data-model/01-data-ownership-draft.md), [ADR Owner Business OB-01–10](../../03-architecture/08-adr/02-owner-business-storage.md), [модель авторизации](../../03-architecture/07-security-model/01-authorization-draft.md), [базовая спецификация VT-36](../../03-architecture/02-domain-model/01-ddd-foundations/29-core-vt-test-specifications.md), [VT-35 — маршрутизация и авторизация](VT-35-route-authorization.md), [реестр VT-01–61](../../03-architecture/02-domain-model/01-ddd-foundations/24-ddd-verification-register.md), [наборы тестовых данных D-01–D-07](../../03-architecture/02-domain-model/01-ddd-foundations/31-vt-test-data-design.md).
+Источники: [согласованная модель изоляции БД и Tenant DB Resolver](../../03-architecture/06-data-model/02-database-isolation-and-tenant-resolution.md), [матрица service identities и DB roles](../../03-architecture/06-data-model/03-service-identities-and-postgresql-roles.md), [жизненный цикл tenant-bound credentials](../../03-architecture/06-data-model/04-tenant-bound-credential-lifecycle.md), [Tenant Placement Registry](../../03-architecture/06-data-model/05-tenant-placement-registry.md), [Fencing и переключение Tenant DB](../../03-architecture/06-data-model/06-fencing-and-tenant-db-cutover.md), [матрица владельцев данных CT-001–015](../../03-architecture/02-domain-model/01-ddd-foundations/17-data-ownership-source-of-truth.md), [модель владения данными](../../03-architecture/06-data-model/01-data-ownership-draft.md), [ADR Owner Business OB-01–10](../../03-architecture/08-adr/02-owner-business-storage.md), [модель авторизации](../../03-architecture/07-security-model/01-authorization-draft.md), [базовая спецификация VT-36](../../03-architecture/02-domain-model/01-ddd-foundations/29-core-vt-test-specifications.md), [VT-35 — маршрутизация и авторизация](VT-35-route-authorization.md), [реестр VT-01–61](../../03-architecture/02-domain-model/01-ddd-foundations/24-ddd-verification-register.md), [наборы тестовых данных D-01–D-07](../../03-architecture/02-domain-model/01-ddd-foundations/31-vt-test-data-design.md).
 
 ## 1. Цель и границы
 
@@ -135,6 +135,25 @@ IAM DB — самостоятельная область хранения; он�
 4. Проверить, что backup/restore и диагностические процессы не выдают прикладным компонентам универсальный доступ.
 
 **Ожидается:** ни один прикладной путь не позволяет выбрать чужую БД или выполнить чужую запись. Миграционные и эксплуатационные полномочия отделены от runtime identities, ограничены scope и аудируются.
+
+### VT-36-J — fencing и stale writer (устаревший писатель)
+
+Нормативная модель: [Fencing и переключение Tenant DB](../../03-architecture/06-data-model/06-fencing-and-tenant-db-cutover.md).
+
+1. Открыть PostgreSQL-соединение под LOGIN identity эпохи E и сохранить его открытым.
+2. Начать транзакцию записи, пройти DB-side WriteGuard и удерживать транзакцию незавершённой.
+3. Запустить cutover и подтвердить, что операция получения конфликтующей блокировки TenantWriteFence ожидает завершения этой транзакции.
+4. Завершить исходную транзакцию; подтвердить commit source fence с write_enabled=false и fencing_epoch=E+1.
+5. На том же ранее открытом соединении выполнить новую INSERT/UPDATE/DELETE операцию. Проверить отказ guard, а не только отказ при новом подключении.
+6. Попытаться подключиться со старой LOGIN identity после блокировки роли; проверить отказ нового соединения.
+7. Опубликовать новую placement_version, активировать target только с LOGIN identity эпохи E+1 и проверить успешную разрешённую запись.
+8. Подтвердить, что source DB и старая identity не могут выполнять запись после активации target.
+9. Повторить сценарий при конкурирующих транзакциях и уровнях изоляции, поддерживаемых приложением.
+10. Проверить crash points: после freeze, после source fence, после публикации Registry, после target activation и до снятия freeze. Ни в одном случае не допускаются два writer или автоматическое открытие source.
+11. Проверить, что все writable tables/partitions, COPY, процедуры и функции покрыты guard либо недоступны runtime roles; попытаться обойти guard через TRUNCATE, DDL, отключение триггера, SET ROLE и иные привилегии.
+12. Проверить поведение после PostgreSQL HA failover и restore: старая fencing_epoch не должна стать активной.
+
+**Ожидается:** после commit source fence любая новая запись старой LOGIN identity отклоняется даже на ранее открытом соединении; fence не завершается, пока ранее допущенные транзакции не завершились; новая запись разрешается только на target новой эпохи; при сбое обе стороны остаются закрыты до восстановления однозначного состояния. Доказательства включают DB logs, session identities, транзакционные времена, guard state до/после, placement versions, active sessions и checksum бизнес-данных.
 
 ### VT-36-I — логическая изоляция при общем PostgreSQL instance
 Применять, если Prototype использует общий PostgreSQL instance.
