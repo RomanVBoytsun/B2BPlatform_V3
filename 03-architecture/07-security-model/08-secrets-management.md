@@ -6,7 +6,7 @@
 
 Централизованное логическое управление с изолированными областями доступа, а не общий пароль, единый физический сервер или универсальные полномочия. Хранение, выдача, ротация, отзыв, политики и аудит. Динамические секреты предпочтительны там, где поддерживаются и обоснованы; статические допустимы с управляемым жизненным циклом. Пользовательские пароли и закрытые ключи УКЭП не являются обычными прикладными секретами; ключи дополнительно регулируются Key Management.
 
-Правила выдачи credentials для Central Owner DB, Owner Business DB, IAM DB и Tenant DB, изоляция секретов по service identity и tenant scope, а также связь с Tenant DB Resolver закреплены в [модели изоляции БД и маршрутизации к БД тенанта](../06-data-model/02-database-isolation-and-tenant-resolution.md) и [матрице DB roles](../06-data-model/03-service-identities-and-postgresql-roles.md). Жизненный цикл tenant-bound credentials, включая ротацию, отзыв и прекращение соединений, определён в [отдельной модели](../06-data-model/04-tenant-bound-credential-lifecycle.md). Конкретный продукт, протокол аутентификации рабочих нагрузок и TTL остаются открытыми.
+Аутентификация workloads и подтверждение служебной идентичности для обращения к Secrets Management определены в [модели Workload Identity](21-workload-identity-and-service-authentication.md). Правила выдачи credentials для Central Owner DB, Owner Business DB, IAM DB и Tenant DB, изоляция секретов по service identity и tenant scope, а также связь с Tenant DB Resolver закреплены в [модели изоляции БД и маршрутизации к БД тенанта](../06-data-model/02-database-isolation-and-tenant-resolution.md) и [матрице DB roles](../06-data-model/03-service-identities-and-postgresql-roles.md). Жизненный цикл tenant-bound credentials, включая ротацию, отзыв и прекращение соединений, определён в [отдельной модели](../06-data-model/04-tenant-bound-credential-lifecycle.md). Конкретный продукт, протокол аутентификации рабочих нагрузок и TTL остаются открытыми.
 
 ## Категории
 
@@ -85,7 +85,7 @@
 
 ## Открытые вопросы
 
-Продукт, топология, TTL, сроки ротации/отзыва, SLO, bootstrap служебной идентичности, процедуры резервирования и восстановления, механизм прекращения сессий/пулов и проверяемые PoC-критерии. Не заявляется подтверждённая физическая изоляция Prototype. [Key Management — KEY-01–KEY-20](09-key-management.md) согласован; следующий вопрос — Service Identity.
+Конкретный продукт Secrets Management/PKI, физическая топология, TTL, сроки ротации/отзыва, SLO, bootstrap доверия, процедуры резервирования/восстановления, механизм прекращения сессий/пулов и проверяемые PoC-критерии остаются открытыми. Логический профиль Workload Identity и аутентификации закреплён в [21-workload-identity-and-service-authentication.md](21-workload-identity-and-service-authentication.md). Не заявляется подтверждённая физическая изоляция Prototype. [Key Management — KEY-01–KEY-20](09-key-management.md) согласован; следующий вопрос — Service Identity.
 
 [Technical Root of Trust](07-technical-root-of-trust.md) · [Bootstrap](04-authority-bootstrap.md) · [Критические операции](06-critical-operations.md) · [Модель безопасности](README.md)
 
