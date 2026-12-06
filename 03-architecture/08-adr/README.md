@@ -2,10 +2,18 @@
 
 Architecture Decision Records в Markdown. Архитектурные решения фиксируются отдельно от требований и архитектурных представлений.
 
-Статус: часть решений согласована, остальные предстоит разработать и согласовать.
+Статус: ADR-022–026 и Owner Business OB-01–10 фиксируют согласованные логические архитектурные решения. ADR-001–021 сохраняют собственные статусы; продуктовые решения и технические доказательства не считаются принятыми автоматически.
 
 [К разделу архитектуры](../README.md)
 
 [Перечень ADR — Draft](01-adr-roadmap-draft.md)
 
 [Owner Business — вариант Б, OB-01–10](02-owner-business-storage.md) — Accepted.
+
+## Согласованные логические решения
+
+- [ADR-022 — Tenant Placement Registry](022-tenant-placement-registry.md).
+- [ADR-023 — DB-side Fencing и переключение Tenant DB](023-tenant-db-fencing.md).
+- [ADR-024 — Workload Identity](024-workload-identity.md).
+- [ADR-025 — PostgreSQL HA и отказовые домены](025-postgresql-ha.md).
+- [ADR-026 — Tenant DB Placement Migration и восстановление](026-tenant-db-migration.md).
