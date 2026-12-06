@@ -23,10 +23,11 @@
 | BC-03 | DP-03 | Organization Registry | Самостоятельная модель-кандидат; CORE-02 в Platform Management API владеет organization_id, IdentityMatch и отдельным PlatformUserStatus; локальные карточки принадлежат Contractor Directory в OB/TB; CT-001 и Tenant Lifecycle state не принадлежат DP-03 |
 | BC-04 | DP-04 | Joining Contracts | Самостоятельная модель-кандидат; владеет CT-001, юридическими фактами, версиями и применимостью Contract Basis; не владеет PlatformUserStatus (DP-03/CORE-02) и Tenant Lifecycle state/provision (DP-05); межконтекстные CC-01–09 |
 | BC-05 | DP-05 | Tenant Lifecycle | Самостоятельная модель-кандидат; владеет tenant_id/TenantState/lifecycle_version и Provisioning/Reactivation/Decommissioning; Placement Registry — отдельная capability с собственными placement_version/fencing_epoch; исполнители ресурсов не владеют TenantState |
-| BC-06 | DP-06/07 | Contract Access + Cross-Tenant Access | Пока одна модель-кандидат с двумя модулями; решение о двух BC зависит от AUTH/ROOT, независимых инвариантов и владельцев назначений |
-| BC-07 | DP-08 | Contractor Directory | Локальный модуль в Owner Business и каждом Tenant Business; глобальная идентичность остаётся DP-03 |
-| BC-08 | DP-09 | Contract Management | Раздельные OB/TB экземпляры; юридические условия, версии и позиции не смешиваются между хозяйственными контурами |
-| BC-09 | DP-10 | Service Fulfilment | Раздельные OB/TB экземпляры; владеет обязательствами исполнения и WorkItem/WorkResult, не профильными фактами CT |
+| BC-06 | DP-06 | Contract Access | Отдельный кандидат BC: владеет EmployeeGrant/Grant lifecycle; Entitlement, Authority Decision, Permission и Employment принадлежат своим контекстам |
+| BC-07 | DP-07 | Cross-Tenant Access | Отдельный кандидат BC: владеет GuestAccessRequest/Decision и согласием владельца ресурса; Approved не создаёт Grant; при необходимости DP-06 выполняет независимую выдачу |
+| BC-08 | DP-08 | Contractor Directory | Локальный модуль в Owner Business и каждом Tenant Business; глобальная идентичность остаётся DP-03 |
+| BC-09 | DP-09 | Contract Management | Раздельные OB/TB экземпляры; юридические условия, версии и позиции не смешиваются между хозяйственными контурами |
+| BC-10 | DP-10 | Service Fulfilment | Раздельные OB/TB экземпляры; владеет обязательствами исполнения и WorkItem/WorkResult, не профильными фактами CT |
 | BC-10 | DP-11 | SLA Management | Логический модуль-кандидат; отдельный BC только при самостоятельном жизненном цикле измерения и доказанной автономности |
 | BC-11 | DP-12 | Service Acceptance | Самостоятельная модель-кандидат; совокупный принятый объём и решение приёмки отделены от технического результата |
 | BC-12 | DP-13 | Financial Settlement | Самостоятельная модель-кандидат; расчёт, начисление, документы и оплата разделены от приёмки и титула |
