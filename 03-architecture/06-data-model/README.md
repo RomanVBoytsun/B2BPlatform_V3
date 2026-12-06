@@ -10,7 +10,7 @@
 - Классы DB roles, матрица полномочий компонентов, ограничения grants и tenant-bound выдача credentials закреплены в [матрице служебных идентичностей и ролей PostgreSQL](03-service-identities-and-postgresql-roles.md).
 - Полный жизненный цикл tenant-bound credentials — выдача, ротация, отзыв, завершение соединений, placement change и аудит — определён в [модели жизненного цикла tenant-bound credentials](04-tenant-bound-credential-lifecycle.md).
 - Авторитетный Tenant Placement Registry и протокол переноса Tenant DB определены в [модели реестра размещения тенантов](05-tenant-placement-registry.md).
-- Механизм DB-side fencing, эпохи LOGIN identities и fail-closed cutover определён в [модели Fencing и переключения Tenant DB](06-fencing-and-tenant-db-cutover.md).
+- Механизм DB-side fencing, эпохи LOGIN identities и fail-closed cutover определён в [модели Fencing и переключения Tenant DB](06-fencing-and-tenant-db-cutover.md); проверяемый сценарий stale writer включён в VT-36-J.
 - Физическая ER-модель и спецификация таблиц ещё не подготовлены.
 - Отдельные решения по владению Entitlement, Grant, Appointment, документами и двусторонними хозяйственными фактами остаются открытыми.
 
