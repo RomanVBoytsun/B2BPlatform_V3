@@ -108,7 +108,7 @@
 
 **Статус:** логическая модель TX-06 и авторитетная граница хранения DP-12 для CT-014 уточнены; архитектурная консолидация DP-12 не завершена.
 
-- Профильный комплект: [DP-12 passport](02-domain-model/contexts/service-acceptance/README.md), domain model, commands/events, context contracts, ownership/transactions, [TX-06 consistency boundary](02-domain-model/contexts/service-acceptance/transaction-boundary.md), [Authorization Commit Confirmation](02-domain-model/contexts/service-acceptance/authorization-commit-confirmation.md), state transitions и VT-109–181.
+- Профильный комплект: [DP-12 passport](02-domain-model/contexts/service-acceptance/README.md), domain model, commands/events, context contracts, ownership/transactions, [TX-06 consistency boundary](02-domain-model/contexts/service-acceptance/transaction-boundary.md), [Authorization Commit Confirmation](02-domain-model/contexts/service-acceptance/authorization-commit-confirmation.md), state transitions и VT-109–182.
 - Ключевой кандидат агрегата — Acceptance Case по устойчивому acceptance_basis_id и конкретной revision WorkResult. Решения неизменяемы; совокупный принятый объём не превышает доступный предъявленный объём.
 - Владение: DP-09 — юридические условия; DP-10 — WorkResult/evidence; DP-11 — SLA Assessment; DP-12 — решение/объём приёмки; DP-13 — финансовые факты; DP-26 — независимый аудит.
 - Контракты CT-014: IC-04/05/08 входят в DP-12; IC-06 передаёт только подтверждённый принятый объём DP-13. Успешная передача не равна счёту или оплате.
