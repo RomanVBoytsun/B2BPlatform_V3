@@ -10,6 +10,7 @@
 - Классы DB roles, матрица полномочий компонентов, ограничения grants и tenant-bound выдача credentials закреплены в [матрице служебных идентичностей и ролей PostgreSQL](03-service-identities-and-postgresql-roles.md).
 - Полный жизненный цикл tenant-bound credentials — выдача, ротация, отзыв, завершение соединений, placement change и аудит — определён в [модели жизненного цикла tenant-bound credentials](04-tenant-bound-credential-lifecycle.md).
 - Авторитетный Tenant Placement Registry и протокол переноса Tenant DB определены в [модели реестра размещения тенантов](05-tenant-placement-registry.md).
+- Логическая модель агрегата, внутренних API, конкурентного управления, CAS, Outbox и отказного поведения определена в [модели API и согласованности Tenant Placement](07-tenant-placement-api-and-consistency.md).
 - Механизм DB-side fencing, эпохи LOGIN identities и fail-closed cutover определён в [модели Fencing и переключения Tenant DB](06-fencing-and-tenant-db-cutover.md); проверяемый сценарий stale writer включён в VT-36-J. Проект технической проверки WriteGuard подготовлен в [PoC-FENCE-01](../../08-development/02-proof-of-concept/poc-writeguard-fencing.md).
 - Физическая ER-модель и спецификация таблиц ещё не подготовлены.
 - Отдельные решения по владению Entitlement, Grant, Appointment, документами и двусторонними хозяйственными фактами остаются открытыми.
@@ -22,9 +23,10 @@
 4. [Жизненный цикл tenant-bound credentials](04-tenant-bound-credential-lifecycle.md).
 5. [Tenant Placement Registry](05-tenant-placement-registry.md).
 6. [Fencing и переключение Tenant DB](06-fencing-and-tenant-db-cutover.md).
-7. [Матрица владельцев данных CT-001–015](../02-domain-model/01-ddd-foundations/17-data-ownership-source-of-truth.md).
-8. [DDD Context Map](../02-domain-model/01-ddd-foundations/01-context-map-draft.md).
-9. [ADR Owner Business](../08-adr/02-owner-business-storage.md).
+7. [Tenant Placement API и конкурентная согласованность](07-tenant-placement-api-and-consistency.md).
+8. [Матрица владельцев данных CT-001–015](../02-domain-model/01-ddd-foundations/17-data-ownership-source-of-truth.md).
+9. [DDD Context Map](../02-domain-model/01-ddd-foundations/01-context-map-draft.md).
+10. [ADR Owner Business](../08-adr/02-owner-business-storage.md).
 
 ## Принципы
 
