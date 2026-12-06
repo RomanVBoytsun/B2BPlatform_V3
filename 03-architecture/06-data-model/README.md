@@ -31,6 +31,10 @@
 10. [Матрица владельцев данных CT-001–015](../02-domain-model/01-ddd-foundations/17-data-ownership-source-of-truth.md).
 11. [DDD Context Map](../02-domain-model/01-ddd-foundations/01-context-map-draft.md).
 12. [ADR Owner Business](../08-adr/02-owner-business-storage.md).
+13. [ADR-022 — Tenant Placement Registry](../08-adr/022-tenant-placement-registry.md).
+14. [ADR-023 — DB-side Fencing](../08-adr/023-tenant-db-fencing.md).
+15. [ADR-025 — PostgreSQL HA](../08-adr/025-postgresql-ha.md).
+16. [ADR-026 — Tenant DB Migration](../08-adr/026-tenant-db-migration.md).
 
 ## Принципы
 
