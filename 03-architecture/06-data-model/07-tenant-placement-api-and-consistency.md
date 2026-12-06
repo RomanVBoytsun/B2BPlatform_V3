@@ -197,7 +197,7 @@ ReadWrite — разрешённый режим по состоянию Registry
 - TenantPlacementTargetActivated;
 - TenantPlacementSourceFenceConfirmed — только после подтверждения фактического source DB fence и проверки старой writer identity.
 
-Событие содержит event_id, tenant_id, placement_version, fencing_epoch, db_target_id по назначению, operation_id, state, occurred_at и reason_code. Оно не содержит секретов, connection strings или бизнес-данных Tenant DB.
+Событие содержит event_id, tenant_id, placement_version, fencing_epoch, db_target_id по назначению, operation_id, state, occurred_at и reason_code. Оно не содержит секретов, connection strings или бизнес-данных Tenant DB. Событие TenantPlacementWriteFrozen отражает команду/состояние оркестрации и не доказывает, что source DB фактически fenced. TenantPlacementSourceFenceConfirmed публикуется только после прямой проверки source DB guard state и отказа старой LOGIN identity.
 
 Повторная доставка не меняет порядок авторитетных версий. Потребитель игнорирует старые версии и дедуплицирует event_id; при пропуске версии перечитывает Registry API.
 
