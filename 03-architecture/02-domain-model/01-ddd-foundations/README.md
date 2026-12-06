@@ -18,7 +18,7 @@
 | 24-ddd-verification-register.md | Реестр VT-01–61 и требования к техническим доказательствам |
 | 25–32 | Аудит профильных артефактов и SLA, покрытие инвариантов, сценарии VT, тестовые данные, шаблон доказательств и Gate допуска |
 | 33–36 | Аудит доменных границ и C4, протоколы VT-33/34 |
-| 37–40 | Протоколы визуальной проверки C4 VT-34-R1–R4; VT-34-R4 подтверждает текущую консолидированную редакцию DSL |
+| 37–41 | Протоколы визуальной проверки C4 VT-34-R1–R5; VT-34-R5 подтверждает редакцию P1 с Temporal Server/Temporal Persistence DB |
 | [40-strategic-ddd-p1-baseline.md](40-strategic-ddd-p1-baseline.md) | Итоговый baseline этапа 4: классификация функциональных областей, окончательная доменная карта P1 и границы включения |
 
 Профильные контекстные паспорта и договорные спецификации являются источниками содержания в своих областях. Реестры и сводные документы ссылаются на них и не должны копировать их нормативные правила или детальные модели.
@@ -48,7 +48,8 @@
 - [35-vt-33-c4-dsl-validation-result.md](35-vt-33-c4-dsl-validation-result.md)
 - [36-vt-34-c4-visual-consistency-result.md](36-vt-34-c4-visual-consistency-result.md)
 - [40-strategic-ddd-p1-baseline.md](40-strategic-ddd-p1-baseline.md) — итог этапа 4, обязательная точка входа для этапа 5.
-- [40-vt-34-r4-c4-visual-consistency-result.md](40-vt-34-r4-c4-visual-consistency-result.md) — VT-34-R4 Passed для актуального C4 DSL, source commit `2269119bd7a912a2b37050271af5fd4e37b21741`.
+- [40-vt-34-r4-c4-visual-consistency-result.md](40-vt-34-r4-c4-visual-consistency-result.md) — VT-34-R4 Passed для редакции после этапа 10, source commit `2269119bd7a912a2b37050271af5fd4e37b21741`.
+- [41-vt-34-r5-c4-visual-consistency-result.md](41-vt-34-r5-c4-visual-consistency-result.md) — VT-34-R5 Passed для редакции с Temporal Server и Temporal Persistence DB, source commit `c38d67c9a5da935181f40d8a24b4be86c52982d3`.
 - [strategic-ddd.md](strategic-ddd.md)
 - [context-template.md](context-template.md)
 - [contract-development-standard.md](contract-development-standard.md)
