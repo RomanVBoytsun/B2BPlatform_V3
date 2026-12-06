@@ -1,0 +1,35 @@
+{$SITE_ADDRESS} {
+	encode zstd gzip
+
+	route {
+		# The Keycloak master realm and Admin Console are restricted to the
+		# administrator/VPN CIDRs configured in .env.
+		# SECURITY: remote_ip is the peer visible to Caddy, which may differ
+		# from the original client with Docker NAT or upstream proxies.
+		# G-EDGE requires external allow/deny tests and firewall evidence.
+		# Unverified peer attribution blocks acceptance; do not trust headers.
+		@adminDenied {
+			path /auth/admin* /auth/realms/master*
+			not remote_ip {$ADMIN_ALLOWED_CIDRS}
+		}
+		# /api is routed only to the YARP API Gateway. BFF and domain APIs are not public.
+		@api path /api /api/*
+		@auth path /auth /auth/*
+
+		respond @adminDenied "Forbidden" 403
+
+		handle @api {
+			reverse_proxy {$API_GATEWAY_UPSTREAM}
+		}
+
+		handle @auth {
+			reverse_proxy keycloak:8080
+		}
+
+		handle {
+			root * /srv
+			try_files {path} /index.html
+			file_server
+		}
+	}
+}

@@ -24,3 +24,8 @@
 [Переход между окружениями](../07-environment-transition/README.md) · [К модели развёртывания](../README.md)
 
 [Топология и бюджет ресурсов — Draft](01-topology-draft.md)
+
+## Перенесённые материалы предыдущей редакции
+
+- [Legacy reference](legacy-reference/README.md) — исходные конфигурационные параметры, контейнерная схема, карта узлов, план установки, Stage Gates и аудит готовности. Использовать только как справочник; актуальный baseline — Deployment Model P1.
+- [Implementation toolkit](implementation/README.md) — Compose templates, Caddy, PostgreSQL init, env bootstrap, node-map capture, SPA verification и PowerShell runner. Файлы требуют адаптации к P1 и не являются готовым deployment package.

@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">Архитектура контейнеров Prototype на одной VM</title>
+<desc id="desc">Deployment view односерверного Prototype: Caddy, YARP, BFF, CP, TD, Keycloak, PostgreSQL, RabbitMQ, наблюдаемость, мониторинг, OpenSearch и внешнее хранилище backup.</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/></marker>
+  <marker id="arrowDash" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker>
+  <style>
+    .h1{font:700 30px Arial,sans-serif;fill:#102a43}.sub{font:16px Arial,sans-serif;fill:#526579}
+    .vm{fill:#f8fbff;stroke:#477eae;stroke-width:3}.panel{fill:#eef6ff;stroke:#8bb6dc;stroke-width:1.5}
+    .panelTitle{font:700 17px Arial,sans-serif;fill:#173b63}.node{fill:#fff;stroke:#5d83a8;stroke-width:1.5}
+    .nodeText{font:700 15px Arial,sans-serif;fill:#19344f}.small{font:12px Arial,sans-serif;fill:#43566b}
+    .tiny{font:11px Arial,sans-serif;fill:#43566b}.edge{fill:none;stroke:#2563eb;stroke-width:2.5;marker-end:url(#arrow)}
+    .dashed{fill:none;stroke:#64748b;stroke-width:2.2;stroke-dasharray:8 6;marker-end:url(#arrowDash)}
+    .label{font:12px Arial,sans-serif;fill:#1e3a5f;paint-order:stroke;stroke:#f8fbff;stroke-width:4px;stroke-linejoin:round}
+    .warn{fill:#fff1f2;stroke:#dc6470;stroke-width:1.2}.warnText{font:700 12px Arial,sans-serif;fill:#a32232}
+    .good{fill:#ecfdf5;stroke:#41a77b;stroke-width:1.2}.goodText{font:700 13px Arial,sans-serif;fill:#146c43}
+    .actor{fill:#fff;stroke:#3976ad;stroke-width:1.8}.actorText{font:700 14px Arial,sans-serif;fill:#173b63}
+    .dbrow{fill:#f8fafc;stroke:#c5d2df;stroke-width:1}
+  </style>
+</defs>
+<rect width="1600" height="1000" fill="#ffffff"/>
+<text x="800" y="42" text-anchor="middle" class="h1">Архитектура контейнеров Prototype на одной VM</text>
+<text x="800" y="68" text-anchor="middle" class="sub">Ubuntu Server 24.04 LTS • Docker Compose • Prototype</text>
+
+<!-- VM boundary -->
+<rect x="195" y="90" width="1110" height="790" rx="22" class="vm"/>
+<text x="220" y="122" class="h1" style="font-size:21px">VM Prototype</text>
+<text x="220" y="145" class="small">Одна Ubuntu VM • Docker Engine + Compose • постоянные данные на отдельном SSD</text>
+<rect x="600" y="101" width="310" height="42" rx="9" class="warn"/>
+<text x="755" y="119" text-anchor="middle" class="warnText">Compose публикует: 80/tcp, 443/tcp</text>
+<text x="755" y="135" text-anchor="middle" class="warnText">443/udp • Firewall ограничивает доступ</text>
+<rect x="925" y="101" width="355" height="42" rx="9" class="warn"/>
+<text x="1102" y="119" text-anchor="middle" class="warnText">Не публиковать: 5432, 5672, 4317/4318, 9200</text>
+<text x="1102" y="135" text-anchor="middle" class="warnText">и внутренние API</text>
+
+<!-- External actors -->
+<rect x="18" y="250" width="155" height="78" rx="12" class="actor"/>
+<text x="95" y="278" text-anchor="middle" class="actorText">Пользователь</text>
+<text x="95" y="299" text-anchor="middle" class="actorText">/ браузер</text>
+<rect x="18" y="610" width="155" height="90" rx="12" class="actor"/>
+<text x="95" y="638" text-anchor="middle" class="actorText">Администратор</text>
+<text x="95" y="659" text-anchor="middle" class="actorText">VPN / SSH</text>
+<text x="95" y="680" text-anchor="middle" class="small">только CIDR/VPN</text>
+<rect x="1360" y="405" width="220" height="130" rx="14" class="actor"/>
+<text x="1470" y="438" text-anchor="middle" class="actorText">Внешнее Backup</text>
+<text x="1470" y="459" text-anchor="middle" class="actorText">&amp; Archive Storage</text>
+<text x="1470" y="484" text-anchor="middle" class="small">Отдельный контур</text>
+<text x="1470" y="503" text-anchor="middle" class="small">вне VM и её дисков</text>
+
+<!-- Panels -->
+<rect x="220" y="170" width="280" height="220" rx="14" class="panel"/>
+<text x="238" y="197" class="panelTitle">Ingress / Edge</text>
+<text x="238" y="215" class="small">сети edge, proxy_backend</text>
+<rect x="245" y="235" width="230" height="62" rx="10" class="node"/>
+<text x="360" y="260" text-anchor="middle" class="nodeText">Caddy</text>
+<text x="360" y="280" text-anchor="middle" class="small">Reverse Proxy / TLS</text>
+<rect x="245" y="318" width="230" height="48" rx="10" class="node"/>
+<text x="360" y="347" text-anchor="middle" class="nodeText">React SPA • static files</text>
+
+<rect x="220" y="405" width="280" height="130" rx="14" class="panel"/>
+<text x="238" y="432" class="panelTitle">IAM • proxy_backend / app / data</text>
+<rect x="245" y="449" width="230" height="62" rx="10" class="node"/>
+<text x="360" y="475" text-anchor="middle" class="nodeText">Keycloak</text>
+<text x="360" y="495" text-anchor="middle" class="small">OIDC • Token Exchange</text>
+
+<rect x="520" y="170" width="500" height="365" rx="14" class="panel"/>
+<text x="540" y="197" class="panelTitle">Приложение • сеть app</text>
+<rect x="545" y="235" width="195" height="62" rx="10" class="node"/>
+<text x="642" y="260" text-anchor="middle" class="nodeText">YARP API Gateway</text>
+<text x="642" y="280" text-anchor="middle" class="small">JWT validation / routing</text>
+<rect x="785" y="235" width="195" height="62" rx="10" class="node"/>
+<text x="882" y="270" text-anchor="middle" class="nodeText">BFF</text>
+<rect x="785" y="345" width="195" height="62" rx="10" class="node"/>
+<text x="882" y="370" text-anchor="middle" class="nodeText">Control Plane API</text>
+<text x="882" y="390" text-anchor="middle" class="small">Central authority / registry</text>
+<rect x="545" y="430" width="195" height="62" rx="10" class="node"/>
+<text x="642" y="455" text-anchor="middle" class="nodeText">Tenant Domain API</text>
+<text x="642" y="475" text-anchor="middle" class="small">tenant business operations</text>
+<rect x="785" y="445" width="195" height="58" rx="10" class="warn"/>
+<text x="882" y="468" text-anchor="middle" class="warnText">Relay / Worker</text>
+<text x="882" y="486" text-anchor="middle" class="tiny">отдельные образы • PoC</text>
+
+<rect x="1040" y="170" width="245" height="365" rx="14" class="panel"/>
+<text x="1058" y="197" class="panelTitle">Данные • сеть data</text>
+<rect x="1060" y="220" width="205" height="278" rx="10" class="node"/>
+<text x="1162" y="247" text-anchor="middle" class="nodeText">PostgreSQL</text>
+<rect x="1075" y="265" width="175" height="38" rx="6" class="dbrow"/>
+<text x="1087" y="289" class="small">DB: b2b_owner</text>
+<rect x="1075" y="310" width="175" height="42" rx="6" class="dbrow"/>
+<text x="1087" y="328" class="small">DB: b2b_tenant_</text>
+<text x="1087" y="343" class="small">&lt;tenant_key&gt;</text>
+<rect x="1075" y="359" width="175" height="38" rx="6" class="dbrow"/>
+<text x="1087" y="383" class="small">DB: keycloak</text>
+<rect x="1075" y="404" width="175" height="38" rx="6" class="dbrow"/>
+<text x="1087" y="428" class="small">DB: zabbix</text>
+<rect x="1075" y="453" width="175" height="30" rx="6" class="warn"/>
+<text x="1162" y="473" text-anchor="middle" class="warnText">5432 • не публиковать</text>
+
+<!-- lower panels -->
+<rect x="220" y="560" width="310" height="285" rx="14" class="panel"/>
+<text x="238" y="588" class="panelTitle">Мониторинг • monitoring</text>
+<rect x="240" y="610" width="125" height="60" rx="9" class="node"/>
+<text x="302" y="634" text-anchor="middle" class="nodeText">Zabbix Agent 2</text>
+<text x="302" y="653" text-anchor="middle" class="tiny">Ubuntu host</text>
+<rect x="385" y="610" width="125" height="60" rx="9" class="node"/>
+<text x="447" y="645" text-anchor="middle" class="nodeText">Zabbix Server</text>
+<rect x="300" y="710" width="155" height="58" rx="9" class="node"/>
+<text x="377" y="735" text-anchor="middle" class="nodeText">Zabbix Web</text>
+<text x="377" y="753" text-anchor="middle" class="tiny">UI через SSH tunnel</text>
+<path d="M365 640 L385 640" class="edge"/>
+<path d="M447 670 L447 692 L377 692 L377 710" class="edge"/>
+<rect x="240" y="790" width="270" height="35" rx="7" class="warn"/>
+<text x="375" y="812" text-anchor="middle" class="warnText">10051 / 8081 • loopback only</text>
+
+<rect x="550" y="560" width="400" height="285" rx="14" class="panel"/>
+<text x="568" y="588" class="panelTitle">Наблюдаемость • observability</text>
+<rect x="575" y="625" width="170" height="70" rx="9" class="node"/>
+<text x="660" y="653" text-anchor="middle" class="nodeText">OpenTelemetry</text>
+<text x="660" y="674" text-anchor="middle" class="small">Collector</text>
+<rect x="775" y="625" width="145" height="70" rx="9" class="node"/>
+<text x="847" y="665" text-anchor="middle" class="nodeText">Jaeger</text>
+<path d="M745 660 L775 660" class="edge"/>
+<text x="760" y="648" text-anchor="middle" class="tiny">traces</text>
+<rect x="575" y="730" width="345" height="72" rx="8" class="warn"/>
+<text x="747" y="755" text-anchor="middle" class="warnText">OTLP 4317/4318 не публиковать</text>
+<text x="747" y="777" text-anchor="middle" class="warnText">Jaeger UI 16686 • только loopback / SSH</text>
+
+<rect x="970" y="560" width="145" height="285" rx="14" class="panel"/>
+<text x="985" y="588" class="panelTitle">Messaging</text>
+<text x="985" y="607" class="small">сеть messaging</text>
+<rect x="985" y="630" width="115" height="95" rx="9" class="node"/>
+<text x="1042" y="657" text-anchor="middle" class="nodeText">RabbitMQ</text>
+<text x="1042" y="681" text-anchor="middle" class="tiny">vhost</text>
+<text x="1042" y="698" text-anchor="middle" class="tiny">service users</text>
+<rect x="985" y="750" width="115" height="58" rx="8" class="warn"/>
+<text x="1042" y="773" text-anchor="middle" class="warnText">5672</text>
+<text x="1042" y="791" text-anchor="middle" class="warnText">не публиковать</text>
+
+<rect x="1130" y="560" width="155" height="285" rx="14" class="panel"/>
+<text x="1145" y="588" class="panelTitle">Поиск аудита</text>
+<text x="1145" y="607" class="small">сеть search</text>
+<rect x="1145" y="630" width="125" height="95" rx="9" class="node"/>
+<text x="1207" y="660" text-anchor="middle" class="nodeText">OpenSearch</text>
+<text x="1207" y="684" text-anchor="middle" class="tiny">rebuildable index</text>
+<rect x="1145" y="750" width="125" height="58" rx="8" class="warn"/>
+<text x="1207" y="773" text-anchor="middle" class="warnText">9200</text>
+<text x="1207" y="791" text-anchor="middle" class="warnText">не публиковать</text>
+
+<!-- Connections -->
+<path d="M173 289 L245 265" class="edge"/>
+<text x="185" y="248" class="label">HTTP 80 / HTTPS 443</text>
+<path d="M360 297 L360 318" class="edge"/>
+<text x="372" y="311" class="label">/</text>
+<path d="M475 265 L545 265" class="edge"/>
+<text x="504" y="251" class="label">/api</text>
+<path d="M360 297 L360 449" class="edge"/>
+<text x="372" y="390" class="label">/auth</text>
+<path d="M740 266 L785 266" class="edge"/>
+<text x="760" y="250" class="label">routing</text>
+<path d="M882 297 L882 345" class="edge"/>
+<text x="893" y="326" class="label">mTLS</text>
+<path d="M820 297 L720 430" class="edge"/>
+<text x="755" y="370" class="label">mTLS</text>
+<path d="M740 461 L785 385" class="edge"/>
+<text x="740" y="410" class="label">TD→CP mTLS</text>
+<path d="M980 375 L1018 375 L1018 284 L1060 284" class="edge"/>
+<text x="1018" y="270" class="label">Central Owner DB</text>
+<path d="M740 460 L1008 460 L1008 331 L1060 331" class="edge"/>
+<text x="895" y="447" class="label">Tenant DB</text>
+<path d="M475 480 L520 480 L520 520 L1025 520 L1025 378 L1060 378" class="edge"/>
+<text x="770" y="515" class="label">Keycloak DB</text>
+<path d="M447 610 L447 545 L1030 545 L1030 423 L1060 423" class="edge"/>
+<text x="720" y="540" class="label">Zabbix DB</text>
+<path d="M660 297 L660 625" class="dashed"/>
+<path d="M882 297 L882 625" class="dashed"/>
+<path d="M642 492 L642 625" class="dashed"/>
+<text x="675" y="540" class="label">OTLP traces / metrics</text>
+<path d="M882 297 L882 520 L510 520 L510 480 L475 480" class="dashed"/>
+<text x="555" y="512" class="label">OIDC / Token Exchange</text>
+<path d="M980 474 L1040 630" class="dashed"/>
+<text x="1000" y="550" class="label">Relay / Worker</text>
+<path d="M1100 675 L1145 675" class="dashed"/>
+<text x="1122" y="660" text-anchor="middle" class="tiny">через audit</text>
+<text x="1122" y="692" text-anchor="middle" class="tiny">projection worker</text>
+<path d="M173 650 L195 650" class="edge"/>
+<text x="182" y="635" class="label">SSH 22</text>
+<path d="M173 675 L205 675 L205 740 L300 740" class="dashed"/>
+<text x="178" y="720" class="label">SSH tunnels</text>
+<path d="M1285 480 L1360 480" class="dashed"/>
+<text x="1320" y="465" text-anchor="middle" class="tiny">backup / restore</text>
+<text x="1308" y="500" text-anchor="middle" class="tiny">Processor TBD</text>
+
+<!-- legend -->
+<rect x="220" y="895" width="1360" height="82" rx="12" fill="#f8fafc" stroke="#9aaabd" stroke-width="1.3"/>
+<text x="245" y="923" class="panelTitle">Порты и доступ</text>
+<text x="245" y="947" class="small">Compose публикует 80/tcp, 443/tcp и 443/udp на всех интерфейсах VM; Firewall ограничивает доступ. SSH 22 — только Admin CIDR/VPN.</text>
+<text x="245" y="965" class="small">Loopback: 15672, 16686, 8081, 10051 • Не публиковать: 5432, 5672, 4317, 4318, 9200 и внутренние API.</text>
+<path d="M1000 925 L1065 925" class="edge"/>
+<text x="1075" y="930" class="small">сплошная — предусмотренный поток</text>
+<path d="M1000 952 L1065 952" class="dashed"/>
+<text x="1075" y="957" class="small">пунктир — TBD / PoC / отдельный профиль</text>
+</svg>
