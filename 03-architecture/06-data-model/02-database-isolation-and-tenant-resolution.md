@@ -4,7 +4,7 @@
 **Область:** Prototype; принципы обязательны для дальнейшей детализации MVP и Production.  
 **Граница утверждения:** документ фиксирует логическую архитектуру, правила доступа и маршрутизации. Он не утверждает физическую топологию Production, конкретный продукт управления секретами, сетевые адреса, имена ролей и фактическую реализацию.
 
-Нормативные связи: [жизненный цикл tenant-bound credentials](04-tenant-bound-credential-lifecycle.md), [матрица служебных идентичностей и ролей PostgreSQL](03-service-identities-and-postgresql-roles.md), [владение данными и источники истины](01-data-ownership-draft.md), [матрица CT-001–015](../02-domain-model/01-ddd-foundations/17-data-ownership-source-of-truth.md), [ADR Owner Business OB-01–10](../08-adr/02-owner-business-storage.md), [управление секретами SEC-01–20](../07-security-model/08-secrets-management.md), [служебные идентичности SI-01–20](../07-security-model/10-service-identity.md), [VT-36 — изоляция БД](../02-domain-model/01-ddd-foundations/38-vt-36-database-isolation-matrix.md).
+Нормативные связи: [Tenant Placement Registry](05-tenant-placement-registry.md), [жизненный цикл tenant-bound credentials](04-tenant-bound-credential-lifecycle.md), [матрица служебных идентичностей и ролей PostgreSQL](03-service-identities-and-postgresql-roles.md), [владение данными и источники истины](01-data-ownership-draft.md), [матрица CT-001–015](../02-domain-model/01-ddd-foundations/17-data-ownership-source-of-truth.md), [ADR Owner Business OB-01–10](../08-adr/02-owner-business-storage.md), [управление секретами SEC-01–20](../07-security-model/08-secrets-management.md), [служебные идентичности SI-01–20](../07-security-model/10-service-identity.md), [VT-36 — изоляция БД](../02-domain-model/01-ddd-foundations/38-vt-36-database-isolation-matrix.md).
 
 ## 1. Согласованная модель размещения данных
 
@@ -66,7 +66,7 @@ Tenant DB Resolver — логическая ответственность се�
 ### 3.2 Разрешение размещения
 
 1. Resolver получает подтверждённый tenant_id.
-2. По защищённому реестру Tenant Lifecycle в Control Plane определяется актуальное размещение tenant_id → DB placement.
+2. По защищённому [Tenant Placement Registry](05-tenant-placement-registry.md) в составе Tenant Lifecycle/Control Plane определяется актуальное размещение tenant_id → DB placement.
 3. Проверяется состояние тенанта и версия записи размещения; неизвестное, конфликтующее, отозванное или неактуальное размещение не разрешается.
 4. Resolver выбирает только заранее зарегистрированный DB target из серверной конфигурации/реестра. Произвольный hostname или SQL endpoint не конструируется из пользовательского ввода.
 5. Для выбранной БД запрашиваются credentials, предназначенные для данного компонента и tenant scope, через Secrets Management.
