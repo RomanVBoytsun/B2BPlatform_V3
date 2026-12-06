@@ -28,6 +28,7 @@
 18. [Power of Attorney Lifecycle](18-power-of-attorney-lifecycle.md) — жизненный цикл доверенностей.
 19. [IAD Lifecycle](19-iad-lifecycle.md) — внутреннее делегирование.
 20. [Internal Approval & Signing](20-internal-approval-signing.md) — внутреннее согласование и подписание.
+21. [Workload Identity и аутентификация служебных компонентов](21-workload-identity-and-service-authentication.md) — bootstrap экземпляров, mTLS, OAuth 2.0, scope и tenant-bound доступ к секретам.
 
 ## Проверяемые гарантии
 
