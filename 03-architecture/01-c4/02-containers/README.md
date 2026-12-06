@@ -1,6 +1,6 @@
 # C4 L2 — Container
 
-**Статус:** Accepted — логическая базовая модель P1. C4 workflow #22 и VT-34-R4 Passed для редакции этапа 10; после добавления Temporal Server/Temporal Persistence DB в этапе 11 текущая редакция ожидает C4 workflow и VT-34-R5. Физическая декомпозиция и production topology не утверждаются.
+**Статус:** Accepted — логическая базовая модель P1. C4 workflow #26 — Success; VT-34-R5 — Passed для редакции с Temporal Server/Temporal Persistence DB. Физическая декомпозиция и production topology не утверждаются.
 
 ## Диаграмма
 
