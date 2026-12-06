@@ -1,6 +1,6 @@
 # DP-12 Service Acceptance — Authorization Commit Confirmation
 
-**Статус:** применение согласованного Приложения G.1–G.4 к приёмке CT-014. Это не новый механизм резерва полномочия и не распределённая транзакция. Физическая реализация и PoC не подтверждены. VT-164–174 — Not Run.
+**Статус:** применение согласованного Приложения G.1–G.4 к приёмке CT-014. Это не новый механизм резерва полномочия и не распределённая транзакция. Физическая реализация и PoC не подтверждены. VT-164–181 — Not Run.
 
 [Приложение G — канонический порядок подтверждения и отзыва](../../../../02-functional-requirements/appendices/g-authority-confirmation-and-write-revocation.md) · [TX-06 consistency boundary](transaction-boundary.md) · [DP-12 data ownership](data-ownership.md) · [межконтекстные контракты](context-contracts.md) · [тестовые сценарии](transaction-test-cases.md)
 
