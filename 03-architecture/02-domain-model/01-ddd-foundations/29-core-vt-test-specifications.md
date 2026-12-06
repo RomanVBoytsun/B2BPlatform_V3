@@ -308,7 +308,7 @@
 
 ### VT-36 — изоляция БД и запрет прямой чужой записи
 
-Подробные сценарии VT-36-A–I, тестовые субъекты, матрица DB roles/grants, сетевые ACL, секреты, критерии Passed/Failed/Blocked и требования к доказательствам: [VT-36 — изоляция БД](../../../07-testing-methodology/02-test-specifications/VT-36-database-isolation.md).
+Подробные сценарии VT-36-A–I, тестовые субъекты, матрица DB roles/grants, сетевые ACL, секреты, критерии Passed/Failed/Blocked и требования к доказательствам: [VT-36 — изоляция БД, включая VT-36-J fencing/stale writer](../../../07-testing-methodology/02-test-specifications/VT-36-database-isolation.md).
 
 **Данные:** логические контуры Control Plane, Owner Business, IAM и минимум два Tenant, служебные идентичности, сетевые политики, контрольные записи и журналы доступа.
 
