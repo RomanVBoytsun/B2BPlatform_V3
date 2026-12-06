@@ -9,7 +9,7 @@
 | ID | Раздел | Правило |
 |---|---|---|
 | DM-01 | Назначение | Сохранить три контура Control Plane, Owner Business и Tenant Business. Identity & Employment и Authority & Access — существующие Bounded Context; остальные границы оценивать отдельно. |
-| DM-02 | Границы | Control Plane: Joining Contracts, Organization Registry, Tenant Lifecycle, Contract Access (DP-06) и Cross-Tenant Access (DP-07) как отдельные логические кандидаты с разными агрегатами/инвариантами. Не переносить хозяйственные данные в центральный контур. |
+| DM-02 | Границы | Control Plane: Joining Contracts, Organization Registry, Tenant Lifecycle, Contract Access (DP-06) и Cross-Tenant Access (DP-07) как отдельные логические кандидаты. Contractor Directory (DP-08) — одна доменная модель с независимыми экземплярами Owner Business и каждого Tenant Business. Не переносить локальные карточки/хозяйственные данные в центральный контур. |
 | DM-03 | Сущности | Организация, лицо, Account, Employment и договорные роли имеют независимые идентификаторы; локальные карточки контрагентов — не центральные master-записи. |
 | DM-04 | Агрегаты | Contract/ContractVersion/ContractPosition — кандидаты общего юридического ядра; не утверждать один большой агрегат. Обязательство, WorkItem, WorkResult, Acceptance, Settlement — отдельные кандидаты по инвариантам. |
 | DM-05 | Владение данными | Owner Business: пять согласованных логических областей CT-014/015. Tenant Business: аналогичные возможности только по применимости; отдельные экземпляры данных и полномочий. |
@@ -57,7 +57,7 @@
 ## 4. Открытые вопросы и критерии
 
 - Авторитетные источники титула, права распоряжения, занятости, вместимости и двустороннего сопоставления записей не назначены; межтенантная глобальная доступность не доказана.
-- Contract Access (DP-06) и Cross-Tenant Access (DP-07) сохраняются как отдельные логические кандидаты с независимыми агрегатами Grant и GuestAccessRequest/Decision; их физическое выделение в сервисы не утверждено. Document Signing, Approval Workflow, Critical Operations Management и Independent Audit сохраняют действующие функциональные решения; новые физические сервисы не утверждаются.
+- Contract Access (DP-06) и Cross-Tenant Access (DP-07) сохраняются как отдельные логические кандидаты с независимыми агрегатами Grant и GuestAccessRequest/Decision. Contractor Directory (DP-08) использует общую модель, но отдельные данные/права/историю в Owner Business DB и каждой Tenant DB. Физическое выделение в сервисы и shared directory не утверждены. Document Signing, Approval Workflow, Critical Operations Management и Independent Audit сохраняют действующие функциональные решения.
 - Logistics Post-MVP не переводится в MVP этим пакетом; специализированные операции — целевая модель.
 - Формальные upstream/downstream, Published Language/ACL, границы агрегатов, полные паспорта, C4 L2, CI и PoC открыты. Не изменять исходные 00/01.
 - Согласование DM-01–15 разрешает дальнейшую детализацию, но не является Architecture Accepted или Implementation Verified.
