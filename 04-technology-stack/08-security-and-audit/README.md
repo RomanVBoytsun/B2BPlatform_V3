@@ -1,25 +1,21 @@
 # Безопасность и аудит
 
-## Назначение
+## Выбранный стек P1
 
-Технологии безопасности защищают каналы и данные, обеспечивают управление секретами и ключами, фиксацию действий и независимую проверяемость критических операций.
+- TLS и Caddy Edge reverse proxy.
+- OpenBao 2.7.2 — preferred secrets/PKI manager; PoC-WI-01 обязателен.
+- Workload Identity — mTLS и краткоживущие сертификаты; bootstrap issuer проверяется отдельно.
+- WORM Object Lock — обязательный профиль независимого аудита; MinIO AIStor Enterprise — preferred candidate с обязательной проверкой лицензии/шифрования.
+- OpenSearch — поисковая копия аудита, не источник истины.
 
-## Базовые направления
-
-- TLS для сетевых соединений и защищённая конфигурация внешнего прокси.
-- Vault — кандидат для централизованного управления секретами; необходимо проверить аутентификацию workloads по mTLS/сертификатам, tenant-bound policy, динамические PostgreSQL credentials, отзыв и аудит.
-- Логическая модель Workload Identity и bootstrap экземпляров описана в [модели безопасности](../../03-architecture/07-security-model/21-workload-identity-and-service-authentication.md); конкретная PKI/CA реализация не выбрана. Проверка Vault/PKI/tenant-bound credentials запланирована в [PoC-WI-01](../../08-development/02-proof-of-concept/poc-workload-identity.md).
-- Управление криптографическими ключами и шифрование данных — по отдельной модели ключей.
-- WORM — неизменяемое хранение аудита; OpenSearch — поисковая копия, не источник истины.
-- Разделение ролей, минимальные полномочия и изоляция сред.
-- Защита CI/CD и контроль доверия к артефактам развёртывания.
+MinIO OSS community edition не использовать: проект заморожен и не получает исправлений. AIStor Free не использовать как защищённый WORM backend без доказательства требуемого encryption at rest и лицензируемых функций.
 
 ## Требования к аудиту
 
-Аудит фиксирует субъект, действие, объект, основание полномочия, результат, время и корреляцию с операцией. Критические записи защищены от изменения и удаления прикладными администраторами. Доступ к поисковой копии не предоставляет права менять первичный журнал.
+Аудит фиксирует actor, action, target, authority basis, result, timestamp и correlation. Критические записи защищены от изменения/удаления прикладными администраторами. WORM storage и поисковая копия разделены по credentials, политикам и административным ролям.
 
 ## Открытые проверки
 
-Выбрать и проверить WORM и secret-management решения, модель ключей, управление сертификатами, контроль целостности, доступность аудита при сбоях и независимость аудиторского контура.
+PoC-WI-01: OpenBao/PKI/workload auth/dynamic PostgreSQL credentials/revocation. Отдельный PoC для WORM: Object Lock, retention/legal hold, независимость администрирования, encryption at rest, backup и recovery.
 
-[К технологическому стеку](../README.md)
+[Technology Stack P1](../10-p1-technology-baseline.md) · [Security Architecture P1](../../03-architecture/44-security-architecture-p1-baseline.md)
