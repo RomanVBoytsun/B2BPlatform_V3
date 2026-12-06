@@ -29,7 +29,7 @@
 | Данные | [43-data-architecture-p1-baseline.md](43-data-architecture-p1-baseline.md) | Central Owner DB, Owner Business DB, отдельная Tenant DB на каждого Пользователя, IAM DB; Document/Audit Storage отдельно |
 | Безопасность | [44-security-architecture-p1-baseline.md](44-security-architecture-p1-baseline.md) | IAM/Account, server-side authorization, tenant isolation, Grant/Entitlement, C0–C3/CE, Workload Identity, secrets, audit, STRIDE; юридический ПДн gate обязателен до реальных данных/пилота |
 | Интеграции | [45-integration-architecture-p1-baseline.md](45-integration-architecture-p1-baseline.md) | IC-01–19, event envelope, P1 event catalog, Outbox/Inbox, retry/DLQ/reconciliation, P1/P2–P4 external scope |
-| C4 L1/L2 | [workspace.dsl](01-c4/workspace.dsl), [C4 README](01-c4/README.md) | Логическая модель L1/L2 принята; после текущих правок DSL требуется новый validation/export и VT-34-R4 |
+| C4 L1/L2 | [workspace.dsl](01-c4/workspace.dsl), [C4 README](01-c4/README.md) | Логическая модель L1/L2 принята; C4 workflow #22 — Success, VT-34-R4 — Passed для source commit `2269119bd7a912a2b37050271af5fd4e37b21741` |
 | Технологический стек | [Стек](../04-technology-stack/README.md), [матрица выбора](../04-technology-stack/09-selection-and-compatibility/01-stack-draft.md) | Базовый стек P1 описан; Keycloak, Vault, PKI/CA, HA manager, WORM и конкретные storage products остаются кандидатами |
 | Развёртывание | [Модель развёртывания](../05-deployment/README.md) | Prototype/Production topology и сеть требуют отдельного этапа 12; один PostgreSQL instance в Prototype — общий физический отказовый домен |
 | Технические контракты | [Техническое задание](../06-technical-specification/README.md) | OpenAPI 3.1, AsyncAPI и JSON Schema — выбранные форматы; конкретные схемы оформляются на этапе 14 |
@@ -91,7 +91,7 @@
 
 ## 5. Открытые gates и дальнейшая последовательность
 
-1. **C4 current DSL:** новый Structurizr validation/export после исправлений этапа 10; VT-34-R4 — визуальная проверка актуального артефакта. Результат не подменяется Architecture audit.
+1. **C4 current DSL:** Structurizr validation/export и VT-34-R4 Passed для актуальной редакции; формальное согласование C4 владельцем проекта остаётся отдельным действием. Результат не подменяется Architecture audit.
 2. **Этап 11 — технологический стек:** финальные версии, совместимость, лицензии и продуктовые решения; Keycloak, Vault/PKI, Temporal, WORM, Object Storage, PostgreSQL HA tooling.
 3. **Этап 12 — развёртывание:** физические узлы, сети, отказовые домены, среды, CI/CD, backup/restore topology и runbooks.
 4. **Этап 14 — ТЗ и контракты:** конкретные OpenAPI/AsyncAPI/JSON Schema, таблицы/DDL, интеграционные и бизнес-спецификации.
