@@ -15,7 +15,7 @@
 4. PostgreSQL 18.7 — базовая СУБД Prototype; PostgreSQL 19 пересматривается после compatibility/upgrade review.
 5. YARP 2.3.0 — API Gateway; Caddy 2.11.x — Edge reverse proxy.
 6. RabbitMQ 4.4.1 — брокер доменных событий; Temporal Server 1.32.2 + .NET SDK 1.22.0 — предпочтительный self-hosted workflow runtime P1.
-7. Keycloak 26.8.2 — human IAM; OpenBao 2.7.2 — предпочтительный secrets/PKI manager. Workload Identity и tenant-bound credentials остаются предметом PoC-WI-01; Keycloak не является корнем доверия workload.
+7. Keycloak 26.8.2 — human IAM; OpenBao 2.7.3.3 — предпочтительный secrets/PKI manager. Workload Identity и tenant-bound credentials остаются предметом PoC-WI-01; Keycloak не является корнем доверия workload.
 8. Zabbix 8.0 LTS, OpenTelemetry и Jaeger 2.23.x — мониторинг/телеметрия/трассировка.
 9. Docker Engine 29.x + Compose 5.x и GitHub Actions — базовый прототипный способ сборки/запуска/CI.
 10. MinIO AIStor Enterprise — предпочтительный кандидат для S3 Object Storage/WORM; лицензия и PoC обязательны. MinIO OSS community edition не использовать, поскольку она больше не сопровождается.
