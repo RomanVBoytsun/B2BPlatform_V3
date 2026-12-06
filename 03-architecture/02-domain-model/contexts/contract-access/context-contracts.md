@@ -18,3 +18,11 @@
 4. DP-07 владеет гостевой заявкой/решением; DP-06 владеет индивидуальным Grant.
 5. API владельца ресурса выполняет окончательную проверку перед чтением/записью, включая tenant scope и актуальность всех оснований.
 6. Отзыв Grant не зависит только от JWT exp; действующая модель задаёт SLO ≤5 минут, техническое соблюдение требует PoC.
+
+## Кандидат CA-08 — Authorization Use Lease
+
+| ID | Источник → получатель | Контракт | Правила |
+|---|---|---|---|
+| CA-08 | Contract Access / DP-06 → критические операции Owner/Tenant Business API | Authorization Use Lease | Короткоживущее резервирование одной операции по operation_id, GrantGeneration, subject, scope и payload hash; отзыв блокирует новые leases и завершается после Consumed/Released/Expired действующих reservations |
+
+CA-08 — архитектурный кандидат для согласования, не действующий/реализованный контракт. Для DP-12 полной гарантии revoke-vs-commit также нужны lease/fencing возможности DP-01 и DP-02; DP-09 защищает Entitlement локально или собственным lease в зависимости от границы БД. См. [DP-12 Authorization Commit Lease](../service-acceptance/authorization-lease-protocol.md).
