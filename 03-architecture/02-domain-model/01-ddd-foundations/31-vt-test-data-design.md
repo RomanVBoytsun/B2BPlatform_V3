@@ -1,4 +1,4 @@
-# Проект тестовых данных для VT-01–80
+# Проект тестовых данных для VT-01–86
 
 **Статус:** Test Data Design Draft (Проект набора тестовых данных). Наборы синтетические; реальные документы, внешние реестры и персональные данные не используются. Создание и исполнение фикстур не выполнено.
 
@@ -183,6 +183,23 @@ Synthetic source не имитирует реальную юридическую
 
 Варианты: acceptance без acknowledgement; назначение без начала работы; Task started без WorkItemStarted; workaround без ServiceRestored; IncidentResolved без IncidentResolutionVerified; один restoration event с несколькими похожими incident IDs; reopen после закрытия; merge двух инцидентов; изменение приоритета. Все данные синтетические.
 
+### D-11 — SLA Event Contract: авторитетность, доказательства и время
+
+| Поле | Синтетическое значение / правило |
+|---|---|
+| event_id / event_type / schema_version | EVENT-TEST-001 / ServiceRestored / 1 |
+| source_system / source_event_id / source_revision | DP10-TEST / SOURCE-EVENT-001 / 1 |
+| aggregate_type/id/version | Incident / INCIDENT-TEST-001 / 4 |
+| owner_scope / tenant_id | Явный Owner scope либо один тестовый tenant; смешение запрещено |
+| contract_id/version/position_id | CONTRACT-TEST-014 / V1 / POSITION-SLA-001 |
+| subject_type/id / linked_work_item_id | Incident / INCIDENT-TEST-001 / WORKITEM-TEST-001 |
+| occurred_at / recorded_at / received_at | Разные UTC instants; варианты missing, future, late |
+| actor_ref / authority_decision_ref | Синтетический актор и подтверждение полномочий |
+| evidence_ref / version / checksum / ACL | EVIDENCE-TEST-001 / REV-1 / HASH-1 / ACL-TEST-1 |
+| supersedes_event_id/revision / reason_code | Ссылка на исходную редакцию и код исправления |
+| metric_mapping_revision | Явная редакция mapping; default fan-out отсутствует |
+
+Варианты D-11: чужой tenant; неизвестный source; нет authority; отсутствующее/недоступное evidence; изменённый checksum; отсутствующее/будущее время; поздняя доставка; correction revision; повтор с тем же hash; конфликт payload; ложная корреляция; одно событие на несколько метрик без явного mapping. Все данные синтетические.
 ## 3. Наборы по семействам испытаний
 
 | Семейство | Фикстуры | VT |
@@ -200,6 +217,7 @@ Synthetic source не имитирует реальную юридическую
 | SLA Management / транзакции | D-01, D-08 | VT-62–68 |
 | SLA Calendar / календарная арифметика | D-01, D-09 | VT-69–73 |
 | SLA Metric / события DP-10 и корреляция циклов | D-01, D-08, D-10 | VT-74–80 |
+| SLA Event Contract / authority, evidence, time и correlation | D-01, D-08, D-10, D-11 | VT-81–86 |
 
 ## 4. Обязательные варианты данных
 
@@ -235,6 +253,6 @@ Synthetic source не имитирует реальную юридическую
 
 ## 7. Вывод и статус
 
-Логическая модель данных для синтетических тестовых фикстур определена по семи наборам D-01–D-10. Это спецификация данных, не сами сгенерированные фикстуры и не результат тестирования. Создание файлов фикстур, миграций, тестовых пользователей и интеграционных заглушек требует реализации тестового стенда.
+Логическая модель данных для синтетических тестовых фикстур определена по семи наборам D-01–D-11. Это спецификация данных, не сами сгенерированные фикстуры и не результат тестирования. Создание файлов фикстур, миграций, тестовых пользователей и интеграционных заглушек требует реализации тестового стенда.
 
-**Статус:** Data Design Ready for Review / Fixtures Not Created / VT-01–80 Not Run.
+**Статус:** Data Design Ready for Review / Fixtures Not Created / VT-01–86 Not Run.

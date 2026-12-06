@@ -10,6 +10,8 @@
 | SF-06 | Identity & Employment / Authority & Access → Service Fulfilment | Actor/Employment/Authority Reference | Актуальный субъект, Employment, полномочия и scope исполнителя/инициатора |
 | SF-07 | Service Fulfilment → Document Storage | Execution Evidence Reference | Ссылка на материалы результата; бинарное содержимое принадлежит Document Storage |
 
+Подробный состав envelope, типоспецифичных payload, доказательств и временных атрибутов SF-02: [контракт контрольных событий SLA](../sla-management/event-contracts.md).
+
 ## Правила
 
 1. Contract Management остаётся владельцем договорных условий и позиции.

@@ -36,4 +36,4 @@
 - SLAEscalationRaised / SLAEscalationResolved
 - SLAReconciliationRequired / SLAReconciled
 
-Входящее событие содержит source_system, source_event_id/revision, occurred_at, recorded_at, типизированный объект, scope и evidence reference. Дедупликация строится по устойчивому ключу источника; поздние события инициируют контролируемый пересчёт, а не отбрасываются по времени поступления.
+Входящее событие соответствует [контракту DP-10 → DP-11](event-contracts.md): общий envelope, source revision, occurred_at/recorded_at, actor/authority, subject correlation, scope, evidence и типоспецифичный payload. Дедупликация строится по устойчивому ключу источника; поздние события инициируют контролируемый пересчёт, а не отбрасываются по времени поступления.
