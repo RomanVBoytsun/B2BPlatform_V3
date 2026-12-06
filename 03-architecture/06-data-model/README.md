@@ -2,7 +2,7 @@
 
 Раздел определяет владение бизнес-фактами, логические источники истины и будущие ER-модели. Физическая схема БД, таблицы и индексы разрабатываются после закрепления доменных границ и контрактов.
 
-## Текущее состояние
+## Итоговый baseline Prototype P1\n\n[Data Architecture P1 baseline](../43-data-architecture-p1-baseline.md) — каноническая сводная модель логических данных Central Owner DB, Owner Business DB, каждой Tenant DB и IAM DB; внешние хранилища документов/аудита, связи, ключи, ограничения целостности и правила миграций. Детальные механизмы изоляции, placement, fencing, credentials и восстановления ниже сохраняются как профильные нормативные документы.\n\n## Текущее состояние
 
 - Логические области владения данными и источники истины описаны в [матрице CT-001–015](../02-domain-model/01-ddd-foundations/17-data-ownership-source-of-truth.md); взаимодействие CORE-04 с IAM и синхронизация статуса Account определены в [модели Account/IAM](../07-security-model/22-account-iam-lifecycle-and-synchronization.md).
 - Сводное распределение данных между Control Plane, Owner Business и Tenant Business приведено в [модели владения данными](01-data-ownership-draft.md).
