@@ -3,6 +3,8 @@
 **Статус:** логическая семантика; типоспецифичные API/event schemas и реализация Not Run.
 
 ## Команды — кандидаты
+- ValidateSLACalendarRevision
+- CompileSLACalendarSnapshot
 - ActivateSLAProfile
 - AmendSLAProfileForFuturePeriod
 - StartSLAMeasurement
@@ -18,9 +20,10 @@
 - ResolveSLAEscalation
 - ReconcileSLAOperation
 
-Команды проверяют scope, договорное основание, версии профиля/календаря/правил, полномочия и expected aggregate version. Ручная корректировка требует основания и не удаляет исходные факты.
+Команды проверяют scope, договорное основание, версии профиля/Calendar Revision/Calendar Snapshot/tzdb/правил, полномочия и expected aggregate version. Ручная корректировка требует основания и не удаляет исходные факты.
 
 ## События — кандидаты
+- SLACalendarSnapshotCompiled / SLACalendarCompilationRejected
 - SLAProfileActivated / SLAProfileRevisionCreated
 - SLAMeasurementStarted
 - SLAEventRecorded

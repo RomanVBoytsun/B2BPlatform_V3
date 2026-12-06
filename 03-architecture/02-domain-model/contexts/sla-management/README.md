@@ -20,7 +20,7 @@ DP-11 не владеет:
 - [Команды и события](commands-events.md)
 - [Межконтекстные контракты](context-contracts.md)
 - [Владение данными, транзакции и безопасность](data-ownership.md)
-- [Транзакционные сценарии DP-11](transaction-test-cases.md) — VT-62–68.
+- [Транзакционные сценарии DP-11](transaction-test-cases.md) — VT-62–73.
 - [Общий реестр сценариев VT-39–68](../../01-ddd-foundations/28-profiled-vt-test-specifications.md).
 
 ## Размещение и ограничения

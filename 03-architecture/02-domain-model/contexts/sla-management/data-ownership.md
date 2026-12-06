@@ -6,7 +6,8 @@
 |---|---|
 | Contract/Version/Position, юридические SLA-условия и календарная версия | DP-09 |
 | Активированный SLA Profile и его редакции | DP-11 |
-| Нормализованный календарный снимок | DP-11 как производная неизменяемая копия DP-09 |
+| Юридическая SLA Calendar Revision, timezone, недельный график, исключения и версия праздничного набора | DP-09 |
+| SLA Calendar Snapshot (UTC intervals), snapshot hash, coverage и compiler/tzdb versions | DP-11 как неизменяемая производная DP-09 |
 | Исходные события исполнения и исправления | DP-10 / профильный домен |
 | SLAMeasurement, Inbox событий, Pause/Exception, Calculation, Breach, Escalation | DP-11 |
 | WorkResult / Execution Evidence | DP-10 |
@@ -26,6 +27,10 @@
 8. Повтор operation_id/business key идемпотентен; неопределённая публикация требует reconciliation.
 9. Межконтекстная доставка — at-least-once с Outbox/Inbox; distributed transaction и exactly-once не заявляются.
 10. DP-11 не выполняет транзакции записи в DP-09/10/12/13.
+11. Компиляция Calendar Snapshot фиксирует calendar_revision, timezone ID, tzdb/compiler versions, coverage interval и checksum; расчёт запрещён при недостаточном покрытии.
+12. Изменение calendar revision или tzdb не меняет существующий snapshot и завершённый расчёт; новая версия применяется только для новых снимков по effective interval.
+13. Calendar Snapshot содержит нормализованные полуоткрытые UTC-интервалы [start,end); компиляция должна детерминированно разрешить переходы DST либо отклонить некорректную редакцию.
+14. Длительность Business Time вычисляется по пересечению интервала измерения с рабочими интервалами за вычетом union подтверждённых пауз; перекрытия пауз вычитаются один раз.
 
 ## Безопасность и изоляция
 - owner_scope — Owner Business либо конкретный tenant_id; задаётся серверным контекстом.
