@@ -110,6 +110,9 @@
 |---|---|
 | DS-07-01 | Contract Management владеет версией позиции и условиями; Service Fulfilment — возникшим обязательством и статусом исполнения. |
 | DS-07-02 | Идентичность обязательства строится по договору, позиции, периоду/триггеру и бизнес-основанию; версия условий не сбрасывает ключ. |
+| SF-DATA-01 | Service Fulfilment / DP-10 владеет ServiceRequest, Incident, Change, WorkItem/Task, WorkAssignment и WorkResult в соответствующем Owner/Tenant scope. Создание работы требует явного ObligationReference или иного разрешённого типоспецифичного основания. |
+| SF-DATA-02 | Contract Management владеет Contract Terms/Position; Service Fulfilment — возникшим обязательством и фактом исполнения; SLA Management — измерениями; Service Acceptance — решением и принятым объёмом; Financial Settlement — расчётами. Эти факты не перезаписывают друг друга. |
+| SF-DATA-03 | WorkResult хранит ссылку на версию WorkItem и evidence references; бинарное содержимое принадлежит Document Storage. Исправление создаёт новую версию, не удаляя исходную. |
 | DS-07-03 | Дополнительный объём имеет отдельное согласование и связь с исходным обязательством; корректировки сохраняют историю. |
 
 ## 8. Исполнение
