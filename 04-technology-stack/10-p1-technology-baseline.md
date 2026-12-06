@@ -32,7 +32,7 @@
 | Edge reverse proxy | Caddy 2.11.x (baseline 2.11.7) | Selected for Prototype | TLS termination и reverse proxy; конфигурация/обновление проверяются на этапе 12 |
 | RDBMS | PostgreSQL 18.7 | Selected | Поддерживаемая зрелая ветка; PostgreSQL 19.0 вышел 19.11.2026, но слишком свеж для стартового P1 baseline; пересмотр после PoC/upgrade review |
 | Messaging | RabbitMQ 4.4.1 | Selected | Брокер доменных событий и сообщений; AMQP 0-9-1, durable queues, publisher confirms, consumer acknowledgements, Outbox/Inbox |
-| BPM runtime | Temporal Server 1.32.2 + Temporal .NET SDK 1.22.0 | Preferred P1 selection; PoC gate | Durable workflow runtime для блока 32; self-hosted, не Temporal Cloud. PoC обязателен до утверждения production configuration |
+| BPM runtime | Temporal Server 1.32.2 + Temporal .NET SDK 1.22.0 | Preferred P1 selection; PoC-BPM-01 gate | Durable workflow runtime для блока 32; self-hosted, не Temporal Cloud; отдельная Temporal Persistence DB на PostgreSQL 18.7. PoC обязателен до реализации |
 | Human IAM | Keycloak 26.8.2 | Selected for P1; PoC-3 gate | OIDC/OAuth 2.0, пользователи и сессии; Organizations, account binding и revoke semantics подтверждаются PoC-3 |
 | Workload identity | mTLS + краткоживущий сертификат на экземпляр; OAuth 2.0 Client Credentials с audience/scope | Selected architecture profile | Keycloak не является автоматически корнем доверия workloads; bootstrap и CA/issuer отдельны |
 | Secrets management | OpenBao 2.7.3 | Preferred P1 selection; PoC-WI-01 gate | Открытый secrets manager; PostgreSQL dynamic credentials, PKI, policy mapping, revocation и recovery проверяются PoC-WI-01 |
@@ -63,6 +63,7 @@
 - RabbitMQ — транспорт доменных событий, команд и интеграционных сообщений; Outbox/Inbox, дедупликация и DLQ обязательны.
 - Temporal — долговременный workflow runtime для исполнения процессов BPM и технических Saga.
 - Temporal не заменяет доменные агрегаты, UserTask, ApprovalCase, Grant или бизнес-аудит.
+- Temporal Server использует отдельную Temporal Persistence DB на PostgreSQL 18.7; она хранит только workflow history/task queues/timers/visibility metadata. Бизнес-карточка ProcessInstance и ProcessDefinition остаются в Owner/Tenant DB.
 - RabbitMQ не заменяет durable state/history процесса Temporal.
 - Одно событие может инициировать Workflow, но его доставка не должна повторять бизнес-эффект.
 - PoC BPM проверяет restart/replay, workflow determinism, worker deployment, идемпотентность Activities, parallel approval и tenant isolation.
