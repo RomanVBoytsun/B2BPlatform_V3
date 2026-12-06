@@ -8,4 +8,4 @@
 
 [Переход между окружениями](../07-environment-transition/README.md) · [К модели развёртывания](../README.md)
 
-[Топология Production — Draft](01-topology-draft.md)
+[Топология Production — Draft](01-topology-draft.md) · [Архитектура PostgreSQL HA и отказовых доменов](../../03-architecture/06-data-model/09-postgresql-ha-and-failure-domains.md)
