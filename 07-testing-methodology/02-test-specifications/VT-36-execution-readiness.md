@@ -27,9 +27,11 @@
 - [изоляция БД и Tenant DB Resolver](../../03-architecture/06-data-model/02-database-isolation-and-tenant-resolution.md);
 - [матрица service identities и PostgreSQL roles](../../03-architecture/06-data-model/03-service-identities-and-postgresql-roles.md): классы DB roles, соответствие текущим контейнерам C4 L2, границы runtime/migration/backup/restore/monitoring/DBA, минимальные grants и tenant-bound выдача credentials;
 - [жизненный цикл tenant-bound credentials](../../03-architecture/06-data-model/04-tenant-bound-credential-lifecycle.md): условия выдачи, tenant-bound проверка, ротация, отзыв и завершение активных соединений;
-- [Tenant Placement Registry](../../03-architecture/06-data-model/05-tenant-placement-registry.md): авторитетный реестр, версии, fencing и протокол переноса;
+- [Tenant Placement Registry](../../03-architecture/06-data-model/05-tenant-placement-registry.md)
+- [Fencing и переключение Tenant DB](../../03-architecture/06-data-model/06-fencing-and-tenant-db-cutover.md): авторитетный реестр и версии размещения;
+- [Fencing и переключение Tenant DB](../../03-architecture/06-data-model/06-fencing-and-tenant-db-cutover.md): DB-side write guard, отдельные LOGIN identities по эпохам, lock protocol и fail-closed cutover.
 
-Эта детализация закрывает часть архитектурных вопросов на логическом уровне текущего C4 L2. Окончательное соответствие identities реальным deployable workloads уточняется после фиксации структуры исполняемых приложений. Документы не подтверждают реализацию DB roles, credential issuer, Tenant DB Resolver, Tenant Placement Registry, fencing, connection pools или сетевых ACL.
+Эта детализация закрывает часть архитектурных вопросов на логическом уровне текущего C4 L2. Окончательное соответствие identities реальным deployable workloads уточняется после фиксации структуры исполняемых приложений. Документы не подтверждают реализацию DB roles, credential issuer, Tenant DB Resolver, Tenant Placement Registry, DB-side write guard, fencing, connection pools или сетевых ACL.
 
 ## 3. Значение для VT-36
 
