@@ -68,6 +68,8 @@
 | Financial Settlement | SubmitAcceptedVolume | AcceptedVolumeSubmitted | Дополнительная |
 | Financial Settlement | ReconcileHandoff | SettlementHandoffConfirmed / SettlementHandoffRejected | Дополнительная; результат сверки |
 
+Для команд и событий Service Acceptance профильным источником является [DP-12 commands and events](../service-acceptance/commands-events.md). Приведённые ниже общие имена не заменяют этот профиль и не утверждают API/schema.
+
 ## Правила проектирования команд и событий
 
 | ID | Правило |
