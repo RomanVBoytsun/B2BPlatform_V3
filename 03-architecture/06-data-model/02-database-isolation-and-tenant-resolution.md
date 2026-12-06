@@ -4,7 +4,7 @@
 **Область:** Prototype; принципы обязательны для дальнейшей детализации MVP и Production.  
 **Граница утверждения:** документ фиксирует логическую архитектуру, правила доступа и маршрутизации. Он не утверждает физическую топологию Production, конкретный продукт управления секретами, сетевые адреса, имена ролей и фактическую реализацию.
 
-Нормативные связи: [Tenant Placement Registry](05-tenant-placement-registry.md), [жизненный цикл tenant-bound credentials](04-tenant-bound-credential-lifecycle.md), [матрица служебных идентичностей и ролей PostgreSQL](03-service-identities-and-postgresql-roles.md), [владение данными и источники истины](01-data-ownership-draft.md), [матрица CT-001–015](../02-domain-model/01-ddd-foundations/17-data-ownership-source-of-truth.md), [ADR Owner Business OB-01–10](../08-adr/02-owner-business-storage.md), [управление секретами SEC-01–20](../07-security-model/08-secrets-management.md), [служебные идентичности SI-01–20](../07-security-model/10-service-identity.md), [VT-36 — изоляция БД](../02-domain-model/01-ddd-foundations/38-vt-36-database-isolation-matrix.md).
+Нормативные связи: [Tenant Placement Registry](05-tenant-placement-registry.md), [жизненный цикл tenant-bound credentials](04-tenant-bound-credential-lifecycle.md), [матрица служебных идентичностей и ролей PostgreSQL](03-service-identities-and-postgresql-roles.md), [владение данными и источники истины](01-data-ownership-draft.md), [матрица CT-001–015](../02-domain-model/01-ddd-foundations/17-data-ownership-source-of-truth.md), [ADR Owner Business OB-01–10](../08-adr/02-owner-business-storage.md), [управление секретами SEC-01–20](../07-security-model/08-secrets-management.md), [служебные идентичности SI-01–20](../07-security-model/10-service-identity.md), [VT-36 — изоляция БД](../../07-testing-methodology/02-test-specifications/VT-36-database-isolation.md).
 
 ## 1. Согласованная модель размещения данных
 
@@ -138,7 +138,7 @@ VT-36 проверяет эту архитектуру по сценариям:
 - обход через Gateway/BFF/Worker и migration identities;
 - логическая изоляция при общем PostgreSQL instance.
 
-Тестовая спецификация и критерии доказательств находятся в [VT-36 — изоляция БД](../02-domain-model/01-ddd-foundations/38-vt-36-database-isolation-matrix.md). Статус технической проверки не меняется от согласования архитектуры: VT-36 остаётся Not Run до фактической реализации и испытаний.
+Тестовая спецификация и критерии доказательств находятся в [VT-36 — изоляция БД](../../07-testing-methodology/02-test-specifications/VT-36-database-isolation.md). Статус технической проверки не меняется от согласования архитектуры: VT-36 остаётся Not Run до фактической реализации и испытаний.
 
 ## 9. Открытые решения
 
@@ -150,4 +150,4 @@ VT-36 проверяет эту архитектуру по сценариям:
 6. Инструменты миграций, backup/restore, retention, RPO/RTO и эксплуатационные runbooks.
 7. Физическая ER-модель, таблицы, индексы и ограничения уникальности.
 
-[К модели данных](README.md) · [Владение данными](01-data-ownership-draft.md) · [VT-36](../02-domain-model/01-ddd-foundations/38-vt-36-database-isolation-matrix.md)
+[К модели данных](README.md) · [Владение данными](01-data-ownership-draft.md) · [VT-36](../../07-testing-methodology/02-test-specifications/VT-36-database-isolation.md)
