@@ -147,7 +147,7 @@ IAM DB — самостоятельная область хранения; он�
 
 ### VT-36-J — fencing и stale writer (устаревший писатель)
 
-Нормативная модель: [Fencing и переключение Tenant DB](../../03-architecture/06-data-model/06-fencing-and-tenant-db-cutover.md).
+Нормативная модель: [Fencing и переключение Tenant DB](../../03-architecture/06-data-model/06-fencing-and-tenant-db-cutover.md). Предварительная техническая проверка механизма: [PoC-FENCE-01](../../08-development/02-proof-of-concept/poc-writeguard-fencing.md).
 
 1. Открыть PostgreSQL-соединение под LOGIN identity эпохи E и сохранить его открытым.
 2. Начать транзакцию записи, пройти DB-side WriteGuard и удерживать транзакцию незавершённой.
