@@ -90,10 +90,10 @@
 |---|---|---|
 | TS-01 | PoC-3: Keycloak Organizations, единая Account, сессии и отзыв | PoC-3 / этап 15 |
 | TS-02 | PoC-WI-01: OpenBao auth/PKI, workload bootstrap, mTLS-bound tokens, tenant-bound PostgreSQL credentials и revoke | PoC-WI-01 |
-| TS-03 | PoC BPM: Temporal Server + .NET SDK + PostgreSQL; durable execution, restart, replay, worker isolation | Этап 15 / реализация |
+| TS-03 | PoC-BPM-01: Temporal Server + .NET SDK + отдельная Temporal Persistence DB на PostgreSQL; durable execution, restart, replay, worker isolation | PoC-BPM-01 |
 | TS-04 | PostgreSQL 18.7 + Npgsql/EF Core 10: migrations, locking, JSONB, concurrency, backup/restore | Этап 15/18–21 |
 | TS-05 | RabbitMQ 4.4.1: publisher confirms, durable delivery, retry/DLQ, upgrade lifecycle и monitoring | Этап 15/18 |
-| TS-06 | MinIO AIStor Enterprise: лицензия, Object Lock, encryption at rest, versioning, backup, независимое администрирование | Этап 12/15 |
+| TS-06 | PoC-AUDIT-WORM-01: MinIO AIStor Enterprise license, Object Lock, encryption at rest, versioning, backup, независимое администрирование | Этап 12/15 |
 | TS-07 | Production PostgreSQL HA Manager/quorum, WAL/PITR, DR и restore drills | Этап 12 + PoC-HA-01 |
 | TS-08 | OpenBao HA, auto-unseal/KMS, PKI issuer и recovery | Этап 12 + PoC-WI-01 |
 | TS-09 | Docker Engine/Compose, Caddy, GitHub Actions deployment и rollback на целевой Ubuntu | Этап 12 |
