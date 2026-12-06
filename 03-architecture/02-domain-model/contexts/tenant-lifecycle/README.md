@@ -14,7 +14,9 @@ Tenant Lifecycle (жизненный цикл тенанта) управляет
 - физическая топология, управление PostgreSQL и инфраструктурное исполнение как самостоятельные технические обязанности;
 - хозяйственные данные и договоры CT-002–015.
 
-Tenant Placement Registry — внутренняя capability Tenant Lifecycle для авторитетного соответствия tenant_id → DB target/version/epoch. Placement state не является Tenant Lifecycle state.
+Tenant Placement Registry — внутренняя capability Tenant Lifecycle для авторитетного соответствия tenant_id → DB target/version/epoch. Placement state не является Tenant Lifecycle state. Placement migration, schema migration и disaster recovery — разные технические операции; ни одна из них сама по себе не активирует, не приостанавливает и не прекращает Tenant.
+
+Termination и Decommissioning — разные этапы: Terminated прекращает рабочую эксплуатацию tenant, но может сохранять ресурсы и данные для реактивации/выгрузки; Decommissioned фиксируется только после отдельного Decommissioning Gate и подтверждённого вывода ресурсов. После Decommissioned прежний tenant_id не реактивируется.
 
 ## Комплект паспорта
 
