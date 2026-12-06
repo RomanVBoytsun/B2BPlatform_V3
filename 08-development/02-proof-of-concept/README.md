@@ -8,6 +8,11 @@
 
 [Матрица PoC-1–8](poc-audit.md) — критерии, сценарии и их текущий статус проверки.
 
+## Дополнительные PoC по безопасности и изоляции
+
+- [PoC-WI-01 — Workload Identity и tenant-bound Secrets](poc-workload-identity.md) — проверка bootstrap, mTLS, OAuth 2.0 audience/scope, tenant-bound секретов, ротации и отзыва. Не входит в исходные 8 обязательных PoC и 95 сценариев §19–23; статус Design Ready / Not Run.
+- [PoC-FENCE-01 — PostgreSQL WriteGuard и fencing](poc-writeguard-fencing.md) — проверка DB-side guard, блокировок, гонок и stale writer. Не входит в исходные 8 обязательных PoC и 95 сценариев §19–23; статус Design Ready / Not Run.
+
 ## Дополнительный PoC по DB fencing
 
 - [PoC-FENCE-01 — PostgreSQL WriteGuard и fencing](poc-writeguard-fencing.md) — дополнительная проверка концепции для VT-36-J. Не входит в исходные 8 обязательных PoC и 95 сценариев §19–23; статус Design Ready / Not Run.
