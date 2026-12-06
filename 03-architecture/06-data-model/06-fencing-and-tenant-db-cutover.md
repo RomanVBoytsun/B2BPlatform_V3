@@ -34,7 +34,7 @@ Fencing не должен зависеть только от доброволь�
 | Объект | Назначение |
 |---|---|
 | TenantWriteFence | Одна авторитетная запись: tenant_id, active_epoch, active_writer_login, write_enabled, migration_operation_id |
-| TenantWriterIdentity | Реестр LOGIN identities: login identity, tenant_id, fencing_epoch, DB role profile, credential version/status |
+| TenantWriterIdentity | Реестр LOGIN identities: login identity, tenant_id, db_target_id, fencing_epoch, DB role profile, credential version/status |
 | WriteGuard function | Проверка текущей сессии и блокировка от гонки с cutover |
 | WriteGuard triggers | Обязательная проверка для всех бизнес-операций изменения данных |
 
@@ -42,11 +42,12 @@ Fencing не должен зависеть только от доброволь�
 
 ### 3.2 Идентификация писателя
 
-- Для каждого tenant_id и fencing_epoch создаётся отдельная LOGIN identity.
-- Идентификатор LOGIN identity уникален для tenant scope и эпохи; повторное использование старой identity запрещено.
+- Для каждого tenant_id, db_target_id и fencing_epoch создаётся отдельная LOGIN identity.
+- На уровне PostgreSQL instance/cluster LOGIN identity получает CONNECT только к назначенной Tenant DB; CONNECT к другим логическим БД не выдаётся. Если DB target находится в другом кластере, identity создаётся в пределах соответствующего кластера.
+- Идентификатор LOGIN identity уникален на уровне PostgreSQL instance/cluster и связан с tenant_id, db_target_id, fencing_epoch, service identity и role profile; повторное использование старой identity запрещено. Это учитывает, что PostgreSQL roles создаются на уровне кластера, а не отдельной database.
 - PostgreSQL session_user используется как идентификатор аутентифицированной LOGIN identity. SET ROLE не меняет session_user.
 - Пользовательские GUC, переданные параметры tenant_id, fencing_epoch, application_name и другие значения сессии не считаются доказательством полномочий: клиент может их подменить.
-- Таблица TenantWriterIdentity связывает session_user с tenant_id, fencing_epoch и разрешённым DB role profile.
+- Таблица TenantWriterIdentity связывает session_user с tenant_id, db_target_id, fencing_epoch и разрешённым DB role profile.
 - Запись разрешается только если identity совпадает с active_writer_login и её эпоха совпадает с TenantWriteFence.active_epoch.
 
 ### 3.3 Проверка каждой записи и блокировка гонки
