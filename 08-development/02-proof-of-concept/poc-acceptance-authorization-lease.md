@@ -1,93 +1,89 @@
-# PoC-ACCEPT-LEASE-01 — Authorization Commit Lease для DP-12
+# PoC-ACCEPT-AUTH-CONFIRM-01 — однооперационное подтверждение для DP-12
 
 **Тип:** дополнительный архитектурный Proof of Concept (проверка концепции).  
-**Статус:** Design Ready / Not Run (Проектирование подготовлено / испытание не выполнено).  
-**Связи:** DP-12 [Authorization Commit Lease](../../03-architecture/02-domain-model/contexts/service-acceptance/authorization-lease-protocol.md), [TX-06 boundary](../../03-architecture/02-domain-model/contexts/service-acceptance/transaction-boundary.md), Contract Access CA-08, DP-01/02/06, VT-164–174.
+**Статус:** Design Ready / Not Run.  
+**Каноническое основание:** Приложение G.1–G.5 — однооперационное подтверждение, срок 5 секунд, локальная блокировка той же строки полномочия и координация отзыва в нескольких БД.  
+**Связи:** DP-12 [Authorization Commit Confirmation](../../03-architecture/02-domain-model/contexts/service-acceptance/authorization-commit-confirmation.md), [TX-06](../../03-architecture/02-domain-model/contexts/service-acceptance/transaction-boundary.md), [Приложение G](../../02-functional-requirements/appendices/g-authority-confirmation-and-write-revocation.md), DP-01/02/06, DP-09 local, VT-164–181.
 
 ## 1. Цель
 
-Проверить, что отзыв полномочия и фиксация Acceptance Decision имеют однозначную точку линеаризации без общей распределённой ACID-транзакции между авторитетным владельцем полномочия и Owner Business DB.
-
-PoC должен показать:
-- lease выдаётся только для активного основания, конкретного operation_id, subject, scope и payload hash;
-- выдача lease и начало отзыва сериализуются у владельца полномочия;
-- после перехода RevocationPending новые leases не выдаются;
-- отзыв не финализируется, пока действуют ранее выданные leases;
-- DP-12 может commit только с полным действующим набором leases;
-- потеря ACK/Release не создаёт двойного эффекта и разрешается reconciliation/expiry;
-- после финализации отзыва старое полномочие не позволяет новой Acceptance Decision пройти.
+Проверить применение Приложения G к фиксации Acceptance Decision в Owner Business DB. PoC не реализует распределённый lease reservation. Проверяется:
+- подтверждение источника на одну операцию и одну версию;
+- срок не более 5 секунд до проверки под локальной блокировкой;
+- запись и отзыв блокируют одну и ту же локальную строку;
+- при закрытии полномочия первым запись отклоняется целиком;
+- при защищённой записи первой решение сохраняется, после чего отзыв закрывает основание;
+- multi-DB coordinator завершает отзыв только после подтверждений всех затронутых БД;
+- повтор, timeout и потеря подтверждения не восстанавливают закрытое полномочие.
 
 ## 2. Граница PoC
 
-Использовать две независимые логические PostgreSQL DB:
-1. Authority Owner DB — имитация владельца Grant/Authority/Employment lease reservation.
-2. Owner Business DB — имитация DP-12 Acceptance Case, Decision, остатка, idempotency и Outbox.
+Две независимые логические PostgreSQL DB:
+1. Authority/Grant DB — тестовые записи DP-01/02/06 и координатор отзыва/подтверждений.
+2. Owner Business DB — DP-12 Acceptance Case, Decision, остаток, локальные authority guard rows, idempotency и Outbox.
 
-Если тестовый стенд располагает только одним PostgreSQL instance, DB должны быть отдельными database с раздельными credentials и pools. Это проверяет отсутствие общей транзакции, но не физическую отказоустойчивость независимых кластеров.
+Раздельные credentials, connection pools и DB roles. Один физический PostgreSQL instance с двумя отдельными database может использоваться только как ограниченный тест транзакционных границ, но не доказывает multi-cluster отказоустойчивость.
 
-DP-01/02/06 в PoC могут быть представлены независимыми lease issuers/adapters с разными generation и локальными журналами. DP-09 для CT-014 не является удалённым issuer: ContractVersion/Position/Entitlement проверяются локально в Owner Business DB в одной транзакции с DP-12. Такая имитация проверяет протокол координации, но не является проверкой реальной интеграции этих доменов. Не использовать реальные пользовательские данные, действующие Grant или юридические документы.
+DP-09 ContractVersion/Position/Entitlement для CT-014 находится в Owner Business DB и проверяется локально в той же транзакции DP-12; удалённый issuer для DP-09 не создаётся.
 
-## 3. Объекты стенда
+DP-01, DP-02 и DP-06 моделируются отдельными авторитетными источниками/адаптерами, выдающими однооперационное подтверждение. Эти адаптеры в PoC — имитации; они не доказывают интеграцию реальных доменов. Для DP-02 внешний статус МЧД моделируется отдельной freshness/verification state; PoC не доказывает отсутствие неизвестного внешнего юридического события.
 
-Минимальные логические объекты:
-- AuthorityBasis: basis_ref, owner_context, generation, status, scope_hash;
-- AuthorizationLease: lease_id, operation_id, basis_ref, generation, scope_hash, payload_hash, issued_at, expires_at, status;
-- AcceptanceCase: acceptance_case_id, acceptance_basis_id, aggregate_version, available_measure;
-- AcceptanceDecision: decision_id, operation_id, scope_hash, accepted_measure, authority_lease_set_hash;
-- IdempotencyRecord: owner_scope, command_type, key, payload_hash, result_ref;
-- Outbox: message_id, operation_id, event_type, payload_hash, delivery_status;
-- LeaseReconciliation: lease_id, operation_id, observed DP-12 outcome, resolution status.
+## 3. Логические записи стенда
 
-Физические SQL-имена, типы, индексы и ограничения фиксируются в протоколе испытания; этот документ не утверждает готовую ER-модель продукта.
+- AuthorityBasis: source_context, basis_ref, source_generation/version, subject/person, scope, action, status.
+- OneOperationConfirmation: confirmation_id, operation_id, subject, action, object/scope, source_version, issued_at, payload_hash.
+- AcceptanceAuthorityGuard: guard_id, source_reference, source_generation, local_status, local_version, scope.
+- AcceptanceCase: acceptance_case_id, acceptance_basis_id, aggregate_version, available_measure.
+- AcceptanceDecision: decision_id, operation_id, scope, accepted_measure, authority_confirmation_refs.
+- IdempotencyRecord: owner_scope, command_type, key, payload_hash, result_ref.
+- Outbox: message_id, operation_id, event_type, payload_hash, delivery_status.
+- RevocationTransition: revocation_id, prior_version, affected_db_list, per_db_command/ack/status.
 
-## 4. Сценарии PoC
+Физические SQL-имена и ER продукта не утверждаются этим PoC.
+
+## 4. Сценарии
 
 | ID | Сценарий | Ожидаемый результат |
 |---|---|---|
-| AL-01 | Lease issue выигрывает гонку до revoke | Lease действителен; revoke переходит RevocationPending и ждёт завершения/expiry |
-| AL-02 | Revoke выигрывает гонку до lease issue | Основание RevocationPending; новый lease не выдаётся |
-| AL-03 | DP-12 commit с полным действующим lease set | Decision, остаток, idempotency и Outbox фиксируются одной локальной транзакцией |
-| AL-04 | Один обязательный lease отсутствует/истёк/не совпадает по hash | DP-12 rollback; нет Decision и изменения остатка |
-| AL-05 | DP-12 crash до commit | Нет Decision; lease освобождается либо истекает |
-| AL-06 | DP-12 crash после commit до Consumed ACK | Decision остаётся; owner удерживает reservation до expiry и сверяет operation_id |
-| AL-07 | Потерян Release после rollback | Lease истекает; revoke затем завершается |
-| AL-08 | Попытка финализировать revoke при активном lease | Revoked не фиксируется до Consumed/Released/Expired |
-| AL-09 | Lease истёк непосредственно до commit | Commit отклоняется независимо от предварительного успешного чтения |
-| AL-10 | Повтор operation_id/idempotency key | Возвращается прежний результат; повторного Decision/Outbox нет |
-| AL-11 | Один из четырёх issuer недоступен | Fail closed; DP-12 не принимает решение |
-| AL-12 | Clock skew/неопределённость времени | Lease не принимается; фиксируется отказ по времени |
-| AL-13 | Два параллельных operation_id на один Grant | Отзыв ждёт все leases; операции имеют отдельные reservations |
-| AL-14 | Lease payload hash отличается от команды DP-12 | Отказ; lease нельзя переиспользовать для другой команды |
-| AL-15 | Старый generation предъявлен после новой версии основания | Отказ и reconciliation; старый lease не восстанавливает полномочие |
-| AL-16 | DP-09 Entitlement меняется в той же Owner Business DB до DP-12 commit | Локальная version check/transaction не допускает приёмку на устаревшем ContractVersion/Position; удалённый DP-09 lease не используется |
-| AL-17 | RevocationPending установлен, пока ранее выданный lease ещё активен | Новые операции/leases запрещены в пределах SLO; in-flight lease обрабатывается только по явно согласованной политике |
-| AL-18 | Политика требует запретить commit in-flight операции после RevocationPending | DP-12 commit блокируется подтверждённым cancellation/fencing mechanism; обычный event invalidation не считается доказательством
+| G-AC-01 | Защищённая запись получает локальную блокировку и commit раньше отзыва | Decision фиксируется; отзыв после этого закрывает полномочие |
+| G-AC-02 | Отзыв получает ту же локальную блокировку и закрывает полномочие раньше записи | DP-12 отклоняет команду целиком, даже если предварительная проверка прошла |
+| G-AC-03 | Подтверждение получено, но прошло более 5 секунд до локальной проверки | Запись отклоняется; для повтора требуется новое подтверждение |
+| G-AC-04 | Авторитетный источник недоступен до подтверждения | Fail closed; Decision/остаток/Outbox не меняются |
+| G-AC-05 | Связь с источником теряется после подтверждения, но до локальной блокировки | Результат определяется локальным порядком фиксации по G.1; stale confirmation за пределами 5 секунд отклоняется |
+| G-AC-06 | Один обязательный source version изменён до проверки под блокировкой | Несовпадение версии; команда отклоняется |
+| G-AC-07 | Одна из затронутых БД недоступна при multi-DB отзыве | Отзыв остаётся In Progress; отсутствие ACK не считается подтверждением |
+| G-AC-08 | Подтверждение отзыва потеряно после локальной фиксации | Повтор с теми же ID возвращает сохранённый результат; закрытое полномочие не открывается |
+| G-AC-09 | Две команды приёмки одновременно блокируют один guard и Acceptance Case | Сериализация по локальным строкам и aggregate_version; инвариант объёма сохраняется |
+| G-AC-10 | Повтор operation_id/idempotency key с тем же payload | Возвращается исходный результат без второй Decision/Outbox |
+| G-AC-11 | Тот же idempotency key с иным payload | Конфликт; ранее зафиксированное решение не меняется |
+| G-AC-12 | DP-02 сообщает Outdated/Unknown/Disputed по обязательной МЧД | Действие блокируется; confirmation не превращает неизвестный внешний статус в Verified |
+| G-AC-13 | Revocation coordinator не получил подтверждение одной БД за 5 минут | Эскалация дежурному; отзыв не объявляется завершённым |
+| G-AC-14 | DP-09 ContractVersion меняется конкурентно с приёмкой в Owner Business DB | Локальная версия/блокировка определяет порядок; устаревшая версия не принимается |
+| G-AC-15 | Новая версия полномочия пытается открыться до подтверждения закрытия прежней в затронутых БД | Новое основание не активируется до полного подтверждения и проверки |
 
 ## 5. Тестовая процедура
 
-1. Зафиксировать PostgreSQL version, конфигурацию, schema, DB roles, isolation levels и синхронизацию часов.
-2. Создать две независимые логические БД и отдельные owner/runtime/test identities.
-3. Реализовать минимальный lease issuer с сериализацией issue-vs-revoke на одной authority basis.
-4. Реализовать DP-12 transaction с aggregate_version compare-and-swap, остатком, idempotency и Outbox.
-5. Запустить AL-01/02 с управляемыми барьерами и конкурентными транзакциями.
-11. Проверить, что RevocationPending блокирует новые операции в пределах целевого SLO ≤5 минут, независимо от drain уже выданных leases.
-12. Проверить допустимость завершения in-flight операции, lease которой выдан до RevocationPending; при политике немедленного запрета commit должен быть отклонён.
-6. Повторить сценарии на уровнях изоляции, выбранных для продукта; зафиксировать serialization failures, lock waits и retry policy.
-7. Внести crash points до/после каждого commit и ACK.
-8. Проверить expiry, clock skew, потерю Release/Consumed и reconciliation.
-9. Повторить конкурентные тесты с lease issuers, имитирующими DP-01/02/06, и локальной версией DP-09 в Owner Business DB.
+1. Зафиксировать PostgreSQL version, конфигурацию, schema, DB roles, isolation levels и синхронизацию времени.
+2. Создать две независимые логические БД с раздельными owner/runtime/test identities.
+3. Реализовать тестовые однооперационные confirmations, привязанные к субъекту, действию, объекту, версии и operation_id.
+4. Реализовать локальную guard row в Owner Business DB и запись DP-12 с блокировкой этой же строки до commit.
+5. Запустить G-AC-01/02 с управляемыми барьерами и конкурентными транзакциями; сохранить точный порядок блокировок и commit timestamps.
+6. Проверить предел 5 секунд от получения confirmation до проверки под блокировкой, включая timeout, clock skew и retry.
+7. Проверить multi-DB revocation coordinator: полный список DB, потерю ACK, повтор с теми же ID, недоступность DB и эскалацию через 5 минут.
+8. Проверить локальную транзакцию DP-12: Decision, остаток, idempotency, audit и Outbox фиксируются атомарно.
+9. Проверить DP-09 local version concurrency и обязательную/условную проверку DP-02 external legal freshness.
 10. Сохранить SQL, schema, grants, логи, временную шкалу, результаты, checksum и commit SHA.
 
 ## 6. Критерии результата
 
-**Passed:** нет Acceptance Decision без полного действующего lease set; после финализации revoke никакая операция со старой generation не фиксируется; нет двух финальных состояний revoke/lease, противоречащих протоколу; crash/retry/reconciliation не создают повторный бизнес-эффект; все ограничения доступа соблюдены.
+**Passed:** оба порядка G.1 воспроизведены; confirmation старше 5 секунд не принимается; закрытая строка не допускает запись; запись, зафиксированная первой, не теряется; multi-DB revoke не завершается без всех подтверждений; retry не создаёт второй бизнес-эффект; Unknown/Outdated обязательного основания блокирует действие.
 
-**Failed:** DP-12 фиксирует решение с истёкшим/отозванным lease; revoke завершается при действующем lease; повтор создаёт второй эффект; clock uncertainty разрешает commit; любой issuer может быть обойдён.
+**Failed:** DP-12 принимает решение при закрытой/устаревшей guard version; запись обходит локальную блокировку; confirmation используется после 5 секунд; отсутствие ACK считается завершением отзыва; повтор создаёт второй эффект.
 
-**Blocked:** отсутствует юридическое решение о точке вступления отзыва в силу, владельцы DP-01/02/06 не согласовали lease protocol или локальная защита версии DP-09 не подтверждена, не определён NFR для lease TTL/SLO, либо стенд не позволяет проверить независимые транзакционные границы.
+**Blocked:** не согласован список затронутых БД/источников; нет механизма локального guard row в Owner Business DB; не определены freshness rules для внешней МЧД; стенд не позволяет управлять порядком транзакций.
 
 ## 7. Ограничения
 
-PoC не доказывает юридическую допустимость отложенного вступления отзыва в силу, реальную интеграцию DP-01/02/06 и локальную транзакционную защиту DP-09, Production-ready security, отказоустойчивость multi-cluster, NFR производительность или фактический SLO ≤5 минут. Эти выводы требуют отдельных решений и испытаний.
+PoC не доказывает юридическую актуальность внешнего реестра сверх подтверждённого источника/времени, интеграцию production DP-01/02/06, multi-cluster HA, производительность, фактический SLO распространения запрета новых запросов или все варианты CRIT/SOD.
 
-**Итоговый статус:** Design Ready / Not Run. Никакие VT-164–174 не переводятся в Passed на основании проектирования PoC.
+**Итоговый статус:** Design Ready / Not Run. VT-164–181 не переводятся в Passed на основании проектирования PoC.
