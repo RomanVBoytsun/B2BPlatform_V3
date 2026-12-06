@@ -30,7 +30,7 @@
 
 Контроль доступного объёма и фиксация решения выполняются в одной авторитетной границе согласованности. Пример: предъявлено 100 единиц; при конкурирующих запросах на 70 и 50 единиц, если первым зафиксирован запрос на 70, остаток равен 30, второй запрос на 50 отклоняется. Если первым зафиксирован запрос на 50, запрос на 70 отклоняется. Автоматическое уменьшение запрошенного объёма не предполагается. Предварительная проверка без защиты от конкурентной записи недостаточна. Пример иллюстративный, не результат испытаний.
 
-TX-06 является общей гарантией для DP-12: подробная модель Acceptance Case, устойчивого acceptance_basis_id, сериализации частичных решений и передачи принятого объёма приведена в [DP-12 domain model](../service-acceptance/domain-model.md), [DP-12 transaction rules](../service-acceptance/data-ownership.md), [TX-06 consistency boundary](../service-acceptance/transaction-boundary.md) и [VT-109–163](../service-acceptance/transaction-test-cases.md). Все сценарии остаются Not Run.
+TX-06 является общей гарантией для DP-12: подробная модель Acceptance Case, устойчивого acceptance_basis_id, сериализации частичных решений и передачи принятого объёма приведена в [DP-12 domain model](../service-acceptance/domain-model.md), [DP-12 transaction rules](../service-acceptance/data-ownership.md), [TX-06 consistency boundary](../service-acceptance/transaction-boundary.md) и [VT-109–171](../service-acceptance/transaction-test-cases.md). Все сценарии остаются Not Run.
 
 ## 4. IT-DDD-31–40
 
