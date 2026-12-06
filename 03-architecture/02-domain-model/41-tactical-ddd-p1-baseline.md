@@ -2,7 +2,7 @@
 
 **Статус:** Design Baseline — тактическая модель P1 сформирована; техническая реализация и испытания не подтверждены.  
 **Дата:** 2026-12-06.  
-**Основание:** [Strategic DDD P1 baseline](../01-ddd-foundations/40-strategic-ddd-p1-baseline.md), функциональный состав P1 и действующие нормативные требования.  
+**Основание:** [Strategic DDD P1 baseline](01-ddd-foundations/40-strategic-ddd-p1-baseline.md), функциональный состав P1 и действующие нормативные требования.  
 **Назначение:** единая точка входа для этапов 6–10 и реализации P1. Документ задаёт логические агрегаты, инварианты, команды, события и транзакционные границы; он не заменяет договорные спецификации CT и профильные нормативные документы.
 
 ## 1. Принципы тактической модели
@@ -257,4 +257,4 @@ TD-P10 — отдельный ограниченный P1 модуль реги�
 
 **Итог:** тактическая модель достаточна как проектная основа для декомпозиции компонентов P1. До фактической реализации и PoC все технические гарантии остаются Design / Not Run.
 
-[Strategic DDD P1 baseline](../01-ddd-foundations/40-strategic-ddd-p1-baseline.md) · [Доменная модель](../README.md) · [Состав P1](../../../02-functional-requirements/functional-model/54-prototype-functional-scope.md)
+[Strategic DDD P1 baseline](01-ddd-foundations/40-strategic-ddd-p1-baseline.md) · [Доменная модель](../README.md) · [Состав P1](../../02-functional-requirements/functional-model/54-prototype-functional-scope.md)
