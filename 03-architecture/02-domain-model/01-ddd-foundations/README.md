@@ -18,7 +18,7 @@
 | 24-ddd-verification-register.md | Реестр VT-01–61 и требования к техническим доказательствам |
 | 25–32 | Аудит профильных артефактов и SLA, покрытие инвариантов, сценарии VT, тестовые данные, шаблон доказательств и Gate допуска |
 | 33–36 | Аудит доменных границ и C4, протоколы VT-33/34 |
-| 37–39 | Детальные спецификации VT-35/36 и оценка готовности VT-36 перенесены в [раздел 07 — Методика тестирования и приёмки](../../../../07-testing-methodology/02-test-specifications/README.md); в DDD foundations сохраняется только трассировочный реестр VT-01–61 |
+| 37–39 | Детальные спецификации VT-35/36 и оценка готовности VT-36 перенесены в [раздел 07 — Методика тестирования и приёмки](../../../07-testing-methodology/02-test-specifications/README.md); в DDD foundations сохраняется только трассировочный реестр VT-01–61 |
 
 Профильные контекстные паспорта и договорные спецификации являются источниками содержания в своих областях. Реестры и сводные документы ссылаются на них и не должны копировать их нормативные правила или детальные модели.
 
@@ -46,7 +46,7 @@
 - [34-c4-logical-boundary-review.md](34-c4-logical-boundary-review.md) — сопоставление DP/BC с контейнерами C4 L2 и проверка логических потоков.
 - [35-vt-33-c4-dsl-validation-result.md](35-vt-33-c4-dsl-validation-result.md) — протокол Passed для VT-33.
 - [36-vt-34-c4-visual-consistency-result.md](36-vt-34-c4-visual-consistency-result.md) — протокол Passed для VT-34.
-- Детальные сценарии [VT-35 и VT-36](../../../../07-testing-methodology/02-test-specifications/README.md) и оценка готовности VT-36 ведутся в разделе 07, а не в архитектурном каталоге.
+- Детальные сценарии [VT-35 и VT-36](../../../07-testing-methodology/02-test-specifications/README.md) и оценка готовности VT-36 ведутся в разделе 07, а не в архитектурном каталоге.
 - [strategic-ddd.md](strategic-ddd.md)
 - [context-template.md](context-template.md)
 - [contract-development-standard.md](contract-development-standard.md)
