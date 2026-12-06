@@ -17,7 +17,7 @@
 
 | Область | Контур | Ответственность | Статус границы |
 |---|---|---|---|
-| Identity & Employment | Control Plane | Person, Account, Employment и организационная принадлежность | Bounded Context определён |
+| Identity & Employment | Control Plane | Person, Account, Employment и организационная принадлежность; CORE-04 владеет Person/Account, CORE-03 — Employment | Bounded Context определён; оба функциональных модуля размещаются в Platform Management API, IAM/Keycloak является внешним провайдером аутентификации |
 | Authority & Access | Control Plane | Бизнес-полномочия, роли, Permission, Grant и проверка основания доступа в согласованных границах | Bounded Context определён; владение отдельными видами назначений требует детализации |
 | Organization Registry | Control Plane | Глобальная идентичность организации, идентификаторы и сопоставление | Кандидат |
 | Joining Contracts | Control Plane | CT-001, юридическое основание присоединения и его жизненный цикл | Кандидат |
