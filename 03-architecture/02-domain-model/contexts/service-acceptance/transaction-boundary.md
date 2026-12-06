@@ -50,7 +50,7 @@ DP-10 передаёт стабильные work_result_lineage_id, work_result_
 
 Логическая последовательность одной транзакции Owner Business DB:
 
-1. До начала записи проверить идентичность и полномочия участника, актуальные ссылки на WorkResult и Acceptance Terms, а также применимость contract/position/scope. Критические проверки полномочия повторяются непосредственно перед commit согласно security contract.
+1. До начала записи проверить идентичность и полномочия участника, актуальные ссылки на WorkResult и Acceptance Terms, а также применимость contract/position/scope. Критические проверки полномочия повторяются непосредственно перед commit согласно security contract. Это логическое требование, а не доказательство атомарности с внешним Authority/Employment owner: механизм, исключающий гонку между отзывом полномочия и commit DP-12, должен быть отдельно спроектирован и проверен.
 2. Начать локальную транзакцию DP-12.
 3. Зарегистрировать/проверить idempotency key и payload hash. Точный повтор возвращает ранее сохранённый результат; тот же ключ с другим payload — конфликт.
 4. Прочитать Acceptance Case и его aggregate_version; выполнить условное изменение только при ожидаемой версии.
@@ -96,7 +96,7 @@ DP-10 передаёт стабильные work_result_lineage_id, work_result_
 
 ## 7. Открытые физические решения и доказательства
 
-До реализации необходимо выбрать и подтвердить: физические таблицы/индексы; точную нормализацию scope reference; типы decimal/units; SQL compare-and-swap или row lock; поддерживаемый isolation level; транзакционный контур authority revalidation; retention idempotency keys; схему Outbox/Inbox и reconciliation; ограничения доступа DB roles.
+До реализации необходимо выбрать и подтвердить: физические таблицы/индексы; точную нормализацию scope reference; типы decimal/units; SQL compare-and-swap или row lock; поддерживаемый isolation level; механизм fencing/version gate, который закрывает гонку revoke-vs-acceptance между внешним владельцем полномочий и Owner Business DB; retention idempotency keys; схему Outbox/Inbox и reconciliation; ограничения доступа DB roles.
 
 Требуемые испытания: одновременные команды на один остаток; одновременное создание дела по одной линии результата; несколько scope items в одном решении; конфликт idempotency payload; сбой до/после commit; повтор публикации Outbox; потеря ACK DP-13; попытка записи из Tenant DB; отзыв полномочия перед commit.
 
