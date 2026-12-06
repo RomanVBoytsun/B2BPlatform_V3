@@ -9,7 +9,7 @@ Organization Registry (реестр организаций) обеспечива
 Реестр не является:
 - хозяйственным справочником контрагентов Owner Business или Tenant Business;
 - реестром договоров или юридических полномочий;
-- источником организационных ролей Пользователь/Клиент;
+- источником организационных ролей Пользователь/Клиент. При этом CORE-02 владеет отдельным фактом Platform User Status (статус Пользователя), который не является организационной ролью и ведётся по правилам CT-001;
 - источником tenant placement или технического состояния Tenant DB;
 - автоматическим агрегатором компаний одной группы.
 
@@ -20,6 +20,7 @@ Organization Registry (реестр организаций) обеспечива
 | organization_id | Organization Registry / Control Plane | Неизменяемый внутренний идентификатор платформенной организации |
 | ExternalIdentifier | Organization Registry | Внешний идентификатор в контексте namespace, типа, юрисдикции и источника |
 | IdentityMatch | Organization Registry | Подтверждённая связь organization_id с внешним идентификатором/записью источника |
+| PlatformUserStatus | Organization Registry / CORE-02 | Независимый платформенный признак Пользователя организации: Granted/Revoked (логически True/False); не юридический статус CT-001, не Tenant Lifecycle state и не роль Клиента |
 | Local Contractor Card | Contractor Directory / Owner Business или Tenant Business | Локальные хозяйственные реквизиты, контакты, классификация и рабочие заметки |
 | tenant_id | Tenant Lifecycle | Технический контекст пользовательского тенанта; не равен organization_id |
 | Contract Party Reference | Joining/Contract Management | Ссылка на организацию-сторону договора; не создаёт новую идентичность |
@@ -92,10 +93,13 @@ Organization Registry — кандидат самостоятельного Boun
 
 ## 6. Регистрация и жизненный цикл Organization
 
+
 Кандидатные состояния: Draft, PendingVerification, Active, Suspended, MergedReferenceOnly, Rejected. Это состояния платформенной записи, а не универсальная юридическая классификация.
 
 - Organization может быть зарегистрирована до появления CT-001.
-- Active в Organization Registry не означает, что организация присоединилась к платформе как Пользователь.
+- Active в Organization Registry не означает, что организация присоединилась к платформе как Пользователь: это состояние записи глобальной идентичности.
+- PlatformUserStatus — отдельный авторитетный факт CORE-02. Он предоставляется только после успешной первичной активации или реактивации тенанта (JC-307), сохраняется при Tenant Suspended (JC-308) и снимается при прекращении без непрерывной замены. Его изменение не меняет organization_id, статус CT-001 или Tenant Lifecycle state.
+- CORE-02 не вычисляет статус Пользователя только по наличию Effective CT-001 или по одному событию Tenant DB readiness. Он принимает подтверждённый результат Tenant Lifecycle, который уже проверил актуальное договорное основание, непрерывную замену и Lifecycle Operation Guard. События PlatformUserStatusGranted/Revoked публикует Organization Registry после фиксации своего авторитетного состояния.
 - Статус Пользователь возникает только по правилам CT-001 и Tenant Lifecycle после успешного provision.
 - Владелец имеет organization_id, но не получает обычный tenant_id; присоединение Владельца к самому себе запрещено OM-01–09.
 - Блокировка организации в платформе не прекращает автоматически её юридические договоры; юридические и операционные последствия проверяются по соответствующему договору.
@@ -119,12 +123,25 @@ Organization Registry предоставляет Organization Reference, а не
 
 - CT-001 ссылается на устойчивый organization_id; JC-02/JC-07 ограничивают один одновременно действующий договор на организацию транзакционно.
 - Замена CT-001 не создаёт новую Organization и сама по себе не меняет organization_id или tenant_id; применяются правила CT-001.
-- Tenant Lifecycle владеет tenant_id, состоянием и provision. Organization Registry не назначает DB target и не меняет placement.
+- Tenant Lifecycle владеет tenant_id, состоянием, provision и подтверждённым результатом активации/реактивации/прекращения. Organization Registry принимает этот результат как основание для изменения PlatformUserStatus, но не назначает DB target и не меняет placement.
 - Identity & Employment ссылается на organization_id в Employment; прекращение Employment не изменяет идентичность организации.
 - Authority & Access, Contract Access и Contract Management используют organization_id как ссылку, но сохраняют собственное владение полномочиями, Grant и договорами.
 - Organization/group relationship не является основанием для доступа к данным другой организации.
 
-## 9. Команды и события — кандидаты
+## 9. Platform User Status — отдельный жизненный цикл
+
+PlatformUserStatus не объединяется с состоянием Organization, CT-001 или Tenant. Его правила следуют CT-001:
+- `Granted` (True) фиксируется одновременно с успешной первичной активацией или реактивацией тенанта;
+- при `Suspended` статус сохраняется, хотя рабочий доступ закрыт;
+- при непрерывной замене CT-001 статус сохраняется без промежуточного отзыва;
+- при прекращении без непрерывной замены статус снимается;
+- наличие статуса само по себе не разрешает хозяйственные операции и не заменяет проверки G1–G6;
+- для клиентского/гостевого доступа проверяется статус владельца целевого тенанта и самостоятельное основание субъекта; статус Пользователя у Клиента не обязателен;
+- повторные и устаревшие результаты обрабатываются идемпотентно по версии операции/состояния; конфликт направляется на State Reconciliation.
+
+Organization Registry владеет записью PlatformUserStatus и публикует `PlatformUserStatusGranted` / `PlatformUserStatusRevoked`. Tenant Lifecycle владеет фактом результата активации/реактивации/прекращения; Joining Contracts владеет юридическим основанием и решением о непрерывности замены. Это разделение не создаёт распределённого владения одним фактом.
+
+## 10. Команды и события — кандидаты
 
 Команды: RegisterOrganization, AddExternalIdentifier, SubmitIdentityMatch, ConfirmIdentityMatch, RejectIdentityMatch, RevokeExternalIdentifier, CorrectOrganizationData, RecordOrganizationRelationship.
 
@@ -132,7 +149,7 @@ Organization Registry предоставляет Organization Reference, а не
 
 Названия задают семантику, а не утверждённый API. События версионируются, содержат operation_id, organization_id, source/evidence reference, correlation_id, schema_version и recorded_at; ПДн и избыточные реквизиты минимизируются.
 
-## 10. Открытые решения и критерии дальнейшей проверки
+## 11. Открытые решения и критерии дальнейшей проверки
 
 1. Состав допустимых типов организаций и идентификаторов для юрисдикций MVP.
 2. Авторитетные источники и юридическая сила каждого типа идентификатора; ручная процедура проверки в MVP.
