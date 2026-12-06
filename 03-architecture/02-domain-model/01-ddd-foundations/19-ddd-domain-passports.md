@@ -1,6 +1,6 @@
 # Комплексные паспорта доменных областей — CT-001–015
 
-Паспорта DP-01–27 представляют концептуальную детализацию доменных областей. Отдельными Bounded Context определены только Identity & Employment и Authority & Access; остальные границы требуют проверки. CT-001 и CT-014 имеют подробные профильные паспорта. Имена новых команд, событий и агрегатов являются кандидатами, а не обязательными API. OB/TB означает раздельные экземпляры логики и данных; CP — Control Plane; Cross — сквозная область; Infra — инфраструктурные способности.
+Паспорта DP-01–27 представляют детализацию доменных областей. Стратегическая Context Map утверждает логические границы BC-01–BC-20; это не утверждение физических микросервисов. DP-22 — специализация BC-09, DP-23–26 — общие способности, DP-27 — инфраструктура. CT-001 и CT-014 имеют подробные профильные паспорта. Имена новых команд, событий и агрегатов являются кандидатами до утверждения профильных контрактов и API. OB/TB означает раздельные экземпляры логики и данных; CP — Control Plane; Cross — сквозная область; Infra — инфраструктурные способности.
 
 [Регламент DDD](00-ddd-design-standard.md) · [DM](18-ddd-context-decomposition.md) · [Шаблон](context-template.md) · [DS](17-data-ownership-source-of-truth.md)
 
@@ -12,26 +12,26 @@
 |---|---|---|---|
 | DP-01 | Identity & Employment | CP | Bounded Context определён |
 | DP-02 | Authority & Access | CP | Bounded Context определён; отдельные виды назначений требуют детализации |
-| DP-03 | Organization Registry | CP | Доменная область; граница BC — кандидат |
-| DP-04 | Joining Contracts | CP | Доменная область; граница BC — кандидат |
-| DP-05 | Tenant Lifecycle | CP | Доменная область; граница BC — кандидат |
-| DP-06 | Contract Access | CP | Доменная область; граница BC — кандидат |
-| DP-07 | Cross-Tenant Access | CP | Доменная область; граница BC — кандидат |
-| DP-08 | Contractor Directory | OB/TB | Локальные экземпляры по контурам; граница BC — кандидат |
-| DP-09 | Contract Management | OB/TB | Раздельные модели OB/TB; граница BC — кандидат |
-| DP-10 | Service Fulfilment | OB/TB | Раздельные модели OB/TB; граница BC — кандидат |
-| DP-11 | SLA Management | OB/TB | Раздельные модели OB/TB; граница BC — кандидат |
-| DP-12 | Service Acceptance | OB/TB | Раздельные модели OB/TB; граница BC — кандидат |
-| DP-13 | Financial Settlement | OB/TB | Раздельные модели OB/TB; граница BC — кандидат |
-| DP-14 | Wagon Identity | TB | Доменная область; граница BC — кандидат |
-| DP-15 | Asset Rights | TB | Доменная область; граница BC — кандидат |
-| DP-16 | Wagon Availability | TB | Доменная область; граница BC — кандидат |
-| DP-17 | Transport Operations | TB | Доменная область; граница BC — кандидат |
-| DP-18 | Wagon Maintenance | TB | Доменная область; граница BC — кандидат |
-| DP-19 | Fleet Transactions | TB | Доменная область; граница BC — кандидат |
-| DP-20 | Yard Operations | TB | Доменная область; граница BC — кандидат |
-| DP-21 | Scrap & Disposal | TB | Доменная область; граница BC — кандидат |
-| DP-22 | 1C Support Specialization | OB | Специализация Owner Business; граница BC — кандидат |
+| DP-03 | Organization Registry | CP | BC-03 утверждён как логическая граница |
+| DP-04 | Joining Contracts | CP | BC-04 утверждён как логическая граница |
+| DP-05 | Tenant Lifecycle | CP | BC-05 утверждён как логическая граница |
+| DP-06 | Contract Access | CP | BC-06A утверждён как логическая граница |
+| DP-07 | Cross-Tenant Access | CP | BC-06B утверждён как логическая граница |
+| DP-08 | Contractor Directory | OB/TB | BC-07; отдельные локальные экземпляры Owner/Tenant |
+| DP-09 | Contract Management | OB/TB | BC-08; раздельные модели OB/TB |
+| DP-10 | Service Fulfilment | OB/TB | BC-09; раздельные модели OB/TB |
+| DP-11 | SLA Management | OB/TB | BC-10; раздельные модели OB/TB |
+| DP-12 | Service Acceptance | OB/TB | BC-11; раздельные модели OB/TB |
+| DP-13 | Financial Settlement | OB/TB | BC-12; раздельные модели OB/TB |
+| DP-14 | Wagon Identity | TB | BC-13; источник внешней идентичности — отдельный gate |
+| DP-15 | Asset Rights | TB | BC-14; юридические источники и scope — отдельный gate |
+| DP-16 | Wagon Availability | TB | BC-15; атомарный scope — отдельный gate |
+| DP-17 | Transport Operations | TB | BC-16 утверждён как логическая граница |
+| DP-18 | Wagon Maintenance | TB | BC-17 утверждён как логическая граница |
+| DP-19 | Fleet Transactions | TB | BC-18 утверждён как логическая граница |
+| DP-20 | Yard Operations | TB | BC-19; источник вместимости — отдельный gate |
+| DP-21 | Scrap & Disposal | TB | BC-20 утверждён как логическая граница |
+| DP-22 | 1C Support Specialization | OB | Модуль-специализация BC-09, не отдельный BC |
 | DP-23 | Document Signing | Cross | Общая функциональная способность; BC не утверждён |
 | DP-24 | Approval Workflow | Cross | Общая функциональная способность; BC не утверждён |
 | DP-25 | Critical Operations Management | Cross | Общая функциональная способность; BC не утверждён |
