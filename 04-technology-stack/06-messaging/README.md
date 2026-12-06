@@ -1,24 +1,22 @@
-# Обмен сообщениями
+# Обмен сообщениями и исполнение процессов
 
-## Назначение
+## Выбранный стек P1
 
-Асинхронное взаимодействие между прикладными границами и обработчиками, доставка уведомлений, выполнение фоновых операций и согласование распределённых процессов.
+- RabbitMQ 4.4.1 — брокер доменных событий и интеграционных сообщений.
+- AMQP 0-9-1; durable queues, publisher confirms, consumer acknowledgements.
+- Transactional Outbox/Inbox, idempotency, bounded retry и DLQ.
+- Temporal Server 1.32.2 + Temporal .NET SDK 1.22.0 — preferred self-hosted runtime блока BPM и длительных Saga после PoC.
 
-## Базовый стек прототипа
+## Разделение ответственности
 
-RabbitMQ как брокер сообщений. Для надёжной публикации и обработки используются Transactional Outbox и Inbox.
+- RabbitMQ — транспорт и повторная доставка сообщений.
+- Temporal — durable workflow state/history, timers, retries и orchestration.
+- BPM не становится владельцем бизнес-объектов, задач, согласований или аудита.
+- События фиксируются только после локального commit владельца факта.
+- Exactly-once между БД и брокером не заявляется.
 
-## Обязательные правила
+## Проверки
 
-- Событие публикуется только после фиксации породившего его состояния.
-- Обработчик допускает повторную доставку и обеспечивает идемпотентность.
-- Для временных ошибок определяются повторы с ограничением и задержкой.
-- Невосстановимые сообщения переводятся в DLQ и доступны для контролируемого разбора.
-- Схемы сообщений версионируются; несовместимые изменения не вводятся незаметно.
-- Корреляционный идентификатор проходит через весь сценарий.
+RabbitMQ publisher confirms, durability, DLQ, replay и monitoring; Temporal restart/replay/determinism, worker deployment, idempotent Activities, parallel approvals и tenant isolation.
 
-## Открытые проверки
-
-Проверить гарантии доставки и восстановления RabbitMQ, настройки quorum/HA при необходимости, порядок сообщений, дедупликацию, DLQ, наблюдаемость и эксплуатационные процедуры.
-
-[К технологическому стеку](../README.md)
+[Technology Stack P1](../10-p1-technology-baseline.md) · [Integration Architecture P1](../../03-architecture/45-integration-architecture-p1-baseline.md)
