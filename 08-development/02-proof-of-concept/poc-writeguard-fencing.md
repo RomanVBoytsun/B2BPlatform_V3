@@ -54,7 +54,7 @@ PoC не требует реального Tenant Lifecycle API, Secrets Managem
 2. LOGIN identity получает CONNECT только к назначенной Tenant DB.
 3. Для разных эпох создаются разные LOGIN identities. Пароль той же роли не переиспользуется как механизм fencing.
 4. Guard использует аутентифицированную session_user; SET ROLE и пользовательские session variables не должны менять результат проверки.
-5. Runtime identity не имеет SUPERUSER, CREATEDB, CREATEROLE, REPLICATION, BYPASSRLS, TRUNCATE, DDL, права владельца объектов или возможности отключать триггеры.
+5. Runtime identity не имеет SUPERUSER, CREATEDB, CREATEROLE, REPLICATION, BYPASSRLS, TRUNCATE, DDL, права владельца объектов или возможности отключать триггеры. Migration identity является отдельной доверенной операционной границей: DDL допускается только в утверждённом maintenance окне при write_enabled=false, не используется runtime-компонентом и полностью аудируется. PoC проверяет отсутствие одновременной бизнес-записи во время DDL и отсутствие у migration identity штатных runtime credentials.
 6. Guard state изменяется только отдельной контролируемой cutover identity через защищённую процедуру.
 7. Guard function при SECURITY DEFINER использует безопасный фиксированный search_path, квалифицированные имена и минимальные права.
 
@@ -79,7 +79,7 @@ Cutover получает конфликтующую блокировку той 
 | F03 | Существующая сессия после fence | Открыть сессию эпохи E; выполнить source fence; на той же сессии начать новую транзакцию и запись | Запись отклонена после commit fence, даже без переподключения |
 | F04 | Гонка write transaction vs cutover | T1 проходит guard и удерживает транзакцию; T2 запускает cutover и пытается получить конфликтующую блокировку | Cutover ждёт завершения T1; после commit fence новые операции старой identity отклоняются |
 | F05 | Транзакция со старым snapshot | Начать транзакцию до fence, не проходить guard; выполнить fence в другой сессии; затем попытаться писать в первой транзакции | Запись отклонена или транзакция получает serialization failure; старый snapshot не разрешает запись |
-| F06 | Ограничения обхода | Проверить TRUNCATE, DDL, отключение trigger, изменение guard row, SET ROLE, COPY, partitioned tables, функции/процедуры, массовые операции и права migration role | Runtime не может обойти guard; все разрешённые пути записи проверяются; непокрытые пути закрыты grants |
+| F06 | Ограничения обхода | Проверить TRUNCATE, DDL, отключение trigger, изменение guard row, SET ROLE, COPY, partitioned tables, функции/процедуры, массовые операции и права migration role | Runtime не может обойти guard; все разрешённые пути записи проверяются; непокрытые пути закрыты grants. DDL migration выполняется только при закрытом write fence и не совмещается с бизнес-записью. |
 | F07 | Ротация epoch identity | Создать identity E+1; до активации проверить отказ; активировать target и проверить успех новой identity | E+1 не пишет до активации; после активации пишет только новая identity; E остаётся заблокированной |
 | F08 | Crash points cutover | Остановить координатор после freeze, source fence, публикации placement и target activation | После каждого сбоя нет двух writer; неопределённость приводит к fail-closed; повтор операции идемпотентен |
 | F09 | Изоляция Tenant DB Source/Target | Проверить CONNECT и grants identities в обеих БД | Identity имеет доступ только к назначенной БД; target не пишет до активации |
@@ -140,6 +140,7 @@ PoC должен показать не только отказ конкретн�
 - cutover не обходит транзакции, прошедшие guard;
 - нет двух writer ни в одном проверенном crash point;
 - runtime не может изменить/обойти guard;
+- DDL migration не выполняется параллельно с бизнес-записью и имеет отдельный аудит;
 - все writable объекты покрыты или недоступны runtime;
 - результаты и конфигурация воспроизводимы и проверены независимым рецензентом.
 
