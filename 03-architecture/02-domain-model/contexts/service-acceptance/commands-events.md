@@ -15,10 +15,21 @@
 | PartiallyAcceptResult | Принять указанную часть | Договор разрешает частичную приёмку; quantity/unit/precision валидны; остаток достаточен |
 | RejectResult | Отклонить результат/часть | Договорный порядок, полномочие и мотивировка |
 | ReturnResultForRework | Вернуть результат на доработку | Замечания, объём/область доработки, связь с исходной revision |
-| RecordDeemedAcceptance | Зафиксировать молчаливую приёмку | Только явное договорное условие, доказанное уведомление, истечение срока и отсутствие квалифицируемого возражения |
+| RecordDeemedAcceptance | Зафиксировать молчаливую приёмку | Только явное договорное условие; валидное предъявление, доказанная доставка уведомления, однозначный deadline, отсутствие возражения/спора, authority check и полный evidence bundle |
 | CorrectAcceptanceDecision | Исправить/отменить ранее принятое решение | Отдельное основание, полномочие, ссылка на исходное решение и корректирующая revision; не удаляет историю |
 | SubmitAcceptedVolume | Передать подтверждённый объём в DP-13 | Неотправленный/корректный бизнес-эффект, стабильный operation_id и договорная версия |
 | ReconcileAcceptanceHandoff | Сверить неизвестный результат передачи | Проверка по operation_id у DP-13; безопасная сверка без слепого создания нового эффекта |
+
+### Дополнительные команды управления полномочиями
+
+| Команда | Назначение | Проверки |
+|---|---|---|
+| AssignAcceptanceReviewer | Назначить проверяющего | Допустимый scope, компетенция, действующее назначение и отсутствие конфликта интересов |
+| AssignAcceptanceDecisionMaker | Назначить принимающего | Полномочие принимающей стороны и проверка DSD по person_id |
+| RevalidateAcceptanceAuthority | Повторно проверить полномочие перед решением | Актуальность Employment/Grant/Entitlement/authority reference и effective interval |
+| RegisterAcceptanceObjection | Зарегистрировать возражение | Адресат, время, полномочие, основание, scope; фиксирует возражение, но не переписывает решение |
+| SuspendDeemedAcceptanceDeadline | Приостановить срок deemed acceptance | Только договорно разрешённое основание и доказательство |
+| ReconcileDeemedAcceptance | Разрешить неопределённость молчаливой приёмки | Уведомление, deadline, objection window, channel delivery и применимая версия условий |
 
 ## 2. Доменные события
 
@@ -36,6 +47,13 @@
 | AcceptedVolumeSubmitted | Передача принятого объёма отправлена в DP-13 |
 | AcceptedVolumeHandoffConfirmed | DP-13 подтвердил приём бизнес-факта |
 | AcceptedVolumeHandoffRejected | DP-13 отказал в приёме контракта/основания; требуется исправление или сверка |
+
+| AcceptanceReviewerAssigned | Проверяющий назначен |
+| AcceptanceDecisionMakerAssigned | Принимающий назначен |
+| AcceptanceAuthorityRevalidated | Полномочие повторно проверено |
+| AcceptanceObjectionRegistered | Возражение зарегистрировано |
+| DeemedAcceptanceDeadlineSuspended | Договорно допустимый срок приостановлен |
+| DeemedAcceptanceReconciled | Неопределённость deemed acceptance разрешена |
 
 ## 3. Правила
 
