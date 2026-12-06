@@ -1,6 +1,6 @@
 # C4 L2 — Container
 
-**Статус:** Accepted — логическая базовая модель P1. C4 workflow #22 — Success; VT-34-R4 — Passed для source commit `2269119bd7a912a2b37050271af5fd4e37b21741`. Физическая декомпозиция и production topology не утверждаются.
+**Статус:** Accepted — логическая базовая модель P1. C4 workflow #22 и VT-34-R4 Passed для редакции этапа 10; после добавления Temporal Server/Temporal Persistence DB в этапе 11 текущая редакция ожидает C4 workflow и VT-34-R5. Физическая декомпозиция и production topology не утверждаются.
 
 ## Диаграмма
 
@@ -13,7 +13,7 @@
 - L2-Owner-Business — хозяйственный контур Владельца;
 - L2-Tenant-Business — хозяйственные контуры Пользователей.
 
-Для текущей редакции выполнен [C4 workflow #22](https://github.com/RomanVBoytsun/B2BPlatform_V3/actions/runs/47675914254), [артефакт SVG/PNG](https://github.com/RomanVBoytsun/B2BPlatform_V3/actions/runs/47675914254/artifacts/15997809358). [VT-34-R4](../../02-domain-model/01-ddd-foundations/40-vt-34-r4-c4-visual-consistency-result.md) — Passed: L1, полный L2 и три сфокусированных L2 views визуально проверены. Полный L2 плотный и используется как обзор; сфокусированные представления пригодны для детального чтения. Логическая базовая модель C4 L2 принята для Prototype P1; физическая декомпозиция и production topology не утверждаются.
+Для редакции этапа 10 выполнен [C4 workflow #22](https://github.com/RomanVBoytsun/B2BPlatform_V3/actions/runs/47675914254); [VT-34-R4](../../02-domain-model/01-ddd-foundations/40-vt-34-r4-c4-visual-consistency-result.md) — Passed. После добавления Temporal runtime и persistence в этапе 11 требуется повторная проверка актуальной редакции. Логическая базовая модель C4 L2 принята для Prototype P1; физическая декомпозиция и production topology не утверждаются.
 
 ## Компонентная детализация приложений
 
