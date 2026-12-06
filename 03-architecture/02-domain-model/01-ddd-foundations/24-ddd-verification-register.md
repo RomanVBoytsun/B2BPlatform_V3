@@ -21,6 +21,7 @@
 - [Протокол VT-34-R1](37-vt-34-r1-c4-visual-consistency-result.md) — Passed для редакции C4, source commit `201275ffbd1580ce46c6a596e64ed970d266aed4`.
 - [Протокол VT-34-R2](38-vt-34-r2-c4-visual-consistency-result.md) — Passed для редакции C4, source commit `b28d383ed3efb18f6dd3886cc63abb5082e24af0`.
 - [Протокол VT-34-R3](39-vt-34-r3-c4-visual-consistency-result.md) — Passed для редакции C4 с CORE-02 Organization Registry, source commit `f505096e91517928e54738cfa553b04ffd8ecfdd`.
+- VT-34-R4 — Not Run: требуется после изменения описаний хозяйственных контейнеров для DP-09, source commit `d84a94f881f061c86285b2a947ae9de7aafe88a8`.
 - BT-09 остаётся Open до VT-35–38.
 
 ## Дополнительные профильные проверки VT-39–61
