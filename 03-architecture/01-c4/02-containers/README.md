@@ -13,7 +13,7 @@
 - L2-Owner-Business — хозяйственный контур Владельца;
 - L2-Tenant-Business — хозяйственные контуры Пользователей.
 
-Все четыре L2-представления и L1 прошли Structurizr validation/export и визуальную проверку в C4 workflow #11. [Артефакт SVG/PNG](https://github.com/RomanVBoytsun/B2BPlatform_V3/actions/runs/47576952535/artifacts/15955494841). VT-33/34 — Passed; согласование C4 L2 остаётся открытым.
+Все четыре L2-представления и L1 прошли Structurizr validation/export в C4 workflow #12. [Артефакт SVG/PNG](https://github.com/RomanVBoytsun/B2BPlatform_V3/actions/runs/47624290615/artifacts/15976354737). Протокол VT-34 Passed относится к исходной редакции и source commit, указанному в протоколе; после последующих изменений требуется повторная визуальная сверка. Согласование C4 L2 владельцем остаётся открытым.
 
 ## Описание контейнеров-кандидатов
 
