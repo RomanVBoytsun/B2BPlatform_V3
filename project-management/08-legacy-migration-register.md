@@ -72,12 +72,12 @@
 
 Удаляются только исходники, содержимое которых перенесено в V3:
 - `deploy/prototype/README.md`, `compose.yaml`, `compose.application.example.yaml`, `Caddyfile`, `.env.example`, `otel-collector-config.yaml`, `postgres/init/01-create-databases.sh`, скрипты `init-env.sh`, `capture-node-map.sh`, `verify-spa-assets.sh`, `Invoke-PrototypeStage.ps1`, `Test-PrototypeGateValidator.ps1`;
-- `docs/06-deployment/prototype/01-prototype-configuration.md` … `06-spa-delivery.md`, `docs/06-deployment/prototype/README.md`, `docs/06-deployment/prototype/assets/container-architecture.svg` не переносился и не удаляется;
+- `docs/06-deployment/prototype/01-prototype-configuration.md` … `06-spa-delivery.md`, `docs/06-deployment/prototype/assets/container-architecture.svg` не переносился и не удаляется;
 - `docs/02-architecture/03-prototype-installation-plan.md`;
 - `docs/04-analysis/04-poc-3-keycloak-obo-test-plan.md`, `05-poc-tenant-routing-test-plan.md`, `06-poc-async-workers-audit-test-plan.md`, `07-revocation-slo-test-plan.md`, `08-poc-8-cross-tenant-write-revocation-test-plan.md`, `09-poc-execution-report-template.md`, `12-poc-5-active-tenant-backup-restore-test-plan.md`, `14-poc-1-gateway-tenant-isolation-test-plan.md`, `15-poc-2-provisioning-saga-test-plan.md`, `16-poc-4-multi-tenant-migration-test-plan.md`, `17-poc-6-organization-matching-onboarding-race-test-plan.md`, `18-poc-7-suspend-resume-reactivation-test-plan.md`;
 - `docs/03-appendices/H-audit-export-and-archive.md` и `docs/02-architecture/15-archive-backup-lifecycle.md`.
 
-Также в V3 уже присутствует тот же исходный DOCX постановки задачи (совпадает Git blob SHA); дублирующий файл в старой редакции может быть удалён после подтверждения сохранности в V3.
+Также в V3 уже присутствует тот же исходный DOCX постановки задачи (совпадает Git blob SHA), а Markdown-представление имеет практически идентичное содержание; оба файла исходной постановки могут быть удалены из старой редакции после проверки ссылок.
 
 **Не удалять автоматически:** старые исходные требования A–G, C4/DDD, threat model, NFR, анализы и изображения. Они не были перенесены как самостоятельные документы; их сведения уже переработаны в V3 либо требуют отдельной проверки, а не механического удаления.
 
