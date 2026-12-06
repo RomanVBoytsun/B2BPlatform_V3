@@ -13,7 +13,7 @@
 3. [L3 — Component](03-components/README.md) — предстоит разработать.
 4. [L4 — Code](04-code/README.md) — по необходимости.
 
-[Единая модель Structurizr DSL](workspace.dsl)
+[Единая модель Structurizr DSL](workspace.dsl). Tenant Placement Registry включён в контейнер Platform Management API (Tenant Lifecycle); Tenant DB Resolver отражён в Tenant Business API. Подробная логическая модель: [реестр размещения тенантов](../06-data-model/05-tenant-placement-registry.md).
 
 ## Последовательность проектирования
 
