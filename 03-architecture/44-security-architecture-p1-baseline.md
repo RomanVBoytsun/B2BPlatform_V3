@@ -53,7 +53,7 @@
 | Tenant Business | Tenant Business API, отдельные Tenant DB | Каждый запрос ограничен подтверждённым tenant scope и локальными данными |
 | IAM | IAM и IAM DB | Credentials, authentication sessions и технический subject; не владеет бизнес-идентичностью и полномочиями |
 | Workload / Secrets | Workload Identity Authority/agent, Secrets Management, Credential Issuer | Доступ только по identity компонента/экземпляра и целевой политике |
-| Messaging / Workers | Event Broker, Workflow Workers | Доставка и выполнение подтверждённых команд; нет универсальной записи во все БД |
+| Messaging / Workflow | Event Broker, Temporal Server, Workflow Workers, Temporal Persistence DB | Доставка и durable execution; Temporal DB доступна только Temporal Server, нет универсальной записи во все бизнес-БД |
 | Document / Audit | Document Storage, Independent Audit Storage | Раздельные политики доступа, хранения и администрирования |
 | Operations / Build | GitHub Actions, deployment identities, DBA и администраторы | Разделение build, deploy, runtime, migration, backup/restore и DBA полномочий |
 
@@ -66,6 +66,7 @@
 - Документы, подписанные версии и доказательства.
 - DB credentials, workload certificates, ключи шифрования и секреты интеграций.
 - Аудиторские доказательства и записи критических операций.
+- Temporal workflow histories, task queues и visibility metadata; без секретов, документов и полных ПДн.
 - Персональные данные сотрудников, представителей, пользователей и Клиентов.
 - Резервные копии, WAL и восстановленные экземпляры баз данных.
 
