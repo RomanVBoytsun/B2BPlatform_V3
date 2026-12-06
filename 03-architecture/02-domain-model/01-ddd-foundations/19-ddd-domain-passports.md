@@ -127,26 +127,9 @@ DP-06 владеет индивидуальным EmployeeGrant и его жиз
 
 DP-07 владеет GuestAccessRequest и GuestAccessDecision, включая согласие владельца ресурса, scope и отзыв. Одобрение гостевой заявки не создаёт EmployeeGrant и не является самостоятельным разрешением на доступ. Если требуется индивидуальное право сотрудника, DP-07 передаёт Decision Reference в DP-06 для независимой оценки оснований. Оба контекста остаются отдельными логическими кандидатами BC; для Prototype/MVP размещаются отдельными модулями Control Plane, физические сервисы не утверждены. Испытания Not Run.
 
-## DP-08 — Contractor Directory
+[Единственный профильный DDD-паспорт](../contexts/contractor-directory/README.md) · [OM-01–09](../02-contract-model/03-organizational-model.md) · [Organization Registry](25-organization-registry-model.md)
 
-[Основание](../02-contract-model/03-organizational-model.md) · [DM](18-ddd-context-decomposition.md)
-
-| № | Раздел | Концептуальная детализация |
-|---:|---|---|
-| 1 | Назначение | Локальные карточки контрагентов |
-| 2 | Границы ответственности | Локальные карточки контрагентов; не глобальная идентичность |
-| 3 | Основные сущности | ContractorCard, OrganizationReference |
-| 4 | Агрегаты и инварианты | ContractorCard: локальная принадлежность и история |
-| 5 | Владение данными | Отдельный локальный каталог в Owner Business DB либо соответствующей Tenant DB; центральный реестр предоставляет ссылку на глобальную идентичность |
-| 6 | Команды | RegisterContractorCard; CorrectContractorCard |
-| 7 | События | ContractorCardRegistered; ContractorCardCorrected |
-| 8 | Контракты | Organization Reference |
-| 9 | Зависимости | Organization Registry, Contract Management |
-| 10 | Транзакции и согласованность | Конкурентная коррекция и сопоставление |
-| 11 | Безопасность | Локальные данные и разрешённые публикации |
-| 12 | Оценка сервисной границы | Кандидат модуля Contractor Directory в Owner Business и Tenant Business; отдельные экземпляры данных |
-
-Открыто: индивидуальная трассировка, формальные отношения DDD, точная граница агрегата, TD/PoC и ответственные. Испытания Not Run (Не выполнено).
+DP-08 использует одну общую доменную модель, но отдельные локальные экземпляры в Owner Business DB и каждой Tenant DB. ContractorCard принадлежит одному owner_scope; organization_id — необязательная ссылка на подтверждённый IdentityMatch DP-03. Локальные контакты, реквизиты, категории и заметки не становятся глобальными данными. Карточки разных контуров не объединяются и не реплицируются автоматически. Физический общий каталог/сервис не утверждён; испытания изоляции Not Run.
 
 ## DP-09 — Contract Management
 
