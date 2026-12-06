@@ -2,7 +2,7 @@
 
 **Статус:** Test Design Ready / Not Run. Документ определяет проверки логической, сетевой и полномочной изоляции. Он не утверждает, что физическая топология, прикладные компоненты или политики доступа уже реализованы.
 
-Источники: [согласованная модель изоляции БД и Tenant DB Resolver](../../03-architecture/06-data-model/02-database-isolation-and-tenant-resolution.md), [матрица service identities и DB roles](../../03-architecture/06-data-model/03-service-identities-and-postgresql-roles.md), [жизненный цикл tenant-bound credentials](../../03-architecture/06-data-model/04-tenant-bound-credential-lifecycle.md), [Tenant Placement Registry](../../03-architecture/06-data-model/05-tenant-placement-registry.md), [Fencing и переключение Tenant DB](../../03-architecture/06-data-model/06-fencing-and-tenant-db-cutover.md), [матрица владельцев данных CT-001–015](../../03-architecture/02-domain-model/01-ddd-foundations/17-data-ownership-source-of-truth.md), [модель владения данными](../../03-architecture/06-data-model/01-data-ownership-draft.md), [ADR Owner Business OB-01–10](../../03-architecture/08-adr/02-owner-business-storage.md), [модель авторизации](../../03-architecture/07-security-model/01-authorization-draft.md), [базовая спецификация VT-36](../../03-architecture/02-domain-model/01-ddd-foundations/29-core-vt-test-specifications.md), [VT-35 — маршрутизация и авторизация](VT-35-route-authorization.md), [реестр VT-01–61](../../03-architecture/02-domain-model/01-ddd-foundations/24-ddd-verification-register.md), [наборы тестовых данных D-01–D-07](../../03-architecture/02-domain-model/01-ddd-foundations/31-vt-test-data-design.md).
+Источники: [согласованная модель изоляции БД и Tenant DB Resolver](../../03-architecture/06-data-model/02-database-isolation-and-tenant-resolution.md), [матрица service identities и DB roles](../../03-architecture/06-data-model/03-service-identities-and-postgresql-roles.md), [жизненный цикл tenant-bound credentials](../../03-architecture/06-data-model/04-tenant-bound-credential-lifecycle.md), [Tenant Placement Registry](../../03-architecture/06-data-model/05-tenant-placement-registry.md), [Tenant Placement API и согласованность](../../03-architecture/06-data-model/07-tenant-placement-api-and-consistency.md), [Fencing и переключение Tenant DB](../../03-architecture/06-data-model/06-fencing-and-tenant-db-cutover.md), [матрица владельцев данных CT-001–015](../../03-architecture/02-domain-model/01-ddd-foundations/17-data-ownership-source-of-truth.md), [модель владения данными](../../03-architecture/06-data-model/01-data-ownership-draft.md), [ADR Owner Business OB-01–10](../../03-architecture/08-adr/02-owner-business-storage.md), [модель авторизации](../../03-architecture/07-security-model/01-authorization-draft.md), [базовая спецификация VT-36](../../03-architecture/02-domain-model/01-ddd-foundations/29-core-vt-test-specifications.md), [VT-35 — маршрутизация и авторизация](VT-35-route-authorization.md), [реестр VT-01–61](../../03-architecture/02-domain-model/01-ddd-foundations/24-ddd-verification-register.md), [наборы тестовых данных D-01–D-07](../../03-architecture/02-domain-model/01-ddd-foundations/31-vt-test-data-design.md).
 
 ## 1. Цель и границы
 
@@ -85,8 +85,15 @@ IAM DB — самостоятельная область хранения; он�
 
 ### VT-36-D — изоляция Tenant A и Tenant B
 
-Проверить отказ при неизвестной/конфликтующей placement_version, запрет произвольного db_target_id, инвалидирование старого пула после изменения placement и невозможность записи устаревшего writer по старой fencing_epoch. В любой момент должен существовать не более одного подтверждённого write authority.
+### VT-36-D — изоляция Tenant A и Tenant B
 
+Дополнительно проверить Registry API:
+- Resolver получает только placement для подтверждённого tenant scope;
+- неизвестный tenant_id, конфликтующая placement_version и недопустимый db_target_id приводят к fail-closed;
+- устаревший expected_placement_version / fencing_epoch не позволяет изменить placement;
+- две параллельные PlacementOperation для одного tenant_id не могут стать активными;
+- повтор с тем же idempotency_key не создаёт дубликат, а повтор с другим содержанием отклоняется;
+- Outbox/event replay не откатывает актуальную версию и не меняет write authority.
 
 Дополнительно проверить, что выбор БД выполняется только через Tenant DB Resolver по доверенному серверному контексту и защищённому реестру Tenant Lifecycle. Клиентский tenant_id, database name, hostname, schema и credentials не являются доверенными параметрами маршрутизации. Проверить, что credential выдаётся только после tenant-bound проверки, а общий Tenant Business API не может получить список credentials всех тенантов.
 
