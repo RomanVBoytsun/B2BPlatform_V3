@@ -31,7 +31,7 @@
 
 ## 3. Устойчивое создание Acceptance Case
 
-DP-10 передаёт стабильные work_result_lineage_id, work_result_id/revision, acceptance_scope_ref и source_submission_id. DP-12 связывает их с договором, позицией, периодом и версией Acceptance Terms DP-09.
+DP-10 передаёт стабильные work_result_lineage_id, work_result_id/revision, acceptance_scope_ref и source_submission_id. acceptance_scope_ref идентифицирует устойчивый scope bundle (набор предъявленного к приёмке содержания); внутри Acceptance Case каждый независимый scope item имеет собственный стабильный scope_item_id и measure/scope reference. DP-12 связывает bundle и элементы с договором, позицией, периодом и версией Acceptance Terms DP-09. Один WorkResult Lineage может иметь несколько Acceptance Case, если DP-10 явно передал разные независимые scope bundles.
 
 Логические ограничения уникальности:
 - один активный Acceptance Case для пары (owner_business_id, work_result_lineage_id, acceptance_scope_ref);
