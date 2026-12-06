@@ -30,6 +30,7 @@
 - [PoC-WI-01](../../08-development/02-proof-of-concept/poc-workload-identity.md): проверка bootstrap, mTLS, tenant-bound Secrets и отзыва workload credentials;
 - [жизненный цикл tenant-bound credentials](../../03-architecture/06-data-model/04-tenant-bound-credential-lifecycle.md);
 - [Tenant Placement Registry](../../03-architecture/06-data-model/05-tenant-placement-registry.md);
+- [Tenant Placement API и конкурентная согласованность](../../03-architecture/06-data-model/07-tenant-placement-api-and-consistency.md): агрегат, версии, команды, идемпотентность, CAS, Outbox и запрет конкурирующих операций;
 - [Fencing и переключение Tenant DB](../../03-architecture/06-data-model/06-fencing-and-tenant-db-cutover.md): DB-side WriteGuard, отдельная LOGIN identity на tenant/epoch, блокировка конкурентных транзакций и fail-closed cutover.
 
 Логическая модель fencing согласована. Точный SQL, покрытие всех writable объектов, поддерживаемые уровни изоляции, HA/restore и производительность требуют технологического PoC. Документы не подтверждают реализацию DB roles, Credential Issuer, Tenant DB Resolver, Tenant Placement Registry, WriteGuard, fencing, connection pools или сетевых ACL.
