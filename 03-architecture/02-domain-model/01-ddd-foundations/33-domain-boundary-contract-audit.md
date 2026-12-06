@@ -19,7 +19,7 @@
 | Группа | DP | Предлагаемая логическая граница | Вывод сверки |
 |---|---|---|---|
 | BC-01 | DP-01 | Identity & Employment | Сохранить существующий BC; CORE-03/04 имеют раздельное владение фактами внутри него |
-| BC-02 | DP-02 | Authority & Access | Сохранить существующий BC; AUTH/ROOT/Grant требуют дальнейшей детализации, но это не основание создавать BC автоматически |
+| BC-02 | DP-02 | Authority & Access | Сохранить существующий BC для Root Authority, МЧД, IAD и Authority Decision; системные Role/Permission принадлежат CORE-04, договорные Entitlement — Contract Management, индивидуальные Grant — DP-06; DP-02 потребляет эти основания, но не владеет ими |
 | BC-03 | DP-03 | Organization Registry | Самостоятельная модель-кандидат; не смешивать с локальной карточкой контрагента |
 | BC-04 | DP-04 | Joining Contracts | Самостоятельная модель-кандидат; профиль CT-001 и CC-01–08 сохраняются |
 | BC-05 | DP-05 | Tenant Lifecycle | Самостоятельная модель-кандидат; provision и lifecycle не становятся частью юридического договора |
@@ -88,7 +88,7 @@ DP-08–13 имеют раздельные OB/TB экземпляры. Обща�
 
 ### 4.1. Направления, согласованные с владением
 
-- RC-01–10: identity, authority, contract access, organization reference, signing/approval/critical evidence — направлены к владельцу потребляемого решения.
+- RC-01–10: identity, authority, contract access, organization reference, signing/approval/critical evidence — направлены к владельцу потребляемого решения. Authority Decision не переносит в DP-02 владение системным Permission, договорным Entitlement или индивидуальным Grant.
 - RC-11–23: identity, asset rights и availability предоставляют профильным областям ссылки/решения; DP-16 получает право/идентичность, но не становится владельцем титула.
 - RC-24–29: профильные области предоставляют факты исполнения DP-10; DP-10 не переписывает исходные предметные факты.
 - RC-30/31: DP-19/21 передают доказательства передачи/утилизации DP-15; только DP-15 оценивает и фиксирует авторитетный титул/право в своём scope.
