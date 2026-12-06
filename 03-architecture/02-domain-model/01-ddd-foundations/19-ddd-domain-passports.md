@@ -63,7 +63,7 @@
 
 Открыто: точная граница агрегата, формальные отношения DDD, выбор протокола интеграции, проверка SLO отзыва, восстановление IAM и reconciliation, индивидуальная трассировка, TD/PoC и ответственные. Испытания Not Run (Не выполнено).
 
-Зависимость DP-12: для CT-014 требуется решить, может ли DP-01 выдавать короткоживущий Employment Use Lease по employment_id/generation и сериализовать его выдачу с EndEmployment/блокировкой. Это кандидат протокола, реализация и согласование DP-01 — Not Run.
+Зависимость DP-12: для CT-014 требуется решить, может ли DP-01 подтверждать Employment generation для одной защищённой операции и как локальная запись полномочия закрывается/сериализуется с EndEmployment по Приложению G.1–G.4. Реализация и PoC — Not Run.
 
 ## DP-02 — Authority & Access
 
@@ -88,7 +88,7 @@
 
 Открыто: точные агрегаты и связи Root Authority / МЧД / IAD, владение отдельными Appointment по типам, юридические источники и сроки актуальности, формальные DDD-отношения, трассировка, TD/PoC и ответственные. Испытания Not Run (Не выполнено).
 
-Зависимость DP-12: требуется определить, может ли DP-02 резервировать конкретную Authority Decision/IAD version для одной in-flight acceptance operation и как учитывать юридическое прекращение полномочия, наступившее вне платформы до регистрации события. Lease не доказывает отсутствие неизвестного внешнего юридического события. Согласование и PoC — Not Run.
+Зависимость DP-12: требуется определить однооперационное подтверждение версии Authority Decision/IAD и локальную сериализацию защищённой записи с отзывом по Приложению G.1–G.4. Для внешней МЧД остаётся отдельная freshness policy: подтверждение платформенной версии не доказывает отсутствие неизвестного внешнего юридического события. Согласование и PoC — Not Run.
 
 ## DP-03 — Organization Registry
 
@@ -125,7 +125,7 @@ Tenant Lifecycle владеет tenant_id, TenantState, lifecycle_version и lif
 
 [Единственный профильный DDD-паспорт](../contexts/contract-access/README.md) · [модель авторизации](../../07-security-model/01-authorization-draft.md) · [матрица владения данными](17-data-ownership-source-of-truth.md)
 
-DP-06 владеет индивидуальным EmployeeGrant и его жизненным циклом. Entitlement принадлежит Contract Management; Authority Decision — DP-02; Permission — CORE-04; Employment — DP-01. Grant привязан к employment_id, ограничен ресурсом/действием/scope/периодом и не шире всех применимых оснований. Отзыв должен распространяться ≤5 минут согласно целевому SLO модели авторизации; техническое соблюдение Not Run. Для DP-12 CA-08 рассматривается только как reservation собственного GrantGeneration; DP-06 не удостоверяет актуальность Employment или Authority Decision. Issue-vs-revoke serialization и запрет новых операций после RevocationPending требуют согласования и PoC.
+DP-06 владеет индивидуальным EmployeeGrant и его жизненным циклом. Entitlement принадлежит Contract Management; Authority Decision — DP-02; Permission — CORE-04; Employment — DP-01. Grant привязан к employment_id, ограничен ресурсом/действием/scope/периодом и не шире всех применимых оснований. Отзыв должен распространяться ≤5 минут согласно целевому SLO модели авторизации; техническое соблюдение Not Run. Для DP-12 CA-08 рассматривается как однооперационное подтверждение собственного GrantGeneration по Приложению G.4; DP-06 не удостоверяет актуальность Employment или Authority Decision. Локальная сериализация выдачи/отзыва Grant и защищённой записи требует PoC.
 
 [Единственный профильный DDD-паспорт](../contexts/cross-tenant-access/README.md) · [процесс подключения Клиента](../../03-business-processes/02-client-onboarding.md) · [DP-06 Contract Access](../contexts/contract-access/README.md)
 
