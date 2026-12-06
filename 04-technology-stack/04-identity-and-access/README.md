@@ -8,7 +8,7 @@ IAM обеспечивает аутентификацию человека и т
 
 Keycloak — кандидат для аутентификации людей, управления сессиями и выдачи OAuth 2.0 access tokens. Он не считается автоматически корнем доверия Workload Identity: bootstrap экземпляров и mTLS-сертификаты требуют отдельной модели и проверки интеграции. Использование Organizations и модель единой учётной записи должны быть подтверждены PoC.
 
-Базовый профиль служебной аутентификации — mTLS с отдельным краткоживущим сертификатом на workload instance; OAuth 2.0 Client Credentials применяется для ограниченной API-авторизации с audience/scope и привязкой к mTLS identity. Детали: [Workload Identity и аутентификация служебных компонентов](../../03-architecture/07-security-model/21-workload-identity-and-service-authentication.md).
+Базовый профиль служебной аутентификации — mTLS с отдельным краткоживущим сертификатом на workload instance; OAuth 2.0 Client Credentials применяется для ограниченной API-авторизации с audience/scope и привязкой к mTLS identity. Детали: [Workload Identity и аутентификация служебных компонентов](../../03-architecture/07-security-model/21-workload-identity-and-service-authentication.md). Техническая проверка Keycloak/PKI/agent и mTLS-bound tokens запланирована в [PoC-WI-01](../../08-development/02-proof-of-concept/poc-workload-identity.md).
 
 ## Архитектурные требования
 
