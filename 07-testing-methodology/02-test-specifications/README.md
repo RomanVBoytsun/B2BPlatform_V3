@@ -6,7 +6,7 @@
 |---|---|---|---|
 | VT-35 | [Маршрутизация и авторизация API](VT-35-route-authorization.md) | Проверка серверной авторизации, tenant scope, маршрутов и доступа к ресурсам | Test Design Ready / Not Run |
 | VT-36 | [Изоляция БД и запрет прямой записи](VT-36-database-isolation.md) | Проверка DB roles/grants, межконтурной и межтенантной изоляции, сетевых ограничений, credentials и fencing | Test Design Ready / Not Run |
-| VT-36 readiness | [Оценка готовности к исполнению](VT-36-execution-readiness.md) | Предусловия и документальная готовность к будущему прогону | Execution Gate: Blocked; Test: Not Run |
+| VT-36 readiness | [Оценка готовности к исполнению](VT-36-execution-readiness.md) | Предусловия и документальная готовность к будущему прогону | Execution Gate: Deferred until implementation; Test: Not Run |
 
 ## Границы
 
