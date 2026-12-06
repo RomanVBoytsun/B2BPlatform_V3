@@ -61,7 +61,7 @@
 | VT-161 | Один WorkResult Lineage содержит два независимых scope bundles | DP-10 передаёт разные acceptance_scope_ref; DP-12 создаёт два Acceptance Case без смешения остатков |
 | VT-162 | Один Acceptance Case содержит несколько scope items, решение охватывает два item | Все item balances и одна Decision фиксируются атомарно в одной транзакции |
 | VT-163 | Два WorkResult Lineage имеют одинаковые contract/position/period, но разные source scope | Система не объединяет основания только по совпадающим атрибутам; используются стабильные lineage/scope refs |
-| VT-164 | DP-01/02/06/09 выдали все обязательные leases для одной acceptance command | DP-12 фиксирует решение только при совпадении lease set, operation_id, scope hash, generation и expiry |
+| VT-164 | DP-01/02/06 выдали все обязательные leases, а локальная версия Entitlement DP-09 совпадает с командой | DP-12 фиксирует решение только при совпадении lease set, operation_id, scope hash, generation/expiry и локальной ContractVersion/Position |
 | VT-165 | Отзыв полномочия начат до выдачи lease | Авторитетный владелец запрещает новый lease; DP-12 не фиксирует решение |
 | VT-166 | Отзыв начат после выдачи lease, до commit DP-12 | Владелец остаётся RevocationPending; допускается только завершение/истечение уже выданного lease; новый lease не выдаётся |
 | VT-167 | Lease истёк до локального commit DP-12 | Commit отклоняется; Decision, balance и Outbox не фиксируются |
