@@ -4,7 +4,7 @@
 **Область:** Tenant Lifecycle внутри Platform Management API; Prototype и последующие этапы.  
 **Граница:** документ фиксирует логическую модель агрегата, команды/запросы API, согласованность, конкурентный контроль и события. Он не задаёт окончательные URL/JSON Schema, физические таблицы/индексы, продукт хранения, числовые SLO и не подтверждает реализацию.
 
-Нормативные документы: [Tenant Placement Registry](05-tenant-placement-registry.md), [Fencing и переключение Tenant DB](06-fencing-and-tenant-db-cutover.md), [Workload Identity](../07-security-model/21-workload-identity-and-service-authentication.md), [Tenant Lifecycle](../04-state-models/01-tenant-lifecycle-draft.md), [TD-05](../02-domain-model/joining-contract-traceability/technical-decisions/td-05-tenant-lifecycle.md), [контракты API и событий](../../06-technical-specification/03-api-and-event-contracts/README.md).
+Нормативные документы: [перенос Tenant DB и восстановление](08-tenant-db-migration-and-recovery.md), [Tenant Placement Registry](05-tenant-placement-registry.md), [Fencing и переключение Tenant DB](06-fencing-and-tenant-db-cutover.md), [Workload Identity](../07-security-model/21-workload-identity-and-service-authentication.md), [Tenant Lifecycle](../04-state-models/01-tenant-lifecycle-draft.md), [TD-05](../02-domain-model/joining-contract-traceability/technical-decisions/td-05-tenant-lifecycle.md), [контракты API и событий](../../06-technical-specification/03-api-and-event-contracts/README.md).
 
 ## 1. Архитектурное размещение и владелец
 
@@ -47,7 +47,7 @@ Tenant Placement Registry является модулем Tenant Lifecycle вн�
 |---|---|
 | operation_id | Уникальный идентификатор операции |
 | tenant_id | Тенант, для которого выполняется перенос |
-| operation_type | Migration / Rebalance / Recovery, если соответствующие типы будут утверждены |
+| operation_type | PlacementMigration / Recovery; schema migration — отдельная операция другого владельца |
 | source_db_target_id | Исходный target |
 | target_db_target_id | Целевой target |
 | expected_placement_version | Версия, на основании которой начата операция |
@@ -58,6 +58,9 @@ Tenant Placement Registry является модулем Tenant Lifecycle вн�
 | reason_code | Основание операции |
 | created_at / updated_at | UTC-время |
 | checkpoint_reference | Ссылка на защищённые результаты шага/доказательства |
+| migration_mode | OfflineConsistentCopy для Prototype; OnlineSnapshotCDC — только после отдельного допуска |
+| backup_manifest_reference | Идентификатор/ссылка на backup manifest и контрольную точку |
+| validation_reference | Ссылка на подтверждённые результаты проверки схемы и данных |
 
 Одновременно допускается только одна активная PlacementOperation для tenant_id. Операция не меняет tenant_id и не становится владельцем бизнес-данных.
 
