@@ -113,7 +113,7 @@
 - Владение: DP-09 — юридические условия; DP-10 — WorkResult/evidence; DP-11 — SLA Assessment; DP-12 — решение/объём приёмки; DP-13 — финансовые факты; DP-26 — независимый аудит.
 - Контракты CT-014: IC-04/05/08 входят в DP-12; IC-06 передаёт только подтверждённый принятый объём DP-13. Успешная передача не равна счёту или оплате.
 - C4-размещение DP-12 для CT-014 — модуль Owner Business API; авторитетная БД — Owner Business DB. Отдельный контейнер не добавляется.
-- Все VT-109–160 — Not Run; API/event schemas, ER, SQL/изоляция, точные ключи scope/idempotency, PoC, юридические формы документов и полномочия/SoD открыты.
+- Все VT-109–163 — Not Run; API/event schemas, ER, SQL/изоляция, точные ключи scope/idempotency, PoC, юридические формы документов и полномочия/SoD открыты.
 
 **Следующие вопросы DP-12:** точная нормализация acceptance_scope_ref/scope_item_id и физические ключи ER; договорная measure basis (Quantity/Deliverable/Milestone/Period/Criteria), единицы/точность/округление; окончательная семантика revision_change_scope и полномочия/SoD принимающей стороны; конкретные юридические условия deemed acceptance, споров/апелляций и корректировок ранее принятого объёма; физическая реализация TX-06: SQL/ER, isolation level, compare-and-swap vs row lock, idempotency retention, authority revalidation на commit и PoC. Логическая граница TX-06 и принадлежность CT-014 к Owner Business DB определены; физическая гарантия не проверена.
 
