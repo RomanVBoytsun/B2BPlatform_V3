@@ -21,7 +21,7 @@
 | AUTH-DATA-01 | Authority & Access владеет платформенными записями проверки Root Authority, МЧД и IAD, версиями доказательств, результатами проверки и жизненным циклом IAD. Запись Root Authority/МЧД отражает подтверждённое внешнее юридическое основание, но не создаёт его. |
 | AUTH-DATA-02 | CORE-04 владеет системными Role и Permission, назначениями ролей и техническими состояниями доступа пользователя. Authority & Access проверяет полномочия, но не становится владельцем каталога Permission. |
 | AUTH-DATA-03 | Договорный Entitlement принадлежит Contract Management соответствующего контура/стороны договора. Authority & Access не создаёт Entitlement из факта наличия МЧД или IAD. |
-| AUTH-DATA-04 | Индивидуальный Grant и его отзыв/история принадлежат Contract Access (DP-06). Authority & Access предоставляет Authority Decision как вход для проверки Grant, но не владеет самим Grant. |
+| AUTH-DATA-04 | Индивидуальный EmployeeGrant и его отзыв/история принадлежат Contract Access (DP-06). GuestAccessRequest/Decision и согласие владельца ресурса принадлежат Cross-Tenant Access (DP-07); Guest Access Decision не является Grant. Authority & Access предоставляет Authority Decision как вход для независимой проверки Grant, но не владеет им. |
 | AUTH-DATA-05 | Critical Operations Management координирует заявки, подтверждения и версию критической операции; он потребляет решения полномочий, но не владеет Root Authority, МЧД, IAD, Permission или Grant. |
 | AUTH-DATA-06 | Прекращение Employment блокирует внутреннее использование полномочий в соответствующем employment scope, но не является юридическим отзывом МЧД. Юридический статус МЧД определяется отдельным основанием и подтверждением. |
 
