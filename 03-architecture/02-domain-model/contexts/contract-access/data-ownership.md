@@ -26,13 +26,13 @@
 8. Независимые Grant других Employment/организаций не отзываются каскадно без отдельного основания.
 9. Неизвестный результат внешнего уведомления требует reconciliation; transport ACK не равен распространённому отзыву.
 
-## Authorization Use Lease — кандидат для критических операций
+## One-Operation Grant Confirmation — кандидат CA-08
 
-DP-06 рассматривает выдачу короткоживущего Authorization Use Lease как отдельную транзакционную операцию: проверка актуального GrantGeneration и зависимых оснований, регистрация lease reservation и запрет новых reservations после RevocationPending должны быть атомарны в пределах DP-06. Завершение отзыва ожидает Consumed/Released/Expired всех активных reservations затронутого scope.
+DP-06 может предоставлять короткоживущее однооперационное подтверждение собственного EmployeeGrant/GrantGeneration. Подтверждение связывается с сотрудником, действием, объектом, scope и версией; применяется не позднее 5 секунд до проверки под локальной блокировкой защищаемой записи согласно Приложению G.4. Оно не резервирует Grant и не гарантирует актуальность Employment или Authority Decision.
 
-Lease не является Grant, не расширяет scope и не передаёт право доступа. Он резервирует завершение одной уже авторизованной операции с конкретными operation_id, subject, scope и payload hash. DP-12 использует его только для одной Acceptance Decision.
+Отзыв Grant и защищённая запись должны блокировать одну и ту же локальную строку полномочия в каждой затронутой БД; порядок локальной фиксации определяет результат по G.1. Координатор много-БД отзыва ожидает все подтверждения по G.4. Состояния Consumed/Released/Expired для distributed lease не вводятся.
 
-**Статус:** архитектурный кандидат CA-08 для согласования; DP-06 пока не подтверждён как реализующий lease API/состояния/сериализацию. CA-08 удостоверяет только собственный EmployeeGrant/GrantGeneration. DP-01 Employment и DP-02 Authority Decision остаются отдельными авторитетными основаниями и должны быть защищены их владельцами; одной проверки DP-06 недостаточно. Для CT-014 Entitlement DP-09 находится в Owner Business DB и проверяется локально в транзакции DP-12. См. [DP-12 Authorization Commit Lease](../service-acceptance/authorization-lease-protocol.md).
+**Статус:** архитектурная специализация CA-08 по Приложению G; DP-06 пока не подтверждён как реализующий однооперационное подтверждение и локальную сериализацию. Employment DP-01 и Authority Decision DP-02 остаются отдельными основаниями. Для CT-014 Entitlement DP-09 находится в Owner Business DB и проверяется локально в транзакции DP-12. См. [DP-12 Authorization Commit Confirmation](../service-acceptance/authorization-commit-confirmation.md) и [Приложение G](../../../../02-functional-requirements/appendices/g-authority-confirmation-and-write-revocation.md).
 
 ## Безопасность
 
