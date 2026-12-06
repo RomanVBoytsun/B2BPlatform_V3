@@ -17,6 +17,6 @@ Architecture Decision Records в Markdown. Архитектурные решен
 - [ADR-024 — Workload Identity](024-workload-identity.md).
 - [ADR-025 — PostgreSQL HA и отказовые домены](025-postgresql-ha.md).
 - [ADR-026 — Tenant DB Placement Migration и восстановление](026-tenant-db-migration.md).
-- [ADR-027 — Транзакционная синхронизация Account с IAM](027-account-iam-transactional-synchronization.md).
+- [ADR-027 — Транзакционная синхронизация Account с IAM](027-account-iam-transactional-synchronization.md).\n- [ADR-028 — Технологический стек Prototype P1](028-technology-stack-p1.md).
 
 [Сквозной реестр архитектурной консолидации](../09-consolidation-and-open-decisions.md) связывает эти решения с C4, DDD, технологическим стеком, моделью развёртывания и VT.
