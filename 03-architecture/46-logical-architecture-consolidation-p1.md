@@ -1,6 +1,6 @@
 # Logical Architecture Consolidation — сквозная консолидация Prototype P1
 
-**Статус:** Accepted — consolidation baseline этапа 10.  
+**Статус:** Accepted — consolidation baseline этапа 10; C4 workflow #22 и VT-34-R4 Passed.  
 **Дата:** 2026-12-06.  
 **Назначение:** единая точка входа для завершённой логической архитектуры P1 после этапов 1–10. Канонические нормативные документы сохраняют собственное владение и не дублируются здесь.
 
@@ -55,7 +55,7 @@
 
 | Gate | Следующий этап/доказательство | Статус |
 |---|---|---|
-| C4 Structurizr validation/export текущего DSL и визуальная VT-34-R4 | C4 workflow и ручная проверка артефакта | Pending после обновления DSL |
+| C4 Structurizr validation/export текущего DSL и визуальная VT-34-R4 | C4 workflow #22 и визуальная проверка артефакта | Passed; протокол VT-34-R4 создан |
 | Конкретные технологические версии и продуктовые решения | Этап 11 + PoC | Open |
 | Физическая topology, сети, failure domains, CI/CD | Этап 12 | Open |
 | OpenAPI/AsyncAPI/JSON Schema и DDL | Этап 14 | Open |
