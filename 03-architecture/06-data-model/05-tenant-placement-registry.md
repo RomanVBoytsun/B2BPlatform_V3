@@ -4,7 +4,7 @@
 **Область:** логическая модель Prototype и обязательные принципы для MVP/Production.  
 **Граница:** документ определяет назначение реестра, модель записи размещения, версии, состояния и протокол переноса. Он не задаёт физические таблицы/индексы, конкретный API, протокол репликации, инструмент миграции, числовые TTL/RPO/RTO или физическую топологию Production. Реализация и испытания не подтверждены.
 
-Нормативные документы: [жизненный цикл тенанта](../04-state-models/01-tenant-lifecycle-draft.md), [TD-05 — подключение и реактивация](../02-domain-model/joining-contract-traceability/technical-decisions/td-05-tenant-lifecycle.md), [владение данными](01-data-ownership-draft.md), [изоляция БД и Tenant DB Resolver](02-database-isolation-and-tenant-resolution.md), [жизненный цикл tenant-bound credentials](04-tenant-bound-credential-lifecycle.md), [VT-36](../02-domain-model/01-ddd-foundations/38-vt-36-database-isolation-matrix.md).
+Нормативные документы: [жизненный цикл тенанта](../04-state-models/01-tenant-lifecycle-draft.md), [TD-05 — подключение и реактивация](../02-domain-model/joining-contract-traceability/technical-decisions/td-05-tenant-lifecycle.md), [владение данными](01-data-ownership-draft.md), [изоляция БД и Tenant DB Resolver](02-database-isolation-and-tenant-resolution.md), [жизненный цикл tenant-bound credentials](04-tenant-bound-credential-lifecycle.md), [VT-36](../../07-testing-methodology/02-test-specifications/VT-36-database-isolation.md).
 
 ## 1. Назначение и граница ответственности
 
@@ -256,4 +256,4 @@ VT-36 дополняется проверками:
 
 Эти вопросы не меняют согласованную логическую модель; они требуют отдельной детализации и технических доказательств до выбора реализации.
 
-[Жизненный цикл тенанта](../04-state-models/01-tenant-lifecycle-draft.md) · [TD-05](../02-domain-model/joining-contract-traceability/technical-decisions/td-05-tenant-lifecycle.md) · [Tenant DB Resolver](02-database-isolation-and-tenant-resolution.md) · [Tenant-bound credentials](04-tenant-bound-credential-lifecycle.md) · [VT-36](../02-domain-model/01-ddd-foundations/38-vt-36-database-isolation-matrix.md)
+[Жизненный цикл тенанта](../04-state-models/01-tenant-lifecycle-draft.md) · [TD-05](../02-domain-model/joining-contract-traceability/technical-decisions/td-05-tenant-lifecycle.md) · [Tenant DB Resolver](02-database-isolation-and-tenant-resolution.md) · [Tenant-bound credentials](04-tenant-bound-credential-lifecycle.md) · [VT-36](../../07-testing-methodology/02-test-specifications/VT-36-database-isolation.md)
