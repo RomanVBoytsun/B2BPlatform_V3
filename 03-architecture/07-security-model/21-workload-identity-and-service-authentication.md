@@ -31,6 +31,8 @@ mTLS является базовым доказательством иденти
 
 Для прямого подключения к PostgreSQL access token не используется как DB credential. Secrets Management/Credential Issuer выдаёт отдельную ограниченную PostgreSQL LOGIN identity/credential, привязанную к tenant_id, db_target_id, fencing_epoch, service identity и назначению.
 
+Keycloak остаётся кандидатом для IAM людей и OAuth 2.0 authorization server; Vault остаётся кандидатом для Secrets Management. Ни один из этих кандидатов автоматически не считается Workload Identity Authority или доказательством доверенного bootstrap. Требуется проверить связку Keycloak + mTLS-bound token, PKI/CA + локальный агент и Vault auth/policy/PKI возможности.
+
 Это выбор архитектурного профиля, а не выбор конкретного продукта или PKI реализации. Поддержка mTLS-bound tokens, bootstrap и отзыва должна быть подтверждена PoC.
 
 ## 3. Каноническая идентичность workload
