@@ -32,7 +32,7 @@
 
 [Локальный workflow — C4 validation and export](../../.github/workflows/c4.yml) выполняет валидацию DSL, экспорт представлений в PlantUML и преобразование в SVG и PNG. Результаты публикуются как артефакт запуска с привязкой к SHA коммита. Выберите успешный запуск для нужной редакции модели и скачайте артефакт c4-diagrams. Сгенерированные изображения не редактируются вручную. До успешного запуска и визуальной проверки публикация представлений не подтверждена.
 
-Последний успешный запуск C4 workflow #11: Structurizr 2026.10.26 и PlantUML 1.2026.10; [артефакт L1/L2 SVG/PNG](https://github.com/RomanVBoytsun/B2BPlatform_V3/actions/runs/47576952535/artifacts/15955494841). VT-33 и VT-34 Passed. Это инструменты документации, а не выбор технологического стека платформы.
+Последний успешный запуск C4 workflow #12: Structurizr 2026.10.26 и PlantUML 1.2026.10; [артефакт L1/L2 SVG/PNG](https://github.com/RomanVBoytsun/B2BPlatform_V3/actions/runs/47624290615/artifacts/15976354737). Запуск проверил обновлённый C4 DSL с Tenant Placement Registry внутри Platform Management API и Tenant DB Resolver в Tenant Business API. VT-33/34 остаются Passed; успешный экспорт не является отдельной визуальной приёмкой изменений. Это инструменты документации, а не выбор технологического стека платформы.
 
 [Обзорные схемы](../diagrams/README.md) не являются нормативными C4-представлениями.
 
