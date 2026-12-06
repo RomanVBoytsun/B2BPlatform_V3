@@ -47,7 +47,6 @@
 | AcceptedVolumeSubmitted | Передача принятого объёма отправлена в DP-13 |
 | AcceptedVolumeHandoffConfirmed | DP-13 подтвердил приём бизнес-факта |
 | AcceptedVolumeHandoffRejected | DP-13 отказал в приёме контракта/основания; требуется исправление или сверка |
-
 | AcceptanceReviewerAssigned | Проверяющий назначен |
 | AcceptanceDecisionMakerAssigned | Принимающий назначен |
 | AcceptanceAuthorityRevalidated | Полномочие повторно проверено |
