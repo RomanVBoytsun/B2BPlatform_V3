@@ -19,6 +19,7 @@
 - [Пакетный аудит Basic](03-basic-functional-audit.md).
 - [Пакетный аудит Industry](04-industry-functional-audit.md).
 - [Сквозной контроль этапа 1](05-stage-1-cross-audit.md).
+- [Однопроходный аудит раздела 02 — комплексные требования](08-section-02-requirements-audit.md).
 
 Архитектурные решения фиксируются в [ADR](../03-architecture/08-adr/README.md). История согласований и организационная переписка не являются частью проектной спецификации.
 
