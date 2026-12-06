@@ -93,19 +93,19 @@
 | № | Раздел | Концептуальная детализация |
 |---:|---|---|
 | 1 | Назначение | Глобальная платформенная идентичность организаций и контролируемое сопоставление с внешними идентификаторами |
-| 2 | Границы ответственности | organization_id, ExternalIdentifier, IdentityMatch и история подтверждения/исправления; не локальная карточка контрагента, не CT-001 и не Tenant Lifecycle |
-| 3 | Основные сущности | Organization, ExternalIdentifier, IdentityMatch, OrganizationRelationship |
+| 2 | Границы ответственности | organization_id, ExternalIdentifier, IdentityMatch и PlatformUserStatus; не локальная карточка контрагента, не юридический CT-001 и не Tenant Lifecycle state/provision |
+| 3 | Основные сущности | Organization, ExternalIdentifier, IdentityMatch, OrganizationRelationship, PlatformUserStatus |
 | 4 | Агрегаты и инварианты | OrganizationIdentity — кандидат; внутренний ID неизменяем; внешние идентификаторы типизированы namespace/source/jurisdiction; неоднозначность не объединяет записи автоматически |
-| 5 | Владение данными | CORE-02 / Organization Registry в Control Plane владеет organization_id и подтверждёнными внешними сопоставлениями; Contractor Directory владеет локальными карточками в OB/TB |
-| 6 | Команды | RegisterOrganization; AddExternalIdentifier; SubmitIdentityMatch; ConfirmIdentityMatch; RejectIdentityMatch; CorrectOrganizationData |
-| 7 | События | OrganizationRegistered; IdentityMatchSubmitted/Confirmed/Rejected; ExternalIdentifierRevoked; OrganizationDataCorrected |
+| 5 | Владение данными | CORE-02 / Organization Registry в Control Plane владеет organization_id, подтверждёнными внешними сопоставлениями и отдельным фактом PlatformUserStatus. Contractor Directory владеет локальными карточками в OB/TB. Tenant Lifecycle владеет состоянием тенанта; Joining Contracts — CT-001 и непрерывностью договорного основания. |
+| 6 | Команды | RegisterOrganization; AddExternalIdentifier; SubmitIdentityMatch; ConfirmIdentityMatch; RejectIdentityMatch; CorrectOrganizationData; RecordPlatformUserStatusGranted; RecordPlatformUserStatusRevoked |
+| 7 | События | OrganizationRegistered; IdentityMatchSubmitted/Confirmed/Rejected; ExternalIdentifierRevoked; OrganizationDataCorrected; PlatformUserStatusGranted/Revoked |
 | 8 | Контракты | Organization Reference; Identity Match Evidence |
 | 9 | Зависимости | Identity & Employment, Joining Contracts, Tenant Lifecycle, Contractor Directory, Authority & Access |
 | 10 | Транзакции и согласованность | Конкурирующая регистрация/сопоставление сериализуются; конфликт — на сверку; исправление не переписывает историю и не переносит договоры/тенанты/права автоматически |
 | 11 | Безопасность | Минимальная публикация; проверка полномочий подтверждающего; аудит и защита доказательств |
 | 12 | Оценка сервисной границы | Кандидат BC; на текущем этапе модуль CORE-02 в Platform Management API, отдельный сервис/БД не утверждены |
 
-Подробная логическая модель — [Organization Registry](25-organization-registry-model.md). Граница DP-03 остаётся кандидатом самостоятельного BC до проверки агрегата, API/event contracts, юридических источников и PoC. Испытания Not Run (Не выполнено).
+Подробная логическая модель — [Organization Registry](25-organization-registry-model.md). PlatformUserStatus является отдельным фактом CORE-02, предоставляемым по подтверждённому результату Tenant Lifecycle согласно JC-307/308 и правилам непрерывной замены CT-001; он не является ролью и не равен состоянию тенанта. Граница DP-03 остаётся кандидатом самостоятельного BC до проверки агрегата, API/event contracts, юридических источников и PoC. Испытания Not Run (Не выполнено).
 
 ## DP-04 — Joining Contracts
 
