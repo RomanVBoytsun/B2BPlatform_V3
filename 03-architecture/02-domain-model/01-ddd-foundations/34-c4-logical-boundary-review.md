@@ -1,6 +1,6 @@
 # Сверка логических доменных границ с C4 L2
 
-**Статус:** Logical Mapping Review Complete (сверка логического размещения завершена). C4 L2 остаётся Draft; Structurizr DSL validation/export подтверждены; VT-33 Passed для актуального DSL, VT-34 Passed для предыдущей редакции, VT-34-R1 Passed для актуальной редакции. Формальное согласование владельцем, физическая архитектура и VT-35–38 остаются открытыми.
+**Статус:** Logical Mapping Review Complete (сверка логического размещения завершена). C4 L2 остаётся Draft. VT-33/VT-34-R1 Passed для DSL commit `201275ffbd1580ce46c6a596e64ed970d266aed4`; после уточнения описаний IAM и Platform Management в commit `b28d383ed3efb18f6dd3886cc63abb5082e24af0` повторный validation/export и VT-34-R2 ожидают выполнения. Формальное согласование владельцем, физическая архитектура и VT-35–38 остаются открытыми.
 
 Источники: [DP/BC/RC audit](33-domain-boundary-contract-audit.md), [оценка BC](21-ddd-boundary-assessment.md), [C4 L2](../../01-c4/02-containers/README.md), [workspace.dsl](../../01-c4/workspace.dsl), [Owner Business delta](../../01-c4/owner-business-delta.md), [ARCH-02](../../service-granularity.md).
 
