@@ -35,7 +35,7 @@ Account содержит устойчивую ссылку на IAM subject по
 
 ## 3. Принцип синхронизации
 
-Используется асинхронная оркестрация через Outbox/Inbox (или эквивалентный надёжный механизм доставки) с идемпотентными командами в IAM. Распределённая транзакция между Central Owner DB и IAM DB не вводится.
+Используется асинхронная оркестрация через Outbox/Inbox с at-least-once delivery, account_generation, сериализацией внешних мутаций и reconciliation. Exactly-once между Central Owner DB и IAM DB не заявляется. Подробные гарантии и сценарии приведены в [транзакционной модели Account/IAM](23-account-iam-transactional-guarantees.md) и [ADR-027](../08-adr/027-account-iam-transactional-synchronization.md).
 
 CORE-04 сохраняет команду и изменение своего состояния в одной локальной транзакции с Outbox-записью. Worker доставляет команду в IAM с устойчивым operation_id и correlation_id. Ответ IAM фиксируется как отдельный результат операции. Повтор доставки не должен создавать вторую IAM identity или менять результат уже завершённой операции.
 
