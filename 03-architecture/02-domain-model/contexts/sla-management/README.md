@@ -20,7 +20,8 @@ DP-11 не владеет:
 - [Команды и события](commands-events.md)
 - [Межконтекстные контракты](context-contracts.md)
 - [Владение данными, транзакции и безопасность](data-ownership.md)
-- [Транзакционные сценарии и критерии проверки](../../01-ddd-foundations/28-profiled-vt-test-specifications.md) — VT-62–68.
+- [Транзакционные сценарии DP-11](transaction-test-cases.md) — VT-62–68.
+- [Общий реестр сценариев VT-39–68](../../01-ddd-foundations/28-profiled-vt-test-specifications.md).
 
 ## Размещение и ограничения
 Раздельные хозяйственные экземпляры Owner Business и каждого Tenant Business. Данные, профили, календарные снимки, события и эскалации не объединяются между owner_scope/tenant_id. Общая логика не означает общий хозяйственный реестр.
