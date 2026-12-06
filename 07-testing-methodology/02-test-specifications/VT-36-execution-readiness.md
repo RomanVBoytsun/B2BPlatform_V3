@@ -26,6 +26,7 @@
 Согласованы и зафиксированы:
 - [изоляция БД и Tenant DB Resolver](../../03-architecture/06-data-model/02-database-isolation-and-tenant-resolution.md);
 - [матрица Service Identity и PostgreSQL roles](../../03-architecture/06-data-model/03-service-identities-and-postgresql-roles.md);
+- [Workload Identity и аутентификация служебных компонентов](../../03-architecture/07-security-model/21-workload-identity-and-service-authentication.md): базовый профиль mTLS, OAuth 2.0 audience/scope и bootstrap экземпляров;
 - [жизненный цикл tenant-bound credentials](../../03-architecture/06-data-model/04-tenant-bound-credential-lifecycle.md);
 - [Tenant Placement Registry](../../03-architecture/06-data-model/05-tenant-placement-registry.md);
 - [Fencing и переключение Tenant DB](../../03-architecture/06-data-model/06-fencing-and-tenant-db-cutover.md): DB-side WriteGuard, отдельная LOGIN identity на tenant/epoch, блокировка конкурентных транзакций и fail-closed cutover.
