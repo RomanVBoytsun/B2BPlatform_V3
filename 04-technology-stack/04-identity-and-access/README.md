@@ -3,7 +3,7 @@
 ## Выбранный стек P1
 
 - Keycloak 26.8.2 — human IAM, OIDC/OAuth 2.0, login и sessions.
-- OpenBao 2.7.2 — preferred secrets/PKI manager; фактическая интеграция требует PoC-WI-01.
+- OpenBao 2.7.3.3 — preferred secrets/PKI manager; фактическая интеграция требует PoC-WI-01.
 - Workload Identity: mTLS с отдельным краткоживущим сертификатом экземпляра; OAuth 2.0 Client Credentials с audience/scope и привязкой к mTLS identity.
 
 Keycloak не является корнем доверия Workload Identity. OpenBao не подтверждает происхождение workload без доверенного deployment bootstrap.
