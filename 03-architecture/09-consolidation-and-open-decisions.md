@@ -76,7 +76,7 @@
 
 ## 5. Обязательные открытые решения и доказательства
 
-1. C4 validation/export и VT-34-R4 для DSL commit `d84a94f881f061c86285b2a947ae9de7aafe88a8`; затем формальное согласование C4 L1/L2 владельцем проекта.
+1. Проверить GitHub Actions Architecture audit для актуального DSL commit `ddd9181072c7645a78ec8a4eaf642b287f974f46`; VT-34-R4 визуальная повторная проверка остаётся Not Run и выполняется отдельно от принятия логической основы P1.
 2. Завершение DDD blocker resolution: BT-01–09, уточнение агрегатов Root Authority/МЧД/IAD, Appointment ownership, Grant/GuestAccessRequest/ContractorCard/ContractVersion/Position/WorkItem/WorkResult, контрактов DP-02/DP-06/DP-07/DP-08/DP-09/DP-10 и CC/TL-CC/CA/XTA/CD/CM/SF для DP-03–10, юридических источников Organization Registry/CT-001, Operation Guard/Decommissioning, SLO отзыва, локальной дедупликации и полной трассировки требований/контрактов.
 3. Физическая ER-модель Central Owner DB, Owner Business DB, IAM DB и Tenant DB; физические ограничения и миграции.
 4. OpenAPI 3.1 / AsyncAPI / JSON Schema для внутренних и внешних контрактов, включая Tenant Placement API.
