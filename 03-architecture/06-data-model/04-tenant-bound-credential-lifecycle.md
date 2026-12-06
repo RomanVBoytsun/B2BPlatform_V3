@@ -4,7 +4,7 @@
 **Область:** Prototype; принципы обязательны для последующих этапов.  
 **Граница:** описан логический механизм выдачи и жизненного цикла credentials. Конкретный продукт Secrets Management, протокол аутентификации нагрузки, формат секрета, TTL, период ротации и способ управления PostgreSQL login roles остаются открытыми до выбора технологического стека и PoC. Документ не подтверждает реализацию.
 
-Нормативные документы: [Fencing и переключение Tenant DB](06-fencing-and-tenant-db-cutover.md), [Tenant Placement Registry](05-tenant-placement-registry.md), [изоляция БД и Tenant DB Resolver](02-database-isolation-and-tenant-resolution.md), [матрица Service Identity и PostgreSQL roles](03-service-identities-and-postgresql-roles.md), [Secrets Management SEC-01–SEC-20](../07-security-model/08-secrets-management.md), [Service Identity SI-01–SI-20](../07-security-model/10-service-identity.md), [VT-36](../../07-testing-methodology/02-test-specifications/VT-36-database-isolation.md).
+Нормативные документы: [Workload Identity и аутентификация служебных компонентов](../07-security-model/21-workload-identity-and-service-authentication.md), [Fencing и переключение Tenant DB](06-fencing-and-tenant-db-cutover.md), [Tenant Placement Registry](05-tenant-placement-registry.md), [изоляция БД и Tenant DB Resolver](02-database-isolation-and-tenant-resolution.md), [матрица Service Identity и PostgreSQL roles](03-service-identities-and-postgresql-roles.md), [Secrets Management SEC-01–SEC-20](../07-security-model/08-secrets-management.md), [Service Identity SI-01–SI-20](../07-security-model/10-service-identity.md), [VT-36](../../07-testing-methodology/02-test-specifications/VT-36-database-isolation.md).
 
 ## 1. Цель и модель доверия
 
@@ -49,7 +49,7 @@ Credential Issuer — логическая ответственность мех
 
 Выдача разрешена только при одновременном выполнении условий:
 
-1. Служебная идентичность и рабочая нагрузка аутентифицированы допустимым для среды способом.
+1. Служебная идентичность и конкретный workload instance аутентифицированы по [базовому профилю Workload Identity](../07-security-model/21-workload-identity-and-service-authentication.md).
 2. Среда запроса совпадает с Environment Scope credentials и целевой БД.
 3. Tenant ID получен из подтверждённого серверного контекста; клиентский tenant_id сам по себе не является доказательством.
 4. Tenant Lifecycle подтверждает существование тенанта и состояние, допускающее запрашиваемую операцию.
