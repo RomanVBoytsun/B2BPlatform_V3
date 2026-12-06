@@ -68,6 +68,7 @@
 - [Эксплуатация данных](../../05-deployment/05-data-operations/README.md)
 - [Исходный код](../../08-development/03-source-code/README.md)
 - [PoC-1–8: матрица и статусы](../../08-development/02-proof-of-concept/poc-audit.md)
+- [PoC-FENCE-01: PostgreSQL WriteGuard и fencing](../../08-development/02-proof-of-concept/poc-writeguard-fencing.md) — дополнительный PoC, не входящий в исходные 8 PoC / 95 сценариев.
 - [Спецификация VT-36](VT-36-database-isolation.md)
 - [Матрица служебных идентичностей и ролей PostgreSQL](../../03-architecture/06-data-model/03-service-identities-and-postgresql-roles.md)
 - [Жизненный цикл tenant-bound credentials](../../03-architecture/06-data-model/04-tenant-bound-credential-lifecycle.md)
