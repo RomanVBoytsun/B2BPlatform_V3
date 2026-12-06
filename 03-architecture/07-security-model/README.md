@@ -29,6 +29,7 @@
 19. [IAD Lifecycle](19-iad-lifecycle.md) — внутреннее делегирование.
 20. [Internal Approval & Signing](20-internal-approval-signing.md) — внутреннее согласование и подписание.
 21. [Workload Identity и аутентификация служебных компонентов](21-workload-identity-and-service-authentication.md) — bootstrap экземпляров, mTLS, OAuth 2.0, scope и tenant-bound доступ к секретам.
+22. [Жизненный цикл Account и синхронизация с IAM](22-account-iam-lifecycle-and-synchronization.md) — владение Account, provision, связывание IAM subject, блокировка, отзыв сессий и восстановление.
 
 Связанное решение: [ADR-024 — Workload Identity](../08-adr/024-workload-identity.md).
 
