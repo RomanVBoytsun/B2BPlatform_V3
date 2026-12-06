@@ -1,95 +1,121 @@
 # Сквозная архитектурная консолидация B2BPlatform_V3
 
-**Статус:** In Progress (консолидация выполняется).  
+**Статус:** Stage 10 — Consolidation baseline сформирован; текущая редакция проходит автоматическую проверку.  
 **Срез репозитория:** main, 2026-12-06.  
-**Назначение:** единый реестр согласованности архитектуры, решений, технологического стека, развёртывания и проверок. Документ не заменяет нормативные модели и не объявляет незавершённые проверки пройденными.
+**Назначение:** единая точка согласованности P1-архитектуры, статусов, решений, открытых gates и технических доказательств. Документ сводит результаты этапов 1–9, не заменяет нормативные модели и не объявляет реализацию/PoC выполненными.
 
 ## 1. Правила чтения статусов
 
 | Статус | Значение |
 |---|---|
-| Accepted — архитектурное решение | Логический принцип согласован; реализация и техническая эффективность могут оставаться неподтверждёнными |
-| Draft | Рабочая модель, не утверждённая как окончательная |
-| Candidate | Технология/вариант рассматривается, но не выбран |
-| Passed | Выполнен конкретный проверочный сценарий с сохранённым доказательством для указанной версии |
+| Accepted — архитектурное решение | Логический принцип принят; техническая эффективность и runtime могут оставаться неподтверждёнными |
+| Baseline | Каноническая сводная модель, применяемая следующими этапами |
+| Candidate | Технология/вариант рассматривается, но не выбран окончательно |
+| Passed | Конкретный проверочный сценарий выполнен с доказательством для указанной редакции |
 | Not Run | Фактическое испытание не выполнялось |
-| Pending | Запуск или проверка начаты, но завершение ещё не подтверждено |
-| Open | Требует отдельного решения, доказательства или согласования |
+| Pending | Запуск/проверка начаты, но завершение не подтверждено |
+| Open | Требует отдельного решения, юридического подтверждения или технического доказательства |
 
-Успешный GitHub Actions подтверждает только те проверки, которые действительно выполняет соответствующий workflow (например, структуру Markdown, ссылки, Structurizr validation или экспорт). Он не подтверждает безопасность БД, работу runtime-компонентов, HA или восстановление.
+Успешный Architecture audit подтверждает только проверки, выполняемые workflow: структуру документов, ссылки, целостность отдельных архитектурных артефактов и связанные проверки репозитория. Он не доказывает безопасность runtime, изоляцию БД, корректность IAM, HA/DR, доставку событий или успешность PoC.
 
-## 2. Сводная оценка архитектуры
+## 2. Канонические источники P1
 
-| Область | Канонический источник | Текущее состояние | Оставшийся вопрос / ограничение |
-|---|---|---|---|
-| Архитектурные принципы и логические области | [Обзор архитектуры](01-architecture-overview.md) | Control Plane, Owner Business, Tenant Business и Shared Infrastructure разделены логически | Финальная сквозная сверка с требованиями и физической моделью продолжается |
-| C4 L1/L2 | [workspace.dsl](01-c4/workspace.dsl), [C4 logical boundary review](02-domain-model/01-ddd-foundations/34-c4-logical-boundary-review.md) | L1/L2 приняты как логическая базовая модель Prototype P1; гипотеза A — три крупных модульных приложения. Канонический DSL уточнён под P1/P2 scope в commit `ddd9181072c7645a78ec8a4eaf642b287f974f46` | Новая DSL-редакция ожидает автоматической проверки после итогового commit; VT-34-R4 — Not Run; физическая топология, L3 и микросервисная декомпозиция не утверждаются |
-| DDD и доменные границы | [Strategic DDD](02-domain-model/01-ddd-foundations/strategic-ddd.md), [Context Map](02-domain-model/01-ddd-foundations/01-context-map-draft.md), [DP/BC/RC audit](02-domain-model/01-ddd-foundations/33-domain-boundary-contract-audit.md) | Этапом 4 утверждены BC-01–20 как логические доменные границы; BC-06A/06B разделяют Contract Access и Cross-Tenant Access. DP-22 — специализация BC-09; DP-23–26 — общие способности; DP-27 — инфраструктура. RC-01–35 закрепляют направления семантического обмена. | Физические сервисы, формальные типы DDD-отношений и API-схемы не утверждаются; BT-01–09 и VT/PoC остаются открытыми техническими gates; DP-12/13 и другие профильные области детализируются на этапе Tactical DDD/технического задания |
-| Модель данных и владение | [Модель данных](06-data-model/README.md) | Логические владельцы и области хранения определены | Физическая ER-модель, таблицы, индексы, DDL и миграции не подготовлены полностью |
-| Tenant Placement | [Registry](06-data-model/05-tenant-placement-registry.md), [API и согласованность](06-data-model/07-tenant-placement-api-and-consistency.md) | Логический агрегат, API-поведение, версии, CAS, Outbox и роли определены | OpenAPI 3.1, физическая ER-модель, конкурентная реализация и нагрузочные пределы открыты |
-| Tenant DB fencing | [Fencing и cutover](06-data-model/06-fencing-and-tenant-db-cutover.md) | Логический DB-side WriteGuard и epoch-specific LOGIN identities согласованы | PostgreSQL SQL/trigger coverage, уровни изоляции, HA и производительность не доказаны; PoC-FENCE-01 Not Run |
-| Workload Identity | [Модель Workload Identity](07-security-model/21-workload-identity-and-service-authentication.md) | mTLS + краткоживущая identity экземпляра и OAuth 2.0 audience/scope приняты как профиль | CA/PKI, bootstrap agent, Keycloak/Vault интеграция и отзыв не проверены; PoC-WI-01 Not Run |
-| Account / IAM lifecycle | [Модель Account/IAM](07-security-model/22-account-iam-lifecycle-and-synchronization.md), [транзакционный протокол](07-security-model/23-account-iam-transactional-guarantees.md) | CORE-04 владеет платформенным Account; IAM — credentials и сессиями; at-least-once, Outbox/Inbox, generation, сериализация и reconciliation определены; ADR-027 Accepted | Keycloak integration, отзыв сессий, SLO ≤5 минут, stale token rejection и failure recovery не проверены; PoC/implementation Not Run |
-| Tenant DB migration / recovery | [Модель переноса и восстановления](06-data-model/08-tenant-db-migration-and-recovery.md) | Offline Consistent Copy принят для Prototype; Online Copy + CDC — условный будущий вариант | Инструменты, совместимость, сверка данных и восстановление не проверены; PoC-MOVE-01 Not Run |
-| PostgreSQL HA / DR | [Модель HA и отказовых доменов](06-data-model/09-postgresql-ha-and-failure-domains.md) | Логическая модель Primary/Standby/Quorum, fencing, backup/WAL/PITR и DR определена | Физическая топология, HA manager, репликация, backup product и RTO/RPO для Production открыты; PoC-HA-01 Not Run |
-| Технологический стек | [Матрица выбора](../04-technology-stack/09-selection-and-compatibility/01-stack-draft.md) | PostgreSQL и базовый Prototype stack определены; Keycloak/Vault и HA продукты остаются кандидатами | Версии, лицензии, интеграции, безопасность и эксплуатационная пригодность требуют проверки |
-| Развёртывание | [Модель развёртывания](../05-deployment/README.md) | Prototype topology Draft; Production topology Draft; общий Prototype PostgreSQL — общий отказовый домен | Физическая Production топология, сеть, failure domains, IaC и runbooks не завершены |
-| API и технические спецификации | [Техническое задание](../06-technical-specification/README.md) | OpenAPI 3.1, AsyncAPI и JSON Schema выбраны как форматы | Конкретные API/event schemas, ER и data contracts ещё предстоит разработать |
-| Тестирование | [Методика](../07-testing-methodology/README.md), [реестр VT](02-domain-model/01-ddd-foundations/24-ddd-verification-register.md) | VT-33 Passed для актуального DSL; VT-34 Passed для предыдущей редакции; VT-34-R1 Passed для актуальной редакции; VT-35/36 Not Run | VT-35/36 и прочие испытания — после соответствующих Execution Gates |
-| PoC | [Реестр PoC](../08-development/02-proof-of-concept/README.md) | 8 исходных обязательных PoC / 95 сценариев сохранены; добавлены дополнительные PoC-WI-01, PoC-FENCE-01, PoC-MOVE-01, PoC-HA-01 | Все дополнительные PoC имеют Design Ready / Not Run; исходные PoC также не объявляются пройденными без протоколов |
-
-## 3. C4 и доказательства
-
-### 3.1 Актуальная версия DSL
-
-- Каноническая система в Structurizr DSL именуется B2BPlatform_V3.
-- C4 workflow #13 для commit `201275ffbd1580ce46c6a596e64ed970d266aed4` завершился Success.
-- Артефакт: [c4-diagrams, workflow #13](https://github.com/RomanVBoytsun/B2BPlatform_V3/actions/runs/47629858867/artifacts/15979098777).
-- Успех подтверждает Structurizr validation и генерацию SVG/PNG; ручная визуальная приёмка выполнена отдельно.
-- VT-33 Passed для актуального DSL. VT-34 Passed относится к commit `0c0b88accf58b1dc9c2f44d3160a3ceb4f3ede00`.
-- VT-34-R1 Passed: L1, полный L2 и три сфокусированных L2 views визуально проверены по PNG из артефакта workflow #13. Протокол: [VT-34-R1](02-domain-model/01-ddd-foundations/37-vt-34-r1-c4-visual-consistency-result.md). После уточнения подписей IAM и Platform Management в DSL требуется повторный validation/export и VT-34-R2; новый source commit: `b28d383ed3efb18f6dd3886cc63abb5082e24af0`.
-- Полный L2 отмечен как плотное обзорное представление; специализированные views используются для детального чтения. Критических наложений, скрывающих контейнеры или смысл ключевых связей, не выявлено.
-- C4 L1/L2 приняты как логическая базовая модель P1; VT-34-R4 для текущей редакции DSL остаётся Not Run. Это не утверждает физическую топологию или Production deployment.
-
-### 3.2 DDD и исполняемые границы
-
-- Сохраняется базовая гипотеза A: Platform Management API, Owner Business API и Tenant Business API как крупные модульные приложения.
-- Не вводить отдельный физический сервис только на основании наличия DP/BC паспорта.
-- BC-01–20 приняты как логические границы доменов. BC-06A — Contract Access; BC-06B — Cross-Tenant Access; BC-07 — Contractor Directory. DP-22 — модуль BC-09, DP-23–26 — общие способности, DP-27 — инфраструктура.
-- DP-22 остаётся специализацией Owner Business Service Fulfilment; DP-27 не превращается автоматически в единый BC.
-- BT-01–09 остаются Open до полного набора относящихся доказательств.
-
-## 4. Реестр архитектурных решений
-
-Согласованные логические решения зарегистрированы в ADR:
-
-| ADR | Решение | Статус |
+| Область | Канонический источник | Принятое решение / состояние |
 |---|---|---|
-| [ADR-022](08-adr/022-tenant-placement-registry.md) | Tenant Placement Registry и управление размещением | Accepted — логическая модель |
-| [ADR-023](08-adr/023-tenant-db-fencing.md) | DB-side Fencing и переключение Tenant DB | Accepted — механизм; PoC Pending |
-| [ADR-024](08-adr/024-workload-identity.md) | Workload Identity и аутентификация сервисов | Accepted — профиль; PoC Pending |
-| [ADR-025](08-adr/025-postgresql-ha.md) | PostgreSQL HA и отказовые домены | Accepted — логическая модель; топология Pending |
-| [ADR-026](08-adr/026-tenant-db-migration.md) | Tenant DB Placement Migration и восстановление | Accepted — Prototype profile; PoC Pending |
-| [ADR-027](08-adr/027-account-iam-transactional-synchronization.md) | Транзакционная синхронизация Account с IAM | Accepted — логический протокол; PoC Pending |
+| Функциональный состав P1 | [Функциональный состав прототипа](../02-functional-requirements/functional-model/54-prototype-functional-scope.md), [трассируемость](../02-functional-requirements/functional-model/56-functional-domain-traceability.md) | P1 scope и приоритеты задаются разделом 02; архитектура не расширяет функциональность самостоятельно |
+| Strategic DDD | [40-strategic-ddd-p1-baseline.md](02-domain-model/01-ddd-foundations/40-strategic-ddd-p1-baseline.md) | BC-01–20 — логические границы; DP-22–27 классифицированы как специализация/общие способности/инфраструктура |
+| Tactical DDD | [41-tactical-ddd-p1-baseline.md](02-domain-model/41-tactical-ddd-p1-baseline.md) | P1 агрегаты, TD-01–34, команды/события и TX-01–12; техническая реализация не подтверждена |
+| Приложения и сервисы | [42-application-and-service-architecture-p1.md](42-application-and-service-architecture-p1.md) | Три модульных приложения: Platform Management API, Owner Business API, Tenant Business API; не создавать микросервис на каждый BC |
+| Данные | [43-data-architecture-p1-baseline.md](43-data-architecture-p1-baseline.md) | Central Owner DB, Owner Business DB, отдельная Tenant DB на каждого Пользователя, IAM DB; Document/Audit Storage отдельно |
+| Безопасность | [44-security-architecture-p1-baseline.md](44-security-architecture-p1-baseline.md) | IAM/Account, server-side authorization, tenant isolation, Grant/Entitlement, C0–C3/CE, Workload Identity, secrets, audit, STRIDE; юридический ПДн gate обязателен до реальных данных/пилота |
+| Интеграции | [45-integration-architecture-p1-baseline.md](45-integration-architecture-p1-baseline.md) | IC-01–19, event envelope, P1 event catalog, Outbox/Inbox, retry/DLQ/reconciliation, P1/P2–P4 external scope |
+| C4 L1/L2 | [workspace.dsl](01-c4/workspace.dsl), [C4 README](01-c4/README.md) | Логическая модель L1/L2 принята; после текущих правок DSL требуется новый validation/export и VT-34-R4 |
+| Технологический стек | [Стек](../04-technology-stack/README.md), [матрица выбора](../04-technology-stack/09-selection-and-compatibility/01-stack-draft.md) | Базовый стек P1 описан; Keycloak, Vault, PKI/CA, HA manager, WORM и конкретные storage products остаются кандидатами |
+| Развёртывание | [Модель развёртывания](../05-deployment/README.md) | Prototype/Production topology и сеть требуют отдельного этапа 12; один PostgreSQL instance в Prototype — общий физический отказовый домен |
+| Технические контракты | [Техническое задание](../06-technical-specification/README.md) | OpenAPI 3.1, AsyncAPI и JSON Schema — выбранные форматы; конкретные схемы оформляются на этапе 14 |
+| Тестирование и PoC | [Методика](../07-testing-methodology/README.md), [реестр VT](02-domain-model/01-ddd-foundations/24-ddd-verification-register.md), [реестр PoC](../08-development/02-proof-of-concept/README.md) | Design baseline не меняет статусы VT/PoC; Not Run сохраняется до выполнения с доказательством |
 
-Эти ADR уточняют связанные темы ADR-001, 002, 004, 005, 008, 012, 014, 017 и 021, но не закрывают их автоматически. Остальные ADR сохраняют статусы из [реестра ADR](08-adr/01-adr-roadmap-draft.md).
+## 3. Результат сквозной проверки согласованности
 
-## 5. Обязательные открытые решения и доказательства
+### 3.1. Проверка границ ответственности
 
-1. Проверить GitHub Actions Architecture audit для актуального DSL commit `ddd9181072c7645a78ec8a4eaf642b287f974f46`; VT-34-R4 визуальная повторная проверка остаётся Not Run и выполняется отдельно от принятия логической основы P1.
-2. Завершение DDD blocker resolution: BT-01–09, уточнение агрегатов Root Authority/МЧД/IAD, Appointment ownership, Grant/GuestAccessRequest/ContractorCard/ContractVersion/Position/WorkItem/WorkResult, контрактов DP-02/DP-06/DP-07/DP-08/DP-09/DP-10 и CC/TL-CC/CA/XTA/CD/CM/SF для DP-03–10, юридических источников Organization Registry/CT-001, Operation Guard/Decommissioning, SLO отзыва, локальной дедупликации и полной трассировки требований/контрактов.
-3. Физическая ER-модель Central Owner DB, Owner Business DB, IAM DB и Tenant DB; физические ограничения и миграции.
-4. OpenAPI 3.1 / AsyncAPI / JSON Schema для внутренних и внешних контрактов, включая Tenant Placement API.
-5. Выбор PKI/CA и Workload Identity Authority, проверка связки Keycloak/Vault и PoC-WI-01.
-6. PoC Account/IAM: provision, binding, дублированная доставка, неопределённый IAM outcome, block/reactivate race, stale token rejection, SLO отзыва ≤5 минут и восстановление IAM.
-7. PoC-FENCE-01: DB-side WriteGuard, блокировки, stale writer и полное покрытие writable объектов.
-8. PoC-MOVE-01: перенос Tenant DB, backup/restore, validation, source retention и восстановление.
-9. PoC-HA-01: quorum, split-brain prevention, primary fencing, WAL/PITR, DR и failback.
-10. Утверждение NFR для доступности, нагрузки, latency, RTO/RPO и допустимого окна placement cutover; не подменять ими исходные критерии PoC-5.
-11. Выбор Production failure domains, PostgreSQL HA manager, backup/WAL tooling, объектного хранилища, WORM и KMS.
-12. Завершение сетевой модели: CIDR, порты, ingress/egress, replication, quorum, backup и management network.
-13. Разработка IaC, runbooks, мониторинга, alerting, restore drills и процедур независимого аудита.
-14. Согласование оставшихся ADR-001–021 по их приоритетам и устранение дублирования/пробелов в решениях.
+| Проверка | Результат |
+|---|---|
+| Домен → приложение | BC-01–06 размещены в Control Plane; BC-07/08 и общие хозяйственные способности реализуются раздельно в Owner/Tenant контурах по scope; отраслевые BC-13–20 не включены в P1 |
+| Приложение → БД | Platform Management API → Central Owner DB; Owner Business API → Owner Business DB; Tenant Business API → выбранная Tenant DB; IAM → IAM DB |
+| Владелец факта → интеграция | Потребитель получает API/event/reference, но не изменяет хранилище поставщика |
+| Безопасность → операция | JWT не является бизнес-разрешением; целевой API проверяет Account, Employment, Tenant, Entitlement, Permission, Grant, Authority и SoD в применимом scope |
+| События → транзакции | Outbox в локальной транзакции, Inbox/dedup у потребителя, at-least-once, version check и reconciliation; exactly-once между БД и брокером не заявляется |
+| P1 → P2/P4 | Ограниченный CT-002/CT-014 scope отделён от полного DP-10–13, CT-015/DP-22, блока 51 и отраслевых интеграций |
+| Технологии → архитектура | RabbitMQ — базовый выбор прототипа; Keycloak/Vault/PKI и часть инфраструктурных продуктов остаются кандидатами до этапа 11/PoC |
+
+### 3.2. Расхождения, выявленные и устранённые на этапе 10
+
+1. **C4 / полномочия:** в описании Platform Management API был указан полный DP-02 Authority & Access, хотя P1 включает только ограниченный TD-P10; описание исправлено, полный CORE-05 оставлен Deferred.
+2. **C4 / владение CORE-09 и CORE-10:** удалены прямые связи, ошибочно представлявшие коммерческие подписки в CORE-09 и передачу usage-метрик от Platform Management к Owner Business. Usage facts распространяются через события и владельцев; CORE-09 — управление включением функциональности, не коммерческая подписка.
+3. **Технические требования §12:** историческая таблица, где только два контекста назывались Bounded Context, заменена принятой классификацией BC-01–20 и P1/P2 границами Strategic DDD.
+4. **BPM / технологический стек:** ссылки на B2BPlatform_V2 исправлены на B2BPlatform_V3; Temporal обозначен кандидатом, окончательный выбор оставлен этапу 11 и PoC.
+5. **C4 документация:** статусы L1/L2 приведены к принятому логическому baseline; исторические VT-34-R1–R3 больше не трактуются как доказательство визуальной проверки изменённой редакции DSL.
+6. **Интеграции:** RabbitMQ согласован с разделом 04 как базовый выбор P1; sequence draft обозначен вспомогательным, а нормативный приоритет отдан Integration Architecture P1.
+7. **Границы данных:** сохранено разделение Central Owner, Owner Business, Tenant и IAM DB; физические FK между БД и прямой межконтурный SQL запрещены.
+8. **P1 юридический gate:** архитектурное закрытие этапа 8 не отменяет необходимость юридически подтверждённой матрицы ПДн до загрузки реальных ПДн и пилота.
+
+### 3.3. Проверка доменной и функциональной полноты
+
+- Все P1 функциональные области распределены по трём модульным приложениям или общим инфраструктурным способностям.
+- UI, поиск, отчётность, BPM, задачи и интеграционные адаптеры не получают собственного авторитетного хозяйственного факта без отдельного доменного основания.
+- Контрагентские карточки, договоры, документы и справочники Owner/Tenant остаются локальными.
+- CORE-01 — административная проекция; CORE-09 — техническое подключение функциональности; CORE-10 — измерение использования; блок 51 — будущая коммерческая модель, не P1.
+- Полный CORE-05, DP-10–13 для полного исполнения CT-014, CT-015/DP-22 и BC-13–20 остаются вне P1.
+- Существующие профильные спецификации CT и security/data passports сохраняют нормативный приоритет в пределах своей предметной области.
+
+## 4. Реестр архитектурных решений и технологического статуса
+
+| Область | Решение | Статус |
+|---|---|---|
+| Архитектурные границы | Три модульных приложения и три хозяйственных контура | Accepted — logical |
+| Данные | Отдельные логические БД; один PostgreSQL instance в Prototype | Accepted — logical; физический instance общий failure domain |
+| IAM людей | Keycloak | Candidate; PoC-3 и ADR-005 должны подтвердить конфигурацию |
+| Workload Identity | mTLS + краткоживущая identity workload + OAuth audience/scope | Accepted — profile; CA/agent/PoC-WI-01 Pending |
+| Секреты | Vault | Candidate; PoC-WI-01 и этап 11 |
+| Сообщения | RabbitMQ + Transactional Outbox/Inbox | Base stack P1; версия, HA и эксплуатация pending |
+| BPM engine | Temporal | Candidate; выбрать на этапе 11 после PoC/совместимости |
+| API contracts | OpenAPI 3.1 | Format selected; concrete schema pending stage 14 |
+| Event contracts | AsyncAPI + JSON Schema | Format selected; concrete schema pending stage 14 |
+| Document Storage | S3-compatible Object Storage | Класс выбран; продукт и lifecycle pending |
+| Audit | WORM + поисковая проекция | Логическая модель принята; продукт и независимость администрирования требуют PoC |
+| PostgreSQL HA | Primary/Standby/Quorum profile | Logical profile; Patroni/etcd/Consul candidates, PoC-HA-01 Not Run |
+| Tenant fencing/migration | DB-side WriteGuard, epoch credentials, Offline Consistent Copy for Prototype | Accepted profile; PoC-FENCE-01/PoC-MOVE-01 Not Run |
+
+Согласованные ADR-022–027 остаются источниками решений по Placement, Fencing, Workload Identity, PostgreSQL HA, Tenant DB migration и Account/IAM. Они не подтверждают выполнение PoC.
+
+## 5. Открытые gates и дальнейшая последовательность
+
+1. **C4 current DSL:** новый Structurizr validation/export после исправлений этапа 10; VT-34-R4 — визуальная проверка актуального артефакта. Результат не подменяется Architecture audit.
+2. **Этап 11 — технологический стек:** финальные версии, совместимость, лицензии и продуктовые решения; Keycloak, Vault/PKI, Temporal, WORM, Object Storage, PostgreSQL HA tooling.
+3. **Этап 12 — развёртывание:** физические узлы, сети, отказовые домены, среды, CI/CD, backup/restore topology и runbooks.
+4. **Этап 14 — ТЗ и контракты:** конкретные OpenAPI/AsyncAPI/JSON Schema, таблицы/DDL, интеграционные и бизнес-спецификации.
+5. **Этап 15 — тестирование:** contract tests, negative authorization, concurrency, tenant isolation, recovery, security и acceptance tests.
+6. **PoC/VT:** Account/IAM, workload identity, fencing, tenant migration, HA/DR, BFF, database isolation и restore; все Not Run остаются Not Run до протоколов.
+7. **Юридический ПДн gate:** матрица целей, ролей оператора/обработчика, оснований, локализации, трансграничной передачи, retention, прав субъектов и уничтожения; до утверждения только синтетические/надлежащим образом обезличенные данные.
+8. **Эксплуатационные ограничения:** p95/p99, RPS, RTO/RPO, доступность и SLO отзыва являются целями требований; их выполнение подтверждается нагрузочными/отказными испытаниями, не архитектурным описанием.
+
+Открытые gates не отменяют принятую логическую архитектуру и не требуют повторного согласования этапов 1–9. Возврат к предыдущему решению возможен только при обнаружении конкретного противоречия с нормативным требованием или доказанным ограничением.
+
+## 6. Критерий завершения этапа 10
+
+Этап 10 считается завершённым, когда:
+- нормативные источники P1 однозначно перечислены;
+- обнаруженные междокументные противоречия устранены либо адресно зарегистрированы;
+- DDD, приложения, данные, безопасность, интеграции и функциональные границы согласованы;
+- C4 логически соответствует трём приложениям, владельцам фактов и P1 scope;
+- технологические кандидаты отделены от принятых решений;
+- юридические и технические gates явно сохранены;
+- Architecture audit для финальной редакции прошёл успешно.
+
+**Итог:** сквозная логическая архитектура Prototype P1 консолидирована. Она пригодна как единая проектная основа для перехода к выбору и фиксации технологического стека. Консолидация не объявляет runtime, DDL, безопасность, внешние интеграции или PoC реализованными.
+
+[К архитектуре](README.md) · [К C4](01-c4/README.md) · [К плану проекта](../project-management/02-project-plan/README.md)
 
 ## 5.1. Консолидация DP-11 — SLA Management
 
