@@ -32,7 +32,7 @@ DP-06 рассматривает выдачу короткоживущего Aut
 
 Lease не является Grant, не расширяет scope и не передаёт право доступа. Он резервирует завершение одной уже авторизованной операции с конкретными operation_id, subject, scope и payload hash. DP-12 использует его только для одной Acceptance Decision.
 
-**Статус:** архитектурный кандидат CA-08 для согласования; DP-06 пока не подтверждён как реализующий lease API/состояния/сериализацию. Дополнительные версии DP-01 Employment и DP-02 Authority Decision также должны быть защищены соответствующими владельцами; одной проверки DP-06 недостаточно. См. [DP-12 Authorization Commit Lease](../service-acceptance/authorization-lease-protocol.md).
+**Статус:** архитектурный кандидат CA-08 для согласования; DP-06 пока не подтверждён как реализующий lease API/состояния/сериализацию. CA-08 удостоверяет только собственный EmployeeGrant/GrantGeneration. DP-01 Employment и DP-02 Authority Decision остаются отдельными авторитетными основаниями и должны быть защищены их владельцами; одной проверки DP-06 недостаточно. Для CT-014 Entitlement DP-09 находится в Owner Business DB и проверяется локально в транзакции DP-12. См. [DP-12 Authorization Commit Lease](../service-acceptance/authorization-lease-protocol.md).
 
 ## Безопасность
 
