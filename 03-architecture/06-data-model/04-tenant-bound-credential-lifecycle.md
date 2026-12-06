@@ -4,7 +4,7 @@
 **Область:** Prototype; принципы обязательны для последующих этапов.  
 **Граница:** описан логический механизм выдачи и жизненного цикла credentials. Конкретный продукт Secrets Management, протокол аутентификации нагрузки, формат секрета, TTL, период ротации и способ управления PostgreSQL login roles остаются открытыми до выбора технологического стека и PoC. Документ не подтверждает реализацию.
 
-Нормативные документы: [Tenant Placement Registry](05-tenant-placement-registry.md), [изоляция БД и Tenant DB Resolver](02-database-isolation-and-tenant-resolution.md), [матрица Service Identity и PostgreSQL roles](03-service-identities-and-postgresql-roles.md), [Secrets Management SEC-01–SEC-20](../07-security-model/08-secrets-management.md), [Service Identity SI-01–SI-20](../07-security-model/10-service-identity.md), [VT-36](../../07-testing-methodology/02-test-specifications/VT-36-database-isolation.md).
+Нормативные документы: [Fencing и переключение Tenant DB](06-fencing-and-tenant-db-cutover.md), [Tenant Placement Registry](05-tenant-placement-registry.md), [изоляция БД и Tenant DB Resolver](02-database-isolation-and-tenant-resolution.md), [матрица Service Identity и PostgreSQL roles](03-service-identities-and-postgresql-roles.md), [Secrets Management SEC-01–SEC-20](../07-security-model/08-secrets-management.md), [Service Identity SI-01–SI-20](../07-security-model/10-service-identity.md), [VT-36](../../07-testing-methodology/02-test-specifications/VT-36-database-isolation.md).
 
 ## 1. Цель и модель доверия
 
@@ -25,6 +25,8 @@
 | credential_version | Версия выданных учётных данных |
 | validity | Срок и состояние действия credentials |
 | policy_version | Версия политики выдачи |
+
+Для Tenant DB credential связан с отдельной LOGIN identity конкретной fencing_epoch. Смена пароля существующей LOGIN identity не заменяет выдачу новой identity на новую эпоху и не отзывает уже открытые сессии.
 
 Credential не является самостоятельным бизнес-разрешением. Он подтверждает техническую возможность подключения к конкретной БД с ограниченными полномочиями. Бизнес-авторизация, проверка Employment, Entitlement, Grant, ресурса и действия выполняются прикладным владельцем независимо.
 
@@ -156,6 +158,9 @@ Credential revocation и DB session termination — разные действи�
 Точные grace period, тайм-ауты, TTL, максимальная длительность сессии и правила прерывания транзакций требуют отдельного числового решения и PoC.
 
 ## 10. Изменение Tenant Placement
+
+Защита от stale writer (устаревшего писателя) и последовательность fence/cutover определены в [модели Fencing и переключения Tenant DB](06-fencing-and-tenant-db-cutover.md). При смене placement должны быть отозваны старые credentials и заблокированы старые LOGIN identities; закрытие секретов и пулов без DB-side fence не считается достаточной защитой.
+
 
 Нормативная модель версий размещения, состояний, fencing_epoch, единственного write authority и протокол переноса определены в [Tenant Placement Registry](05-tenant-placement-registry.md). Настоящий раздел задаёт связанное поведение credentials и пулов; не дублирует полный процесс миграции данных.
 
