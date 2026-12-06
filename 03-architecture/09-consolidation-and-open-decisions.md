@@ -23,7 +23,7 @@
 | Область | Канонический источник | Текущее состояние | Оставшийся вопрос / ограничение |
 |---|---|---|---|
 | Архитектурные принципы и логические области | [Обзор архитектуры](01-architecture-overview.md) | Control Plane, Owner Business, Tenant Business и Shared Infrastructure разделены логически | Финальная сквозная сверка с требованиями и физической моделью продолжается |
-| C4 L1/L2 | [workspace.dsl](01-c4/workspace.dsl) | Structurizr validation/export для актуального DSL — Passed, workflow #13; имя системы исправлено на B2BPlatform_V3 | VT-34-R1: повторная визуальная сверка текущей редакции; согласование L1/L2 владельцем; C4 L3 — не разработан |
+| C4 L1/L2 | [workspace.dsl](01-c4/workspace.dsl) | Structurizr validation/export — Passed, workflow #13; VT-34-R1 — Passed для актуального source commit; имя системы B2BPlatform_V3 | Формальное согласование L1/L2 владельцем; C4 L3 — не разработан |
 | DDD и доменные границы | [DP/BC/RC audit](02-domain-model/01-ddd-foundations/33-domain-boundary-contract-audit.md), [C4 logical boundary review](02-domain-model/01-ddd-foundations/34-c4-logical-boundary-review.md) | 27 DP, 25 групп BC и 35 RC сверены концептуально; утверждены только два BC | Остальные BC — кандидаты; BT-01–09 остаются Open; физические сервисы не утверждены |
 | Модель данных и владение | [Модель данных](06-data-model/README.md) | Логические владельцы и области хранения определены | Физическая ER-модель, таблицы, индексы, DDL и миграции не подготовлены полностью |
 | Tenant Placement | [Registry](06-data-model/05-tenant-placement-registry.md), [API и согласованность](06-data-model/07-tenant-placement-api-and-consistency.md) | Логический агрегат, API-поведение, версии, CAS, Outbox и роли определены | OpenAPI 3.1, физическая ER-модель, конкурентная реализация и нагрузочные пределы открыты |
@@ -34,7 +34,7 @@
 | Технологический стек | [Матрица выбора](../04-technology-stack/09-selection-and-compatibility/01-stack-draft.md) | PostgreSQL и базовый Prototype stack определены; Keycloak/Vault и HA продукты остаются кандидатами | Версии, лицензии, интеграции, безопасность и эксплуатационная пригодность требуют проверки |
 | Развёртывание | [Модель развёртывания](../05-deployment/README.md) | Prototype topology Draft; Production topology Draft; общий Prototype PostgreSQL — общий отказовый домен | Физическая Production топология, сеть, failure domains, IaC и runbooks не завершены |
 | API и технические спецификации | [Техническое задание](../06-technical-specification/README.md) | OpenAPI 3.1, AsyncAPI и JSON Schema выбраны как форматы | Конкретные API/event schemas, ER и data contracts ещё предстоит разработать |
-| Тестирование | [Методика](../07-testing-methodology/README.md), [реестр VT](02-domain-model/01-ddd-foundations/24-ddd-verification-register.md) | VT-33 Passed для актуального DSL; VT-34 Passed для предыдущей редакции; VT-35/36 Not Run | VT-34-R1 ожидает визуальной сверки; VT-35/36 и прочие испытания — после соответствующих Execution Gates |
+| Тестирование | [Методика](../07-testing-methodology/README.md), [реестр VT](02-domain-model/01-ddd-foundations/24-ddd-verification-register.md) | VT-33 Passed для актуального DSL; VT-34 Passed для предыдущей редакции; VT-34-R1 Passed для актуальной редакции; VT-35/36 Not Run | VT-34-R1 ожидает визуальной сверки; VT-35/36 и прочие испытания — после соответствующих Execution Gates |
 | PoC | [Реестр PoC](../08-development/02-proof-of-concept/README.md) | 8 исходных обязательных PoC / 95 сценариев сохранены; добавлены дополнительные PoC-WI-01, PoC-FENCE-01, PoC-MOVE-01, PoC-HA-01 | Все дополнительные PoC имеют Design Ready / Not Run; исходные PoC также не объявляются пройденными без протоколов |
 
 ## 3. C4 и доказательства
@@ -44,9 +44,11 @@
 - Каноническая система в Structurizr DSL именуется B2BPlatform_V3.
 - C4 workflow #13 для commit `201275ffbd1580ce46c6a596e64ed970d266aed4` завершился Success.
 - Артефакт: [c4-diagrams, workflow #13](https://github.com/RomanVBoytsun/B2BPlatform_V3/actions/runs/47629858867/artifacts/15979098777).
-- Успех подтверждает Structurizr validation и генерацию SVG/PNG, но не ручную визуальную приёмку.
-- VT-33 Passed для актуального DSL. VT-34 Passed относится к commit `0c0b88accf58b1dc9c2f44d3160a3ceb4f3ede00`; для текущей редакции требуется VT-34-R1.
-- C4 L1/L2 остаются Draft до согласования владельцем проекта.
+- Успех подтверждает Structurizr validation и генерацию SVG/PNG; ручная визуальная приёмка выполнена отдельно.
+- VT-33 Passed для актуального DSL. VT-34 Passed относится к commit `0c0b88accf58b1dc9c2f44d3160a3ceb4f3ede00`.
+- VT-34-R1 Passed: L1, полный L2 и три сфокусированных L2 views визуально проверены по PNG из артефакта workflow #13. Протокол: [VT-34-R1](02-domain-model/01-ddd-foundations/37-vt-34-r1-c4-visual-consistency-result.md).
+- Полный L2 отмечен как плотное обзорное представление; специализированные views используются для детального чтения. Критических наложений, скрывающих контейнеры или смысл ключевых связей, не выявлено.
+- C4 L1/L2 остаются Draft до формального согласования владельцем проекта.
 
 ### 3.2 DDD и исполняемые границы
 
@@ -72,7 +74,7 @@
 
 ## 5. Обязательные открытые решения и доказательства
 
-1. Повторная визуальная сверка C4 L1/L2 для текущего экспорта и согласование владельцем проекта.
+1. Формальное согласование C4 L1/L2 владельцем проекта (визуальная проверка VT-34-R1 выполнена).
 2. Завершение DDD blocker resolution: BT-01–09, подтверждение границ BC и полная трассировка требований/контрактов.
 3. Физическая ER-модель Central Owner DB, Owner Business DB, IAM DB и Tenant DB; физические ограничения и миграции.
 4. OpenAPI 3.1 / AsyncAPI / JSON Schema для внутренних и внешних контрактов, включая Tenant Placement API.
