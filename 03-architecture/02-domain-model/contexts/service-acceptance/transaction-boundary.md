@@ -1,8 +1,8 @@
 # DP-12 Service Acceptance — транзакционная граница TX-06
 
-**Статус:** согласованное логическое архитектурное решение для CT-014. Физическая схема БД, SQL, уровень изоляции и реализация не утверждены; VT-152–163 — Not Run (Не выполнено); revoke-vs-commit описан отдельно в [Authorization Commit Lease protocol](authorization-lease-protocol.md), его PoC также Not Run.
+**Статус:** согласованное логическое архитектурное решение для CT-014. Физическая схема БД, SQL, уровень изоляции и реализация не утверждены; VT-152–163 — Not Run (Не выполнено); revoke-vs-commit применяется по [Authorization Commit Confirmation](authorization-commit-confirmation.md) и Приложению G.1–G.4; PoC Not Run.
 
-[DDD-паспорт](README.md) · [Доменная модель](domain-model.md) · [Владение и безопасность](data-ownership.md) · [Контракты](context-contracts.md) · [Тестовые сценарии](transaction-test-cases.md) · [TD-03](../../joining-contract-traceability/technical-decisions/td-03-transactions.md)
+[DDD-паспорт](README.md) · [Доменная модель](domain-model.md) · [Владение и безопасность](data-ownership.md) · [Контракты](context-contracts.md) · [Тестовые сценарии](transaction-test-cases.md) · [TD-03](../../joining-contract-traceability/technical-decisions/td-03-transactions.md) · [Authorization Commit Confirmation](authorization-commit-confirmation.md)
 
 ## 1. Авторитетная граница хранения
 
