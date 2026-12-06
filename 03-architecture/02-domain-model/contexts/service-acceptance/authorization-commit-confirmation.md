@@ -33,6 +33,19 @@ DP-12 применяет **Single-Operation Authorization Confirmation (одно
 
 Для CT-014 решение о приёмке выносит уполномоченный представитель Заказчика (организации в роли Клиента) как принимающей стороны по конкретному договору/позиции. Исполнитель — Владелец — не получает право принять собственный результат только из-за владения Owner Business DB или ведения договора. DP-12 хранит решение в Owner Business, но проверяет Employment, Grant, Authority и договорную сторону фактического субъекта по IT-26/27 и IT-83. Роль исполнителя WorkResult и право принятия результата независимы.
 
+## 2.1. Envelope однооперационного подтверждения
+
+Каждый обязательный источник возвращает подтверждение, связанное с одной командой DP-12. Логический envelope:
+- confirmation_ref, source_context, source_record_ref;
+- source_version/generation и policy/verification version;
+- subject/person_id, employment_id (если применимо), accepting organization/owner_scope;
+- action, object_ref, contract/position, acceptance_case_id и acceptance_scope_ref;
+- operation_id и hash нормализованной команды;
+- decision (Allowed/Deny), reason_code;
+- issued_at и schema_version.
+
+Это минимальный логический состав для проверки subject/action/object/version и 5-секундного окна по G.4. Формат токена, криптографическая подпись, транспорт и сериализация ещё не утверждены. Подтверждение не содержит секретов и не является bearer credential.
+
 ## 3. Локальная запись, защищаемая отзываемым полномочием
 
 В Owner Business DB DP-12 использует локальную запись AcceptanceAuthorityGuard (защитная запись полномочия) либо существующую авторитетную строку полномочия, если она уже находится в этой БД.
