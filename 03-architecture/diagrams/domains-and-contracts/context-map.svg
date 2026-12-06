@@ -1,1 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="537" viewBox="0 0 900 537"><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#64748b"/></marker></defs><rect width="900" height="537" fill="#ffffff"/><g font-family="Arial, sans-serif" fill="#172b42"><text x="450" y="28" text-anchor="middle" font-size="22" font-weight="bold">Предварительная Context Map</text><text x="450" y="45" text-anchor="middle" font-size="11" fill="#64748b">DRAFT v0.1 · Концептуальная схема, не утверждённая топология</text><rect x="45" y="55" width="810" height="75" rx="8" fill="#eaf1fa" stroke="#2471b9"/><text x="450" y="76" text-anchor="middle" font-weight="bold" font-size="17">Identity &amp; Access / Organization Registry</text><text x="450" y="97" text-anchor="middle" font-size="13">Идентичность и глобальное сопоставление</text><path d="M450 130 v18" stroke="#64748b" marker-end="url(#arrow)"/><rect x="45" y="148" width="810" height="75" rx="8" fill="#e9f4f0" stroke="#26866a"/><text x="450" y="169" text-anchor="middle" font-weight="bold" font-size="17">Joining Contracts / Tenant Lifecycle</text><text x="450" y="190" text-anchor="middle" font-size="13">Основания и состояние тенанта</text><path d="M450 223 v18" stroke="#64748b" marker-end="url(#arrow)"/><rect x="45" y="241" width="810" height="75" rx="8" fill="#eaf1fa" stroke="#2471b9"/><text x="450" y="262" text-anchor="middle" font-weight="bold" font-size="17">Contract Access / Cross-Tenant Access</text><text x="450" y="283" text-anchor="middle" font-size="13">Grant и гостевые назначения</text><path d="M450 316 v18" stroke="#64748b" marker-end="url(#arrow)"/><rect x="45" y="334" width="810" height="75" rx="8" fill="#e9f4f0" stroke="#26866a"/><text x="450" y="355" text-anchor="middle" font-weight="bold" font-size="17">Contractor Directory / Service Contracts</text><text x="450" y="376" text-anchor="middle" font-size="13">Локальные карточки и договорные основания</text><path d="M450 409 v18" stroke="#64748b" marker-end="url(#arrow)"/><rect x="45" y="427" width="810" height="75" rx="8" fill="#eaf1fa" stroke="#2471b9"/><text x="450" y="448" text-anchor="middle" font-weight="bold" font-size="17">Audit / Observability</text><text x="450" y="469" text-anchor="middle" font-size="13">Logistics — post-MVP</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="690" viewBox="0 0 1120 690">
+<title>DDD Context Map — логические доменные области и направления ответственности</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#526579"/></marker></defs>
+<rect width="1120" height="690" fill="#f8fafc"/>
+<g font-family="Arial,sans-serif" fill="#172b40" text-anchor="middle">
+<text x="560" y="34" font-size="23" font-weight="bold">DDD Context Map — домены исполнения обязательств</text>
+<text x="560" y="58" font-size="13">Логическая модель · не утверждает физические сервисы или контейнеры</text>
+<rect x="35" y="90" width="245" height="108" rx="8" fill="#e8effb" stroke="#52769a" stroke-width="2"/>
+<text x="157" y="122" font-size="17" font-weight="bold">DP-09 · Contract Management</text><text x="157" y="148" font-size="13">Договорные версии, позиции,</text><text x="157" y="168" font-size="13">SLA-условия и календарь</text>
+<rect x="315" y="90" width="245" height="108" rx="8" fill="#e9f4f0" stroke="#26866a" stroke-width="2"/>
+<text x="437" y="122" font-size="17" font-weight="bold">DP-10 · Service Fulfilment</text><text x="437" y="148" font-size="13">Обязательства, обращения,</text><text x="437" y="168" font-size="13">работы и факты исполнения</text>
+<rect x="595" y="90" width="245" height="108" rx="8" fill="#f0eafa" stroke="#8064a8" stroke-width="2"/>
+<text x="717" y="122" font-size="17" font-weight="bold">DP-11 · SLA Management</text><text x="717" y="148" font-size="13">Профили, измерения, расчёты,</text><text x="717" y="168" font-size="13">нарушения и эскалации</text>
+<rect x="875" y="90" width="210" height="108" rx="8" fill="#fff1d8" stroke="#b8893d" stroke-width="2"/>
+<text x="980" y="122" font-size="17" font-weight="bold">DP-12 · Service Acceptance</text><text x="980" y="148" font-size="13">Решение о приёмке</text><text x="980" y="168" font-size="13">и принятый объём</text>
+<rect x="595" y="330" width="245" height="108" rx="8" fill="#e8effb" stroke="#52769a" stroke-width="2"/>
+<text x="717" y="362" font-size="17" font-weight="bold">DP-13 · Financial Settlement</text><text x="717" y="388" font-size="13">Начисления, документы,</text><text x="717" y="408" font-size="13">корректировки и оплата</text>
+<rect x="875" y="330" width="210" height="108" rx="8" fill="#e4f3ec" stroke="#26866a" stroke-width="2"/>
+<text x="980" y="362" font-size="17" font-weight="bold">DP-26 · Independent Audit</text><text x="980" y="388" font-size="13">Независимые доказательства</text><text x="980" y="408" font-size="13">решений и изменений</text>
+<g stroke="#526579" stroke-width="2.2" fill="none" marker-end="url(#arrow)">
+<path d="M280 144H313"/><path d="M560 144H593"/><path d="M840 144H873"/>
+<path d="M717 198V328"/><path d="M840 384H873"/>
+<path d="M717 330V200" stroke-dasharray="5 5"/>
+<path d="M717 198C717 250 980 250 980 328" stroke-dasharray="5 5"/>
+</g>
+<g font-size="12" fill="#34495e">
+<text x="296" y="132">IC-01</text><text x="576" y="132">IC-03</text><text x="856" y="132">IC-04</text>
+<text x="730" y="268">IC-09</text><text x="990" y="265">SLA-05</text>
+<text x="850" y="373">Audit ref</text>
+</g>
+<rect x="35" y="500" width="1050" height="125" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="560" y="530" font-size="16" font-weight="bold">Границы ответственности и обратные потоки</text>
+<text x="560" y="556" font-size="13">DP-09 владеет юридическими условиями; DP-10 — исходными фактами исполнения; DP-11 — SLA-измерением.</text>
+<text x="560" y="580" font-size="13">DP-12 независимо принимает результат; DP-13 самостоятельно рассчитывает финансовые последствия.</text>
+<text x="560" y="604" font-size="13">IC-08: DP-11 → DP-12 · IC-09: DP-11 → DP-13 · IC-10: DP-13 → DP-10 (только информационный статус).</text>
+<text x="560" y="660" font-size="12">Owner Business и каждый Tenant Business используют раздельные экземпляры и данные.</text>
+</g></svg>
