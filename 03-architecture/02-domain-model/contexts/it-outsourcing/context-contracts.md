@@ -16,11 +16,11 @@
 | IC-05 | Contract Management | Service Acceptance | Условия и порядок приёмки |
 | IC-06 | Service Acceptance | Financial Settlement | Подтверждённые принятые объёмы |
 | IC-07 | Contract Management | Financial Settlement | Тарифы и условия расчётов |
-| IC-08 | SLA Management | Service Acceptance | Результаты SLA, если применимо по договору |
-| IC-09 | SLA Management | Financial Settlement | Показатели SLA, влияющие на расчёт по договору |
+| IC-08 | SLA Management | Service Acceptance | SLA Assessment Reference: measurement/calculation revision, metric, period, breach/dispute/finality status, evidence refs; применяется только по явному acceptance rule. Не является автоматическим отказом или корректировкой принятого объёма |
+| IC-09 | SLA Management | Financial Settlement | SLA Consequence Evidence: breach/calculation revision, договорная версия/позиция, period, eligibility, formula inputs/reference, cap/floor reference, dispute/finality status и evidence. Денежную сумму и финансовый документ определяет DP-13, не DP-11 |
 | IC-10 | Financial Settlement | Service Fulfilment | Информационный статус финансовой обработки |
 
-IC-01–07 — базовые взаимодействия. IC-08–10 — дополнительные; результаты SLA влияют на приёмку и расчёт исключительно по договорному основанию. IC-10 является информационным статусом и не изменяет состояние исполнения автоматически.
+IC-01–07 — базовые взаимодействия. IC-08–10 — дополнительные; результаты SLA влияют на приёмку и расчёт исключительно по договорному основанию. IC-08 не означает автоматический отказ/изменение accepted quantity; IC-09 не передаёт готовую сумму, DP-13 рассчитывает её самостоятельно; IC-10 является информационным статусом и не изменяет состояние исполнения автоматически.
 
 ## 2. IT-DDD-21–30
 
