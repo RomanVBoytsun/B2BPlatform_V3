@@ -50,7 +50,9 @@ Artifact ID, Component ID, Version, Source Commit, Build ID, Build Identity, Art
 
 ![Разделение идентичностей](../diagrams/platform-and-deployment/deployment-identities.svg)
 
-Build Identity — чтение исходников и сборка; Verification Identity — проверки; Signing Identity — подпись по политике; Publish Identity — публикация; Deployment Identity — развёртывание в конкретной среде. Раздельные полномочия; точное количество технических идентичностей определяется позднее. Компрометация сборки не должна автоматически предоставлять право подписывать и устанавливать в Production.
+Build Identity — чтение исходников и сборка; Verification Identity — проверки; Signing Identity — подпись по политике; Publish Identity — публикация; Deployment Identity — развёртывание в конкретной среде. Deployment Identity также формирует подписанное разрешение на запуск, связанное с service_id, environment, deployment_id и artifact_digest; Workload Identity Authority проверяет его при bootstrap экземпляра. Раздельные полномочия; точное количество технических идентичностей определяется позднее. Компрометация сборки не должна автоматически предоставлять право подписывать, выпускать runtime identity и устанавливать в Production.
+
+Детальная связь Deployment Identity и bootstrap Workload Identity описана в [модели Workload Identity](21-workload-identity-and-service-authentication.md).
 
 ## Жизненный цикл и откат
 
