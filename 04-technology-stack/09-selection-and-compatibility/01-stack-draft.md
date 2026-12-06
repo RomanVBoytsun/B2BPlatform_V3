@@ -14,7 +14,7 @@
 | Messaging | RabbitMQ 4.4.1 | Selected | Publisher confirms, durability, retry, DLQ, monitoring |
 | BPM runtime | Temporal 1.32.2 + .NET SDK 1.22.0 | Preferred P1; PoC gate | Restart/replay, determinism, persistence, tenant isolation |
 | Human IAM | Keycloak 26.8.2 | Selected for P1; PoC-3 gate | Organizations, account lifecycle, revoke/session behavior |
-| Secrets / PKI | OpenBao 2.7.2 | Preferred P1; PoC-WI-01 gate | PKI, workload auth, dynamic PostgreSQL credentials, revocation |
+| Secrets / PKI | OpenBao 2.7.3.3 | Preferred P1; PoC-WI-01 gate | PKI, workload auth, dynamic PostgreSQL credentials, revocation |
 | Object Storage | S3-compatible; MinIO AIStor Enterprise preferred | Candidate / license gate | License, encryption at rest, versioning, lifecycle, object lock |
 | Audit WORM | WORM Object Lock + OpenSearch projection | Architecture selected; product gate | Immutability, independent admin domain, retention, recovery |
 | Monitoring / tracing | Zabbix 8.0 LTS, OpenTelemetry, Jaeger 2.23.x | Selected | Metrics, logs, traces, alerting, retention |
