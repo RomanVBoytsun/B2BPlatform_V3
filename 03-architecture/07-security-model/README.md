@@ -30,6 +30,8 @@
 20. [Internal Approval & Signing](20-internal-approval-signing.md) — внутреннее согласование и подписание.
 21. [Workload Identity и аутентификация служебных компонентов](21-workload-identity-and-service-authentication.md) — bootstrap экземпляров, mTLS, OAuth 2.0, scope и tenant-bound доступ к секретам.
 
+Связанное решение: [ADR-024 — Workload Identity](../08-adr/024-workload-identity.md).
+
 ## Проверяемые гарантии
 
 - Deny by default и серверная проверка каждого действия.
