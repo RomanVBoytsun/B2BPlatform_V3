@@ -1,4 +1,4 @@
-# Проект тестовых данных для VT-01–92
+# Проект тестовых данных для VT-01–101
 
 **Статус:** Test Data Design Draft (Проект набора тестовых данных). Наборы синтетические; реальные документы, внешние реестры и персональные данные не используются. Создание и исполнение фикстур не выполнено.
 
@@ -216,6 +216,24 @@ Synthetic source не имитирует реальную юридическую
 
 Варианты D-12: исполнитель и проверяющий одно лицо; неизвестный connector; неподходящая probe revision; доступность без доказательства устранения первопричины; двойное подтверждение одним субъектом; подтверждение клиента без tenant authority; конфликтующие подтверждения; отзыв источника после применения. Все данные синтетические.
 
+### D-13 — SLA Pause, Exception, Breach и Escalation
+
+| Поле | Синтетическое значение / правило |
+|---|---|
+| measurement_id / metric_code | SLA-MEASUREMENT-TEST-001 / RESTORATION |
+| pause_id / reason_code / requested_by | PAUSE-001 / CONTRACT_REASON_01 / ACTOR-REQUESTER |
+| approval_actor / authority_ref | ACTOR-APPROVER / AUTH-DECISION-001; варианты self-approval и invalid grant |
+| requested_at / approved_at / effective_from / effective_to | UTC instants; варианты retrospective approval и open interval |
+| maximum_duration / next_review_at | Ограниченный интервал и срок пересмотра |
+| evidence_ref / checksum | EVIDENCE-PAUSE-001 / HASH-PAUSE-1 |
+| exception_id / exception_type / target_event | EXCEPTION-001 / CONTRACTUAL_EVENT_EXCLUSION / EVENT-001 |
+| calculation_revision / breach_id | CALC-1..N / BREACH-001 |
+| escalation_policy_revision / level / recipient_scope | ESC-POLICY-1 / L1 / TENANT-TEST-01 |
+| notification_id / delivery_state | NOTIFICATION-001 / Raised, Delivered, Acknowledged, Failed, Superseded |
+| dispute_id / reason_code | DISPUTE-001 / CONFLICTING_EVIDENCE |
+
+Варианты D-13: неутверждённая пауза; недопустимое основание; self-approval; retrospective approval; перекрывающиеся паузы; maximum duration; Calendar Exclusion рядом с Pause/Exception; Exception после breach; поздний stop event у границы breach; повтор escalation; dispute без остановки SLA. Все данные синтетические.
+
 ## 3. Наборы по семействам испытаний
 
 | Семейство | Фикстуры | VT |
@@ -235,6 +253,7 @@ Synthetic source не имитирует реальную юридическую
 | SLA Metric / события DP-10 и корреляция циклов | D-01, D-08, D-10 | VT-74–80 |
 | SLA Event Contract / authority, evidence, time и correlation | D-01, D-08, D-10, D-11 | VT-81–86 |
 | SLA Source Authority / confirmation policy | D-01, D-08, D-11, D-12 | VT-87–92 |
+| SLA Pause / Exception / Breach / Escalation | D-01, D-08, D-12, D-13 | VT-93–101 |
 
 ## 4. Обязательные варианты данных
 
@@ -270,6 +289,6 @@ Synthetic source не имитирует реальную юридическую
 
 ## 7. Вывод и статус
 
-Логическая модель данных для синтетических тестовых фикстур определена по семи наборам D-01–D-12. Это спецификация данных, не сами сгенерированные фикстуры и не результат тестирования. Создание файлов фикстур, миграций, тестовых пользователей и интеграционных заглушек требует реализации тестового стенда.
+Логическая модель данных для синтетических тестовых фикстур определена по семи наборам D-01–D-13. Это спецификация данных, не сами сгенерированные фикстуры и не результат тестирования. Создание файлов фикстур, миграций, тестовых пользователей и интеграционных заглушек требует реализации тестового стенда.
 
-**Статус:** Data Design Ready for Review / Fixtures Not Created / VT-01–92 Not Run.
+**Статус:** Data Design Ready for Review / Fixtures Not Created / VT-01–101 Not Run.
