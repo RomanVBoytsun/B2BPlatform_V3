@@ -63,6 +63,8 @@
 
 Открыто: точная граница агрегата, формальные отношения DDD, выбор протокола интеграции, проверка SLO отзыва, восстановление IAM и reconciliation, индивидуальная трассировка, TD/PoC и ответственные. Испытания Not Run (Не выполнено).
 
+Зависимость DP-12: для CT-014 требуется решить, может ли DP-01 выдавать короткоживущий Employment Use Lease по employment_id/generation и сериализовать его выдачу с EndEmployment/блокировкой. Это кандидат протокола, реализация и согласование DP-01 — Not Run.
+
 ## DP-02 — Authority & Access
 
 [Основание](../../07-security-model/02-authority-delegation.md) · [DM](18-ddd-context-decomposition.md)
@@ -85,6 +87,8 @@
 Граница BC сохранена. CORE-05 является функциональным блоком для полномочий и делегирования; ограниченный TD-P10 входит в P1, полный CORE-05 — вне P1. CORE-04 не передаёт DP-02 владение системными Permission/Role; DP-06 не передаёт DP-02 владение Grant. DP-02 принимает их как входы для комплексной проверки полномочий.
 
 Открыто: точные агрегаты и связи Root Authority / МЧД / IAD, владение отдельными Appointment по типам, юридические источники и сроки актуальности, формальные DDD-отношения, трассировка, TD/PoC и ответственные. Испытания Not Run (Не выполнено).
+
+Зависимость DP-12: требуется определить, может ли DP-02 резервировать конкретную Authority Decision/IAD version для одной in-flight acceptance operation и как учитывать юридическое прекращение полномочия, наступившее вне платформы до регистрации события. Lease не доказывает отсутствие неизвестного внешнего юридического события. Согласование и PoC — Not Run.
 
 ## DP-03 — Organization Registry
 
@@ -121,7 +125,7 @@ Tenant Lifecycle владеет tenant_id, TenantState, lifecycle_version и lif
 
 [Единственный профильный DDD-паспорт](../contexts/contract-access/README.md) · [модель авторизации](../../07-security-model/01-authorization-draft.md) · [матрица владения данными](17-data-ownership-source-of-truth.md)
 
-DP-06 владеет индивидуальным EmployeeGrant и его жизненным циклом. Entitlement принадлежит Contract Management; Authority Decision — DP-02; Permission — CORE-04; Employment — DP-01. Grant привязан к employment_id, ограничен ресурсом/действием/scope/периодом и не шире всех применимых оснований. Отзыв должен распространяться ≤5 минут согласно целевому SLO модели авторизации; техническое соблюдение Not Run.
+DP-06 владеет индивидуальным EmployeeGrant и его жизненным циклом. Entitlement принадлежит Contract Management; Authority Decision — DP-02; Permission — CORE-04; Employment — DP-01. Grant привязан к employment_id, ограничен ресурсом/действием/scope/периодом и не шире всех применимых оснований. Отзыв должен распространяться ≤5 минут согласно целевому SLO модели авторизации; техническое соблюдение Not Run. Для DP-12 CA-08 рассматривается только как reservation собственного GrantGeneration; DP-06 не удостоверяет актуальность Employment или Authority Decision. Issue-vs-revoke serialization и запрет новых операций после RevocationPending требуют согласования и PoC.
 
 [Единственный профильный DDD-паспорт](../contexts/cross-tenant-access/README.md) · [процесс подключения Клиента](../../03-business-processes/02-client-onboarding.md) · [DP-06 Contract Access](../contexts/contract-access/README.md)
 
@@ -133,7 +137,7 @@ DP-08 использует одну общую доменную модель, н
 
 [Единственный общий DDD-паспорт Contract Management](../contexts/contract-management/README.md) · [Реестр CT-001–015](../02-contract-model/02-contract-types.md) · [Профиль CT-014](../contexts/it-outsourcing/README.md)
 
-DP-09 — общая capability управления юридическими условиями, версиями и позициями хозяйственных договоров с раздельными экземплярами: CT-014/015 в Owner Business DB, CT-002–013 в каждой соответствующей Tenant DB. Общая модель ядра не унифицирует типоспецифичные инварианты и не означает один универсальный BC/микросервис. Service Fulfilment, SLA, Acceptance и Financial Settlement владеют собственными фактами. Entitlement Evidence производит договорный владелец; индивидуальный EmployeeGrant остаётся у DP-06. Физическое выделение не утверждено.
+DP-09 — общая capability управления юридическими условиями, версиями и позициями хозяйственных договоров с раздельными экземплярами: CT-014/015 в Owner Business DB, CT-002–013 в каждой соответствующей Tenant DB. Общая модель ядра не унифицирует типоспецифичные инварианты и не означает один универсальный BC/микросервис. Service Fulfilment, SLA, Acceptance и Financial Settlement владеют собственными фактами. Entitlement Evidence производит договорный владелец; индивидуальный EmployeeGrant остаётся у DP-06. Физическое выделение не утверждено. Для CT-014 Entitlement и Acceptance Terms находятся в Owner Business DB и должны проверяться/версионироваться в локальной транзакции DP-12; отдельный удалённый lease DP-09 не требуется, пока сохраняется эта физическая граница.
 
 [Единый навигационный паспорт Service Fulfilment](../contexts/service-fulfilment/README.md) · [Профиль CT-014](../contexts/it-outsourcing/README.md) · [Нормативная спецификация CT-014](../02-contract-model/07-it-outsourcing-contract.md)
 
@@ -155,7 +159,7 @@ DP-10 описывает общую capability исполнения обязат
 
 ## DP-12 — Service Acceptance
 
-[Единственный профильный DDD-паспорт DP-12](../contexts/service-acceptance/README.md) · [Доменная модель](../contexts/service-acceptance/domain-model.md) · [Команды и события](../contexts/service-acceptance/commands-events.md) · [Межконтекстные контракты](../contexts/service-acceptance/context-contracts.md) · [Владение и транзакции](../contexts/service-acceptance/data-ownership.md) · [Транзакционная граница TX-06](../contexts/service-acceptance/transaction-boundary.md) · [Authorization Commit Lease](../contexts/service-acceptance/authorization-lease-protocol.md) · [Переходы состояний](../contexts/service-acceptance/state-transitions.md) · [Транзакционные сценарии VT-109–171](../contexts/service-acceptance/transaction-test-cases.md) · [Нормативная спецификация CT-014](../02-contract-model/07-it-outsourcing-contract.md)
+[Единственный профильный DDD-паспорт DP-12](../contexts/service-acceptance/README.md) · [Доменная модель](../contexts/service-acceptance/domain-model.md) · [Команды и события](../contexts/service-acceptance/commands-events.md) · [Межконтекстные контракты](../contexts/service-acceptance/context-contracts.md) · [Владение и транзакции](../contexts/service-acceptance/data-ownership.md) · [Транзакционная граница TX-06](../contexts/service-acceptance/transaction-boundary.md) · [Authorization Commit Lease](../contexts/service-acceptance/authorization-lease-protocol.md) · [Переходы состояний](../contexts/service-acceptance/state-transitions.md) · [Транзакционные сценарии VT-109–174](../contexts/service-acceptance/transaction-test-cases.md) · [Нормативная спецификация CT-014](../02-contract-model/07-it-outsourcing-contract.md)
 
 DP-12 принимает самостоятельное решение о соответствии WorkResult конкретной версии договорных условий и владеет Acceptance Case, неизменяемой историей решений, замечаниями, доказательствами решения и подтверждённым принятым объёмом. DP-10 остаётся владельцем WorkResult и исходных доказательств; DP-09 — юридических критериев и порядка приёмки; DP-11 предоставляет SLA Assessment только как условный вход по явному acceptance rule; DP-13 получает только подтверждённый принятый объём через IC-06 и самостоятельно формирует финансовые факты.
 
