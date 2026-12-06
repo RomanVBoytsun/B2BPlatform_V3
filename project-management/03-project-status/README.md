@@ -18,10 +18,12 @@
 | 2. Workload Identity и аутентификация сервисов | Архитектурный профиль mTLS/OAuth 2.0, PoC-WI-01, 16 сценариев | Design Ready / Not Run |
 | 3. Tenant Placement Registry API | Логическая модель агрегата, API, CAS, Outbox и конкуренции | Architecture Design завершено; OpenAPI/ER ещё предстоят |
 | 4. Перенос Tenant DB и восстановление | Offline Consistent Copy для Prototype, Online Copy + CDC как будущий вариант, Recovery Gate, PoC-MOVE-01 | Architecture Design завершено; PoC-MOVE-01 Not Run |
-| 5. Инфраструктура и отказоустойчивость | Сеть, PostgreSQL HA, резервирование и восстановление | Следующий подэтап |
+| 5. Инфраструктура и отказоустойчивость | Модель PostgreSQL HA, quorum, primary fencing, backup/WAL/PITR, tenant restore, DR, сетевые потоки, мониторинг и runbooks; PoC-HA-01 | Architecture Design завершено; физическая топология и продукты открыты; PoC-HA-01 Not Run |
 | 6. Архитектурная консолидация | Согласованность моделей, C4, ADR и критериев VT | Не начат |
 
-Результаты подэтапа 4 зафиксированы в [модели переноса Tenant DB и восстановления](../../03-architecture/06-data-model/08-tenant-db-migration-and-recovery.md), [PoC-MOVE-01](../../08-development/02-proof-of-concept/poc-tenant-db-migration.md) и [эксплуатации данных](../../05-deployment/05-data-operations/README.md). GitHub Actions Architecture audit #546 — Success. Это подтверждает проверки документации и ссылок, но не исполнение PoC и не работоспособность миграции.
+Результаты подэтапа 4 зафиксированы в [модели переноса Tenant DB и восстановления](../../03-architecture/06-data-model/08-tenant-db-migration-and-recovery.md), [PoC-MOVE-01](../../08-development/02-proof-of-concept/poc-tenant-db-migration.md) и [эксплуатации данных](../../05-deployment/05-data-operations/README.md). GitHub Actions Architecture audit #547 — Success. Это подтверждает проверки документации и ссылок, но не исполнение PoC и не работоспособность миграции.
+
+Результаты подэтапа 5 зафиксированы в [модели PostgreSQL HA и отказовых доменов](../../03-architecture/06-data-model/09-postgresql-ha-and-failure-domains.md), [PoC-HA-01](../../08-development/02-proof-of-concept/poc-postgresql-ha.md), [Production topology](../../05-deployment/03-production/01-topology-draft.md), [сетевой модели](../../05-deployment/04-network-and-configuration/README.md), [эксплуатационных runbooks](../../05-deployment/06-infrastructure-and-runbooks/README.md) и [технологическом стеке](../../04-technology-stack/09-selection-and-compatibility/01-stack-draft.md). Статус проверки документации фиксируется по фактическому запуску GitHub Actions; PoC-HA-01 остаётся Not Run.
 
 ## Состояние этапов 1–4
 
