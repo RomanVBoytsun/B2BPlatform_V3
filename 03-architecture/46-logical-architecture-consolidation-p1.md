@@ -29,7 +29,7 @@
 8. Межконтекстный обмен — API или versioned events; локальная ACID + Outbox/Inbox, at-least-once, идемпотентность и reconciliation.
 9. Gateway/BFF/Workers/BPM/Broker/Notification не владеют предметными бизнес-фактами.
 10. P1 ограничения не расширяются наличием целевых BC, адаптеров или будущих функциональных модулей.
-11. Keycloak, Vault, PKI/CA, Temporal, WORM/Object Storage products и HA tooling имеют статус Candidate до этапа 11/PoC, за исключением технологий, прямо отмеченных базовым выбором P1 в разделе 04.
+11. Keycloak 26.8.2, OpenBao 2.7.3, Temporal 1.32.2/.NET SDK 1.22.0 и RabbitMQ 4.4.1 выбраны как P1 baseline; их интеграции gated PoC. MinIO AIStor Enterprise/WORM license, PKI bootstrap и HA tooling остаются product/technical gates.
 12. Юридический gate ПДн остаётся обязательным до реальных персональных данных и пилота.
 
 ## 3. Сверка P1/P2
