@@ -23,9 +23,10 @@ workspace "B2BPlatform_V3" "Accepted logical architecture baseline for Prototype
             management = container "Platform Management API" "CORE-02 Organization Registry, CORE-04 Account/Permission, CORE-03 Employment, limited TD-P10 Power of Attorney Register (full DP-02/CORE-05 deferred), DP-04 Joining Contracts, DP-05 Tenant Lifecycle and Tenant Placement Registry, DP-06 Contract Access, DP-07 Cross-Tenant Access, CORE-09 Feature Management, CORE-10 Usage Accounting" "Модульное приложение"
             business = container "Tenant Business API" "Tenant-local DP-08 Contractor Directory; DP-09 Contract Management CT-002–013 (P1: limited CT-002; remaining contract types P2); DP-10–13 fulfilment/SLA/acceptance/settlement modules for future contract scope (outside P1); Documents; Field Access; Tenant DB Resolver" "Модульное приложение"
             ownerBusiness = container "Owner Business API" "Owner-local DP-08 Contractor Directory; DP-09 Contract Management CT-014 (P1: limited contract record) and CT-015 (P2); DP-10/11/12/13 modules for future full CT-014 execution; Block 51 commercial tariffs, subscriptions and platform billing (P2)" "Модульное приложение"
-            workers = container "Workflow Workers" "Saga, provisioning, migrations, revocation" "Background workers"
+            workers = container "Workflow Workers" "Temporal workers: Activities, workflow tasks, provisioning, retries and reconciliation" "Background workers"
+            temporal = container "Temporal Server" "Durable workflow runtime for BPM and long-running Saga; no business aggregates" "Temporal 1.32.2"
             broker = container "Event Broker" "Асинхронные события" "RabbitMQ (базовый выбор P1; эксплуатационная конфигурация pending)"
-            ownerDb = container "Central Owner DB" "Центральные данные Владельца" "PostgreSQL logical DB" {
+            temporalDb = container "Temporal Persistence DB" "Technical workflow histories, task queues, timers and visibility metadata only" "PostgreSQL logical DB" {\n                tags "Database"\n            }\n            ownerDb = container "Central Owner DB" "Центральные данные Владельца" "PostgreSQL logical DB" {
                 tags "Database"
             }
             ownerBusinessDb = container "Owner Business DB" "Limited CT-014 P1 record; CT-015 and Block 51 P2 data; Owner-local Contractor Directory and contract-owned Entitlement; separate logical DB" "PostgreSQL logical DB" {
@@ -80,7 +81,7 @@ workspace "B2BPlatform_V3" "Accepted logical architecture baseline for Prototype
         business -> documents "Документы Tenant scope"
         management -> broker "События (Outbox)"
         business -> broker "События (Outbox)"
-        broker -> management "Usage facts и другие разрешённые события через подписки"
+        ownerBusiness -> temporal "Start/signal authorized Owner workflows"\n        business -> temporal "Start/signal authorized Tenant workflows"\n        workers -> temporal "Poll workflow tasks and report Activity results"\n        temporal -> temporalDb "Persist workflow history and execution state"\n        broker -> management "Usage facts и другие разрешённые события через подписки"
         broker -> workers "Доставляет события"
         workers -> management "Команды lifecycle"
         workers -> business "Команды исполнения"
@@ -110,15 +111,15 @@ workspace "B2BPlatform_V3" "Accepted logical architecture baseline for Prototype
             autolayout tb
         }
         container platform "L2-Platform-Management" "Центральное управление платформой" {
-            include owner edge spa gateway bff iam management ownerDb iamDb broker workers audit notifications observability registry channels edo
+            include owner edge spa gateway bff iam management ownerDb iamDb broker workers temporal temporalDb audit notifications observability registry channels edo
             autolayout tb 450 500
         }
         container platform "L2-Owner-Business" "Хозяйственный контур Владельца" {
-            include owner client edge spa gateway bff iam management ownerBusiness ownerBusinessDb ownerDb iamDb documents
+            include owner client edge spa gateway bff iam management ownerBusiness ownerBusinessDb ownerDb iamDb documents workers temporal temporalDb
             autolayout tb 450 500
         }
         container platform "L2-Tenant-Business" "Хозяйственные контуры Пользователей" {
-            include user client guest edge spa gateway bff iam business tenantA tenantN documents management iamDb ownerDb
+            include user client guest edge spa gateway bff iam business tenantA tenantN documents management iamDb ownerDb workers temporal temporalDb
             autolayout tb 450 500
         }
         styles {
