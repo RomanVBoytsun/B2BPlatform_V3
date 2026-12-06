@@ -8,7 +8,7 @@
 
 - TLS для сетевых соединений и защищённая конфигурация внешнего прокси.
 - Vault — кандидат для централизованного управления секретами; необходимо проверить аутентификацию workloads по mTLS/сертификатам, tenant-bound policy, динамические PostgreSQL credentials, отзыв и аудит.
-- Логическая модель Workload Identity и bootstrap экземпляров описана в [модели безопасности](../../03-architecture/07-security-model/21-workload-identity-and-service-authentication.md); конкретная PKI/CA реализация не выбрана.
+- Логическая модель Workload Identity и bootstrap экземпляров описана в [модели безопасности](../../03-architecture/07-security-model/21-workload-identity-and-service-authentication.md); конкретная PKI/CA реализация не выбрана. Проверка Vault/PKI/tenant-bound credentials запланирована в [PoC-WI-01](../../08-development/02-proof-of-concept/poc-workload-identity.md).
 - Управление криптографическими ключами и шифрование данных — по отдельной модели ключей.
 - WORM — неизменяемое хранение аудита; OpenSearch — поисковая копия, не источник истины.
 - Разделение ролей, минимальные полномочия и изоляция сред.
