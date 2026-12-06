@@ -28,4 +28,4 @@
 - [Tenant Placement Registry](../06-data-model/05-tenant-placement-registry.md)
 - [Fencing и переключение Tenant DB](../06-data-model/06-fencing-and-tenant-db-cutover.md)
 - [PoC-MOVE-01](../../08-development/02-proof-of-concept/poc-tenant-db-migration.md)
-- [PoC-5](../../../../08-development/02-proof-of-concept/poc-scenarios-04-05.md)
+- [PoC-5](../../08-development/02-proof-of-concept/poc-scenarios-04-05.md)
