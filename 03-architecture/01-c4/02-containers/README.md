@@ -24,7 +24,7 @@
 | Gateway | Проверка токена на инфраструктурном уровне и маршрутизация |
 | BFF | Агрегация разрешённых представлений |
 | IAM | Внешний провайдер аутентификации (Keycloak); технические credentials и сессии. Не владеет Person, Account и Employment |
-| Platform Management API | Реестр организаций, CORE-04 (Person/Account), CORE-03 (Employment), присоединение, жизненный цикл тенантов и центральные полномочия |
+| Platform Management API | CORE-02 Organization Registry (organization_id/IdentityMatch), CORE-04 (Person/Account), CORE-03 (Employment), присоединение, жизненный цикл тенантов и центральные полномочия |
 | Owner Business API | Хозяйственные операции Владельца: CT-014/015 и коммерческое управление платформой (блок 51) |
 | Tenant Business API | Хозяйственные операции Пользователей |
 | Workflow Workers | Фоновые процессы, Saga, миграции, повторы и отзыв |
