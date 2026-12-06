@@ -4,7 +4,7 @@
 **Область:** Prototype; принципы обязательны для последующих этапов.  
 **Граница:** описан логический механизм выдачи и жизненного цикла credentials. Конкретный продукт Secrets Management, протокол аутентификации нагрузки, формат секрета, TTL, период ротации и способ управления PostgreSQL login roles остаются открытыми до выбора технологического стека и PoC. Документ не подтверждает реализацию.
 
-Нормативные документы: [Tenant Placement Registry](05-tenant-placement-registry.md), [изоляция БД и Tenant DB Resolver](02-database-isolation-and-tenant-resolution.md), [матрица Service Identity и PostgreSQL roles](03-service-identities-and-postgresql-roles.md), [Secrets Management SEC-01–SEC-20](../07-security-model/08-secrets-management.md), [Service Identity SI-01–SI-20](../07-security-model/10-service-identity.md), [VT-36](../02-domain-model/01-ddd-foundations/38-vt-36-database-isolation-matrix.md).
+Нормативные документы: [Tenant Placement Registry](05-tenant-placement-registry.md), [изоляция БД и Tenant DB Resolver](02-database-isolation-and-tenant-resolution.md), [матрица Service Identity и PostgreSQL roles](03-service-identities-and-postgresql-roles.md), [Secrets Management SEC-01–SEC-20](../07-security-model/08-secrets-management.md), [Service Identity SI-01–SI-20](../07-security-model/10-service-identity.md), [VT-36](../../07-testing-methodology/02-test-specifications/VT-36-database-isolation.md).
 
 ## 1. Цель и модель доверия
 
@@ -230,4 +230,4 @@ Credential revocation и DB session termination — разные действи�
 
 Фактическое выполнение этих сценариев остаётся Not Run до реализации и получения доказательств. Настоящий документ расширяет тестовый дизайн, но не изменяет статус VT-36.
 
-[Матрица Service Identity и DB roles](03-service-identities-and-postgresql-roles.md) · [Изоляция БД и Tenant DB Resolver](02-database-isolation-and-tenant-resolution.md) · [Secrets Management](../07-security-model/08-secrets-management.md) · [VT-36](../02-domain-model/01-ddd-foundations/38-vt-36-database-isolation-matrix.md)
+[Матрица Service Identity и DB roles](03-service-identities-and-postgresql-roles.md) · [Изоляция БД и Tenant DB Resolver](02-database-isolation-and-tenant-resolution.md) · [Secrets Management](../07-security-model/08-secrets-management.md) · [VT-36](../../07-testing-methodology/02-test-specifications/VT-36-database-isolation.md)
