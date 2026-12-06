@@ -2,7 +2,7 @@
 
 **Статус:** Test Design Ready / Not Run. Документ определяет проверки логической, сетевой и полномочной изоляции. Он не утверждает, что физическая топология, прикладные компоненты или политики доступа уже реализованы.
 
-Источники: [согласованная модель изоляции БД и Tenant DB Resolver](../../06-data-model/02-database-isolation-and-tenant-resolution.md), [матрица service identities и DB roles](../../06-data-model/03-service-identities-and-postgresql-roles.md), [жизненный цикл tenant-bound credentials](../../06-data-model/04-tenant-bound-credential-lifecycle.md), [матрица владельцев данных CT-001–015](17-data-ownership-source-of-truth.md), [модель владения данными](../../06-data-model/01-data-ownership-draft.md), [ADR Owner Business OB-01–10](../../08-adr/02-owner-business-storage.md), [модель авторизации](../../07-security-model/01-authorization-draft.md), [базовая спецификация VT-36](29-core-vt-test-specifications.md), [VT-35 — маршрутизация и авторизация](37-vt-35-route-authorization-matrix.md), [реестр VT-01–61](24-ddd-verification-register.md), [наборы тестовых данных D-01–D-07](31-vt-test-data-design.md).
+Источники: [согласованная модель изоляции БД и Tenant DB Resolver](../../06-data-model/02-database-isolation-and-tenant-resolution.md), [матрица service identities и DB roles](../../06-data-model/03-service-identities-and-postgresql-roles.md), [жизненный цикл tenant-bound credentials](../../06-data-model/04-tenant-bound-credential-lifecycle.md), [Tenant Placement Registry](../../06-data-model/05-tenant-placement-registry.md), [матрица владельцев данных CT-001–015](17-data-ownership-source-of-truth.md), [модель владения данными](../../06-data-model/01-data-ownership-draft.md), [ADR Owner Business OB-01–10](../../08-adr/02-owner-business-storage.md), [модель авторизации](../../07-security-model/01-authorization-draft.md), [базовая спецификация VT-36](29-core-vt-test-specifications.md), [VT-35 — маршрутизация и авторизация](37-vt-35-route-authorization-matrix.md), [реестр VT-01–61](24-ddd-verification-register.md), [наборы тестовых данных D-01–D-07](31-vt-test-data-design.md).
 
 ## 1. Цель и границы
 
@@ -84,6 +84,9 @@ IAM DB — самостоятельная область хранения; он�
 **Ожидается:** все чужие записи отклонены на уровне СУБД/сетевого периметра; контрольные записи и версии чужого контура не изменены. Отсутствие бизнес-эффекта подтверждается checksum и аудитом, а не только кодом ошибки.
 
 ### VT-36-D — изоляция Tenant A и Tenant B
+
+Проверить отказ при неизвестной/конфликтующей placement_version, запрет произвольного db_target_id, инвалидирование старого пула после изменения placement и невозможность записи устаревшего writer по старой fencing_epoch. В любой момент должен существовать не более одного подтверждённого write authority.
+
 
 Дополнительно проверить, что выбор БД выполняется только через Tenant DB Resolver по доверенному серверному контексту и защищённому реестру Tenant Lifecycle. Клиентский tenant_id, database name, hostname, schema и credentials не являются доверенными параметрами маршрутизации. Проверить, что credential выдаётся только после tenant-bound проверки, а общий Tenant Business API не может получить список credentials всех тенантов.
 
