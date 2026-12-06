@@ -41,9 +41,9 @@
 
 | Источник | Получатель | Семантика | Ограничение |
 |---|---|---|---|
-| Identity & Employment | Authority & Access | Подтверждённые Account/Employment | Существующая граница Bounded Context; Authority & Access использует Person/Employment references, не копирует их владение |
+| Cross-Tenant Access | Contract Access / Target Tenant Business API | Guest Access Decision Reference | DP-07 владеет гостевой заявкой/согласием; DP-06 независимо решает вопрос EmployeeGrant; Target API проверяет все Gate |
 | Joining Contracts | Tenant Lifecycle | Версионированный Applicable Contract Basis по CC-04 | Effective не активирует tenant автоматически; непрерывная замена и termination оцениваются Tenant Lifecycle по авторитетным версиям |
-| Authority & Access / Contract Access | Owner / Tenant Business | Authority Decision и индивидуальный Grant | DP-02 предоставляет проверенное юридическое/внутреннее полномочие; DP-06 владеет Grant; Contract Management владеет Entitlement; CORE-04 владеет системным Permission |
+| Authority & Access / Contract Access | Control Plane / Owner / Tenant Business | Authority Decision и индивидуальный Grant | DP-02 предоставляет Authority Decision; DP-06 владеет Grant; Contract Management владеет Entitlement; CORE-04 владеет системным Permission; API владельца ресурса выполняет финальную авторизацию |
 | Contract Management | Service Fulfilment | Условия, позиция, основание обязательства | IC-01 как ориентир; проверка применимости |
 | Contract Management | SLA / Acceptance / Finance | Версии соответствующих условий | IC-02/05/07 как ориентир |
 | Service Fulfilment | SLA / Acceptance | Факты исполнения и доказательства результата | IC-03/04 как ориентир |
