@@ -1,0 +1,76 @@
+# VT-36 — оценка готовности к исполнению
+
+**Дата проверки репозитория:** 2026-12-06  
+**Ветка:** main  
+**Статус проверки VT-36:** Not Run (Не выполнено)  
+**Статус допуска к исполнению:** Blocked (Заблокирован — отсутствуют подтверждённые предпосылки стенда)
+
+## 1. Результат документальной проверки
+
+Проверка выполнена по текущему содержимому репозитория. Она подтверждает состояние документации, но не состояние серверов, облачных ресурсов или локального окружения.
+
+| Предпосылка | Подтверждённое состояние | Вывод |
+|---|---|---|
+| Логическое разделение Central Owner DB, Owner Business DB и Tenant DB | Закреплено в ADR OB-01–10 и модели владения данными | Architecture: Defined |
+| Отдельные credentials, pools, миграции и backup/restore | Закреплены как требования к Prototype | Architecture: Defined; Implementation: Not Verified |
+| Общий PostgreSQL instance в Prototype | Допускается ADR OB-05 и топологией Prototype | Согласованная архитектурная возможность, не факт развёртывания |
+| Фактическая конфигурация Prototype | В README Prototype прямо указано, что фактическая конфигурация не проверена | Not Confirmed |
+| Сетевая сегментация и ACL | Раздел 05-deployment/04-network-and-configuration содержит только статус подготовки; конкретные решения не утверждены | Not Defined |
+| Эксплуатация БД, миграции, backup/restore | Раздел 05-deployment/05-data-operations содержит только статус подготовки | Not Defined |
+| Реализация приложения и runtime identities | Раздел 08-development/03-source-code сообщает, что структура и содержание исходного кода предстоит разработать | Not Implemented / Not Confirmed |
+| Реальные БД, тестовые роли и фикстуры | В репозитории нет подтверждённых результатов создания стенда; PoC-1–8 и VT-01–61 зарегистрированы как Not Run | Not Confirmed |
+| CI/CD проверки документации | Architecture audit #451 завершился Success для commit 6c91c82; проверка структуры и ссылок прошла. Это не является исполнением VT-36 и не подтверждает безопасность БД | Documentation CI: Passed; VT-36: Not Run |
+
+## 2. Дополнительная архитектурная детализация
+
+Согласованы и зафиксированы:
+- [изоляция БД и Tenant DB Resolver](../../03-architecture/06-data-model/02-database-isolation-and-tenant-resolution.md);
+- [матрица service identities и PostgreSQL roles](../../03-architecture/06-data-model/03-service-identities-and-postgresql-roles.md): классы DB roles, соответствие текущим контейнерам C4 L2, границы runtime/migration/backup/restore/monitoring/DBA, минимальные grants и tenant-bound выдача credentials;
+- [жизненный цикл tenant-bound credentials](../../03-architecture/06-data-model/04-tenant-bound-credential-lifecycle.md)
+- [жизненный цикл tenant-bound credentials](../../03-architecture/06-data-model/04-tenant-bound-credential-lifecycle.md): условия выдачи, tenant-bound проверка, ротация, отзыв и завершение активных соединений;
+- [Tenant Placement Registry](../../03-architecture/06-data-model/05-tenant-placement-registry.md): авторитетный реестр, версии, fencing и протокол переноса;
+- [Tenant Placement Registry](../../03-architecture/06-data-model/05-tenant-placement-registry.md): авторитетный реестр, версии, fencing и протокол переноса.
+
+Эта детализация закрывает часть архитектурных вопросов на логическом уровне текущего C4 L2. Окончательное соответствие identities реальным deployable workloads уточняется после фиксации структуры исполняемых приложений. Документы не подтверждают реализацию DB roles, credential issuer, Tenant DB Resolver, Tenant Placement Registry, fencing, connection pools или сетевых ACL.
+
+## 3. Значение для VT-36
+
+Согласование логической архитектуры изоляции БД и Tenant DB Resolver является проектным результатом, но не меняет статус реализации или технического испытания. Фактические DB roles/grants, пулы, сетевые ACL и механизмы секретов по-прежнему не подтверждены.
+
+
+
+Документальная модель и критерии проверки подготовлены. Однако прямые SQL-попытки, проверка сетевой достижимости, DB grants, секретов, ротации credentials и фактического отсутствия чужой записи требуют работающего стенда и реализованных компонентов.
+
+Наличие архитектурного решения OB-05 не подтверждает, что отдельные логические БД и роли уже созданы. Отсутствие кода/стенда в репозитории также не доказывает, что их нет вне репозитория; состояние внешней инфраструктуры не проверялось.
+
+Поэтому:
+- VT-36 сохраняет статус **Not Run**;
+- допуск к исполнению VT-36 — **Blocked**, пока не предоставлены проверяемые сведения о стенде и доступ к безопасной среде;
+- Failed не присваивается: негативное испытание не проводилось;
+- Passed не присваивается: фактических доказательств изоляции нет.
+
+## 4. Что требуется для снятия блокировки
+
+1. Подтвердить доступный тестовый Prototype и его фактическую топологию.
+2. Предоставить безопасный перечень логических БД, DB endpoints, ролей и служебных identities без раскрытия секретов.
+3. Подтвердить сетевые ACL/firewall rules и механизм хранения/ротации credentials.
+4. Подготовить минимум два тестовых Tenant DB и контрольные синтетические записи.
+5. Согласовать безопасный план негативных проверок SQL и сети.
+6. Назначить исполнителя и независимого проверяющего; зафиксировать версии и SHA всех проверяемых компонентов.
+
+После выполнения предусловий VT-36 запускается по сценариям A–I из [спецификации VT-36](VT-36-database-isolation.md). Частичный прогон фиксируется по каждому сценарию и не позволяет присвоить Passed всей проверке до покрытия всех применимых сценариев.
+
+## 5. Источники
+
+- [ADR Owner Business OB-01–10](../../08-adr/02-owner-business-storage.md)
+- [Модель владения данными](../../03-architecture/06-data-model/01-data-ownership-draft.md)
+- [Топология Prototype](../../05-deployment/02-prototype/01-topology-draft.md)
+- [Сеть и конфигурация](../../05-deployment/04-network-and-configuration/README.md)
+- [Эксплуатация данных](../../05-deployment/05-data-operations/README.md)
+- [Исходный код](../../08-development/03-source-code/README.md)
+- [PoC-1–8: матрица и статусы](../../08-development/02-proof-of-concept/poc-audit.md)
+- [Спецификация VT-36](VT-36-database-isolation.md)
+- [Матрица служебных идентичностей и ролей PostgreSQL](../../03-architecture/06-data-model/03-service-identities-and-postgresql-roles.md)
+- [Жизненный цикл tenant-bound credentials](../../03-architecture/06-data-model/04-tenant-bound-credential-lifecycle.md)
+
+**Итог:** документальная подготовка VT-36 завершена; фактическое испытание ожидает готовности и подтверждения тестового стенда.
