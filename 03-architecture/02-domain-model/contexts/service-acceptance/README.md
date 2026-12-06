@@ -49,4 +49,4 @@ DP-12 не владеет:
 
 ## Статусы и ограничения
 
-Для CT-014 DP-12 размещается логическим модулем Owner Business API; авторитетные данные приёмки находятся в Owner Business DB. Логическая транзакционная граница TX-06 описана в [transaction-boundary.md](transaction-boundary.md). Физическая ER-модель, SQL, уровень изоляции, API/event schemas и реализация не утверждены. Все VT-109–160 — Not Run (Не выполнено).
+Для CT-014 DP-12 размещается логическим модулем Owner Business API; авторитетные данные приёмки находятся в Owner Business DB. Логическая транзакционная граница TX-06 описана в [transaction-boundary.md](transaction-boundary.md). Физическая ER-модель, SQL, уровень изоляции, API/event schemas и реализация не утверждены. Все VT-109–163 — Not Run (Не выполнено).
