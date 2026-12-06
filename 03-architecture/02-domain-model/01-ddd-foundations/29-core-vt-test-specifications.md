@@ -298,7 +298,7 @@
 
 ### VT-35 — маршрутизация и авторизация Owner Business
 
-Подробная матрица ролей, маршрутов, негативных сценариев и доказательств: [37-vt-35-route-authorization-matrix.md](37-vt-35-route-authorization-matrix.md).
+Подробная матрица ролей, маршрутов, негативных сценариев и доказательств: [VT-35 — маршрутизация и авторизация API](../../../../07-testing-methodology/02-test-specifications/VT-35-route-authorization.md).
 
 **Данные:** запросы через Gateway/BFF/API с валидным и невалидным токеном, разными ролями, scope и ресурсами.
 
@@ -308,7 +308,7 @@
 
 ### VT-36 — изоляция БД и запрет прямой чужой записи
 
-Подробные сценарии VT-36-A–I, тестовые субъекты, матрица DB roles/grants, сетевые ACL, секреты, критерии Passed/Failed/Blocked и требования к доказательствам: [38-vt-36-database-isolation-matrix.md](38-vt-36-database-isolation-matrix.md).
+Подробные сценарии VT-36-A–I, тестовые субъекты, матрица DB roles/grants, сетевые ACL, секреты, критерии Passed/Failed/Blocked и требования к доказательствам: [VT-36 — изоляция БД](../../../../07-testing-methodology/02-test-specifications/VT-36-database-isolation.md).
 
 **Данные:** логические контуры Control Plane, Owner Business, IAM и минимум два Tenant, служебные идентичности, сетевые политики, контрольные записи и журналы доступа.
 
