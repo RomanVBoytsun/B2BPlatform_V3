@@ -3,7 +3,7 @@
 ## Выбранный стек P1
 
 - TLS и Caddy Edge reverse proxy.
-- OpenBao 2.7.2 — preferred secrets/PKI manager; PoC-WI-01 обязателен.
+- OpenBao 2.7.3.3 — preferred secrets/PKI manager; PoC-WI-01 обязателен.
 - Workload Identity — mTLS и краткоживущие сертификаты; bootstrap issuer проверяется отдельно.
 - WORM Object Lock — обязательный профиль независимого аудита; MinIO AIStor Enterprise — preferred candidate с обязательной проверкой лицензии/шифрования.
 - OpenSearch — поисковая копия аудита, не источник истины.
