@@ -23,8 +23,8 @@
 | Область | Канонический источник | Текущее состояние | Оставшийся вопрос / ограничение |
 |---|---|---|---|
 | Архитектурные принципы и логические области | [Обзор архитектуры](01-architecture-overview.md) | Control Plane, Owner Business, Tenant Business и Shared Infrastructure разделены логически | Финальная сквозная сверка с требованиями и физической моделью продолжается |
-| C4 L1/L2 | [workspace.dsl](01-c4/workspace.dsl) | VT-33/VT-34-R1 — Passed для commit `201275ffbd1580ce46c6a596e64ed970d266aed4`; C4 workflow #14 и VT-34-R2 — Passed для обновлённого DSL commit `b28d383ed3efb18f6dd3886cc63abb5082e24af0` | Формальное согласование L1/L2 владельцем; C4 L3 не разработан |
-| DDD и доменные границы | [DP/BC/RC audit](02-domain-model/01-ddd-foundations/33-domain-boundary-contract-audit.md), [C4 logical boundary review](02-domain-model/01-ddd-foundations/34-c4-logical-boundary-review.md) | Identity & Employment и Authority & Access разграничены; DP-03 Organization Registry: CORE-02 владеет organization_id/IdentityMatch, Contractor Directory — локальными карточками; CT-001 и Tenant Lifecycle потребляют organization_id | DP-03 остаётся кандидатом BC; внешние источники/юридическая проверка, агрегаты и контракты открыты; BT-01–09 остаются открытыми; физические сервисы не утверждены |
+| C4 L1/L2 | [workspace.dsl](01-c4/workspace.dsl) | C4 workflow #15 и VT-34-R3 — Passed для DSL commit `f505096e91517928e54738cfa553b04ffd8ecfdd`; L1, полный L2 и три сфокусированных L2 views проверены | Формальное согласование L1/L2 владельцем; C4 L3 не разработан |
+| DDD и доменные границы | [DP/BC/RC audit](02-domain-model/01-ddd-foundations/33-domain-boundary-contract-audit.md), [C4 logical boundary review](02-domain-model/01-ddd-foundations/34-c4-logical-boundary-review.md) | Identity & Employment и Authority & Access разграничены; DP-03 Organization Registry / CORE-02 владеет organization_id, IdentityMatch и отдельным PlatformUserStatus; Contractor Directory — локальными карточками; DP-04 Joining Contracts владеет CT-001, Tenant Lifecycle — состоянием/результатом provision | DP-03/DP-04 остаются кандидатами BC; внешние источники/юридическая проверка, агрегаты и контракты открыты; BT-01–09 остаются открытыми; физические сервисы не утверждены |
 | Модель данных и владение | [Модель данных](06-data-model/README.md) | Логические владельцы и области хранения определены | Физическая ER-модель, таблицы, индексы, DDL и миграции не подготовлены полностью |
 | Tenant Placement | [Registry](06-data-model/05-tenant-placement-registry.md), [API и согласованность](06-data-model/07-tenant-placement-api-and-consistency.md) | Логический агрегат, API-поведение, версии, CAS, Outbox и роли определены | OpenAPI 3.1, физическая ER-модель, конкурентная реализация и нагрузочные пределы открыты |
 | Tenant DB fencing | [Fencing и cutover](06-data-model/06-fencing-and-tenant-db-cutover.md) | Логический DB-side WriteGuard и epoch-specific LOGIN identities согласованы | PostgreSQL SQL/trigger coverage, уровни изоляции, HA и производительность не доказаны; PoC-FENCE-01 Not Run |
@@ -76,7 +76,7 @@
 
 ## 5. Обязательные открытые решения и доказательства
 
-1. Повторный C4 validation/export и VT-34-R3 для DSL commit `f505096e91517928e54738cfa553b04ffd8ecfdd`; затем формальное согласование C4 L1/L2 владельцем проекта.
+1. Формальное согласование C4 L1/L2 владельцем проекта (VT-34-R3 для актуальной редакции Passed).
 2. Завершение DDD blocker resolution: BT-01–09, уточнение агрегатов Root Authority/МЧД/IAD, Appointment ownership, контрактов DP-02/DP-06, юридических источников Organization Registry и полная трассировка требований/контрактов.
 3. Физическая ER-модель Central Owner DB, Owner Business DB, IAM DB и Tenant DB; физические ограничения и миграции.
 4. OpenAPI 3.1 / AsyncAPI / JSON Schema для внутренних и внешних контрактов, включая Tenant Placement API.
