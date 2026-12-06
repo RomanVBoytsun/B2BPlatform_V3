@@ -15,6 +15,7 @@
 - [PoC-MOVE-01 — перенос Tenant DB между DB targets](poc-tenant-db-migration.md) — согласованная копия, restore, проверка целостности, cutover и восстановление. Дополнительный PoC; Design Ready / Not Run.
 
 - [PoC-HA-01 — PostgreSQL HA и Disaster Recovery](poc-postgresql-ha.md) — quorum, split-brain prevention, primary fencing, backup/WAL/PITR, tenant restore и DR. Дополнительный PoC; Design Ready / Not Run.
+- [PoC-ACCEPT-LEASE-01 — Authorization Commit Lease для DP-12](poc-acceptance-authorization-lease.md) — гонка revoke-vs-commit, reservations, expiry, crash/reconciliation и межконтекстная сериализация. Дополнительный PoC; Design Ready / Not Run.
 
 ## Сценарии испытаний
 
