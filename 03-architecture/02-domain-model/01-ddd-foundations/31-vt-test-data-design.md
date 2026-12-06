@@ -1,4 +1,4 @@
-# Проект тестовых данных для VT-01–86
+# Проект тестовых данных для VT-01–92
 
 **Статус:** Test Data Design Draft (Проект набора тестовых данных). Наборы синтетические; реальные документы, внешние реестры и персональные данные не используются. Создание и исполнение фикстур не выполнено.
 
@@ -200,6 +200,22 @@ Synthetic source не имитирует реальную юридическую
 | metric_mapping_revision | Явная редакция mapping; default fan-out отсутствует |
 
 Варианты D-11: чужой tenant; неизвестный source; нет authority; отсутствующее/недоступное evidence; изменённый checksum; отсутствующее/будущее время; поздняя доставка; correction revision; повтор с тем же hash; конфликт payload; ложная корреляция; одно событие на несколько метрик без явного mapping. Все данные синтетические.
+### D-12 — SLA Source Authority и confirmation policy
+
+| Поле | Синтетическое значение / правило |
+|---|---|
+| source_class | PERFORMER / TRUSTED_MONITORING / CUSTOMER / INDEPENDENT_VERIFIER |
+| source_system / connector_id | Зарегистрированный либо неизвестный тестовый connector |
+| probe_id / rule_revision / observation_window | MONITOR-TEST-01 / RULE-REV-1 / согласованное окно |
+| metric_mapping_revision / confirmation_mode | METRIC-MAP-REV-1 / single_authoritative, dual_confirmation, monitoring_window или manual_verification |
+| allowed_source_classes | Явный набор разрешённых классов для тестовой метрики |
+| actor_ref / authority_decision_ref | Разные/одинаковые субъекты, действующее/отозванное полномочие |
+| separation_of_duties | Исполнитель не может подтвердить собственную независимую проверку |
+| evidence_ref / checksum / evidence_type | Доступное, отсутствующее, изменённое и отозванное доказательство |
+| decision_state / reason_code | AcceptedForMeasurement / PendingConfirmation / RejectedForSLA / QuarantinedForReview |
+
+Варианты D-12: исполнитель и проверяющий одно лицо; неизвестный connector; неподходящая probe revision; доступность без доказательства устранения первопричины; двойное подтверждение одним субъектом; подтверждение клиента без tenant authority; конфликтующие подтверждения; отзыв источника после применения. Все данные синтетические.
+
 ## 3. Наборы по семействам испытаний
 
 | Семейство | Фикстуры | VT |
@@ -218,6 +234,7 @@ Synthetic source не имитирует реальную юридическую
 | SLA Calendar / календарная арифметика | D-01, D-09 | VT-69–73 |
 | SLA Metric / события DP-10 и корреляция циклов | D-01, D-08, D-10 | VT-74–80 |
 | SLA Event Contract / authority, evidence, time и correlation | D-01, D-08, D-10, D-11 | VT-81–86 |
+| SLA Source Authority / confirmation policy | D-01, D-08, D-11, D-12 | VT-87–92 |
 
 ## 4. Обязательные варианты данных
 
@@ -253,6 +270,6 @@ Synthetic source не имитирует реальную юридическую
 
 ## 7. Вывод и статус
 
-Логическая модель данных для синтетических тестовых фикстур определена по семи наборам D-01–D-11. Это спецификация данных, не сами сгенерированные фикстуры и не результат тестирования. Создание файлов фикстур, миграций, тестовых пользователей и интеграционных заглушек требует реализации тестового стенда.
+Логическая модель данных для синтетических тестовых фикстур определена по семи наборам D-01–D-12. Это спецификация данных, не сами сгенерированные фикстуры и не результат тестирования. Создание файлов фикстур, миграций, тестовых пользователей и интеграционных заглушек требует реализации тестового стенда.
 
-**Статус:** Data Design Ready for Review / Fixtures Not Created / VT-01–86 Not Run.
+**Статус:** Data Design Ready for Review / Fixtures Not Created / VT-01–92 Not Run.
