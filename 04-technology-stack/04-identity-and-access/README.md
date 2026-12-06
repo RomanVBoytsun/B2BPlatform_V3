@@ -1,26 +1,23 @@
 # IAM и управление доступом
 
-## Назначение
+## Выбранный стек P1
 
-IAM обеспечивает аутентификацию человека и технических субъектов. Бизнес-авторизация выполняется прикладными сервисами на основании организации, трудовой принадлежности, договора, полномочий, Grant и состояния соответствующего ресурса.
+- Keycloak 26.8.2 — human IAM, OIDC/OAuth 2.0, login и sessions.
+- OpenBao 2.7.2 — preferred secrets/PKI manager; фактическая интеграция требует PoC-WI-01.
+- Workload Identity: mTLS с отдельным краткоживущим сертификатом экземпляра; OAuth 2.0 Client Credentials с audience/scope и привязкой к mTLS identity.
 
-## Базовый стек прототипа
-
-Keycloak — кандидат для аутентификации людей, управления сессиями и выдачи OAuth 2.0 access tokens. Он не считается автоматически корнем доверия Workload Identity: bootstrap экземпляров и mTLS-сертификаты требуют отдельной модели и проверки интеграции. Использование Organizations и модель единой учётной записи должны быть подтверждены PoC.
-
-Базовый профиль служебной аутентификации — mTLS с отдельным краткоживущим сертификатом на workload instance; OAuth 2.0 Client Credentials применяется для ограниченной API-авторизации с audience/scope и привязкой к mTLS identity. Детали: [Workload Identity и аутентификация служебных компонентов](../../03-architecture/07-security-model/21-workload-identity-and-service-authentication.md). Техническая проверка Keycloak/PKI/agent и mTLS-bound tokens запланирована в [PoC-WI-01](../../08-development/02-proof-of-concept/poc-workload-identity.md).
+Keycloak не является корнем доверия Workload Identity. OpenBao не подтверждает происхождение workload без доверенного deployment bootstrap.
 
 ## Архитектурные требования
 
-- Единая идентичность человека отделена от учётных записей и трудовых принадлежностей.
-- IAM не является источником хозяйственных договоров и прав на бизнес-данные.
-- JWT и сессия не заменяют проверку актуального серверного основания доступа.
-- Отзыв полномочий и прекращение основания должны ограничивать новые запросы в установленные требованиями сроки.
-- Служебные идентичности отделены от пользовательских.
-- Секреты и ключи не хранятся в прикладных таблицах.
+- Account авторитетен в CORE-04; IAM владеет credentials и sessions.
+- JWT не является бизнес-разрешением; сервер проверяет Account, Employment, Tenant, Entitlement, Permission, Grant и Authority.
+- Служебные identity отделены от пользовательских.
+- Секреты/DB credentials не хранятся в конфигурации, Git или логах.
+- Отзыв Account/Grant и сессий идёт по согласованным generation/reconciliation правилам.
 
-## Открытые проверки
+## Проверки
 
-PoC Keycloak Organizations, модель единой учётной записи, смена/восстановление администратора, отзыв сессий, федерация и интеграция с техническими идентичностями.
+PoC-3: Organizations, единая Account, session revoke. PoC-WI-01: OpenBao auth/PKI, mTLS-bound tokens, tenant-bound PostgreSQL credentials, ротация и отзыв действующих соединений.
 
-[К технологическому стеку](../README.md)
+[Technology Stack P1](../10-p1-technology-baseline.md) · [PoC-WI-01](../../08-development/02-proof-of-concept/poc-workload-identity.md)
