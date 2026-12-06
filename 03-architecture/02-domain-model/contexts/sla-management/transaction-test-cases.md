@@ -1,6 +1,6 @@
 # DP-11 SLA Management — транзакционные сценарии
 
-**Статус:** проект критериев; VT-62–92 Not Run. Не является доказательством реализации.
+**Статус:** проект критериев; VT-62–101 Not Run. Не является доказательством реализации.
 
 [DDD-паспорт](README.md) · [Доменная модель](domain-model.md) · [Владение и транзакции](data-ownership.md) · [Реестр VT](../../01-ddd-foundations/28-profiled-vt-test-specifications.md)
 
@@ -45,6 +45,19 @@
 | VT-91 | DP-11 / customer authority | Подтверждение клиента от субъекта без актуального полномочия в scope/tenant | Не применяется; reason code и authority reference фиксируются |
 | VT-92 | DP-11 / conflicting evidence | Противоречащие подтверждения или отзыв источника после применения | Автовыбор запрещён; dispute/reconciliation и новая оценка по policy revision; история сохранена |
 
+## Проверки пауз, исключений, нарушений и эскалаций
+
+| VT | Сценарий | Ожидаемая гарантия |
+|---|---|---|
+| VT-93 | DP-11 / pause approval | Pause requested, но не approved; затем ретроспективное approval | До approval часы идут; retrospective approval создаёт новую calculation revision |
+| VT-94 | DP-11 / pause eligibility | Неразрешённый reason, неверная сторона, отсутствующее evidence или self-approval | Pause отклоняется и не влияет на измерение |
+| VT-95 | DP-11 / overlapping pauses | Две перекрывающиеся approved pause intervals и завершение Measurement | Сериализация по версии; union пауз вычитается один раз; завершение не открывается автоматически |
+| VT-96 | DP-11 / pause maximum duration | Активная pause достигает maximum_duration без продления | Требуется review/escalation; бессрочное продление отсутствует; применяется закреплённое правило возобновления |
+| VT-97 | DP-09/11 / Calendar Exclusion vs Pause vs Exception | Три механизма применены к одному периоду | Механизмы раздельны, нет двойного вычитания; основания трассируются |
+| VT-98 | DP-11 / exception recalculation | Exception утверждён после предыдущего расчёта и меняет eligibility события | Новая calculation revision supersedes старую; исходное событие и breach history сохранены |
+| VT-99 | DP-11 / breach completeness | Порог breach достигнут одновременно с поздним stop event/confirmation | Финальный breach не фиксируется по неполному набору; после подтверждения — детерминированный пересчёт |
+| VT-100 | DP-11 / escalation idempotency | Повтор escalation и последующее снятие breach пересчётом | Дедупликация по breach/calculation/policy/level/recipient; история доставки и corrective notice сохранены |
+| VT-101 | DP-11 / dispute independence | Dispute по паузе или breach | Dispute не останавливает SLA и не снимает breach без отдельного решения |
 ## Порядок и границы атомарности
 
 1. Источник события остаётся авторитетным у DP-10/профильного домена; DP-11 не исправляет его данные.
@@ -74,4 +87,4 @@ SLA Profile/Measurement закрепляет применимую ContractVersio
 | VT-79 | DP-11 / IT-52 merge | Два Incident объединены, у каждого активные/завершённые SLA Measurement | Сохраняются исходные subject IDs и история; перенос/объединение измерений только по явному правилу, без двойного расчёта |
 | VT-80 | DP-11 / IT-52 priority change | Приоритет изменён в ходе активного измерения, договор допускает новый target | Start time не сбрасывается; новая цель/редакция применяется только по договорному effective rule; прежние расчёты воспроизводимы |
 
-**Все VT-62–92: Not Run.** Для исполнения необходимы реализация, синтетические фикстуры D-08, журнал транзакций, управляемые барьеры и протокол доказательств.
+**Все VT-62–101: Not Run.** Для исполнения необходимы реализация, синтетические фикстуры D-08, журнал транзакций, управляемые барьеры и протокол доказательств.
