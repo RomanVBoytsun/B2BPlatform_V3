@@ -26,6 +26,14 @@
 8. Независимые Grant других Employment/организаций не отзываются каскадно без отдельного основания.
 9. Неизвестный результат внешнего уведомления требует reconciliation; transport ACK не равен распространённому отзыву.
 
+## Authorization Use Lease — кандидат для критических операций
+
+DP-06 рассматривает выдачу короткоживущего Authorization Use Lease как отдельную транзакционную операцию: проверка актуального GrantGeneration и зависимых оснований, регистрация lease reservation и запрет новых reservations после RevocationPending должны быть атомарны в пределах DP-06. Завершение отзыва ожидает Consumed/Released/Expired всех активных reservations затронутого scope.
+
+Lease не является Grant, не расширяет scope и не передаёт право доступа. Он резервирует завершение одной уже авторизованной операции с конкретными operation_id, subject, scope и payload hash. DP-12 использует его только для одной Acceptance Decision.
+
+**Статус:** архитектурный кандидат CA-08 для согласования; DP-06 пока не подтверждён как реализующий lease API/состояния/сериализацию. Дополнительные версии DP-01 Employment и DP-02 Authority Decision также должны быть защищены соответствующими владельцами; одной проверки DP-06 недостаточно. См. [DP-12 Authorization Commit Lease](../service-acceptance/authorization-lease-protocol.md).
+
 ## Безопасность
 
 - Минимальный scope: субъект, employment_id, grantee organization, resource owner, tenant/resource, action, validity и basis references.
