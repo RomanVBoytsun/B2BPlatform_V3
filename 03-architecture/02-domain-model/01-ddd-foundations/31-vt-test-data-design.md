@@ -1,4 +1,4 @@
-# Проект тестовых данных для VT-01–73
+# Проект тестовых данных для VT-01–80
 
 **Статус:** Test Data Design Draft (Проект набора тестовых данных). Наборы синтетические; реальные документы, внешние реестры и персональные данные не используются. Создание и исполнение фикстур не выполнено.
 
@@ -164,6 +164,25 @@ Synthetic source не имитирует реальную юридическую
 
 Варианты D-09: обычная рабочая неделя; overnight; 24x7; Closed; SpecialHours; конфликт исключений; DST fold/gap; перекрывающиеся паузы; обновлённая tzdb после snapshot. Все данные синтетические.
 
+### D-10 — SLA Metric, исходные события и циклы
+
+| Поле | Синтетическое значение / правило |
+|---|---|
+| contract_id / version / position_id | CONTRACT-TEST-014 / V1 / POSITION-SLA-001 |
+| sla_profile_id / revision | SLA-PROFILE-TEST-001 / REV-1 |
+| incident_id / service_request_id | INCIDENT-TEST-001 / REQUEST-TEST-001 |
+| work_item_id / task_id | WORKITEM-TEST-001 / TASK-TEST-001 |
+| metric_code | REACTION / WORK_START / RESTORATION / WORKAROUND / RESOLUTION |
+| source_event_id / revision | EVENT-001..N / source revision |
+| occurred_at / recorded_at | Отдельные UTC instants, включая позднюю доставку |
+| actor_id / authority_ref | Синтетический субъект и подтверждение полномочий |
+| subject_correlation | Связь Incident/Request → WorkItem → metric measurement |
+| cycle_no | 1, 2 для договорно разрешённого reopen |
+| priority / target_revision | Приоритет на старте и последующая версия цели, если договор разрешает |
+| evidence_ref | Синтетическая ссылка на подтверждение acknowledgement/workaround/restoration/resolution |
+
+Варианты: acceptance без acknowledgement; назначение без начала работы; Task started без WorkItemStarted; workaround без ServiceRestored; IncidentResolved без IncidentResolutionVerified; один restoration event с несколькими похожими incident IDs; reopen после закрытия; merge двух инцидентов; изменение приоритета. Все данные синтетические.
+
 ## 3. Наборы по семействам испытаний
 
 | Семейство | Фикстуры | VT |
@@ -180,6 +199,7 @@ Synthetic source не имитирует реальную юридическую
 | Профильные договорные операции | D-01, D-04–07 | VT-39–61 |
 | SLA Management / транзакции | D-01, D-08 | VT-62–68 |
 | SLA Calendar / календарная арифметика | D-01, D-09 | VT-69–73 |
+| SLA Metric / события DP-10 и корреляция циклов | D-01, D-08, D-10 | VT-74–80 |
 
 ## 4. Обязательные варианты данных
 
@@ -215,6 +235,6 @@ Synthetic source не имитирует реальную юридическую
 
 ## 7. Вывод и статус
 
-Логическая модель данных для синтетических тестовых фикстур определена по семи наборам D-01–D-09. Это спецификация данных, не сами сгенерированные фикстуры и не результат тестирования. Создание файлов фикстур, миграций, тестовых пользователей и интеграционных заглушек требует реализации тестового стенда.
+Логическая модель данных для синтетических тестовых фикстур определена по семи наборам D-01–D-10. Это спецификация данных, не сами сгенерированные фикстуры и не результат тестирования. Создание файлов фикстур, миграций, тестовых пользователей и интеграционных заглушек требует реализации тестового стенда.
 
-**Статус:** Data Design Ready for Review / Fixtures Not Created / VT-01–73 Not Run.
+**Статус:** Data Design Ready for Review / Fixtures Not Created / VT-01–80 Not Run.

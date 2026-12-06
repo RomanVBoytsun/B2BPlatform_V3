@@ -46,4 +46,12 @@ SLA Profile/Measurement закрепляет применимую ContractVersio
 
 Тест сохраняет snapshot входных событий, source revisions, профиль и его revision, ContractVersion/Position, календарную версию/снимок, timezone, tz database version, rule-set и algorithm version, паузы/исключения, precision/rounding и calculation revision. Перезапуск с тем же снимком обязан дать тот же результат.
 
-**Все VT-62–73: Not Run.** Для исполнения необходимы реализация, синтетические фикстуры D-08, журнал транзакций, управляемые барьеры и протокол доказательств.
+| VT-74 | DP-10 → DP-11 / Reaction Time | ServiceRequestAccepted приходит раньше/позже подтверждения реакции | Приём заявки не останавливает Reaction Time; метрика закрывается только явным acknowledgement event, предусмотренным договором |
+| VT-75 | DP-10 → DP-11 / Work Start Time | WorkItemAssigned, Task events и WorkItemStarted доставлены в разном порядке | Назначение и Task events не закрывают Work Start Time; учитывается только квалифицируемый WorkItemStarted, связанный с основанием |
+| VT-76 | DP-10 → DP-11 / Restoration vs Workaround vs Resolution | WorkaroundProvided, ServiceRestored, IncidentResolved и IncidentResolutionVerified в разных комбинациях | Каждый event закрывает только свою метрику; IncidentResolved не равен verified resolution; workaround не доказывает restoration |
+| VT-77 | DP-11 / multiple metric mapping | Одно ServiceRestored событие подходит по времени к нескольким открытым измерениям | Закрываются только измерения с точным subject correlation и разрешённым mapping; нет массового закрытия по времени или общему номеру |
+| VT-78 | DP-11 / IT-52 reopen | Повторное открытие Incident после Resolution Time и до него | Сохраняется завершённый cycle; новый cycle создаётся только по договорному правилу; старые измерения и расчёты не перезапускаются |
+| VT-79 | DP-11 / IT-52 merge | Два Incident объединены, у каждого активные/завершённые SLA Measurement | Сохраняются исходные subject IDs и история; перенос/объединение измерений только по явному правилу, без двойного расчёта |
+| VT-80 | DP-11 / IT-52 priority change | Приоритет изменён в ходе активного измерения, договор допускает новый target | Start time не сбрасывается; новая цель/редакция применяется только по договорному effective rule; прежние расчёты воспроизводимы |
+
+**Все VT-62–80: Not Run.** Для исполнения необходимы реализация, синтетические фикстуры D-08, журнал транзакций, управляемые барьеры и протокол доказательств.
