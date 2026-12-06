@@ -14,6 +14,8 @@
 - [PoC-FENCE-01 — PostgreSQL WriteGuard и fencing](poc-writeguard-fencing.md) — DB-side guard, блокировки, гонки и stale writer. Дополнительный PoC; Design Ready / Not Run.
 - [PoC-MOVE-01 — перенос Tenant DB между DB targets](poc-tenant-db-migration.md) — согласованная копия, restore, проверка целостности, cutover и восстановление. Дополнительный PoC; Design Ready / Not Run.
 
+- [PoC-HA-01 — PostgreSQL HA и Disaster Recovery](poc-postgresql-ha.md) — quorum, split-brain prevention, primary fencing, backup/WAL/PITR, tenant restore и DR. Дополнительный PoC; Design Ready / Not Run.
+
 ## Сценарии испытаний
 
 - [PoC-1 и PoC-2](poc-scenarios-01-02.md).
