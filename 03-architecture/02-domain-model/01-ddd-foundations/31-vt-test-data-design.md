@@ -1,4 +1,4 @@
-# Проект тестовых данных для VT-01–101
+# Проект тестовых данных для VT-01–108
 
 **Статус:** Test Data Design Draft (Проект набора тестовых данных). Наборы синтетические; реальные документы, внешние реестры и персональные данные не используются. Создание и исполнение фикстур не выполнено.
 
@@ -234,6 +234,23 @@ Synthetic source не имитирует реальную юридическую
 
 Варианты D-13: неутверждённая пауза; недопустимое основание; self-approval; retrospective approval; перекрывающиеся паузы; maximum duration; Calendar Exclusion рядом с Pause/Exception; Exception после breach; поздний stop event у границы breach; повтор escalation; dispute без остановки SLA. Все данные синтетические.
 
+### D-14 — SLA Assessment и Financial Consequence handoff
+
+| Поле | Синтетическое значение / правило |
+|---|---|
+| contract_id / version / position_id | CONTRACT-TEST-014 / V1 / POSITION-SLA-001 |
+| measurement_id / calculation_revision | MEASUREMENT-001 / CALC-REV-2 |
+| assessment_status / breach_status | Final / Breached; варианты PendingConfirmation, Disputed, ClearedByRecalculation |
+| acceptance_id / acceptance_revision / accepted_quantity | ACCEPTANCE-001 / REV-1 / отдельный объём DP-12 |
+| acceptance_policy_ref | Явное включение/невключение SLA как критерия приёмки |
+| consequence_eligibility / formula_ref | Eligible / FORMULA-REF-01; варианты not eligible и disputed |
+| currency / cap / floor / rounding_rule | Определяется DP-13 по договорной версии; тестовые значения синтетические |
+| financial_document_id / original_document_id | FIN-DOC-001 / исходный документ для корректировки |
+| correction_reference / business_operation_id | CORR-001 / устойчивый идемпотентный ключ |
+| settlement_status / fulfilment_status | Финансовый статус отдельно от статуса WorkItem/Incident |
+
+Варианты D-14: SLA breach при отсутствии acceptance rule; SLA result не влияет на accepted quantity; финальное начисление при disputed assessment; позднее снятие breach после документа; несколько метрик и общий cap; повторная доставка IC-09; информационный IC-10 не закрывает исполнение. Все данные синтетические; суммы и формулы не задают реальных договорных условий.
+
 ## 3. Наборы по семействам испытаний
 
 | Семейство | Фикстуры | VT |
@@ -254,6 +271,7 @@ Synthetic source не имитирует реальную юридическую
 | SLA Event Contract / authority, evidence, time и correlation | D-01, D-08, D-10, D-11 | VT-81–86 |
 | SLA Source Authority / confirmation policy | D-01, D-08, D-11, D-12 | VT-87–92 |
 | SLA Pause / Exception / Breach / Escalation | D-01, D-08, D-12, D-13 | VT-93–101 |
+| SLA Acceptance / Financial Settlement handoff | D-01, D-08, D-10, D-14 | VT-102–108 |
 
 ## 4. Обязательные варианты данных
 
@@ -289,6 +307,6 @@ Synthetic source не имитирует реальную юридическую
 
 ## 7. Вывод и статус
 
-Логическая модель данных для синтетических тестовых фикстур определена по семи наборам D-01–D-13. Это спецификация данных, не сами сгенерированные фикстуры и не результат тестирования. Создание файлов фикстур, миграций, тестовых пользователей и интеграционных заглушек требует реализации тестового стенда.
+Логическая модель данных для синтетических тестовых фикстур определена по семи наборам D-01–D-14. Это спецификация данных, не сами сгенерированные фикстуры и не результат тестирования. Создание файлов фикстур, миграций, тестовых пользователей и интеграционных заглушек требует реализации тестового стенда.
 
-**Статус:** Data Design Ready for Review / Fixtures Not Created / VT-01–101 Not Run.
+**Статус:** Data Design Ready for Review / Fixtures Not Created / VT-01–108 Not Run.
