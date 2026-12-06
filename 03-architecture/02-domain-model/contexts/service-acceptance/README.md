@@ -36,6 +36,7 @@ DP-12 не владеет:
 - [Команды и события](commands-events.md).
 - [Межконтекстные контракты](context-contracts.md).
 - [Владение данными, транзакции и безопасность](data-ownership.md).
+- [Транзакционная граница TX-06 и конкурентная защита](transaction-boundary.md).
 - [Переходы состояний](state-transitions.md).
 - [Транзакционные сценарии и критерии испытаний VT-109–151](transaction-test-cases.md).
 
