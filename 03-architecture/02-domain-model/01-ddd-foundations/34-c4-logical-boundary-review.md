@@ -15,7 +15,7 @@
 | BC-05 Tenant Lifecycle / DP-05 | Platform Management API + Workflow Workers | TenantState/lifecycle_version и Provisioning/Reactivation/Decommissioning; Tenant Placement Registry отдельно владеет placement_version/fencing_epoch |
 | BC-06 Contract Access / DP-06 | Platform Management API | Индивидуальные EmployeeGrant и их отзыв; Entitlement остаётся у Contract Management, Authority Decision — у DP-02, Permission — у CORE-04 |
 | BC-07 Cross-Tenant Access / DP-07 | Platform Management API + Target Tenant Business API | GuestAccessRequest/Decision и согласие владельца ресурса; Approved не создаёт Grant, Target API выполняет финальную авторизацию |
-| BC-07 Contractor Directory / DP-08 | Owner Business API и Tenant Business API, локальные экземпляры | Глобальный Organization Registry не становится локальной карточкой контрагента |
+| BC-07 Contractor Directory / DP-08 | Owner Business API + Owner Business DB и Tenant Business API + каждая Tenant DB | Одна доменная модель, отдельные локальные экземпляры; global organization_id — только ссылка DP-03; нет shared directory и межтенантной репликации |
 | BC-08 Contract Management / DP-09 | Owner Business API и Tenant Business API | Раздельные OB/TB модели и логические хранилища |
 | BC-09 Service Fulfilment / DP-10 | Owner Business API и Tenant Business API | Общая модель обязательств/работ в каждом контуре; предметные факты остаются профильными |
 | BC-10 SLA / DP-11 | Модуль внутри Owner/Tenant Business API | Отдельный контейнер не обоснован; SLA активируется только по договорному основанию |
