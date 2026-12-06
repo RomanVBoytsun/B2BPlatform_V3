@@ -26,10 +26,11 @@
 Согласованы и зафиксированы:
 - [изоляция БД и Tenant DB Resolver](../../06-data-model/02-database-isolation-and-tenant-resolution.md);
 - [матрица service identities и PostgreSQL roles](../../06-data-model/03-service-identities-and-postgresql-roles.md): классы DB roles, соответствие текущим контейнерам C4 L2, границы runtime/migration/backup/restore/monitoring/DBA, минимальные grants и tenant-bound выдача credentials;
-- [жизненный цикл tenant-bound credentials](../../06-data-model/04-tenant-bound-credential-lifecycle.md): условия выдачи, tenant-bound проверка, ротация, отзыв, завершение активных соединений и изменение placement;
+- [жизненный цикл tenant-bound credentials](../../06-data-model/04-tenant-bound-credential-lifecycle.md)
+- [Tenant Placement Registry](../../06-data-model/05-tenant-placement-registry.md): условия выдачи, tenant-bound проверка, ротация, отзыв, завершение активных соединений и изменение placement;
 - [Tenant Placement Registry](../../06-data-model/05-tenant-placement-registry.md): авторитетный реестр, версии, fencing и протокол переноса.
 
-Эта детализация закрывает часть архитектурных вопросов на логическом уровне текущего C4 L2. Окончательное соответствие identities реальным deployable workloads уточняется после фиксации структуры исполняемых приложений. Документы не подтверждают реализацию DB roles, credential issuer, Tenant DB Resolver, connection pools или сетевых ACL.
+Эта детализация закрывает часть архитектурных вопросов на логическом уровне текущего C4 L2. Окончательное соответствие identities реальным deployable workloads уточняется после фиксации структуры исполняемых приложений. Документы не подтверждают реализацию DB roles, credential issuer, Tenant DB Resolver, Tenant Placement Registry, fencing, connection pools или сетевых ACL.
 
 ## 3. Значение для VT-36
 
