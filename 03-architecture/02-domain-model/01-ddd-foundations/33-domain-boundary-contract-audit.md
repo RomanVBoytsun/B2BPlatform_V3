@@ -21,25 +21,25 @@
 |---|---|---|---|
 | BC-01 | DP-01 | Identity & Employment | Сохранить существующий BC; CORE-03/04 имеют раздельное владение фактами внутри него |
 | BC-02 | DP-02 | Authority & Access | Сохранить существующий BC для Root Authority, МЧД, IAD и Authority Decision; системные Role/Permission принадлежат CORE-04, договорные Entitlement — Contract Management, индивидуальные Grant — DP-06; DP-02 потребляет эти основания, но не владеет ими |
-| BC-03 | DP-03 | Organization Registry | Самостоятельная модель-кандидат; CORE-02 в Platform Management API владеет organization_id, IdentityMatch и отдельным PlatformUserStatus; локальные карточки принадлежат Contractor Directory в OB/TB; CT-001 и Tenant Lifecycle state не принадлежат DP-03 |
-| BC-04 | DP-04 | Joining Contracts | Самостоятельная модель-кандидат; владеет CT-001, юридическими фактами, версиями и применимостью Contract Basis; не владеет PlatformUserStatus (DP-03/CORE-02) и Tenant Lifecycle state/provision (DP-05); межконтекстные CC-01–09 |
-| BC-05 | DP-05 | Tenant Lifecycle | Самостоятельная модель-кандидат; владеет tenant_id/TenantState/lifecycle_version и Provisioning/Reactivation/Decommissioning; Placement Registry — отдельная capability с собственными placement_version/fencing_epoch; исполнители ресурсов не владеют TenantState |
-| BC-06A | DP-06 | Contract Access | Отдельный кандидат BC: владеет EmployeeGrant/Grant lifecycle; Entitlement, Authority Decision, Permission и Employment принадлежат своим контекстам |
-| BC-06B | DP-07 | Cross-Tenant Access | Отдельный кандидат BC: владеет GuestAccessRequest/Decision и согласием владельца ресурса; Approved не создаёт Grant; при необходимости DP-06 выполняет независимую выдачу |
-| BC-07 | DP-08 | Contractor Directory | Общая доменная модель с отдельными локальными экземплярами в Owner Business DB и каждой Tenant DB; owner_scope, карточки, права и история изолированы; organization_id только как ссылка на DP-03 |
-| BC-08 | DP-09 | Contract Management | Общая capability/модель ядра с раздельными Owner/Tenant экземплярами; CT-014/015 в Owner Business DB, CT-002–013 в каждой Tenant DB; типоспецифичные инварианты сохраняются. Не утверждать единый BC/сервис для всех типов без отдельного анализа |
-| BC-09 | DP-10 | Service Fulfilment | Раздельные OB/TB экземпляры; владеет обязательствами исполнения и WorkItem/WorkResult, не профильными фактами CT |
-| BC-10 | DP-11 | SLA Management | Логический модуль-кандидат; отдельный BC только при самостоятельном жизненном цикле измерения и доказанной автономности |
-| BC-11 | DP-12 | Service Acceptance | Самостоятельная модель-кандидат; совокупный принятый объём и решение приёмки отделены от технического результата |
-| BC-12 | DP-13 | Financial Settlement | Самостоятельная модель-кандидат; расчёт, начисление, документы и оплата разделены от приёмки и титула |
-| BC-13 | DP-14 | Wagon Identity | Модель-кандидат; глобальный реестр не утверждён до назначения внешнего источника, scope и правил идентичности |
-| BC-14 | DP-15 | Asset Rights | Авторитетная логическая граница-кандидат; титул/право пользования/распоряжения/обременение не смешивать с передачей и занятостью |
-| BC-15 | DP-16 | Wagon Availability | Самостоятельная граница инварианта-кандидат; атомарность только в подтверждённом authority scope |
-| BC-16 | DP-17 | Transport Operations | Модель-кандидат; перевозка и экспедирование — самостоятельные модули до доказательства необходимости разделения BC |
-| BC-17 | DP-18 | Wagon Maintenance | Модель-кандидат; ремонт и очистка — самостоятельные услуги/модули, не один общий агрегат |
-| BC-18 | DP-19 | Fleet Transactions | Модель-кандидат; предоставление, лизинг, аренда и продажа — разные профильные модели/модули; юридические роли и факты не унифицировать |
-| BC-19 | DP-20 | Yard Operations | Самостоятельная модель-кандидат; вместимость и физическое размещение площадки не равны глобальной доступности вагона |
-| BC-20 | DP-21 | Scrap & Disposal | Два профильных модуля-кандидата: продажа/учёт лома и подряд на утилизацию/разделку; отдельные BC только после сравнения инвариантов |
+| BC-03 | DP-03 | Organization Registry | Утверждённый логический BC; CORE-02 в Platform Management API владеет organization_id, IdentityMatch и отдельным PlatformUserStatus; локальные карточки принадлежат Contractor Directory в OB/TB; CT-001 и Tenant Lifecycle state не принадлежат DP-03 |
+| BC-04 | DP-04 | Joining Contracts | Утверждённый логический BC; владеет CT-001, юридическими фактами, версиями и применимостью Contract Basis; не владеет PlatformUserStatus (DP-03/CORE-02) и Tenant Lifecycle state/provision (DP-05); межконтекстные CC-01–09 |
+| BC-05 | DP-05 | Tenant Lifecycle | Утверждённый логический BC; владеет tenant_id/TenantState/lifecycle_version и Provisioning/Reactivation/Decommissioning; Placement Registry — отдельная capability с собственными placement_version/fencing_epoch; исполнители ресурсов не владеют TenantState |
+| BC-06A | DP-06 | Contract Access | Утверждённый логический BC: владеет EmployeeGrant/Grant lifecycle; Entitlement, Authority Decision, Permission и Employment принадлежат своим контекстам |
+| BC-06B | DP-07 | Cross-Tenant Access | Утверждённый логический BC: владеет GuestAccessRequest/Decision и согласием владельца ресурса; Approved не создаёт Grant; при необходимости DP-06 выполняет независимую выдачу |
+| BC-07 | DP-08 | Contractor Directory | Утверждённый логический BC с отдельными локальными экземплярами в Owner Business DB и каждой Tenant DB; owner_scope, карточки, права и история изолированы; organization_id только как ссылка на DP-03 |
+| BC-08 | DP-09 | Contract Management | Утверждённый логический BC с раздельными Owner/Tenant экземплярами; CT-014/015 в Owner Business DB, CT-002–013 в каждой Tenant DB; типоспецифичные инварианты сохраняются. Не означает универсальный агрегат или физический сервис |
+| BC-09 | DP-10 | Service Fulfilment | Утверждённый логический BC с раздельными OB/TB экземплярами; владеет обязательствами исполнения и WorkItem/WorkResult, не профильными фактами CT |
+| BC-10 | DP-11 | SLA Management | Утверждённый логический BC с раздельными OB/TB экземплярами; техническая автономность и сервисное выделение не утверждаются |
+| BC-11 | DP-12 | Service Acceptance | Утверждённый логический BC; совокупный принятый объём и решение приёмки отделены от технического результата |
+| BC-12 | DP-13 | Financial Settlement | Утверждённый логический BC; расчёт, начисление, документы и оплата разделены от приёмки и титула |
+| BC-13 | DP-14 | Wagon Identity | Утверждённый логический BC; внешний master, источники и scope остаются отдельными gates |
+| BC-14 | DP-15 | Asset Rights | Утверждённый логический BC; титул/право пользования/распоряжения/обременение не смешивать с передачей и занятостью; юридические источники остаются gate |
+| BC-15 | DP-16 | Wagon Availability | Утверждённый логический BC; атомарность только в подтверждённом authority scope, не глобально между тенантами |
+| BC-16 | DP-17 | Transport Operations | Утверждённый логический BC; перевозка и экспедирование могут оставаться внутренними модулями |
+| BC-17 | DP-18 | Wagon Maintenance | Утверждённый логический BC; ремонт и очистка — внутренние специализации, не один общий агрегат |
+| BC-18 | DP-19 | Fleet Transactions | Утверждённый логический BC; предоставление, лизинг, аренда и продажа — разные профильные модели/модули; юридические роли и факты не унифицировать |
+| BC-19 | DP-20 | Yard Operations | Утверждённый логический BC; вместимость и физическое размещение площадки не равны глобальной доступности вагона; источник вместимости остаётся gate |
+| BC-20 | DP-21 | Scrap & Disposal | Утверждённый логический BC с двумя профильными модулями: продажа/учёт лома и подряд на утилизацию/разделку |
 | BC-21 | DP-22 | 1C Support Specialization | Модуль Service Fulfilment в Owner Business; отдельный BC только при независимом реестре, цикле и инвариантах |
 | BC-22 | DP-23 + CC-06 | Document Signing / Document Access | Подписание/доказательство и разрешённая выдача — разные функции; не объединять с Contract Access и не объявлять один BC |
 | BC-23 | DP-24/25 | Approval Workflow / Critical Operations | Раздельные функциональные способности; решение согласования не заменяет полномочие, подпись или инвариант домена |
