@@ -13,7 +13,8 @@
 | BC-03 Organization Registry / DP-03 | Platform Management API (CORE-02) | organization_id, ExternalIdentifier/IdentityMatch и отдельный PlatformUserStatus; локальные карточки остаются в OB/TB |
 | BC-04 Joining Contracts / DP-04 | Platform Management API | CT-001 и юридическое основание; PlatformUserStatus принадлежит CORE-02, Tenant Lifecycle владеет tenant_id/state/workflows; юридический и технический циклы раздельны |
 | BC-05 Tenant Lifecycle / DP-05 | Platform Management API + Workflow Workers | TenantState/lifecycle_version и Provisioning/Reactivation/Decommissioning; Tenant Placement Registry отдельно владеет placement_version/fencing_epoch |
-| BC-06 Contract/Cross-Tenant Access / DP-06/07 | Platform Management API | DP-06 владеет индивидуальными Grant; DP-07 — гостевыми заявками/решениями. Договорный Entitlement остаётся у Contract Management; Grant не является копией Permission или МЧД |
+| BC-06 Contract Access / DP-06 | Platform Management API | Индивидуальные EmployeeGrant и их отзыв; Entitlement остаётся у Contract Management, Authority Decision — у DP-02, Permission — у CORE-04 |
+| BC-07 Cross-Tenant Access / DP-07 | Platform Management API + Target Tenant Business API | GuestAccessRequest/Decision и согласие владельца ресурса; Approved не создаёт Grant, Target API выполняет финальную авторизацию |
 | BC-07 Contractor Directory / DP-08 | Owner Business API и Tenant Business API, локальные экземпляры | Глобальный Organization Registry не становится локальной карточкой контрагента |
 | BC-08 Contract Management / DP-09 | Owner Business API и Tenant Business API | Раздельные OB/TB модели и логические хранилища |
 | BC-09 Service Fulfilment / DP-10 | Owner Business API и Tenant Business API | Общая модель обязательств/работ в каждом контуре; предметные факты остаются профильными |
