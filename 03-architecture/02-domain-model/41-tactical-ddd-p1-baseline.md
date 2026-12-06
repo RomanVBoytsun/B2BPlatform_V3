@@ -31,11 +31,15 @@
 | BC-01 / CORE-04 | PermissionAssignment | AssignmentScope, AssignmentPeriod | Назначение/отзыв роли или разрешения субъекту в установленном scope |
 | BC-03 / CORE-02 | Organization | RegistrationDetails, Address, Contact, OrganizationStatus | Глобальная идентичность организации |
 | BC-03 / CORE-02 | ExternalIdentifierBinding | Identifier, SourceRef, ValidityPeriod | Привязка внешнего идентификатора к organization_id |
-| BC-04 / CORE-06 | JoiningContract | ContractVersionRef, EffectiveTerms, SigningEvidenceRef | Юридическое основание присоединения CT-001 |
+| BC-04 / CORE-06 | JoiningContract | ContractVersionRef, EffectiveTerms, SigningEvidenceRef | Отдельный договор CT-001, его юридическое состояние и история |
+| BC-04 / CORE-06 | OrganizationContractBasis | OrganizationRef, ActiveContractRef, BasisVersion, ContinuityRef | Защищённый инвариант не более одного действующего основания CT-001 на organization_id |
+| BC-04 / CORE-06 | ContractCorrectionCase / ContractReverificationCase | CaseStatus, EvidenceRef, DecisionRef | Отдельные процессы корректировки и повторной проверки; не изменяют юридический оригинал напрямую |
 | BC-05 / CORE-07 | Tenant | TenantState, LifecycleVersion, OrganizationRef | Жизненный цикл тенанта и его связь с организацией |
+| BC-05 / CORE-07 | LifecycleOperation | OperationType, ExpectedLifecycleVersion, OperationStatus, CorrelationId | Сериализация конфликтующих операций над одним tenant_id; повтор и восстановление безопасны |
 | BC-05 / CORE-07 | ProvisioningOperation | ProvisioningStep, RetryState, CorrelationId | Долгоживущая оркестрация подготовки/изменения тенанта; не часть одной ACID-транзакции |
+| BC-05 / CORE-07 | DecommissioningCase | RetentionGate, LegalHoldRef, ResourceReadinessRef, CompletionEvidence | Контролируемый вывод тенанта; завершение только после всех обязательных Gate |
 | BC-05 / Placement capability | TenantPlacement | PlacementVersion, FencingEpoch, DatabaseLocationRef | Авторитетное размещение и версия/эпоха записи; не смешивать с TenantState |
-| BC-06A / CORE-08 | EmployeeGrant | GrantScope, Generation, GrantStatus, ValidityPeriod | Индивидуальный договорный доступ сотрудника |
+| BC-06A / CORE-08 | Grant | EmployeeGrant, GrantScope, GrantBasisRef, Generation, GrantStatus, ValidityPeriod | Одно индивидуальное назначение сотруднику и его lifecycle; GuestAccessDecision не является Grant |
 | BC-06B / CORE-08 | GuestAccessRequest | ResourceScope, OwnerDecision, ValidityPeriod | Заявка, согласие владельца ресурса, решение и отзыв гостевого доступа |
 | Ограниченный TD-P10 | PowerOfAttorneyRecord | PrincipalRef, RepresentativeRef, AuthorityScope, DocumentRef, ValidityPeriod | Реестр выданных/полученных бумажных доверенностей и МЧД в разрешённом P1 объёме; не полный CORE-05 |
 
@@ -44,8 +48,11 @@
 | Контекст | Агрегат (корень) | Вложенные сущности / значения | Основная ответственность |
 |---|---|---|---|
 | BC-07 / DP-08 | ContractorCard | LocalOrganizationDetails, BankAccountRef, Contact, Representative | Локальная карточка контрагента в конкретном хозяйственном контуре |
-| BC-08 / DP-09 | Contract | ContractVersion, ContractPosition, PartyRef, Term, ResponsiblePersonRef, DocumentLink | Договорная карточка, версии, позиции и условия в scope конкретного CT |
-| BC-08 / DP-09 | PriceList | PriceListVersion, PriceItem, Unit, Currency, TaxRuleRef | Тарифы и прайс-листы хозяйственных договоров; не коммерческая тарификация платформы |
+| BC-08 / DP-09 | Contract | PartyRef, ContractType, ContractStatus, ActiveVersionRef, ResponsiblePersonRef, DocumentLink | Локальная авторитетная карточка договора и ссылка на применимую версию |
+| BC-08 / DP-09 | ContractVersion | Terms, ValidityPeriod, ApprovalOrSigningEvidenceRef, VersionStatus | Неизменяемая редакция юридических условий; отдельная граница версии |
+| BC-08 / DP-09 | ContractPositionSet (в составе ContractVersion) | TypedContractPosition, Unit, PriceOrTariffRef, Scope | Позиции принадлежат версии; типизированы по CT, не являются универсальными строками |
+| BC-08 / DP-09 | EntitlementEvidence (производная модель) | ContractRef, VersionRef, Scope, Validity | Вычисляемое подтверждение применимого договорного права; не отдельное право и не EmployeeGrant |
+| BC-08 / DP-09 | PriceList | PriceListVersion, PriceItem, Unit, Currency, TaxRuleRef | Самостоятельный версионируемый прайс-лист; хозяйственные тарифы, не коммерческая тарификация платформы |
 | Shared Documents | Document | DocumentVersion, DocumentLink, RegistrationNumber, DocumentStatus | Карточка документа, версия и связи; бизнес-объект остаётся у доменного владельца |
 | Shared Files | FileAsset | FileVersion, StorageObjectRef, Checksum, ScanStatus | Метаданные и жизненный цикл бинарного файла; не юридический смысл документа |
 | DP-24 | ApprovalCase | ApprovalRoute, ApprovalStep, ApprovalDecision | Внутреннее согласование/утверждение документа или объекта |
@@ -76,6 +83,20 @@
 - Блок 30 — отчётность и аналитические проекции.
 - Панели мониторинга, метрики и трассировки — Observability, не доменные события.
 - Агрегированные статусы организации/тенанта/договоров строятся из событий и авторитетных API, но не становятся новым источником истины.
+
+### 2.4. Уточнение агрегатных границ по профильным паспортам
+
+Чтобы сводный baseline не подменял ранее согласованные профильные модели, применяются следующие решения:
+
+| Область | Тактическое решение | Что не считается решённым |
+|---|---|---|
+| CT-001 | JoiningContract — агрегат одного договора; OrganizationContractBasis — отдельный агрегат/защищённая граница на organization_id для инварианта единственного действующего основания; Correction/Reverification — отдельные case/workflow aggregates | Физическая реализация атомарности между договорами одной организации и точные поля остаются на этапе 7/PoC |
+| Tenant Lifecycle | Tenant, LifecycleOperation, TenantPlacement и DecommissioningCase — раздельные агрегатные границы; Placement не объединяется с Tenant | Реальная сериализация worker-операций, DB-side fencing и восстановление требуют PoC |
+| Contract Access | Корень агрегата называется Grant; EmployeeGrant — бизнес-понятие индивидуального назначения. Команды/события сохраняют терминологию профильного паспорта | SLO отзыва и runtime enforcement остаются Not Run |
+| Cross-Tenant Access | GuestAccessRequest — самостоятельный агрегат; решение и отзыв принадлежат его lifecycle; создание Grant выполняется отдельно в DP-06 | Роли согласующего и юридические основания, оставленные открытыми в паспорте, не выдумываются этим документом |
+| Contract Management | Contract и ContractVersion — раздельные агрегатные границы; позиции принадлежат версии как вложенная типизированная модель; PriceList — отдельный версионируемый агрегат; EntitlementEvidence — производная модель | Профильные CT-правила, физические ключи, периодические конфликты и транзакции активации проверяются на этапе 7/9 и в PoC |
+
+Эти решения фиксируют логическую транзакционную декомпозицию P1. Физическая ER/DDL, уровни изоляции и конкурентная корректность не подтверждаются данным документом.
 
 ## 3. Инварианты и правила согласованности
 
@@ -145,15 +166,15 @@
 | RoleDefinition / PermissionAssignment | DefineRole, ChangeRolePermissions, AssignRole, RevokeRole | RoleDefined, RolePermissionsChanged, RoleAssigned, RoleRevoked |
 | Organization | RegisterOrganization, CorrectOrganizationDetails, ChangeOrganizationStatus | OrganizationRegistered, OrganizationDetailsCorrected, OrganizationStatusChanged |
 | ExternalIdentifierBinding | BindExternalIdentifier, ConfirmMatch, RejectMatch, EndBinding | ExternalIdentifierBound, IdentityMatchConfirmed, IdentityMatchRejected, ExternalIdentifierBindingEnded |
-| JoiningContract | RegisterJoiningContract, RecordExternalSigning, ActivateJoiningBasis, TerminateJoiningBasis | JoiningContractRegistered, ExternalSigningRecorded, JoiningBasisActivated, JoiningBasisTerminated |
-| Tenant | CreateTenant, ActivateTenant, SuspendTenant, ReactivateTenant, DecommissionTenant | TenantCreated, TenantActivated, TenantSuspended, TenantReactivated, TenantDecommissioned |
+| JoiningContract / OrganizationContractBasis | RegisterJoiningContract, RecordExternalSigning, CorrectJoiningContract, ReverifyJoiningBasis, ActivateJoiningBasis, ReplaceJoiningBasis, TerminateJoiningBasis | JoiningContractRegistered, ExternalSigningRecorded, JoiningContractCorrected, JoiningBasisReverified, JoiningBasisActivated, JoiningBasisReplaced, JoiningBasisTerminated |
+| Tenant / LifecycleOperation / DecommissioningCase | CreateTenant, ActivateTenant, SuspendTenant, ReactivateTenant, StartDecommissioning, CompleteDecommissioning | TenantCreated, TenantActivated, TenantSuspended, TenantReactivated, DecommissioningStarted, TenantDecommissioned |
 | ProvisioningOperation | StartProvisioning, RetryProvisioningStep, CompleteProvisioning, CompensateProvisioning | ProvisioningStarted, ProvisioningStepCompleted, ProvisioningCompleted, ProvisioningFailed, ProvisioningCompensated |
 | TenantPlacement | AssignPlacement, PrepareCutover, CommitCutover, FenceOldWriter | PlacementAssigned, CutoverPrepared, PlacementChanged, WriterFenced |
-| EmployeeGrant | IssueGrant, ChangeGrantScope, SuspendGrant, RevokeGrant | GrantIssued, GrantScopeChanged, GrantSuspended, GrantRevoked |
+| Grant | EvaluateGrantEligibility, IssueEmployeeGrant, AmendEmployeeGrant, SuspendEmployeeGrant, RevokeEmployeeGrant, ExpireEmployeeGrant, ReconcileGrantState | EmployeeGrantEligibilityEvaluated, EmployeeGrantIssued, EmployeeGrantAmended, EmployeeGrantSuspended, EmployeeGrantRevoked, EmployeeGrantExpired, GrantStateReconciliationRequired, GrantStateReconciled |
 | GuestAccessRequest | SubmitGuestRequest, ApproveGuestRequest, RejectGuestRequest, RevokeGuestAccess | GuestRequestSubmitted, GuestAccessApproved, GuestAccessRejected, GuestAccessRevoked |
 | PowerOfAttorneyRecord | RegisterPoA, UpdatePoARecord, RecordManualReview, RecordCancellation | PoARecordRegistered, PoARecordUpdated, PoAManualReviewRecorded, PoACancellationRecorded |
 | ContractorCard | CreateContractorCard, CorrectContractorCard, ArchiveContractorCard | ContractorCardCreated, ContractorCardCorrected, ContractorCardArchived |
-| Contract | CreateContract, AddContractVersion, ActivateContractVersion, SuspendContract, TerminateContract | ContractCreated, ContractVersionAdded, ContractVersionActivated, ContractSuspended, ContractTerminated |
+| Contract / ContractVersion | CreateContract, AddContractVersion, ActivateContractVersion, SuspendContract, TerminateContract, CorrectContractVersion | ContractCreated, ContractVersionAdded, ContractVersionActivated, ContractSuspended, ContractTerminated, ContractVersionCorrected |
 | PriceList | CreatePriceList, AddPriceListVersion, PublishPriceListVersion, RetirePriceList | PriceListCreated, PriceListVersionAdded, PriceListVersionPublished, PriceListRetired |
 | Document / FileAsset | RegisterDocument, AddDocumentVersion, AttachFile, ScanFile, ArchiveDocument | DocumentRegistered, DocumentVersionAdded, FileAttached, FileScanCompleted, DocumentArchived |
 | ApprovalCase | StartApproval, RecordApprovalDecision, ReturnForRevision, CompleteApproval | ApprovalStarted, ApprovalDecisionRecorded, ApprovalReturned, ApprovalCompleted |
