@@ -29,6 +29,17 @@
 - Изменение ранее принятого объёма требует отдельной корректировки решения и финансового последствия.
 - Неизвестный или противоречивый revision_change_scope блокирует автоматическое рассмотрение и требует clarification/reconciliation.
 
+## 1.2. Deemed Acceptance — отдельный условный поток
+
+| Состояние/событие | Команда/условие | Результат | Ограничение |
+|---|---|---|---|
+| InReview | ValidSubmissionAndNoticeConfirmed | ReviewDeadlineRunning | Срок начинается только после выполнения договорных условий и доказанного уведомления |
+| ReviewDeadlineRunning | DeadlineReached | DeemedAcceptanceCandidate | Только кандидат; истечение срока само по себе не является приёмкой |
+| DeemedAcceptanceCandidate | ReconcileDeemedAcceptance | DeemedAcceptanceEligible / ReconciliationRequired | Проверяются применимая версия, адресат, доставка, deadline, objection window и полнота предъявления |
+| DeemedAcceptanceEligible | RecordDeemedAcceptance | Accepted / PartiallyAccepted | Отдельное полномочное решение по точному scope и договорному основанию |
+| ReviewDeadlineRunning / DeemedAcceptanceCandidate | RegisterAcceptanceObjection | InReview / Disputed | Квалифицируемое возражение блокирует deemed acceptance по соответствующему scope |
+| Любое состояние до решения | NotificationUnknown / SubmissionInvalid | ReconciliationRequired | Нельзя выводить молчаливое согласие из неизвестной доставки или неполного предъявления |
+
 ## 2. Особые правила
 
 - PartiallyAccepted не означает, что непринятый остаток автоматически отклонён; он остаётся в состоянии, определённом решением и договором.
