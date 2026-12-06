@@ -8,6 +8,8 @@
 | Backend | C#, ASP.NET Core, .NET 10 LTS | Базовый стек прототипа | Поддержка LTS, обновления безопасности |
 | ORM | Entity Framework Core | Базовый стек прототипа | Совместимость с .NET и PostgreSQL, миграции |
 | СУБД | PostgreSQL | Базовый стек прототипа | Поддерживаемая версия, резервное копирование, восстановление, миграции |
+| PostgreSQL HA | HA Manager + quorum/consensus + primary/standby; Patroni и etcd/Consul — кандидаты, не выбраны | Архитектурный профиль согласован; физическая реализация не подтверждена | Split-brain prevention, primary fencing, synchronous/async replication, failover, standby rejoin и maintenance; PoC-HA-01 |
+| Backup / WAL / PITR | Независимое backup storage + WAL archive; продукт не выбран | Требование архитектуры; реализация не подтверждена | Base backup, WAL continuity, PITR, tenant-level restore, encryption, immutability, DR и restore drills; PoC-5/HA-01 |
 | IAM людей и OAuth 2.0 | Keycloak | Кандидат прототипа | Organizations, единая учётная запись, отзыв сессий, OAuth2 audience/scope и интеграция с mTLS-bound workload tokens |
 | Workload Identity / PKI | mTLS + краткоживущий сертификат на экземпляр; продукт CA/agent не выбран | Архитектурный профиль согласован; реализация не подтверждена | Bootstrap по доверенному deployment, отдельная identity реплики, отзыв и ротация, интеграция с Secrets Management; проверка в PoC-WI-01 |
 | API Gateway | YARP | Базовый стек прототипа | Маршрутизация, отказоустойчивость, наблюдаемость |
@@ -33,6 +35,6 @@
 
 ## Открытые решения
 
-Конкретные версии компонентов, продукт объектного хранилища, реализация WORM, выбор решения для секретов и PKI/Workload Identity Authority, интеграция Keycloak с mTLS-bound tokens, промышленная платформа оркестрации и окончательная топология IAM должны быть подтверждены проверками и архитектурными решениями.
+Конкретные версии компонентов, HA Manager/quorum store, backup/WAL/PITR tooling, объектное хранилище, реализация WORM, выбор решения для секретов и PKI/Workload Identity Authority, интеграция Keycloak с mTLS-bound tokens, промышленная платформа оркестрации и окончательная топология IAM должны быть подтверждены проверками и архитектурными решениями.
 
 [К технологическому стеку](../README.md)
