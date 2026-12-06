@@ -50,4 +50,4 @@ DP-12 не владеет:
 
 ## Статусы и ограничения
 
-Для CT-014 DP-12 размещается логическим модулем Owner Business API; авторитетные данные приёмки находятся в Owner Business DB. Логическая транзакционная граница TX-06 описана в [transaction-boundary.md](transaction-boundary.md). Физическая ER-модель, SQL, уровень изоляции, API/event schemas и реализация не утверждены. Authorization Commit Lease требует согласования DP-01/02/06/09 и PoC. Все VT-109–171 — Not Run (Не выполнено).
+Для CT-014 DP-12 размещается логическим модулем Owner Business API; авторитетные данные приёмки находятся в Owner Business DB. Логическая транзакционная граница TX-06 описана в [transaction-boundary.md](transaction-boundary.md). Физическая ER-модель, SQL, уровень изоляции, API/event schemas и реализация не утверждены. Authorization Commit Lease требует согласования DP-01/02/06 и PoC; для CT-014 Entitlement DP-09 защищается локальной версией Owner Business DB. Семантика RevocationPending и in-flight acceptance требует отдельного решения. Все VT-109–174 — Not Run (Не выполнено).
