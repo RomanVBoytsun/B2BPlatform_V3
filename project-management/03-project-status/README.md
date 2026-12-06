@@ -8,6 +8,21 @@
 
 **Статус: в работе.**
 
+## Текущий технический поток — изоляция и перенос Tenant DB
+
+Это отдельный последовательный архитектурный поток; он не меняет нумерацию и статусы 22 этапов Единого плана работ выше.
+
+| Подэтап | Результат | Статус |
+|---:|---|---|
+| 1. PostgreSQL WriteGuard и fencing | Логическая модель и PoC-FENCE-01, 11 сценариев | Design Ready / Not Run |
+| 2. Workload Identity и аутентификация сервисов | Архитектурный профиль mTLS/OAuth 2.0, PoC-WI-01, 16 сценариев | Design Ready / Not Run |
+| 3. Tenant Placement Registry API | Логическая модель агрегата, API, CAS, Outbox и конкуренции | Architecture Design завершено; OpenAPI/ER ещё предстоят |
+| 4. Перенос Tenant DB и восстановление | Offline Consistent Copy для Prototype, Online Copy + CDC как будущий вариант, Recovery Gate, PoC-MOVE-01 | Architecture Design завершено; PoC-MOVE-01 Not Run |
+| 5. Инфраструктура и отказоустойчивость | Сеть, PostgreSQL HA, резервирование и восстановление | Следующий подэтап |
+| 6. Архитектурная консолидация | Согласованность моделей, C4, ADR и критериев VT | Не начат |
+
+Результаты подэтапа 4 зафиксированы в [модели переноса Tenant DB и восстановления](../../03-architecture/06-data-model/08-tenant-db-migration-and-recovery.md), [PoC-MOVE-01](../../08-development/02-proof-of-concept/poc-tenant-db-migration.md) и [эксплуатации данных](../../05-deployment/05-data-operations/README.md). GitHub Actions Architecture audit #546 — Success. Это подтверждает проверки документации и ссылок, но не исполнение PoC и не работоспособность миграции.
+
 ## Состояние этапов 1–4
 
 | Этап | Результат на текущий момент | Статус |
